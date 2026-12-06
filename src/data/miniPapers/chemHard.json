@@ -1,0 +1,621 @@
+{
+  "id": "chem-hard",
+  "subject": "chemistry",
+  "level": "hard",
+  "title": "Chemistry — Hard Level Mini Question Paper",
+  "subtitle": "Multi-Concept Reactions, Complex Conversions, Observation Analysis & HOTS",
+  "paperCode": "086/CHEM-H3",
+  "className": "Class X",
+  "maxMarks": 30,
+  "durationMinutes": 30,
+  "questionCount": 15,
+  "patternNote": "Custom 30-Minute HOTS Paper: 8 Complex MCQs (1M) · 3 Observation Reasoning (2M) · 2 Multi-Concept Analysis (3M) · 2 HOTS Case & Conversion Problems (5M) = 30 Marks.",
+  "generalInstructions": [
+    "All 15 questions are compulsory. Time allowed: 30 minutes. Maximum Marks: 30.",
+    "Section A (Q.1–Q.8): 8 HOTS/Analytical MCQs carrying 1 mark each.",
+    "Section B (Q.9–Q.11): 3 Observation & Reasoning Questions carrying 2 marks each.",
+    "Section C (Q.12–Q.13): 2 Multi-Concept Analysis Questions carrying 3 marks each.",
+    "Section D (Q.14–Q.15): 2 Complex Organic Flow & Reactivity Case Studies carrying 5 marks each.",
+    "Strictly follows CBSE Class 10 Science (086) 2026–27 Chapters 1–4."
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Section A — HOTS & Reaction Analysis MCQs (8 × 1 = 8 Marks)",
+      "subjectLabel": "MCQs",
+      "questionRange": "Q.1–Q.8",
+      "totalMarks": 8
+    },
+    {
+      "id": "B",
+      "title": "Section B — Observation & Reasoning (3 × 2 = 6 Marks)",
+      "subjectLabel": "Short Answer",
+      "questionRange": "Q.9–Q.11",
+      "totalMarks": 6
+    },
+    {
+      "id": "C",
+      "title": "Section C — Multi-Concept Analysis (2 × 3 = 6 Marks)",
+      "subjectLabel": "Application",
+      "questionRange": "Q.12–Q.13",
+      "totalMarks": 6
+    },
+    {
+      "id": "D",
+      "title": "Section D — HOTS Flow & Case Studies (2 × 5 = 10 Marks)",
+      "subjectLabel": "Competency / HOTS",
+      "questionRange": "Q.14–Q.15",
+      "totalMarks": 10
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem-h-q01",
+      "questionNumber": 1,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Redox Reaction — MnO2 + HCl",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Redox Analysis MCQ",
+      "prompt": "In the reaction MnO2 + 4HCl → MnCl2 + 2H2O + Cl2, which pair correctly states the substance oxidised and the substance reduced?",
+      "options": [
+        "HCl is oxidised to Cl2; MnO2 is reduced to MnCl2",
+        "MnO2 is oxidised to MnCl2; HCl is reduced to H2O",
+        "HCl is oxidised to H2O; MnO2 is reduced to Cl2",
+        "MnCl2 is oxidised to MnO2; Cl2 is reduced to HCl"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "HCl is oxidised to Cl2; MnO2 is reduced to MnCl2",
+        "detailedExplanation": "HCl loses hydrogen to form Cl2 (oxidised), while MnO2 loses oxygen to form MnCl2 (reduced).",
+        "ncertConcept": "Class 10 Science Ch 1: Oxidation and Reduction",
+        "chemicalEquations": [
+          "MnO2 + 4HCl -> MnCl2 + 2H2O + Cl2"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-h-q01-m1",
+            "step": "(A) HCl oxidised to Cl2; MnO2 reduced to MnCl2",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-h-q02",
+      "questionNumber": 2,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Comparative pH of Equimolar Solutions",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Conceptual pH Ordering MCQ",
+      "prompt": "Which sequence arranges equal-molarity (0.1 M) aqueous solutions in strictly INCREASING order of pH value?",
+      "options": [
+        "NaOH < NaCl < CH3COOH < HCl",
+        "HCl < CH3COOH < NaCl < NaOH",
+        "CH3COOH < HCl < NaCl < NaOH",
+        "NaCl < HCl < CH3COOH < NaOH"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "HCl < CH3COOH < NaCl < NaOH",
+        "detailedExplanation": "HCl (strong acid, lowest pH ~1) < CH3COOH (weak acid, pH ~3) < NaCl (neutral salt, pH 7) < NaOH (strong alkali, pH ~13).",
+        "ncertConcept": "Class 10 Science Ch 2: pH of Acids, Bases & Salts",
+        "markingScheme": [
+          {
+            "id": "chem-h-q02-m1",
+            "step": "(B) HCl < CH3COOH < NaCl < NaOH",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-h-q03",
+      "questionNumber": 3,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Corrosion Products of Copper vs Silver",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Analytical Observation MCQ",
+      "prompt": "Copper vessels exposed to moist air develop a green coating, whereas silver ornaments turn black over time. The chemical compositions of the green and black coatings are respectively:",
+      "options": [
+        "CuO and Ag2O",
+        "CuSO4 and AgCl",
+        "Basic copper carbonate [CuCO3·Cu(OH)2] and Silver sulphide (Ag2S)",
+        "Cu(OH)2 and AgNO3"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Basic copper carbonate [CuCO3·Cu(OH)2] and Silver sulphide (Ag2S)",
+        "detailedExplanation": "Copper reacts with moist CO2 and O2 to form green basic copper carbonate; silver reacts with trace H2S in air to form black Ag2S.",
+        "ncertConcept": "Class 10 Science Ch 3: Corrosion of Metals",
+        "markingScheme": [
+          {
+            "id": "chem-h-q03-m1",
+            "step": "(C) Basic copper carbonate and Ag2S",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-h-q04",
+      "questionNumber": 4,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Structural Isomers of Pentane",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Isomerism HOTS MCQ",
+      "prompt": "How many distinct structural isomers can be drawn for the saturated hydrocarbon pentane (molecular formula C5H12)?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "3",
+        "detailedExplanation": "Pentane (C5H12) forms 3 chain isomers: n-pentane (straight chain), isopentane / 2-methylbutane (one branch), and neopentane / 2,2-dimethylpropane (cross-branched).",
+        "ncertConcept": "Class 10 Science Ch 4: Structural Isomers",
+        "markingScheme": [
+          {
+            "id": "chem-h-q04-m1",
+            "step": "(D) 3 structural isomers",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-h-q05",
+      "questionNumber": 5,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Catalytic Oxidation of Propanol",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Organic Reaction MCQ",
+      "prompt": "When propanol (CH3CH2CH2OH) is warmed with alkaline potassium permanganate (KMnO4) solution, the purple colour discharges and the organic product formed is:",
+      "options": [
+        "Propanoic acid (CH3CH2COOH)",
+        "Propane (C3H8)",
+        "Propene (C3H6)",
+        "Ethanoic acid (CH3COOH)"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Propanoic acid (CH3CH2COOH)",
+        "detailedExplanation": "Alkaline KMnO4 is an oxidising agent that converts primary alcohols into the corresponding carboxylic acids with the same carbon count: propanol → propanoic acid.",
+        "ncertConcept": "Class 10 Science Ch 4: Oxidation of Alcohols",
+        "chemicalEquations": [
+          "CH3CH2CH2OH + 2[O] --(Alk. KMnO4 + Heat)--> CH3CH2COOH + H2O"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-h-q05-m1",
+            "step": "(A) Propanoic acid (CH3CH2COOH)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-h-q06",
+      "questionNumber": 6,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Limewater Excess CO2 Milkiness",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Observation Trap MCQ",
+      "prompt": "When CO2 gas is bubbled through freshly prepared limewater, it turns milky; however, passing EXCESS CO2 makes the solution clear again due to formation of soluble:",
+      "options": [
+        "Calcium oxide (CaO)",
+        "Calcium hydrogen carbonate [Ca(HCO3)2]",
+        "Calcium hydroxide [Ca(OH)2]",
+        "Calcium carbonate (CaCO3)"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Calcium hydrogen carbonate [Ca(HCO3)2]",
+        "detailedExplanation": "CaCO3(s) [insoluble white] + H2O(l) + CO2(g) → Ca(HCO3)2(aq) [colourless soluble bicarbonate].",
+        "ncertConcept": "Class 10 Science Ch 2: Reaction of CO2 with Limewater",
+        "chemicalEquations": [
+          "Ca(OH)2 + CO2 -> CaCO3(s) + H2O",
+          "CaCO3(s) + H2O + CO2 -> Ca(HCO3)2(aq)"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-h-q06-m1",
+            "step": "(B) Calcium hydrogen carbonate [Ca(HCO3)2]",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-h-q07",
+      "questionNumber": 7,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Why Carbon Forms Covalent Bonds",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Analytical Assertion-Reason",
+      "prompt": "Assertion (A): Carbon (atomic number 6) neither forms C4- anions nor C4+ cations readily, and instead attains stability by sharing valence electrons.\nReason (R): A tiny carbon nucleus with 6 protons cannot easily hold 10 electrons in C4-, and removing 4 electrons to form C4+ requires an enormous amount of energy.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Both A and R are true, and R is the correct explanation of A",
+        "detailedExplanation": "Energy barriers forbid both C4+ and C4- ion formation; therefore carbon forms covalent bonds by electron sharing.",
+        "ncertConcept": "Class 10 Science Ch 4: Bonding in Carbon — The Covalent Bond",
+        "markingScheme": [
+          {
+            "id": "chem-h-q07-m1",
+            "step": "(A) Both A and R true, R explains A",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-h-q08",
+      "questionNumber": 8,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Soap vs Detergent in Hard Water",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Analytical Assertion-Reason",
+      "prompt": "Assertion (A): Synthetic detergents produce abundant lather in both rainwater and hard borewell water.\nReason (R): Synthetic detergents contain sodium salts of sulphonic acids whose charged ends form insoluble scum precipitates with dissolved Ca2+ and Mg2+ ions.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "A is true, but R is false",
+        "detailedExplanation": "Charged sulphonate ends of detergents do NOT form insoluble precipitates with Ca2+ and Mg2+ ions (soaps do!), which is why detergents remain effective in hard water.",
+        "ncertConcept": "Class 10 Science Ch 4: Detergents in Hard Water",
+        "markingScheme": [
+          {
+            "id": "chem-h-q08-m1",
+            "step": "(C) A is true, but R is false",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-h-q09",
+      "questionNumber": 9,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Distilled Water vs Acidic Water Conductivity",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Observation & Reasoning",
+      "prompt": "Pure distilled water does NOT conduct electricity when tested with a bulb circuit, whereas rainwater and tap water conduct electricity easily. Why?",
+      "solution": {
+        "correctAnswer": "Pure distilled water contains negligible free ions because water barely ionises. Rainwater dissolves atmospheric gases like CO2 (forming weak carbonic acid H2CO3) and trace mineral salts, producing free mobile ions (H+, HCO3-, etc.) that carry electric current.",
+        "detailedExplanation": "Electrical conduction through aqueous solutions requires free dissolved ions.",
+        "ncertConcept": "Class 10 Science Ch 2: Conduction in Aqueous Acids/Water",
+        "markingScheme": [
+          {
+            "id": "chem-h-q09-m1",
+            "step": "Distilled water lacks free ions to carry current",
+            "marks": 1,
+            "matchGroups": [
+              ["ion"],
+              ["distilled", "absent", "no", "lack"]
+            ]
+          },
+          {
+            "id": "chem-h-q09-m2",
+            "step": "Rainwater dissolves CO2/acids/salts forming free ions that conduct",
+            "marks": 1,
+            "matchGroups": [
+              ["rain"],
+              ["acid", "co2", "salt", "ion"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-h-q10",
+      "questionNumber": 10,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Copper Coin in Silver Nitrate Observation",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Displacement Observation",
+      "prompt": "A bright reddish-brown copper wire is dipped in a colourless aqueous silver nitrate (AgNO3) solution for 15 minutes. State two visual changes observed and write the balanced chemical equation.",
+      "solution": {
+        "correctAnswer": "Observations: (i) Silvery-grey crystals of metallic silver deposit over the copper wire; (ii) The colourless solution slowly turns BLUE due to formation of copper(II) nitrate.\nEquation: Cu(s) + 2AgNO3(aq) → Cu(NO3)2(aq) + 2Ag(s).",
+        "detailedExplanation": "Copper is higher than silver in the reactivity series and therefore displaces Ag+ ions from AgNO3.",
+        "ncertConcept": "Class 10 Science Ch 3: Metal Reactivity Series Displacement",
+        "chemicalEquations": [
+          "Cu(s) + 2AgNO3(aq) -> Cu(NO3)2(aq) + 2Ag(s)"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-h-q10-m1",
+            "step": "Solution turns blue + shiny silver deposit on copper wire",
+            "marks": 1,
+            "matchGroups": [
+              ["blue"],
+              ["silver"]
+            ]
+          },
+          {
+            "id": "chem-h-q10-m2",
+            "step": "Balanced equation: Cu + 2AgNO3 -> Cu(NO3)2 + 2Ag",
+            "marks": 1,
+            "matchGroups": [
+              ["cu(no3)2"],
+              ["2ag"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-h-q11",
+      "questionNumber": 11,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Extraction of Mercury from Cinnabar",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Metallurgy Equations",
+      "prompt": "Explain how mercury is extracted from its sulphide ore cinnabar (HgS) solely by heating without using carbon as a reducing agent. Write balanced chemical equations.",
+      "solution": {
+        "correctAnswer": "Mercury is low in the reactivity series, so its oxide is unstable to heat. First cinnabar (HgS) is roasted in air to mercuric oxide (HgO), which decomposes directly into metallic mercury on further heating:\n1. 2HgS(s) + 3O2(g) --Heat--> 2HgO(s) + 2SO2(g)\n2. 2HgO(s) --Heat--> 2Hg(l) + O2(g)",
+        "detailedExplanation": "Metals at the bottom of the reactivity series (Hg, Cu) can be reduced from oxides just by thermal decomposition/roasting.",
+        "ncertConcept": "Class 10 Science Ch 3: Extracting Metals Low in the Activity Series",
+        "chemicalEquations": [
+          "2HgS(s) + 3O2(g) --(Heat)--> 2HgO(s) + 2SO2(g)",
+          "2HgO(s) --(Heat)--> 2Hg(l) + O2(g)"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-h-q11-m1",
+            "step": "2HgS + 3O2 -> 2HgO + 2SO2 (roasting cinnabar)",
+            "marks": 1,
+            "matchGroups": [
+              ["hgs"],
+              ["hgo"],
+              ["so2"]
+            ]
+          },
+          {
+            "id": "chem-h-q11-m2",
+            "step": "2HgO -> 2Hg + O2 (thermal decomposition)",
+            "marks": 1,
+            "matchGroups": [
+              ["2hg", "hg"],
+              ["o2"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-h-q12",
+      "questionNumber": 12,
+      "section": "C",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Thermal Decomposition of Ferrous Sulphate",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Multi-Concept Reaction Analysis",
+      "prompt": "2 g of pale green crystals of salt X (FeSO4·7H2O) are heated strongly in a dry boiling tube:\n(a) Explain the sequential colour changes observed from start to end of heating.\n(b) Name the two pungent gases evolved smelling of burning sulphur, and state the chemical nature (acidic/basic) of those gases.\n(c) Write the balanced chemical equation for the anhydrous decomposition.",
+      "solution": {
+        "correctAnswer": "(a) Green FeSO4·7H2O first loses 7 water molecules of crystallisation turning dirty white anhydrous FeSO4, which then decomposes into reddish-brown ferric oxide (Fe2O3).\n(b) Sulphur dioxide (SO2) and Sulphur trioxide (SO3); both are non-metal oxides and are ACIDIC in nature (turn moist blue litmus red).\n(c) 2FeSO4(s) --Heat--> Fe2O3(s) + SO2(g) + SO3(g).",
+        "detailedExplanation": "Combines water of crystallisation loss (Ch 2 link) with thermal decomposition and acidic non-metal oxides.",
+        "ncertConcept": "Class 10 Science Ch 1: Activity 1.5 (Heating Ferrous Sulphate)",
+        "chemicalEquations": [
+          "FeSO4·7H2O(s) --(Heat)--> FeSO4(s) + 7H2O(g)",
+          "2FeSO4(s) --(Heat)--> Fe2O3(s) + SO2(g) + SO3(g)"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-h-q12-m1",
+            "step": "Green -> dirty white (water loss) -> reddish-brown Fe2O3",
+            "marks": 1,
+            "matchGroups": [
+              ["white", "brown"],
+              ["fe2o3"]
+            ]
+          },
+          {
+            "id": "chem-h-q12-m2",
+            "step": "Names SO2 & SO3 + both are acidic",
+            "marks": 1,
+            "matchGroups": [
+              ["so2"],
+              ["so3"],
+              ["acidic"]
+            ]
+          },
+          {
+            "id": "chem-h-q12-m3",
+            "step": "Balanced equation: 2FeSO4 -> Fe2O3 + SO2 + SO3",
+            "marks": 1,
+            "matchGroups": [
+              ["2feso4", "feso4"],
+              ["fe2o3"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-h-q13",
+      "questionNumber": 13,
+      "section": "C",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "pH Analysis & Hydrogen Ion Concentration",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Analytical pH Interpretation",
+      "prompt": "Five aqueous solutions A, B, C, D, and E tested with universal indicator showed pH values of 4, 1, 11, 7, and 9 respectively:\n(a) Classify each solution as: neutral, strongly acidic, weakly acidic, weakly alkaline, or strongly alkaline.\n(b) Arrange the five solutions in INCREASING order of their hydrogen ion [H+] concentration.\n(c) A farmer finds his soil has pH around 4.5 (like solution A). Name two basic substances he can mix into the field to raise soil pH.",
+      "solution": {
+        "correctAnswer": "(a) B (pH 1) = Strongly acidic; A (pH 4) = Weakly acidic; D (pH 7) = Neutral; E (pH 9) = Weakly alkaline; C (pH 11) = Strongly alkaline.\n(b) Increasing [H+] (lowest H+ to highest H+): C (pH 11) < E (pH 9) < D (pH 7) < A (pH 4) < B (pH 1).\n(c) Quicklime (calcium oxide, CaO), Slaked lime [calcium hydroxide, Ca(OH)2], or Chalk (calcium carbonate, CaCO3).",
+        "detailedExplanation": "pH is inversely related to [H+] concentration; lower pH means exponentially higher [H+].",
+        "ncertConcept": "Class 10 Science Ch 2: Universal Indicator pH Scale & Soil pH",
+        "markingScheme": [
+          {
+            "id": "chem-h-q13-m1",
+            "step": "Correct classification of B(1), A(4), D(7), E(9), C(11)",
+            "marks": 1,
+            "matchGroups": [
+              ["b"],
+              ["d"],
+              ["c"]
+            ]
+          },
+          {
+            "id": "chem-h-q13-m2",
+            "step": "Increasing [H+] order: C < E < D < A < B",
+            "marks": 1,
+            "matchGroups": [
+              ["c", "e", "d", "a", "b"]
+            ]
+          },
+          {
+            "id": "chem-h-q13-m3",
+            "step": "Two soil bases: Quicklime (CaO) / Slaked lime Ca(OH)2 / Chalk (CaCO3)",
+            "marks": 1,
+            "matchGroups": [
+              ["quicklime", "slaked lime", "chalk", "cao", "ca(oh)2", "caco3"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-h-q14",
+      "questionNumber": 14,
+      "section": "D",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Organic Compound Conversion Flow",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "HOTS Organic Reaction Network",
+      "prompt": "Case Study: Organic Synthesis Chain\nA neutral liquid carbon compound A (C2H6O), widely used as an industrial solvent and clean fuel additive, undergoes the following transformations:\n(i) On warming A with alkaline KMnO4, compound B (C2H4O2) is produced, which turns blue litmus red.\n(ii) On heating A and B together with a few drops of conc. H2SO4, sweet-smelling liquid C is obtained.\n(iii) On heating A at 443 K with excess conc. H2SO4, unsaturated gas D (C2H4) is liberated, which decolourises bromine water and converts to ethane (C2H6) on adding H2 with Nickel.\n(a) Identify compounds A, B, C, and D by their IUPAC names and structural/molecular formulas. (2M)\n(b) Write balanced chemical equations for ALL THREE reactions (i), (ii), and (iii). (3M)",
+      "solution": {
+        "correctAnswer": "(a) A = Ethanol (CH3CH2OH); B = Ethanoic acid (CH3COOH); C = Ethyl ethanoate (CH3COOCH2CH3 / CH3COOC2H5); D = Ethene (CH2=CH2).\n(b) (i) CH3CH2OH + 2[O] --(Alk. KMnO4 + Heat)--> CH3COOH + H2O\n(ii) CH3COOH + CH3CH2OH --(Conc. H2SO4)--> CH3COOC2H5 + H2O\n(iii) CH3CH2OH --(Excess conc. H2SO4, 443 K)--> CH2=CH2 + H2O",
+        "detailedExplanation": "Connects oxidation, esterification, dehydration, and addition properties of C2 organic molecules cleanly.",
+        "ncertConcept": "Class 10 Science Ch 4: Reactions of Ethanol & Ethanoic Acid",
+        "chemicalEquations": [
+          "CH3CH2OH --(Alk. KMnO4, Heat)--> CH3COOH + H2O",
+          "CH3COOH + CH3CH2OH --(Conc. H2SO4)--> CH3COOC2H5 + H2O",
+          "CH3CH2OH --(Hot conc. H2SO4, 443 K)--> CH2=CH2 + H2O"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-h-q14-m1",
+            "step": "Identifies A = Ethanol, B = Ethanoic acid, C = Ethyl ethanoate, D = Ethene (½ × 4 = 2M)",
+            "marks": 2,
+            "matchGroups": [
+              ["ethanol"],
+              ["ethanoic acid"],
+              ["ethyl ethanoate", "ester"],
+              ["ethene"]
+            ]
+          },
+          {
+            "id": "chem-h-q14-m2",
+            "step": "Writes balanced oxidation (i), esterification (ii), and dehydration (iii) equations (1 × 3 = 3M)",
+            "marks": 3,
+            "matchGroups": [
+              ["ch3cooh"],
+              ["ch3cooc2h5", "ch3cooch2ch3"],
+              ["ch2=ch2", "c2h4"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-h-q15",
+      "questionNumber": 15,
+      "section": "D",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Reactivity Series Matrix & Nitric Acid Anomaly",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Competency — Experimental Reactivity & Acid Exception",
+      "prompt": "Case Study: Metal-Salt Displacement Investigation\nA student dips clean strips of four metals P, Q, R, and S individually into aqueous solutions of Zinc sulphate (ZnSO4), Iron(II) sulphate (FeSO4), Copper(II) sulphate (CuSO4), and Silver nitrate (AgNO3), recording these experimental results:\n• Metal P displaces Zn, Fe, Cu, and Ag from all four solutions.\n• Metal S displaces Fe, Cu, and Ag, but NOT Zn.\n• Metal R displaces Cu and Ag, but NOT Fe or Zn.\n• Metal Q displaces ONLY Ag.\n(a) Arrange P, Q, R, and S in DECREASING order of chemical reactivity, and identify which letter corresponds to Iron and Copper respectively. (2M)\n(b) What exact colour change and solid deposit would occur if strip R were dipped in blue CuSO4 solution? Write the balanced chemical equation. (1.5M)\n(c) Normally metals displace hydrogen gas from dilute acids; why is hydrogen gas NOT evolved when most metals react with dilute Nitric acid (HNO3)? Name TWO metals that DO evolve H2 with very dilute HNO3. (1.5M)",
+      "solution": {
+        "correctAnswer": "(a) Decreasing reactivity order: P > S > R > Q. Here P = Magnesium/Aluminium, S = Zinc, R = Iron, and Q = Copper.\n(b) If strip R (Iron) is dipped in blue CuSO4: the blue colour fades to pale GREEN (FeSO4) and a reddish-brown coating of Copper deposits on the iron strip. Equation: Fe(s) + CuSO4(aq) → FeSO4(aq) + Cu(s).\n(c) Nitric acid (HNO3) is a strong OXIDISING AGENT; it oxidises any H2 initially produced into water (H2O) and itself gets reduced to oxides of nitrogen (N2O, NO, NO2). Exception: Magnesium (Mg) and Manganese (Mn) react with VERY dilute HNO3 to evolve H2 gas.",
+        "detailedExplanation": "Connects experimental metal-salt displacement matrix deduction with the NCERT reactivity series and the oxidising anomaly of dilute HNO3.",
+        "ncertConcept": "Class 10 Science Ch 3: Reactivity Displacement & Nitric Acid Behaviour",
+        "chemicalEquations": [
+          "Fe(s) + CuSO4(aq) -> FeSO4(aq) + Cu(s)"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-h-q15-m1",
+            "step": "Correct decreasing order P > S > R > Q with Copper = Q and Iron = R (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["p", "s", "r", "q"]
+            ]
+          },
+          {
+            "id": "chem-h-q15-m2",
+            "step": "Blue fades to pale green + reddish-brown Cu deposit + Fe + CuSO4 -> FeSO4 + Cu",
+            "marks": 1.5,
+            "matchGroups": [
+              ["green"],
+              ["brown", "copper"],
+              ["feso4"]
+            ]
+          },
+          {
+            "id": "chem-h-q15-m3",
+            "step": "HNO3 is a strong oxidising agent oxidising H2 to H2O + Mg and Mn evolve H2",
+            "marks": 1.5,
+            "matchGroups": [
+              ["oxidising", "water"],
+              ["mg", "magnesium"],
+              ["mn", "manganese"]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

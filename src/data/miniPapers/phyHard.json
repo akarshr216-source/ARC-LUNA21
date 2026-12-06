@@ -1,0 +1,606 @@
+{
+  "id": "phy-hard",
+  "subject": "physics",
+  "level": "hard",
+  "title": "Physics — Hard Level Mini Question Paper",
+  "subtitle": "Multi-Step Numericals, Complex Circuits, Optics Traps & HOTS Data Analysis",
+  "paperCode": "086/PHY-H3",
+  "className": "Class X",
+  "maxMarks": 30,
+  "durationMinutes": 30,
+  "questionCount": 15,
+  "patternNote": "Custom 30-Minute HOTS Paper: 8 Complex MCQs (1M) · 3 Conceptual Reasoning (2M) · 2 Multi-Step Numericals (3M) · 2 HOTS Investigations (5M) = 30 Marks.",
+  "generalInstructions": [
+    "All 15 questions are compulsory. Time allowed: 30 minutes. Maximum Marks: 30.",
+    "Section A (Q.1–Q.8): 8 HOTS/Analytical MCQs carrying 1 mark each.",
+    "Section B (Q.9–Q.11): 3 Reasoning Short-Answer Questions carrying 2 marks each.",
+    "Section C (Q.12–Q.13): 2 Multi-Step Numerical Questions carrying 3 marks each.",
+    "Section D (Q.14–Q.15): 2 Experimental & Competency Analysis Questions carrying 5 marks each.",
+    "Strictly within CBSE Class 10 Science (086) 2026–27 prescribed syllabus."
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Section A — Complex & HOTS MCQs (8 × 1 = 8 Marks)",
+      "subjectLabel": "MCQs",
+      "questionRange": "Q.1–Q.8",
+      "totalMarks": 8
+    },
+    {
+      "id": "B",
+      "title": "Section B — Analytical Short Answer (3 × 2 = 6 Marks)",
+      "subjectLabel": "Short Answer",
+      "questionRange": "Q.9–Q.11",
+      "totalMarks": 6
+    },
+    {
+      "id": "C",
+      "title": "Section C — Multi-Step Numericals (2 × 3 = 6 Marks)",
+      "subjectLabel": "Application",
+      "questionRange": "Q.12–Q.13",
+      "totalMarks": 6
+    },
+    {
+      "id": "D",
+      "title": "Section D — HOTS Case & Experimental Analysis (2 × 5 = 10 Marks)",
+      "subjectLabel": "Competency / HOTS",
+      "questionRange": "Q.14–Q.15",
+      "totalMarks": 10
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-h-q01",
+      "questionNumber": 1,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Relative Refractive Index",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Optics HOTS MCQ",
+      "prompt": "Absolute refractive indices of glass and water are 3/2 and 4/3 respectively. If speed of light in glass is 2 × 10^8 m/s, what is the speed of light in water?",
+      "options": [
+        "2.25 × 10^8 m/s",
+        "1.50 × 10^8 m/s",
+        "2.67 × 10^8 m/s",
+        "1.78 × 10^8 m/s"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "2.25 × 10^8 m/s",
+        "detailedExplanation": "First find c = n_glass × v_glass = (3/2) × 2×10^8 = 3×10^8 m/s. Then v_water = c / n_water = (3×10^8) / (4/3) = (9/4) × 10^8 = 2.25 × 10^8 m/s.",
+        "ncertConcept": "Class 10 Science Ch 9: NCERT Intext / Exemplar Refractive Index",
+        "formulaAndCalculation": "c = (3/2) × 2×10^8 = 3×10^8 m/s\nv_water = (3×10^8) / (4/3) = 2.25 × 10^8 m/s",
+        "markingScheme": [
+          {
+            "id": "phy-h-q01-m1",
+            "step": "(A) 2.25 × 10^8 m/s",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-h-q02",
+      "questionNumber": 2,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Combination of Thin Lenses",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Multi-Step Optics MCQ",
+      "prompt": "A convex lens of focal length 20 cm is kept in contact with a concave lens of focal length 50 cm. What is the combined focal length and net power of the system?",
+      "options": [
+        "f = -33.3 cm, P = -3.0 D",
+        "f = +33.3 cm, P = +3.0 D",
+        "f = +70 cm, P = +1.4 D",
+        "f = -30 cm, P = -3.3 D"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "f = +33.3 cm, P = +3.0 D",
+        "detailedExplanation": "P1 = +1/0.20 = +5.0 D. P2 = -1/0.50 = -2.0 D. Net Power P = P1 + P2 = +3.0 D. Combined f = 1 / 3.0 m = +0.333 m = +33.3 cm (converging).",
+        "ncertConcept": "Class 10 Science Ch 9: Net Power of Lens Combination",
+        "formulaAndCalculation": "P = +5.0 D + (-2.0 D) = +3.0 D => f = +1/3 m = +33.3 cm",
+        "markingScheme": [
+          {
+            "id": "phy-h-q02-m1",
+            "step": "(B) f = +33.3 cm, P = +3.0 D",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-h-q03",
+      "questionNumber": 3,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Joule's Heat Potential Calculation",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Numerical HOTS MCQ",
+      "prompt": "100 J of heat is produced each second in a 4 Ω resistance. What is the potential difference across the resistor?",
+      "options": [
+        "10 V",
+        "400 V",
+        "20 V",
+        "25 V"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "20 V",
+        "detailedExplanation": "H = I^2 R t => 100 = I^2 × 4 × 1 => I^2 = 25 => I = 5 A. Thus V = I R = 5 × 4 = 20 V (or using V^2 = P × R = 100 × 4 = 400 => V = 20 V).",
+        "ncertConcept": "Class 10 Science Ch 11: NCERT Exercise Q12",
+        "formulaAndCalculation": "I = sqrt(H / Rt) = sqrt(100 / 4) = 5 A\nV = I × R = 5 × 4 = 20 V",
+        "markingScheme": [
+          {
+            "id": "phy-h-q03-m1",
+            "step": "(C) 20 V",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-h-q04",
+      "questionNumber": 4,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Series vs Parallel Heat Ratio",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Analytical Ratio MCQ",
+      "prompt": "Two identical conducting wires of equal resistance R are first connected in series and then in parallel across the SAME constant voltage V for equal time t. What is the ratio of heat produced in series to parallel (Hs : Hp)?",
+      "options": [
+        "1 : 2",
+        "2 : 1",
+        "4 : 1",
+        "1 : 4"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "1 : 4",
+        "detailedExplanation": "For same V and t, H = V^2 t / R_eq. In series R_s = 2R -> H_s = V^2 t / (2R). In parallel R_p = R/2 -> H_p = 2 V^2 t / R. Ratio H_s / H_p = (1/2) / 2 = 1 : 4.",
+        "ncertConcept": "Class 10 Science Ch 11: NCERT Exercise Q4",
+        "formulaAndCalculation": "R_s = 2R, R_p = R/2\nH_s : H_p = (V^2t / 2R) : (2V^2t / R) = 1 : 4",
+        "markingScheme": [
+          {
+            "id": "phy-h-q04-m1",
+            "step": "(D) 1 : 4",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-h-q05",
+      "questionNumber": 5,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Experimental V-I Graph Slope",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Experimental Data Interpretation",
+      "prompt": "In an Ohm's law lab plot with Current (I) on the vertical Y-axis and Voltage (V) on the horizontal X-axis, straight line X (for resistor R1) is steeper (closer to the I-axis) than line Y (for R2). Which statement is TRUE?",
+      "options": [
+        "R1 < R2 because slope of I–V graph equals 1/R (conductance)",
+        "R1 > R2 because slope always equals R directly",
+        "R1 = R2 because both pass through the origin",
+        "V is inversely proportional to I for line X"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "R1 < R2 because slope of I–V graph equals 1/R (conductance)",
+        "detailedExplanation": "Careful axis trap! When I is on Y-axis and V is on X-axis, Slope = ΔI / ΔV = 1 / R. Steeper line X has larger I/V, hence SMALLER resistance R1 < R2.",
+        "ncertConcept": "Class 10 Science Ch 11: Experimental V–I Graph Analysis",
+        "markingScheme": [
+          {
+            "id": "phy-h-q05-m1",
+            "step": "(A) R1 < R2 because I-V slope = 1/R",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-h-q06",
+      "questionNumber": 6,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Force on Electron Beam in B-Field",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Sign-Trap Vector MCQ",
+      "prompt": "A horizontal beam of negatively charged electrons moves from West to East inside a uniform vertical magnetic field pointing downward into the page. Using Fleming's Left-Hand Rule, the electron beam deflects toward:",
+      "options": [
+        "North",
+        "South",
+        "Vertically upward",
+        "Remains undeflected"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "South",
+        "detailedExplanation": "Electrons move West -> East, so conventional current (Middle finger) points opposite: East -> West! Magnetic field (Forefinger) points Downward. Left-Hand Thumb points South!",
+        "ncertConcept": "Class 10 Science Ch 12: Force Direction on Moving Electrons",
+        "markingScheme": [
+          {
+            "id": "phy-h-q06-m1",
+            "step": "(B) South",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-h-q07",
+      "questionNumber": 7,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Power Drop in Operated Bulb",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Multi-Step Power MCQ",
+      "prompt": "An electric bulb is rated 220 V and 100 W. When it is operated on 110 V supply, the power consumed will be:",
+      "options": [
+        "50 W",
+        "75 W",
+        "25 W",
+        "100 W"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "25 W",
+        "detailedExplanation": "Resistance R = V^2/P = (220)^2/100 = 484 Ω. At V' = 110 V, P' = V'^2/R = (110)^2/484 = 100 / 4 = 25 W.",
+        "ncertConcept": "Class 10 Science Ch 11: NCERT Exercise Q2",
+        "formulaAndCalculation": "R = 220^2 / 100 = 484 Ω\nP_actual = 110^2 / 484 = 25 W",
+        "markingScheme": [
+          {
+            "id": "phy-h-q07-m1",
+            "step": "(C) 25 W",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-h-q08",
+      "questionNumber": 8,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Magnetic Field Strength Inside Solenoid",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "HOTS Assertion-Reason",
+      "prompt": "Assertion (A): Reversing the direction of electric current in a straight horizontal wire laid North–South beneath a magnetic compass reverses the compass deflection.\nReason (R): Magnetic field direction depends directly on current direction according to the Right-Hand Thumb Rule.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Both A and R are true, and R is the correct explanation of A",
+        "detailedExplanation": "Reversing current reverses the circular magnetic field vector around the wire (Snow rule / Right-Hand Thumb Rule), swinging the compass needle to the opposite side.",
+        "ncertConcept": "Class 10 Science Ch 12: Oersted Activity",
+        "markingScheme": [
+          {
+            "id": "phy-h-q08-m1",
+            "step": "(A) Both A and R true, R explains A",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-h-q09",
+      "questionNumber": 9,
+      "section": "B",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Wire Stretching at Constant Volume",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "HOTS Resistivity Reasoning",
+      "prompt": "A copper wire of resistance 5 Ω is uniformly stretched to double its original length without breaking.\n(a) Calculate its new electrical resistance.\n(b) Does the resistivity of copper change during stretching? Explain.",
+      "solution": {
+        "correctAnswer": "(a) Since volume remains constant (A×l = A'×l'), doubling length (l' = 2l) halves cross-sectional area (A' = A/2). Thus R' = ρ(2l)/(A/2) = 4R = 4 × 5 = 20 Ω.\n(b) No, resistivity remains unchanged because it depends only on the material (copper) and temperature, not on wire dimensions.",
+        "detailedExplanation": "Crucial distinction: resistance is geometric (R = ρl/A), whereas resistivity ρ is an intensive material property.",
+        "ncertConcept": "Class 10 Science Ch 11: Resistance vs Resistivity",
+        "formulaAndCalculation": "V = A l = A' (2l) => A' = A/2\nR' = ρ(2l)/(A/2) = 4(ρl/A) = 4 × 5 = 20 Ω",
+        "markingScheme": [
+          {
+            "id": "phy-h-q09-m1",
+            "step": "Finds R' = 4R = 20 Ω accounting for halved area",
+            "marks": 1,
+            "matchGroups": [
+              ["20"]
+            ]
+          },
+          {
+            "id": "phy-h-q09-m2",
+            "step": "Resistivity unchanged (depends on material & temperature only)",
+            "marks": 1,
+            "matchGroups": [
+              ["unchanged", "same", "no"],
+              ["material", "temperature"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-h-q10",
+      "questionNumber": 10,
+      "section": "B",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Half-Covered Lens Experiment",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Experimental Optics Reasoning",
+      "prompt": "If the lower half of a converging convex lens is covered completely with opaque black paper while focusing a brightly lit distant tree onto a white screen:\n(a) Will the lens form a complete image of the tree or only half of the tree?\n(b) What noticeable change occurs in the image brightness and why?",
+      "solution": {
+        "correctAnswer": "(a) Yes, the lens will still form a COMPLETE image of the entire tree.\n(b) Brightness (intensity) of the image decreases to about half because fewer light rays from each point of the tree pass through the unobstructed upper half of the lens to converge on the screen.",
+        "detailedExplanation": "Every portion of a lens refracts rays from all parts of the object to build the entire image; blocking half reduces light throughput, not image completeness.",
+        "ncertConcept": "Class 10 Science Ch 9: NCERT Exercise Q9",
+        "markingScheme": [
+          {
+            "id": "phy-h-q10-m1",
+            "step": "Complete/full image of the tree is formed",
+            "marks": 1,
+            "matchGroups": [
+              ["complete", "full"]
+            ]
+          },
+          {
+            "id": "phy-h-q10-m2",
+            "step": "Brightness/intensity decreases because fewer rays pass through",
+            "marks": 1,
+            "matchGroups": [
+              ["bright", "dim", "intensity", "less light"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-h-q11",
+      "questionNumber": 11,
+      "section": "B",
+      "subject": "physics",
+      "chapterId": 10,
+      "topic": "Advanced Sunrise & Delayed Sunset",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Atmospheric Optics Reasoning",
+      "prompt": "Why does the Sun appear visible to an observer on Earth about 2 minutes BEFORE actual astronomical sunrise and 2 minutes AFTER actual sunset?",
+      "solution": {
+        "correctAnswer": "Due to atmospheric refraction: sunlight coming from the Sun just below the horizon enters progressively denser air layers of Earth's atmosphere, bending continuously downward toward the normal. To our eyes tracing light straight back, the Sun appears at a slightly raised apparent position above the horizon.",
+        "detailedExplanation": "Atmospheric density gradient refracts solar rays downward, extending apparent daylight by ~4 minutes daily.",
+        "ncertConcept": "Class 10 Science Ch 10: Advance Sunrise and Delayed Sunset",
+        "markingScheme": [
+          {
+            "id": "phy-h-q11-m1",
+            "step": "Names atmospheric refraction through denser air layers",
+            "marks": 1,
+            "matchGroups": [
+              ["refract"],
+              ["atmosphere", "denser"]
+            ]
+          },
+          {
+            "id": "phy-h-q11-m2",
+            "step": "Apparent raised position above horizon when Sun is actually just below it",
+            "marks": 1,
+            "matchGroups": [
+              ["horizon"],
+              ["apparent", "above", "raised"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-h-q12",
+      "questionNumber": 12,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Mirror Formula & Distance Trap",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Multi-Step Optics Numerical",
+      "prompt": "A concave mirror produces a three times magnified (enlarged) REAL image of an object placed at 16 cm in front of it.\n(a) Find the position of the image from the mirror.\n(b) Calculate the focal length of this concave mirror.\n(c) Find the exact distance between the object and its image.",
+      "solution": {
+        "correctAnswer": "(a) Real image => inverted, so m = -3 and u = -16 cm. Since m = -v/u => -3 = -v/(-16) => v = -48 cm (48 cm in front of the mirror).\n(b) Using 1/f = 1/v + 1/u = 1/(-48) + 1/(-16) = (-1 - 3)/48 = -4/48 = -1/12 => f = -12 cm.\n(c) Distance between object and image = 48 - 16 = 32 cm.",
+        "detailedExplanation": "Students must distinguish real (m < 0) vs virtual (m > 0) magnification before computing v, f, and |v - u|.",
+        "ncertConcept": "Class 10 Science Ch 9: Mirror Formula & Magnification",
+        "formulaAndCalculation": "m = -3, u = -16 cm\n-3 = -v / (-16) => v = -48 cm\n1/f = -1/48 - 1/16 = -4/48 => f = -12 cm\nSeparation = |v - u| = 48 - 16 = 32 cm",
+        "markingScheme": [
+          {
+            "id": "phy-h-q12-m1",
+            "step": "Uses m = -3 to get v = -48 cm",
+            "marks": 1,
+            "matchGroups": [
+              ["48"]
+            ]
+          },
+          {
+            "id": "phy-h-q12-m2",
+            "step": "Calculates focal length f = -12 cm",
+            "marks": 1,
+            "matchGroups": [
+              ["-12", "12"]
+            ]
+          },
+          {
+            "id": "phy-h-q12-m3",
+            "step": "Finds separation distance = 32 cm",
+            "marks": 1,
+            "matchGroups": [
+              ["32"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-h-q13",
+      "questionNumber": 13,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Three-Stage Resistor Network & Heat",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Multi-Step Circuit Numerical",
+      "prompt": "Study the resistor network connected to a 20 V DC battery:\n(a) Calculate the total equivalent resistance between the battery terminals.\n(b) Find the main current leaving the 20 V battery and the current through the lower 6 Ω branch of the parallel block.\n(c) Calculate the heat energy dissipated in that lower 6 Ω resistor in 10 seconds.",
+      "diagramId": "resistor-network-hard",
+      "diagramCaption": "3 Ω series + [(4 Ω + 2 Ω) || 6 Ω] + 4 Ω series across 20 V battery",
+      "solution": {
+        "correctAnswer": "(a) Upper branch of parallel block = 4 + 2 = 6 Ω. Parallel block Rp = (6×6)/(6+6) = 3 Ω. Total resistance R_total = 3 + 3 + 4 = 10 Ω.\n(b) Main current I = 20 / 10 = 2 A. Since the parallel branches are equal (6 Ω each), current splits equally: I_lower = 1 A.\n(c) Heat in 6 Ω resistor for 10 s: H = I^2 R t = (1)^2 × 6 × 10 = 60 J.",
+        "detailedExplanation": "Combines mixed series-parallel reduction, current division, and Joule's heating in one circuit.",
+        "ncertConcept": "Class 10 Science Ch 11: Multi-Stage Circuit & Joule Heating",
+        "formulaAndCalculation": "Rp = (4+2) || 6 = 6 || 6 = 3 Ω\nR_total = 3 + 3 + 4 = 10 Ω\nI_main = 20 / 10 = 2 A; I(6 Ω) = 2/2 = 1 A\nH = (1)^2 × 6 × 10 = 60 J",
+        "diagramId": "resistor-network-hard",
+        "diagramCaption": "Mixed network simplifies to R_total = 10 Ω",
+        "markingScheme": [
+          {
+            "id": "phy-h-q13-m1",
+            "step": "Rp = 3 Ω and R_total = 10 Ω",
+            "marks": 1,
+            "matchGroups": [
+              ["10"]
+            ]
+          },
+          {
+            "id": "phy-h-q13-m2",
+            "step": "I_main = 2 A and branch I(6 Ω) = 1 A",
+            "marks": 1,
+            "matchGroups": [
+              ["2"],
+              ["1"]
+            ]
+          },
+          {
+            "id": "phy-h-q13-m3",
+            "step": "Heat dissipated H = 60 J",
+            "marks": 1,
+            "matchGroups": [
+              ["60"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-h-q14",
+      "questionNumber": 14,
+      "section": "D",
+      "subject": "physics",
+      "chapterId": 10,
+      "topic": "Hypermetropia Clinical Case Study",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "HOTS Case Study — Eye Optometry",
+      "prompt": "Case Study: Clinical Vision Diagnosis\nAn optometrist examines a 42-year-old teacher who can read billboards clearly from 50 m away, yet struggles to read newspaper print held at 25 cm unless she holds the page at least 100 cm away.\n(a) Refer to the eye diagram below: identify her vision defect and state TWO anatomical causes. (2M)\n(b) Calculate the exact focal length and power of the spectacle lens required so she can read comfortably at 25 cm. (2M)\n(c) With advancing age, some people develop BOTH myopia and hypermetropia (presbyopia). Specify which lens goes in the upper and lower halves of bifocal spectacles. (1M)",
+      "diagramId": "hypermetropia-ray",
+      "diagramCaption": "Uncorrected ray trace from near point N (25 cm) focusing behind the retina",
+      "solution": {
+        "correctAnswer": "(a) Hypermetropia (Far-sightedness). Causes: (1) Focal length of the eye lens is too long, (2) Eyeball has become too small.\n(b) u = -25 cm = -0.25 m; desired virtual image at her near point v = -100 cm = -1.0 m. 1/f = 1/v - 1/u = -1/1.0 - 1/(-0.25) = -1 + 4 = +3.0 m^-1. Thus f = +1/3 m (+33.3 cm) and Power P = +3.0 D (Convex lens).\n(c) Upper portion = Concave lens (for distant vision); Lower portion = Convex lens (for reading near objects).",
+        "detailedExplanation": "Applies lens sign convention to clinical optometry alongside presbyopia bifocal construction.",
+        "ncertConcept": "Class 10 Science Ch 10: NCERT Example/Exercise Hypermetropia & Presbyopia",
+        "formulaAndCalculation": "u = -25 cm = -0.25 m, v = -100 cm = -1.0 m\n1/f = 1/(-1.0) - 1/(-0.25) = -1 + 4 = +3.0 m^-1\nf = +0.333 m (+33.3 cm), P = +3.0 D",
+        "diagramId": "hypermetropia-ray",
+        "diagramCaption": "Hypermetropia corrected using +3.0 D convex lens",
+        "markingScheme": [
+          {
+            "id": "phy-h-q14-m1",
+            "step": "Identifies Hypermetropia + two causes (long focal length & too small eyeball) (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["hypermetropia", "far-sighted", "farsighted"],
+              ["focal", "small"]
+            ]
+          },
+          {
+            "id": "phy-h-q14-m2",
+            "step": "Calculates f = +33.3 cm (+0.33 m) and P = +3.0 D (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["33.3", "0.33", "1/3"],
+              ["3.0", "3 d", "+3"]
+            ]
+          },
+          {
+            "id": "phy-h-q14-m3",
+            "step": "Bifocal: Upper = Concave (distant), Lower = Convex (near)",
+            "marks": 1,
+            "matchGroups": [
+              ["concave"],
+              ["convex"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-h-q15",
+      "questionNumber": 15,
+      "section": "D",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Electromagnetic Force & Domestic Overloading",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "HOTS Experimental & Circuit Analysis",
+      "prompt": "(a) A straight aluminium rod AB is suspended horizontally East–West between the poles of a U-magnet whose North pole is below and South pole is above (field lines point vertically UPWARD). When current flows in rod AB from East to West, in which direction will rod AB kick/move? Name the rule applied. (2M)\n(b) State TWO ways to reverse the direction of displacement of rod AB. (1M)\n(c) A kitchen power line protected by a 15 A fuse at 220 V has three appliances switched ON simultaneously: a 1.5 kW kettle, a 1.0 kW iron, and a 1.2 kW toaster. Prove mathematically whether the fuse will hold or blow. (2M)",
+      "solution": {
+        "correctAnswer": "(a) Apply Fleming's Left-Hand Rule: Forefinger (Magnetic Field) = Upward; Middle finger (Current) = East to West. Thumb (Force) points SOUTH! So the rod kicks South.\n(b) (i) Reverse the direction of electric current through rod AB; (ii) Reverse the poles of the magnet to reverse magnetic field direction.\n(c) Total power P = 1500 + 1000 + 1200 = 3700 W. Current drawn I = P / V = 3700 / 220 ≈ 16.82 A. Since 16.82 A exceeds the 15 A fuse limit, overloading occurs and the fuse wire melts and blows.",
+        "detailedExplanation": "Synthesises 3D Left-Hand Rule vector thinking with quantitative domestic overloading current verification.",
+        "ncertConcept": "Class 10 Science Ch 12: Current-Carrying Rod Experiment & Overloading",
+        "formulaAndCalculation": "Total P = 1500 + 1000 + 1200 = 3700 W\nI = 3700 / 220 = 16.82 A > 15 A => Fuse blows!",
+        "markingScheme": [
+          {
+            "id": "phy-h-q15-m1",
+            "step": "Rod moves South + Fleming's Left-Hand Rule (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["south"],
+              ["left-hand", "left hand"]
+            ]
+          },
+          {
+            "id": "phy-h-q15-m2",
+            "step": "Two ways: reverse current OR reverse magnetic poles",
+            "marks": 1,
+            "matchGroups": [
+              ["current"],
+              ["pole", "field", "magnet"]
+            ]
+          },
+          {
+            "id": "phy-h-q15-m3",
+            "step": "P = 3700 W, I = 16.82 A (> 15 A) so fuse melts/blows (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["16.8"],
+              ["blow", "melt", "overload"]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

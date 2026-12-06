@@ -195,6 +195,7 @@ export interface UserProgressState {
   bookmarks: string[];
   completedAttempts: QuizResultSummary[];
   boardPaperAttempts?: BoardPaperAttemptResult[];
+  subjectMiniAttempts?: Record<SubjectId, SubjectMiniAttemptResult[]>;
   dailyStreak: {
     lastCompletedDate: string | null;
     streakCount: number;
@@ -213,6 +214,10 @@ export type AppRoute =
   | 'board-exam'
   | 'board-results'
   | 'board-solutions'
+  | 'subject-tests'
+  | 'subject-exam'
+  | 'subject-results'
+  | 'subject-solutions'
   | 'daily-quiz'
   | 'revision'
   | 'analytics'
@@ -222,7 +227,7 @@ export type AppRoute =
 // === Section 9–11: CBSE Three-Level 80-Mark Board Question Papers ===
 
 export type BoardPaperLevel = 'easy' | 'medium' | 'hard';
-export type BoardPaperSectionId = 'A' | 'B' | 'C';
+export type BoardPaperSectionId = 'A' | 'B' | 'C' | 'D';
 export type BoardQuestionKind =
   | 'mcq'
   | 'assertion-reason'
@@ -413,3 +418,65 @@ export interface BoardPaperAttemptResult {
   evaluations: Record<string, BoardQuestionEvaluation>;
   responses: Record<string, BoardQuestionResponse>;
 }
+
+// === Subject-Wise Mini Question Papers (Biology, Physics, Chemistry × Easy/Medium/Hard) ===
+
+export interface SubjectMiniPaper {
+  id: string;
+  subject: SubjectId;
+  level: BoardPaperLevel;
+  title: string;
+  subtitle: string;
+  paperCode: string;
+  className: string;
+  maxMarks: 30;
+  durationMinutes: 30;
+  questionCount: 15;
+  patternNote: string;
+  generalInstructions: string[];
+  sections: BoardPaperSectionMeta[];
+  questions: BoardPaperQuestion[];
+}
+
+export interface SubjectMiniExamDraft {
+  paperId: string;
+  subject: SubjectId;
+  level: BoardPaperLevel;
+  startedAt: string;
+  remainingSeconds: number;
+  currentIndex: number;
+  responses: Record<string, BoardQuestionResponse>;
+  markedForReview: Record<string, boolean>;
+  visitedIds: Record<string, boolean>;
+}
+
+export interface SubjectMiniWeakTopic {
+  chapterId: number;
+  topic: string;
+  marksAwarded: number;
+  marksMax: number;
+  accuracy: number;
+}
+
+export interface SubjectMiniAttemptResult {
+  attemptId: string;
+  paperId: string;
+  subject: SubjectId;
+  level: BoardPaperLevel;
+  paperTitle: string;
+  completedAt: string;
+  timeTakenSeconds: number;
+  maxMarks: 30;
+  totalMarksAwarded: number;
+  percentage: number;
+  accuracyPercentage: number;
+  correctCount: number;
+  partialCount: number;
+  incorrectCount: number;
+  unattemptedCount: number;
+  weakTopics: SubjectMiniWeakTopic[];
+  sectionBreakdown: BoardSectionPerformance[];
+  evaluations: Record<string, BoardQuestionEvaluation>;
+  responses: Record<string, BoardQuestionResponse>;
+}
+

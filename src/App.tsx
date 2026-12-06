@@ -12,11 +12,14 @@ import {
   QuizQuestion,
   QuizResultSummary,
   QuizSource,
+  SubjectId,
+  SubjectMiniAttemptResult,
   UserProgressState,
 } from './types/science';
 import {
   clearBoardExamDraft,
   clearProgressState,
+  clearSubjectMiniDraft,
   deletePdfBlob,
   getTodayIsoDate,
   getYesterdayIsoDate,
@@ -32,6 +35,10 @@ import {
   getBoardPaper,
   recomputeBoardPaperResult,
 } from './utils/boardPapers';
+import {
+  getSubjectMiniPaper,
+  recomputeSubjectMiniResult,
+} from './utils/subjectMiniPapers';
 import {
   buildConfiguredQuiz,
   buildDailyQuizConfig,
@@ -54,6 +61,10 @@ import {
   BoardPaperSolutionView,
   SolutionDocMode,
 } from './components/BoardPaperSolutionView';
+import { SubjectMiniTestsView } from './components/SubjectMiniTestsView';
+import { SubjectMiniExamView } from './components/SubjectMiniExamView';
+import { SubjectMiniResultsView } from './components/SubjectMiniResultsView';
+import { SubjectMiniSolutionView } from './components/SubjectMiniSolutionView';
 
 export default function App() {
   const [progress, setProgress] = useState<UserProgressState>(() => loadProgressState());
@@ -85,6 +96,18 @@ export default function App() {
   const [boardSolutionMode, setBoardSolutionMode] =
     useState<SolutionDocMode>('answer-key');
   const [boardSolutionAutoPrint, setBoardSolutionAutoPrint] =
+    useState<boolean>(false);
+
+  // Subject-Wise 30-Mark Mini Tests state (Biology, Physics, Chemistry × Easy/Medium/Hard)
+  const [activeMiniSubject, setActiveMiniSubject] = useState<SubjectId>('biology');
+  const [activeMiniLevel, setActiveMiniLevel] = useState<BoardPaperLevel>('easy');
+  const [miniExamForceFresh, setMiniExamForceFresh] = useState<boolean>(false);
+  const [miniExamSessionKey, setMiniExamSessionKey] = useState<number>(1);
+  const [currentMiniResult, setCurrentMiniResult] =
+    useState<SubjectMiniAttemptResult | null>(null);
+  const [miniSolutionMode, setMiniSolutionMode] =
+    useState<SolutionDocMode>('answer-key');
+  const [miniSolutionAutoPrint, setMiniSolutionAutoPrint] =
     useState<boolean>(false);
 
   // Quiz Setup Modal state
@@ -337,6 +360,116 @@ export default function App() {
     []
   );
 
+  // === Subject-Wise Mini Question Papers Handlers ===
+  const handleOpenSubjectTests = useCallback((subject?: SubjectId) => {
+    if (subject) {
+      setActiveMiniSubject(subject);
+    }
+    setRoute('subject-tests');
+  }, []);
+
+  const handleStartSubjectMiniTest = useCallback(
+    (subject: SubjectId, level: BoardPaperLevel, forceFresh = false) => {
+      if (forceFresh) {
+        clearSubjectMiniDraft(subject, level);
+      }
+      setActiveMiniSubject(subject);
+      setActiveMiniLevel(level);
+      setMiniExamForceFresh(forceFresh);
+      setMiniExamSessionKey((k) => k + 1);
+      setRoute('subject-exam');
+    },
+    []
+  );
+
+  const handleCompleteSubjectMini = useCallback(
+    (result: SubjectMiniAttemptResult) => {
+      setProgress((prev) => {
+        const existing = prev.subjectMiniAttempts ?? {
+          biology: [],
+          physics: [],
+          chemistry: [],
+        };
+        return {
+          ...prev,
+          subjectMiniAttempts: {
+            ...existing,
+            [result.subject]: [...(existing[result.subject] ?? []), result],
+          },
+        };
+      });
+      setCurrentMiniResult(result);
+      setRoute('subject-results');
+    },
+    []
+  );
+
+  const handleUpdateSubjectMiniMarkingPoints = useCallback(
+    (questionId: string, nextCreditedMap: Record<string, boolean>) => {
+      setCurrentMiniResult((prevResult) => {
+        if (!prevResult) return prevResult;
+        const paper = getSubjectMiniPaper(prevResult.subject, prevResult.level);
+        const updated = recomputeSubjectMiniResult(
+          paper,
+          prevResult,
+          questionId,
+          nextCreditedMap
+        );
+        setProgress((prevProg) => {
+          const existing = prevProg.subjectMiniAttempts ?? {
+            biology: [],
+            physics: [],
+            chemistry: [],
+          };
+          return {
+            ...prevProg,
+            subjectMiniAttempts: {
+              ...existing,
+              [updated.subject]: (existing[updated.subject] ?? []).map((att) =>
+                att.attemptId === updated.attemptId ? updated : att
+              ),
+            },
+          };
+        });
+        return updated;
+      });
+    },
+    []
+  );
+
+  const handleReviewSubjectMiniAnswers = useCallback(
+    (
+      subject: SubjectId,
+      level: BoardPaperLevel,
+      mode: SolutionDocMode = 'answer-key'
+    ) => {
+      setActiveMiniSubject(subject);
+      setActiveMiniLevel(level);
+      setMiniSolutionMode(mode);
+      setMiniSolutionAutoPrint(false);
+      setRoute('subject-solutions');
+    },
+    []
+  );
+
+  const handleDownloadSubjectMiniPdf = useCallback(
+    (subject: SubjectId, level: BoardPaperLevel) => {
+      setActiveMiniSubject(subject);
+      setActiveMiniLevel(level);
+      setMiniSolutionMode('paper');
+      setMiniSolutionAutoPrint(true);
+      setRoute('subject-solutions');
+    },
+    []
+  );
+
+  const defaultMiniAttempts: Record<SubjectId, SubjectMiniAttemptResult[]> = {
+    biology: [],
+    physics: [],
+    chemistry: [],
+  };
+  const subjectMiniAttempts = progress.subjectMiniAttempts ?? defaultMiniAttempts;
+
   const dailyCompletedToday = progress.dailyStreak.completedDates.includes(
     getTodayIsoDate()
   );
@@ -375,6 +508,7 @@ export default function App() {
             onStartBoardExam={handleStartBoardExam}
             onDownloadBoardPdf={handleDownloadBoardPdf}
             onViewBoardSolutions={handleViewBoardSolutions}
+            onOpenSubjectTests={handleOpenSubjectTests}
           />
         )}
 
@@ -417,9 +551,11 @@ export default function App() {
         {route === 'mock-tests' && (
           <MockTestsView
             boardPaperAttempts={progress.boardPaperAttempts ?? []}
+            subjectMiniAttempts={subjectMiniAttempts}
             onStartBoardExam={handleStartBoardExam}
             onDownloadBoardPdf={handleDownloadBoardPdf}
             onViewBoardSolutions={handleViewBoardSolutions}
+            onOpenSubjectTests={handleOpenSubjectTests}
             onStartPresetQuiz={(cfg) => startQuizSession(cfg)}
             onOpenCustomSetup={() =>
               setSetupModal({
@@ -481,6 +617,76 @@ export default function App() {
             }}
             onStartExam={(lvl) => handleStartBoardExam(lvl, false)}
             onBack={() => setRoute('board-papers')}
+          />
+        )}
+
+        {route === 'subject-tests' && (
+          <SubjectMiniTestsView
+            selectedSubject={activeMiniSubject}
+            onSelectSubject={setActiveMiniSubject}
+            subjectMiniAttempts={subjectMiniAttempts}
+            onStartTest={handleStartSubjectMiniTest}
+            onViewResults={(attempt) => {
+              setActiveMiniSubject(attempt.subject);
+              setActiveMiniLevel(attempt.level);
+              setCurrentMiniResult(attempt);
+              setRoute('subject-results');
+            }}
+            onReviewAnswers={(sub, lvl) =>
+              handleReviewSubjectMiniAnswers(sub, lvl, 'answer-key')
+            }
+            onDownloadPdf={handleDownloadSubjectMiniPdf}
+          />
+        )}
+
+        {route === 'subject-exam' && (
+          <SubjectMiniExamView
+            key={`${activeMiniSubject}-${activeMiniLevel}-${miniExamSessionKey}`}
+            paper={getSubjectMiniPaper(activeMiniSubject, activeMiniLevel)}
+            forceFresh={miniExamForceFresh}
+            onCompleteExam={handleCompleteSubjectMini}
+            onExitExam={() => setRoute('subject-tests')}
+          />
+        )}
+
+        {route === 'subject-results' && currentMiniResult && (
+          <SubjectMiniResultsView
+            paper={getSubjectMiniPaper(
+              currentMiniResult.subject,
+              currentMiniResult.level
+            )}
+            result={currentMiniResult}
+            onUpdateMarkingPoints={handleUpdateSubjectMiniMarkingPoints}
+            onRetakeTest={(sub, lvl) => handleStartSubjectMiniTest(sub, lvl, true)}
+            onReviewAnswers={(sub, lvl, mode) =>
+              handleReviewSubjectMiniAnswers(sub, lvl, mode ?? 'answer-key')
+            }
+            onDownloadPdf={handleDownloadSubjectMiniPdf}
+            onBackToTests={(sub) => {
+              setActiveMiniSubject(sub);
+              setRoute('subject-tests');
+            }}
+          />
+        )}
+
+        {route === 'subject-solutions' && (
+          <SubjectMiniSolutionView
+            paper={getSubjectMiniPaper(activeMiniSubject, activeMiniLevel)}
+            initialMode={miniSolutionMode}
+            autoPrintOnMount={miniSolutionAutoPrint}
+            onSelectSubject={(sub) => {
+              setActiveMiniSubject(sub);
+              setMiniSolutionAutoPrint(false);
+            }}
+            onSelectLevel={(lvl) => {
+              setActiveMiniLevel(lvl);
+              setMiniSolutionAutoPrint(false);
+            }}
+            onStartTest={(sub, lvl) => handleStartSubjectMiniTest(sub, lvl, false)}
+            onBack={(sub) => {
+              setActiveMiniSubject(sub);
+              setRoute('subject-tests');
+            }}
           />
         )}
 
@@ -569,6 +775,13 @@ export default function App() {
               className="hover:text-stone-900 dark:hover:text-stone-100"
             >
               Oswaal Bank
+            </button>
+            <button
+              type="button"
+              onClick={() => setRoute('subject-tests')}
+              className="hover:text-stone-900 dark:hover:text-stone-100"
+            >
+              Subject Tests
             </button>
             <button
               type="button"

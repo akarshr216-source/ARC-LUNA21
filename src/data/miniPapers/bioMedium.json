@@ -1,0 +1,598 @@
+{
+  "id": "bio-medium",
+  "subject": "biology",
+  "level": "medium",
+  "title": "Biology — Medium Level Mini Question Paper",
+  "subtitle": "Application, Assertion-Reason, Diagram Interpretation & Biological Comparisons",
+  "paperCode": "086/BIO-M2",
+  "className": "Class X",
+  "maxMarks": 30,
+  "durationMinutes": 30,
+  "questionCount": 15,
+  "patternNote": "Custom 30-Minute Practice Paper: 8 MCQs including Assertion-Reason (1M) · 3 Short Answer (2M) · 2 Application (3M) · 2 Competency/Case-Based (5M) = 30 Marks.",
+  "generalInstructions": [
+    "All 15 questions are compulsory. Time allowed: 30 minutes. Maximum Marks: 30.",
+    "Section A (Q.1–Q.8): 8 MCQs (1 mark each), including Assertion-Reason questions.",
+    "Section B (Q.9–Q.11): 3 Short-Answer Questions (2 marks each).",
+    "Section C (Q.12–Q.13): 2 Application-Based Questions (3 marks each).",
+    "Section D (Q.14–Q.15): 2 Competency & Case-Based Questions (5 marks each).",
+    "Strictly aligned with CBSE Class 10 Science (086) 2026–27 syllabus."
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Section A — MCQs & Assertion-Reason (8 × 1 = 8 Marks)",
+      "subjectLabel": "MCQs",
+      "questionRange": "Q.1–Q.8",
+      "totalMarks": 8
+    },
+    {
+      "id": "B",
+      "title": "Section B — Short-Answer Questions (3 × 2 = 6 Marks)",
+      "subjectLabel": "Short Answer",
+      "questionRange": "Q.9–Q.11",
+      "totalMarks": 6
+    },
+    {
+      "id": "C",
+      "title": "Section C — Application-Based Questions (2 × 3 = 6 Marks)",
+      "subjectLabel": "Application",
+      "questionRange": "Q.12–Q.13",
+      "totalMarks": 6
+    },
+    {
+      "id": "D",
+      "title": "Section D — Competency & Case-Based Questions (2 × 5 = 10 Marks)",
+      "subjectLabel": "Competency / HOTS",
+      "questionRange": "Q.14–Q.15",
+      "totalMarks": 10
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio-m-q01",
+      "questionNumber": 1,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Pathways of Glucose Breakdown",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Process Comparison MCQ",
+      "prompt": "During sudden vigorous sprinting, muscle cramps occur because pyruvate is converted in muscle cells into:",
+      "options": [
+        "Lactic acid (3-carbon molecule) releasing little energy",
+        "Ethanol + carbon dioxide in mitochondria",
+        "Carbon dioxide + water via aerobic cycle",
+        "Acetic acid inside alveoli"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Lactic acid (3-carbon molecule) releasing little energy",
+        "detailedExplanation": "Lack of oxygen in human skeletal muscle cytoplasm converts 3-carbon pyruvate into 3-carbon lactic acid, causing muscular fatigue and cramps.",
+        "ncertConcept": "Class 10 Science Ch 5: Breakdown of Glucose by Various Pathways",
+        "markingScheme": [
+          {
+            "id": "bio-m-q01-m1",
+            "step": "(A) Lactic acid (3-carbon molecule)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-m-q02",
+      "questionNumber": 2,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Transportation — Lymph & Platelets",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Application MCQ",
+      "prompt": "Unlike blood plasma, lymph (tissue fluid) carries digested and absorbed fat from the intestine and differs from blood mainly by containing:",
+      "options": [
+        "High haemoglobin concentration",
+        "Less protein and no red blood cells",
+        "More platelets than arterial blood",
+        "Oxygenated plasma pumped by right atrium"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Less protein and no red blood cells",
+        "detailedExplanation": "Lymph is colourless plasma with white blood cells (lymphocytes) and lower protein content, lacking RBCs; it returns excess tissue fluid and fat back into veins.",
+        "ncertConcept": "Class 10 Science Ch 5: Lymph",
+        "markingScheme": [
+          {
+            "id": "bio-m-q02-m1",
+            "step": "(B) Less protein and no red blood cells",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-m-q03",
+      "questionNumber": 3,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Synapse & Nerve Impulse",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Conceptual Sequence MCQ",
+      "prompt": "At the microscopic gap (synapse) between two neurons, an electrical impulse travelling down the axon tip is transmitted to the next dendrite by:",
+      "options": [
+        "Direct touch of nuclei",
+        "Release of adrenaline hormone into veins",
+        "Release of chemical signals across the synapse",
+        "Pumping of water from guard cells"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Release of chemical signals across the synapse",
+        "detailedExplanation": "Electrical impulse triggers neurotransmitter release at axon terminals; these chemicals cross the synapse and generate an impulse in the next neuron's dendrite.",
+        "ncertConcept": "Class 10 Science Ch 6: Nervous Tissue & Synapse",
+        "markingScheme": [
+          {
+            "id": "bio-m-q03-m1",
+            "step": "(C) Release of chemical signals across the synapse",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-m-q04",
+      "questionNumber": 4,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "Human Reproduction & Contraception",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Application MCQ",
+      "prompt": "Which contraceptive method protects against both unwanted pregnancy AND sexually transmitted infections (STIs) such as HIV-AIDS?",
+      "options": [
+        "Oral hormonal pills",
+        "Copper-T (IUCD)",
+        "Tubectomy",
+        "Barrier method (Condoms)"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "Barrier method (Condoms)",
+        "detailedExplanation": "Only mechanical barrier methods like condoms prevent fluid exchange and therefore reduce transmission of bacterial/viral STIs alongside blocking sperm entry.",
+        "ncertConcept": "Class 10 Science Ch 7: Reproductive Health",
+        "markingScheme": [
+          {
+            "id": "bio-m-q04-m1",
+            "step": "(D) Barrier method (Condoms)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-m-q05",
+      "questionNumber": 5,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 8,
+      "topic": "Mendel's Dihybrid Cross",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Heredity Application MCQ",
+      "prompt": "When round yellow (RRYY) pea plants are crossed with wrinkled green (rryy) pea plants, what phenotype do ALL F1 generation seeds exhibit?",
+      "options": [
+        "Round yellow",
+        "Wrinkled yellow",
+        "Round green",
+        "Wrinkled green"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Round yellow",
+        "detailedExplanation": "In F1 (genotype RrYy), Round (R) is dominant over wrinkled (r) and Yellow (Y) is dominant over green (y), so 100% F1 seeds are round yellow.",
+        "ncertConcept": "Class 10 Science Ch 8: Rules for Inheritance of Traits",
+        "markingScheme": [
+          {
+            "id": "bio-m-q05-m1",
+            "step": "(A) Round yellow",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-m-q06",
+      "questionNumber": 6,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 13,
+      "topic": "Biological Magnification",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Ecosystem Application MCQ",
+      "prompt": "A lake treated with non-biodegradable pesticide DDT supports Phytoplankton → Zooplankton → Small Fish → Fish-eating Bird. Highest DDT concentration per gram tissue will accumulate in:",
+      "options": [
+        "Zooplankton",
+        "Fish-eating Bird",
+        "Phytoplankton",
+        "Small Fish"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Fish-eating Bird",
+        "detailedExplanation": "Through biological magnification, persistent toxic chemicals increase progressively at each successive trophic level and reach peak concentration at the top carnivore.",
+        "ncertConcept": "Class 10 Science Ch 13: Biological Magnification",
+        "markingScheme": [
+          {
+            "id": "bio-m-q06-m1",
+            "step": "(B) Fish-eating Bird",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-m-q07",
+      "questionNumber": 7,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Arteries vs Veins",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason MCQ",
+      "prompt": "Assertion (A): Veins possess thin walls and internal valves, whereas arteries have thick elastic walls without valves.\nReason (R): Blood flows in arteries under high pressure generated by the heart, while venous blood returns at much lower pressure.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Both A and R are true, and R is the correct explanation of A",
+        "detailedExplanation": "Because blood leaves the ventricles under high pressure, arteries require thick elastic walls; veins carry low-pressure blood and use valves to prevent backflow.",
+        "ncertConcept": "Class 10 Science Ch 5: Blood Vessels",
+        "markingScheme": [
+          {
+            "id": "bio-m-q07-m1",
+            "step": "(A) Both A and R true, R explains A",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-m-q08",
+      "questionNumber": 8,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "DNA Copying & Variation",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason MCQ",
+      "prompt": "Assertion (A): DNA copying during cell division is always 100% error-free so offspring remain identical to parents.\nReason (R): Inbuilt variations during DNA copying provide raw material for a population to survive sudden environmental changes.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "A is false, but R is true",
+        "detailedExplanation": "No biochemical reaction is completely infallible; DNA copying produces slight variations every cycle, which helps species adapt to niche changes.",
+        "ncertConcept": "Class 10 Science Ch 7: Importance of Variation",
+        "markingScheme": [
+          {
+            "id": "bio-m-q08-m1",
+            "step": "(D) A is false, but R is true",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-m-q09",
+      "questionNumber": 9,
+      "section": "B",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Human Heart & Double Circulation",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Diagram Interpretation Question",
+      "prompt": "Observe the schematic diagram of the four-chambered human heart:\n(a) Which labelled chamber (P, Q, R, or S) possesses the thickest muscular wall, and why?\n(b) Name the partition separating left and right chambers and state its importance.",
+      "diagramId": "human-heart",
+      "diagramCaption": "Schematic four-chambered heart with chambers P, Q, R, S",
+      "solution": {
+        "correctAnswer": "(a) Chamber S (Left Ventricle) has the thickest wall because it must pump oxygenated blood forcefully to all body organs.\n(b) Septum; it prevents mixing of oxygenated and deoxygenated blood, ensuring efficient oxygen delivery.",
+        "detailedExplanation": "Ventricles have thicker muscular walls than atria, with the left ventricle thickest to sustain systemic arterial pressure.",
+        "ncertConcept": "Class 10 Science Ch 5: Our Pump — The Heart",
+        "diagramId": "human-heart",
+        "diagramCaption": "Thick-walled left ventricle (S) & dividing septum",
+        "markingScheme": [
+          {
+            "id": "bio-m-q09-m1",
+            "step": "S / Left ventricle named with reason (pumps blood to entire body)",
+            "marks": 1,
+            "matchGroups": [
+              ["left ventricle", "s"],
+              ["pump", "body", "pressure"]
+            ]
+          },
+          {
+            "id": "bio-m-q09-m2",
+            "step": "Septum prevents mixing of oxygenated and deoxygenated blood",
+            "marks": 1,
+            "matchGroups": [
+              ["septum"],
+              ["mixing", "separate"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-m-q10",
+      "questionNumber": 10,
+      "section": "B",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Sensitive Plant vs Human Nerve Signal",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Biological Process Comparison",
+      "prompt": "Explain how the folding of leaves in Mimosa pudica ('touch-me-not') on touching differs from animal muscle contraction in terms of mechanism (state two points).",
+      "solution": {
+        "correctAnswer": "1. Plant cells change shape by altering the amount of water inside them (resulting in swelling or shrinking), whereas animal muscle cells contain specialised proteins that rearrange shape.\n2. Plants lack nervous tissue and convey the stimulus using electrical-chemical signals from cell to cell, rather than through dedicated nerve axons.",
+        "detailedExplanation": "Mimosa leaf movement is a growth-independent nastic response driven by turgor (water) changes.",
+        "ncertConcept": "Class 10 Science Ch 6: Immediate Response to Stimulus in Plants",
+        "markingScheme": [
+          {
+            "id": "bio-m-q10-m1",
+            "step": "Plants change shape by changing water amount (swelling/shrinking)",
+            "marks": 1,
+            "matchGroups": [
+              ["water"],
+              ["swell", "shrink", "shape"]
+            ]
+          },
+          {
+            "id": "bio-m-q10-m2",
+            "step": "Animals use specialised muscle proteins + nervous tissue (absent in plants)",
+            "marks": 1,
+            "matchGroups": [
+              ["protein", "nervous", "nerve"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-m-q11",
+      "questionNumber": 11,
+      "section": "B",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "Placenta & Embryo Nutrition",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Conceptual 2-Mark Question",
+      "prompt": "What is placenta? Mention two key substances transferred across it between mother and embryo.",
+      "solution": {
+        "correctAnswer": "Placenta is a specialised disc-like tissue embedded in the uterine wall containing villi on the embryo's side and blood spaces on the mother's side.\nSubstances exchanged: (i) Glucose and oxygen move from mother's blood to embryo; (ii) Waste substances generated by embryo pass into mother's blood for removal.",
+        "detailedExplanation": "Placental villi provide a large surface area for diffusion of nutrients and gases during the nine-month gestation period.",
+        "ncertConcept": "Class 10 Science Ch 7: Human Female Reproductive System",
+        "markingScheme": [
+          {
+            "id": "bio-m-q11-m1",
+            "step": "Disc-like tissue in uterine wall linking mother and embryo (with villi/blood spaces)",
+            "marks": 1,
+            "matchGroups": [
+              ["uterine", "uterus", "disc", "villi"]
+            ]
+          },
+          {
+            "id": "bio-m-q11-m2",
+            "step": "Transfers glucose/oxygen to embryo and removes wastes from embryo",
+            "marks": 1,
+            "matchGroups": [
+              ["glucose", "oxygen", "nutrient"],
+              ["waste"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-m-q12",
+      "questionNumber": 12,
+      "section": "C",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Excretion & Nephron Filtration",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Diagram Interpretation & Process",
+      "prompt": "Study the diagram of a nephron:\n(a) What happens to initial filtrate molecules like glucose, amino acids, salts, and water as fluid passes through part (3)?\n(b) Name two factors that determine the amount of water reabsorbed in part (3).\n(c) Compare nitrogenous waste filtration in kidneys with excretion in plants (mention one plant method).",
+      "diagramId": "nephron",
+      "diagramCaption": "Structure of a nephron with regions (1)–(4)",
+      "solution": {
+        "correctAnswer": "(a) Useful substances — glucose, amino acids, salts, and a major amount of water — are selectively reabsorbed into surrounding blood capillaries as urine flows along the tubule (3).\n(b) Amount of excess water present in the body, and amount of dissolved waste that needs to be excreted.\n(c) Plants get rid of excess O2/CO2 through stomata, excess water by transpiration, and store wastes as resins/gums in old xylem or shed leaves.",
+        "detailedExplanation": "Each human kidney contains ~1 million nephrons working via glomerular filtration and tubular selective reabsorption.",
+        "ncertConcept": "Class 10 Science Ch 5: Excretion in Human Beings & Plants",
+        "diagramId": "nephron",
+        "diagramCaption": "Glomerulus, Bowman's capsule, renal tubule, collecting duct",
+        "markingScheme": [
+          {
+            "id": "bio-m-q12-m1",
+            "step": "Selective reabsorption of glucose, amino acids, salts, and water",
+            "marks": 1,
+            "matchGroups": [
+              ["reabsorb"],
+              ["glucose", "amino acid", "water"]
+            ]
+          },
+          {
+            "id": "bio-m-q12-m2",
+            "step": "Two factors: excess water in body & dissolved waste to excrete",
+            "marks": 1,
+            "matchGroups": [
+              ["excess water"],
+              ["dissolved waste", "waste"]
+            ]
+          },
+          {
+            "id": "bio-m-q12-m3",
+            "step": "One plant excretion mechanism (transpiration / shedding leaves / gums & resins / stomata)",
+            "marks": 1,
+            "matchGroups": [
+              ["transpiration", "resin", "gum", "shed", "stomata", "vacuole"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-m-q13",
+      "questionNumber": 13,
+      "section": "C",
+      "subject": "biology",
+      "chapterId": 8,
+      "topic": "Mendel's Independent Inheritance",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Application — Genetics Ratios",
+      "prompt": "A gardener crosses a heterozygous tall, violet-flowered pea plant (TtVv) with a dwarf, white-flowered pea plant (ttvv). (Tall 'T' and Violet 'V' are dominant).\n(a) List the four types of gametes produced by the TtVv parent.\n(b) What phenotypic combinations appear in the progeny, and in what ratio?\n(c) Which Mendelian principle explains why 'tallness' and 'white flowers' can combine in new offspring?",
+      "solution": {
+        "correctAnswer": "(a) Four gametes from TtVv: TV, Tv, tV, tv (ttvv gives only tv).\n(b) Progeny phenotypes: Tall Violet (TtVv) : Tall White (Ttvv) : Dwarf Violet (ttVv) : Dwarf White (ttvv) = 1 : 1 : 1 : 1.\n(c) Law of Independent Assortment (tall/dwarf and violet/white traits are inherited independently of each other).",
+        "detailedExplanation": "Independent assortment generates recombinant combinations (Tall White and Dwarf Violet) absent in the original parents.",
+        "ncertConcept": "Class 10 Science Ch 8: How Do These Traits Get Expressed? (Independent Inheritance)",
+        "markingScheme": [
+          {
+            "id": "bio-m-q13-m1",
+            "step": "Lists TV, Tv, tV, tv gametes cleanly",
+            "marks": 1,
+            "matchGroups": [
+              ["tv"],
+              ["tv"]
+            ]
+          },
+          {
+            "id": "bio-m-q13-m2",
+            "step": "Identifies 4 progeny phenotypes in 1:1:1:1 ratio",
+            "marks": 1,
+            "matchGroups": [
+              ["1:1:1:1", "1 : 1 : 1 : 1", "equal"]
+            ]
+          },
+          {
+            "id": "bio-m-q13-m3",
+            "step": "States Law / Principle of Independent Inheritance (Independent Assortment)",
+            "marks": 1,
+            "matchGroups": [
+              ["independent"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-m-q14",
+      "questionNumber": 14,
+      "section": "D",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Endocrine Feedback & Stress Response",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Case-Based — Endocrine Regulation",
+      "prompt": "Case Study: Read the scenario carefully and answer all parts.\nRiya was startled by a barking dog while cycling home, causing her heart to race, palms to sweat, and breathing to quicken. Meanwhile, her grandfather takes regular blood-glucose checks because his pancreas produces insufficient hormone X.\n(a) Name the hormone released into Riya's bloodstream during the sudden scare and its secreting gland. (1M)\n(b) State two physiological changes caused by this hormone that prepare skeletal muscles for fast action. (2M)\n(c) Identify hormone X in Riya's grandfather and explain the feedback mechanism that normally regulates its secretion in healthy individuals. (2M)",
+      "solution": {
+        "correctAnswer": "(a) Adrenaline, secreted by the adrenal glands.\n(b) (i) Heart beats faster supplying more oxygen to muscles; (ii) Breathing rate increases due to diaphragm and rib muscle contraction, and blood supply is diverted away from digestive/skin vessels toward skeletal muscles.\n(c) Hormone X is Insulin. When blood sugar rises, pancreatic cells detect it and secrete more insulin to reduce glucose; as sugar falls back to normal, insulin secretion automatically decreases (negative feedback).",
+        "detailedExplanation": "Adrenaline enables rapid 'fight-or-flight' coordination via blood circulation, while feedback mechanisms precisely regulate hormone timing and quantity.",
+        "ncertConcept": "Class 10 Science Ch 6: Endocrine System & Feedback Mechanism",
+        "markingScheme": [
+          {
+            "id": "bio-m-q14-m1",
+            "step": "Adrenaline + Adrenal gland (½ + ½ mark)",
+            "marks": 1,
+            "matchGroups": [
+              ["adrenaline"],
+              ["adrenal"]
+            ]
+          },
+          {
+            "id": "bio-m-q14-m2",
+            "step": "Two physiological changes: faster heartbeat/oxygen + increased breathing/diverted blood to skeletal muscles (1 + 1 mark)",
+            "marks": 2,
+            "matchGroups": [
+              ["heart", "oxygen"],
+              ["breath", "muscle", "blood"]
+            ]
+          },
+          {
+            "id": "bio-m-q14-m3",
+            "step": "Names Insulin + explains rise in glucose triggers secretion and fall reduces it (1 + 1 mark)",
+            "marks": 2,
+            "matchGroups": [
+              ["insulin"],
+              ["feedback", "sugar", "glucose"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-m-q15",
+      "questionNumber": 15,
+      "section": "D",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "Asexual vs Sexual Reproduction & Menstruation",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Competency — Plant & Human Reproduction",
+      "prompt": "(a) Why is regeneration in Planaria not considered identical to reproduction, even though cut pieces grow into new individuals? (1M)\n(b) Give two advantages of growing banana, rose, and jasmine by vegetative propagation instead of seeds. (2M)\n(c) Explain what happens inside the human female uterus when the egg is NOT fertilised. (2M)",
+      "solution": {
+        "correctAnswer": "(a) Regeneration is carried out by specialised cells after accidental injury/cutting, whereas most organisms do not depend on being cut up to reproduce.\n(b) (i) Plants raised vegetatively bear flowers and fruits earlier than seed-grown plants; (ii) Useful for seedless plants like banana/rose/jasmine and preserves exact parent traits genetically.\n(c) If the egg is not fertilised, the thickened, blood-rich spongy lining of the uterus is no longer needed; it slowly breaks down and comes out through the vagina as blood and mucous (menstruation), lasting roughly 2–8 days every month.",
+        "detailedExplanation": "Vegetative propagation clones favourable parental phenotypes quickly, while menstruation marks the cyclical shedding of an unfertilised uterine preparation.",
+        "ncertConcept": "Class 10 Science Ch 7: Regeneration, Vegetative Propagation & Menstruation",
+        "markingScheme": [
+          {
+            "id": "bio-m-q15-m1",
+            "step": "Organisms do not depend on being cut/injured to reproduce",
+            "marks": 1,
+            "matchGroups": [
+              ["cut", "injur", "depend", "specialised"]
+            ]
+          },
+          {
+            "id": "bio-m-q15-m2",
+            "step": "Two advantages: earlier flowers/fruits + works for plants that lost capacity to produce viable seeds / genetic similarity (1 + 1 mark)",
+            "marks": 2,
+            "matchGroups": [
+              ["earlier", "faster"],
+              ["seed", "genetically", "similar"]
+            ]
+          },
+          {
+            "id": "bio-m-q15-m3",
+            "step": "Thick uterine lining breaks down + exits through vagina as blood/mucous (menstruation)",
+            "marks": 2,
+            "matchGroups": [
+              ["lining", "uterus"],
+              ["menstruation", "blood", "mucous"]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

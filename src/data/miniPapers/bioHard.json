@@ -1,0 +1,596 @@
+{
+  "id": "bio-hard",
+  "subject": "biology",
+  "level": "hard",
+  "title": "Biology — Hard Level Mini Question Paper",
+  "subtitle": "HOTS, Experimental Investigations, Multi-Concept Synthesis & Analytical Case Studies",
+  "paperCode": "086/BIO-H3",
+  "className": "Class X",
+  "maxMarks": 30,
+  "durationMinutes": 30,
+  "questionCount": 15,
+  "patternNote": "Custom 30-Minute HOTS Practice Paper: 8 Challenging MCQs (1M) · 3 Short Answer (2M) · 2 Analytical Application (3M) · 2 Complex Competency Case Studies (5M) = 30 Marks.",
+  "generalInstructions": [
+    "All 15 questions are compulsory. Time allowed: 30 minutes. Maximum Marks: 30.",
+    "Section A (Q.1–Q.8): 8 Analytical/Experimental MCQs carrying 1 mark each.",
+    "Section B (Q.9–Q.11): 3 Conceptual Short-Answer Questions carrying 2 marks each.",
+    "Section C (Q.12–Q.13): 2 Multi-Concept Application Questions carrying 3 marks each.",
+    "Section D (Q.14–Q.15): 2 HOTS Case Studies / Experimental Analysis Questions carrying 5 marks each.",
+    "Strictly within CBSE Class 10 Science (086) 2026–27 prescribed syllabus."
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Section A — HOTS & Experimental MCQs (8 × 1 = 8 Marks)",
+      "subjectLabel": "MCQs",
+      "questionRange": "Q.1–Q.8",
+      "totalMarks": 8
+    },
+    {
+      "id": "B",
+      "title": "Section B — Short-Answer Reasoning (3 × 2 = 6 Marks)",
+      "subjectLabel": "Short Answer",
+      "questionRange": "Q.9–Q.11",
+      "totalMarks": 6
+    },
+    {
+      "id": "C",
+      "title": "Section C — Multi-Concept Application (2 × 3 = 6 Marks)",
+      "subjectLabel": "Application",
+      "questionRange": "Q.12–Q.13",
+      "totalMarks": 6
+    },
+    {
+      "id": "D",
+      "title": "Section D — Analytical Case Studies (2 × 5 = 10 Marks)",
+      "subjectLabel": "Competency / HOTS",
+      "questionRange": "Q.14–Q.15",
+      "totalMarks": 10
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio-h-q01",
+      "questionNumber": 1,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Photosynthesis Experiment — KOH",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Experimental Observation MCQ",
+      "prompt": "Two healthy potted plants kept in the dark for 72 hours are placed under separate airtight bell jars A (with a watch-glass of KOH) and B (without KOH) in sunlight for 2 hours. Leaves tested with iodine show blue-black only in jar B because KOH in jar A:",
+      "options": [
+        "Absorbed carbon dioxide, preventing starch synthesis in jar A",
+        "Released excess oxygen, oxidising chlorophyll",
+        "Blocked sunlight from reaching the variegated leaf",
+        "Neutralised stomatal guard-cell cytoplasm"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Absorbed carbon dioxide, preventing starch synthesis in jar A",
+        "detailedExplanation": "Potassium hydroxide (KOH) chemically absorbs CO2 from jar A's enclosed air; without CO2, photosynthesis cannot proceed, so the iodine starch test remains negative.",
+        "ncertConcept": "Class 10 Science Ch 5: Activity 5.2 (Necessity of CO2)",
+        "markingScheme": [
+          {
+            "id": "bio-h-q01-m1",
+            "step": "(A) Absorbed CO2, preventing starch synthesis",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-h-q02",
+      "questionNumber": 2,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Respiration & Residual Volume",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Physiological HOTS MCQ",
+      "prompt": "Why does a normal human lung always retain a residual volume of air even after forceful exhalation?",
+      "options": [
+        "To lower blood pH before blood reaches the kidney",
+        "To provide continuous sufficient time for O2 absorption and CO2 release during the breathing cycle",
+        "To force haemoglobin to break down carbon dioxide into lactic acid",
+        "To prevent diaphragm contraction during sleep"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "To provide continuous sufficient time for O2 absorption and CO2 release during the breathing cycle",
+        "detailedExplanation": "Residual air prevents alveoli from collapsing and ensures uninterrupted gaseous exchange between inhalation and exhalation pauses.",
+        "ncertConcept": "Class 10 Science Ch 5: Mechanism of Breathing",
+        "markingScheme": [
+          {
+            "id": "bio-h-q02-m1",
+            "step": "(B) Sufficient time for continuous O2 absorption and CO2 release",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-h-q03",
+      "questionNumber": 3,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Brain Protection & Spinal Integration",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Analytical MCQ",
+      "prompt": "Suppose a patient suffers an injury to the medulla oblongata in the hindbrain while the cerebellum and cerebrum remain intact. Which symptom would immediately threaten survival?",
+      "options": [
+        "Inability to recognise familiar faces",
+        "Loss of short-term visual memory",
+        "Disruption of involuntary breathing, heart rate, and blood pressure control",
+        "Loss of phototropic response"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Disruption of involuntary breathing, heart rate, and blood pressure control",
+        "detailedExplanation": "The medulla regulates vital involuntary autonomic functions including blood pressure, salivation, vomiting, and respiratory rhythm.",
+        "ncertConcept": "Class 10 Science Ch 6: Hindbrain Functions",
+        "markingScheme": [
+          {
+            "id": "bio-h-q03-m1",
+            "step": "(C) Disruption of involuntary blood pressure / breathing control",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-h-q04",
+      "questionNumber": 4,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "Chromosome Conservation Across Generations",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "HOTS Synthesis MCQ",
+      "prompt": "Why does chromosome number NOT double from 46 to 92 when a human sperm fuses with an egg cell?",
+      "options": [
+        "Half the DNA dissolves in uterine fluid immediately after fertilisation",
+        "Mitochondria digest extra paternal chromosomes",
+        "Somatic cells undergo amitosis before zygote division",
+        "Germ cells undergo meiosis, halving chromosomes to 23 in each gamete prior to fusion"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "Germ cells undergo meiosis, halving chromosomes to 23 in each gamete prior to fusion",
+        "detailedExplanation": "Specialised reproductive lineages undergo reductional division (meiosis) so male and female gametes contain half (n = 23) chromosomes, restoring 2n = 46 in the zygote.",
+        "ncertConcept": "Class 10 Science Ch 7: Why Sexual Mode of Reproduction Preserves DNA",
+        "markingScheme": [
+          {
+            "id": "bio-h-q04-m1",
+            "step": "(D) Gametes have halved chromosome number (23) via reduction division",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-h-q05",
+      "questionNumber": 5,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 8,
+      "topic": "Acquired vs Inherited Traits",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Conceptual Boundary MCQ",
+      "prompt": "If tails of mice are surgically cut for five consecutive generations, the sixth-generation pups are still born with normal tails because:",
+      "options": [
+        "Changes in non-reproductive somatic tissues cannot alter the DNA of germ cells",
+        "Dominant genes override surgical injuries inside the placenta",
+        "Mice grow tails only after consuming calcium in milk",
+        "Tail length is controlled entirely by thyroid hormones"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Changes in non-reproductive somatic tissues cannot alter the DNA of germ cells",
+        "detailedExplanation": "Only heritable changes present in DNA of reproductive (germ) cells are transmitted to offspring; somatic changes are non-heritable.",
+        "ncertConcept": "Class 10 Science Ch 8: Inherited Traits",
+        "markingScheme": [
+          {
+            "id": "bio-h-q05-m1",
+            "step": "(A) Somatic tissue changes do not alter germ cell DNA",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-h-q06",
+      "questionNumber": 6,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 13,
+      "topic": "10% Energy Law Calculation",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Quantitative Ecology MCQ",
+      "prompt": "In a food chain Producers → Herbivores → Carnivores → Top Carnivores, 20,000 J of solar energy strikes green plants (only 1% is captured by plants). How much energy reaches the Carnivores (3rd trophic level)?",
+      "options": [
+        "200 J",
+        "2 J",
+        "20 J",
+        "0.2 J"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "2 J",
+        "detailedExplanation": "Plants capture 1% of 20,000 J = 200 J (T1). Herbivores receive 10% of 200 J = 20 J (T2). Carnivores receive 10% of 20 J = 2 J (T3).",
+        "ncertConcept": "Class 10 Science Ch 13: Energy Capture (1%) & 10% Law",
+        "formulaAndCalculation": "Solar = 20,000 J → Plants (1%) = 200 J → Herbivores (10%) = 20 J → Carnivores (10%) = 2 J",
+        "markingScheme": [
+          {
+            "id": "bio-h-q06-m1",
+            "step": "(B) 2 J",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-h-q07",
+      "questionNumber": 7,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Digestive Herbivores vs Carnivores",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Analytical Biology MCQ",
+      "prompt": "Why does a cow possess a significantly longer small intestine than a tiger of comparable body mass?",
+      "options": [
+        "Carnivores digest starch completely in the colon",
+        "Herbivores lack hydrochloric acid in their stomach",
+        "Plant cellulose takes much longer to digest completely than meat protein",
+        "Cow bile cannot emulsify plant oils"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Plant cellulose takes much longer to digest completely than meat protein",
+        "detailedExplanation": "Herbivores eating grass require a longer small intestine to allow sufficient time for cellulose digestion, whereas meat is easier and faster to digest.",
+        "ncertConcept": "Class 10 Science Ch 5: Adaptation of Small Intestine Length",
+        "markingScheme": [
+          {
+            "id": "bio-h-q07-m1",
+            "step": "(C) Cellulose takes longer to digest than meat",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-h-q08",
+      "questionNumber": 8,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Plant Tropic Hormones",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Analytical Assertion-Reason",
+      "prompt": "Assertion (A): During a pea tendril's coiling around a bamboo support, the side of the tendril touching the support grows faster than the opposite free side.\nReason (R): Auxin concentration differs across the two sides of a tendril upon contact stimulus, creating unequal growth rates.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "A is false, but R is true",
+        "detailedExplanation": "The side of the tendril in contact with the support grows SLOWER while the side away from the object grows FASTER, causing it to curl around the support.",
+        "ncertConcept": "Class 10 Science Ch 6: Thigmotropism in Tendrils",
+        "markingScheme": [
+          {
+            "id": "bio-h-q08-m1",
+            "step": "(D) A is false (free side grows faster), R is true",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-h-q09",
+      "questionNumber": 9,
+      "section": "B",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Respiratory Rates: Aquatic vs Terrestrial",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Analytical Comparison Question",
+      "prompt": "Fish breathe at a much faster rate (more opercular movements per minute) than humans or birds. Provide a scientific explanation.",
+      "solution": {
+        "correctAnswer": "The amount of oxygen dissolved in water is very low compared to the abundance of oxygen in air (~21%). To absorb adequate oxygen through gills, aquatic animals must force water past gills rapidly, resulting in a much faster breathing rate.",
+        "detailedExplanation": "Lower partial/dissolved O2 concentration in water demands high volumetric flow over gill filaments.",
+        "ncertConcept": "Class 10 Science Ch 5: Respiration in Aquatic vs Terrestrial Organisms",
+        "markingScheme": [
+          {
+            "id": "bio-h-q09-m1",
+            "step": "Dissolved oxygen concentration in water is much lower than in air",
+            "marks": 1,
+            "matchGroups": [
+              ["dissolved", "water"],
+              ["low", "less"]
+            ]
+          },
+          {
+            "id": "bio-h-q09-m2",
+            "step": "Faster rate needed to meet cellular oxygen demand across gills",
+            "marks": 1,
+            "matchGroups": [
+              ["oxygen", "supply", "meet", "demand"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-h-q10",
+      "questionNumber": 10,
+      "section": "B",
+      "subject": "biology",
+      "chapterId": 8,
+      "topic": "Human Sex Determination Probability",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Analytical Genetics Question",
+      "prompt": "A couple already has three daughters and expects a fourth child. Explain biologically why the father, not the mother, determines the child's sex, and state the probability of their fourth child being a boy.",
+      "solution": {
+        "correctAnswer": "All human ova carry only one X chromosome (mother is XX). Half of male sperms carry X and half carry Y (father is XY). If an X sperm fertilises the egg -> girl (XX); if a Y sperm fertilises it -> boy (XY). Since every conception is independent, the probability of a boy remains 50% (1:1).",
+        "detailedExplanation": "Past births do not alter chromosomal segregation probabilities during future fertilisations.",
+        "ncertConcept": "Class 10 Science Ch 8: Sex Determination in Humans",
+        "markingScheme": [
+          {
+            "id": "bio-h-q10-m1",
+            "step": "Mother produces only X ova; father produces X or Y sperms (XY vs XX)",
+            "marks": 1,
+            "matchGroups": [
+              ["x", "xx"],
+              ["y", "xy"]
+            ]
+          },
+          {
+            "id": "bio-h-q10-m2",
+            "step": "States 50% / 1/2 probability independently for the fourth child",
+            "marks": 1,
+            "matchGroups": [
+              ["50%", "50 %", "half", "1/2", "1:1"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-h-q11",
+      "questionNumber": 11,
+      "section": "B",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Hormones vs Electrical Impulses",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "HOTS Systems Reasoning",
+      "prompt": "Why does the human body require hormonal (chemical) communication alongside fast electrical nerve impulses?",
+      "solution": {
+        "correctAnswer": "1. Electrical impulses reach only those cells directly connected by nervous tissue, not every cell in the body.\n2. Once a cell generates and transmits an electrical impulse, it takes time to reset before firing again, whereas hormones diffuse through blood to target every cell persistently without resetting gaps.",
+        "detailedExplanation": "These two NCERT limitations of electrical signalling explain why endocrine coordination complements nerves.",
+        "ncertConcept": "Class 10 Science Ch 6: Limitations of Electrical Communication",
+        "markingScheme": [
+          {
+            "id": "bio-h-q11-m1",
+            "step": "Electrical impulses reach only nerve-connected cells, not all cells",
+            "marks": 1,
+            "matchGroups": [
+              ["nerv", "connect", "every cell"]
+            ]
+          },
+          {
+            "id": "bio-h-q11-m2",
+            "step": "Cells need reset/recovery time between continuous electrical impulses (hormones act steadily via blood)",
+            "marks": 1,
+            "matchGroups": [
+              ["reset", "continual", "blood", "steady"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-h-q12",
+      "questionNumber": 12,
+      "section": "C",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Night vs Day Transpiration & Root Pressure",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Multi-Concept Plant Physiology",
+      "prompt": "Compare water movement in tall trees during sunny afternoons versus dark humid nights:\n(a) Which physical driving force dominates water ascent during bright daytime, and how does it work?\n(b) At night when stomata remain closed, which process pushes water upward into low stems?\n(c) Why do desert plants (like cactus) keep stomata closed during daytime yet still perform photosynthesis?",
+      "solution": {
+        "correctAnswer": "(a) Transpiration pull dominates during daytime: evaporation of water molecules from leaf cells creates a suction force pulling water upward through continuous xylem vessels.\n(b) Root pressure (active uptake of mineral ions by root cells draws water in osmotically, creating positive pressure at night).\n(c) Desert plants take in CO2 at night when stomata open, form an intermediate organic acid, and convert it into carbohydrates using light energy trapped by chlorophyll during the day.",
+        "detailedExplanation": "Combinatorial question linking NCERT Ch 5 Autotrophic Nutrition (desert plants) and Plant Transportation.",
+        "ncertConcept": "Class 10 Science Ch 5: Plant Water Ascent & Desert Photosynthesis",
+        "markingScheme": [
+          {
+            "id": "bio-h-q12-m1",
+            "step": "Transpiration pull via leaf evaporation creating xylem suction",
+            "marks": 1,
+            "matchGroups": [
+              ["transpiration pull", "suction"]
+            ]
+          },
+          {
+            "id": "bio-h-q12-m2",
+            "step": "Root pressure pushes water at night via active ion uptake",
+            "marks": 1,
+            "matchGroups": [
+              ["root pressure"]
+            ]
+          },
+          {
+            "id": "bio-h-q12-m3",
+            "step": "Desert plants absorb CO2 at night into an intermediate used with sunlight by day",
+            "marks": 1,
+            "matchGroups": [
+              ["night"],
+              ["intermediate"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-h-q13",
+      "questionNumber": 13,
+      "section": "C",
+      "subject": "biology",
+      "chapterId": 13,
+      "topic": "Ecosystem Webs & Food Chain Length",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Analytical Ecology Question",
+      "prompt": "(a) Why is energy flow in a food chain strictly unidirectional while nutrient cycling can recycle?\n(b) Why do food chains rarely extend beyond 3 or 4 trophic steps?\n(c) Predict two consequences if all decomposers suddenly vanished from a forest ecosystem.",
+      "solution": {
+        "correctAnswer": "(a) Solar energy captured by autotrophs dissipates progressively as heat into the environment and cannot return to plants or previous levels.\n(b) Because roughly 90% of energy is lost at each transfer step (only 10% moves onward), leaving negligible usable energy after 3–4 steps.\n(c) (i) Dead plant and animal bodies/wastes would pile up un-decayed; (ii) Mineral nutrients trapped in dead biomass would never return to soil, halting plant growth and collapsing the food web.",
+        "detailedExplanation": "Connects thermodynamic energy loss with microbial nutrient replenishment by bacteria and fungi.",
+        "ncertConcept": "Class 10 Science Ch 13: Energy Flow & Decomposers",
+        "markingScheme": [
+          {
+            "id": "bio-h-q13-m1",
+            "step": "Energy lost as heat cannot revert to previous level / sun",
+            "marks": 1,
+            "matchGroups": [
+              ["heat", "revert", "cannot return", "unidirectional"]
+            ]
+          },
+          {
+            "id": "bio-h-q13-m2",
+            "step": "Only 10% energy transfers per step leaving too little beyond 3–4 levels",
+            "marks": 1,
+            "matchGroups": [
+              ["10%"],
+              ["little", "negligible", "less"]
+            ]
+          },
+          {
+            "id": "bio-h-q13-m3",
+            "step": "Accumulation of dead remains + blockage of soil mineral replenishment",
+            "marks": 1,
+            "matchGroups": [
+              ["dead", "waste", "pile"],
+              ["soil", "nutrient", "mineral"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-h-q14",
+      "questionNumber": 14,
+      "section": "D",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Reflex Arc & Voluntary Integration",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Case Study — Neural Pathways",
+      "prompt": "Case Study: Study the reflex arc diagram and answer all questions.\nWhile lifting a hot lid unintentionally, a cook pulls his hand away in less than 0.2 seconds before consciously registering pain.\n(a) Name structures P, Q, R, and S labelled in the diagram. (2M)\n(b) Explain why reflex arcs evolved in animals to route through Q rather than waiting for conscious thought in the cerebral cortex. (1M)\n(c) Identify the exact role of the dotted path going upward from Q to the brain, and differentiate between a reflex action and walking. (2M)",
+      "diagramId": "reflex-arc",
+      "diagramCaption": "Neural pathway of an acute heat reflex arc",
+      "solution": {
+        "correctAnswer": "(a) P: Sensory neuron, Q: Spinal cord (relay neuron / interneuron), R: Motor neuron, S: Effector (arm muscle).\n(b) Conscious thinking in the brain requires complex neural processing across many neurons, taking too much time; routing through spinal cord (Q) cuts response time to avoid tissue burn.\n(c) The upward path informs the brain of the painful input AFTER the spinal reflex triggers withdrawal. Reflex action is sudden, automatic, and controlled by the spinal cord without conscious will, whereas walking is a voluntary action under conscious control coordinated by the hindbrain/cerebellum.",
+        "detailedExplanation": "Connects reflex pathway anatomy, rapid protective speed, and distinction between reflex vs voluntary motor control.",
+        "ncertConcept": "Class 10 Science Ch 6: Reflex Actions & Human Brain",
+        "diagramId": "reflex-arc",
+        "diagramCaption": "Receptor → Sensory (P) → Spinal Cord (Q) → Motor (R) → Effector (S)",
+        "markingScheme": [
+          {
+            "id": "bio-h-q14-m1",
+            "step": "P = Sensory neuron, Q = Spinal cord / Relay neuron, R = Motor neuron, S = Effector/Muscle (½ × 4 = 2M)",
+            "marks": 2,
+            "matchGroups": [
+              ["sensory"],
+              ["spinal cord", "relay"],
+              ["motor"],
+              ["effector", "muscle"]
+            ]
+          },
+          {
+            "id": "bio-h-q14-m2",
+            "step": "Faster automatic protection preventing burn/injury before slow brain thinking",
+            "marks": 1,
+            "matchGroups": [
+              ["fast", "quick", "time", "damage", "injury"]
+            ]
+          },
+          {
+            "id": "bio-h-q14-m3",
+            "step": "Upward track reports event to brain afterwards + Reflex (involuntary/spinal cord) vs Walking (voluntary/brain)",
+            "marks": 2,
+            "matchGroups": [
+              ["brain", "inform", "after"],
+              ["voluntary", "involuntary"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-h-q15",
+      "questionNumber": 15,
+      "section": "D",
+      "subject": "biology",
+      "chapterId": 8,
+      "topic": "Experimental Genetics & Dominant Traits",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "HOTS Multi-Concept Genetics Case Study",
+      "prompt": "Case Study: Mendel Experimental Simulation\nA geneticist crossed pure-breeding purple-flowered, axial-pod pea plants (PPAA) with pure-breeding white-flowered, terminal-pod pea plants (ppaa). All 120 F1 plants produced purple flowers at axial positions. When F1 plants were selfed, 800 F2 plants were harvested.\n(a) Write the genotype of all F1 plants and explain what F1 reveals about trait dominance. (1M)\n(b) Calculate the expected number of F2 plants showing: (i) Purple Axial, and (ii) Purple Terminal phenotypes out of 800 plants. (2M)\n(c) Explain briefly at the molecular/enzyme level HOW a dominant gene (like 'T' for tallness) produces a tall plant whereas recessive 't' produces a dwarf plant. (2M)",
+      "solution": {
+        "correctAnswer": "(a) Genotype: PpAa. F1 shows Purple (P) and Axial (A) are dominant over white (p) and terminal (a).\n(b) Standard F2 dihybrid ratio is 9 : 3 : 3 : 1 (total 16 parts).\n(i) Purple Axial = (9/16) × 800 = 450 plants.\n(ii) Purple Terminal = (3/16) × 800 = 150 plants.\n(c) Cellular DNA carries information for making a specific protein/enzyme needed to synthesise plant growth hormone (like gibberellin/auxin). An efficient enzyme coded by dominant 'T' produces abundant hormone making the plant tall; an altered/less efficient enzyme coded by 't' produces less hormone, resulting in a dwarf plant.",
+        "detailedExplanation": "Bridges quantitative Mendelian probability (9:3:3:1 out of 800) with Ch 8 molecular mechanism (DNA → enzyme → hormone → trait expression).",
+        "ncertConcept": "Class 10 Science Ch 8: Dihybrid Inheritance & How Genes Control Traits",
+        "formulaAndCalculation": "Total F2 = 800\nPurple Axial = (9/16) × 800 = 450\nPurple Terminal = (3/16) × 800 = 150",
+        "markingScheme": [
+          {
+            "id": "bio-h-q15-m1",
+            "step": "Genotype PpAa + Purple & Axial are dominant",
+            "marks": 1,
+            "matchGroups": [
+              ["ppaa"],
+              ["dominant"]
+            ]
+          },
+          {
+            "id": "bio-h-q15-m2",
+            "step": "450 Purple Axial plants (9/16 × 800) and 150 Purple Terminal plants (3/16 × 800) (1 + 1 mark)",
+            "marks": 2,
+            "matchGroups": [
+              ["450"],
+              ["150"]
+            ]
+          },
+          {
+            "id": "bio-h-q15-m3",
+            "step": "Gene codes for enzyme producing growth hormone; altered gene makes less efficient enzyme & less hormone",
+            "marks": 2,
+            "matchGroups": [
+              ["enzyme", "protein"],
+              ["hormone"]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

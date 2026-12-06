@@ -1,0 +1,606 @@
+{
+  "id": "bio-easy",
+  "subject": "biology",
+  "level": "easy",
+  "title": "Biology — Easy Level Mini Question Paper",
+  "subtitle": "Basic NCERT Concepts, Definitions, Body Systems & Simple Diagrams",
+  "paperCode": "086/BIO-E1",
+  "className": "Class X",
+  "maxMarks": 30,
+  "durationMinutes": 30,
+  "questionCount": 15,
+  "patternNote": "Custom 30-Minute Practice Paper: 8 MCQs (1M) · 3 Short Answer (2M) · 2 Application (3M) · 2 Competency/HOTS (5M) = 30 Marks.",
+  "generalInstructions": [
+    "All 15 questions are compulsory. Total time allowed is 30 minutes and maximum marks are 30.",
+    "Section A (Q.1–Q.8): 8 Multiple Choice Questions carrying 1 mark each.",
+    "Section B (Q.9–Q.11): 3 Short-Answer Questions carrying 2 marks each.",
+    "Section C (Q.12–Q.13): 2 Application-Based Questions carrying 3 marks each.",
+    "Section D (Q.14–Q.15): 2 Competency/Case-Based Questions carrying 5 marks each.",
+    "Follow strictly the official CBSE Class 10 Science (086) 2026–27 syllabus."
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Section A — Multiple Choice Questions (8 × 1 = 8 Marks)",
+      "subjectLabel": "MCQs",
+      "questionRange": "Q.1–Q.8",
+      "totalMarks": 8
+    },
+    {
+      "id": "B",
+      "title": "Section B — Short-Answer Questions (3 × 2 = 6 Marks)",
+      "subjectLabel": "Short Answer",
+      "questionRange": "Q.9–Q.11",
+      "totalMarks": 6
+    },
+    {
+      "id": "C",
+      "title": "Section C — Application-Based Questions (2 × 3 = 6 Marks)",
+      "subjectLabel": "Application",
+      "questionRange": "Q.12–Q.13",
+      "totalMarks": 6
+    },
+    {
+      "id": "D",
+      "title": "Section D — Competency & HOTS Questions (2 × 5 = 10 Marks)",
+      "subjectLabel": "Competency / HOTS",
+      "questionRange": "Q.14–Q.15",
+      "totalMarks": 10
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio-e-q01",
+      "questionNumber": 1,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Autotrophic Nutrition & Photosynthesis",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Basic NCERT Concept MCQ",
+      "prompt": "In green plants, extra carbohydrates synthesised during photosynthesis that are not needed immediately are stored in the form of:",
+      "options": [
+        "Starch",
+        "Glycogen",
+        "Cellulose",
+        "Urea"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Starch",
+        "detailedExplanation": "Plants store reserve carbohydrates as insoluble starch inside chloroplasts/amyloplasts, whereas animals store glucose as glycogen.",
+        "ncertConcept": "Class 10 Science Ch 5: Autotrophic Nutrition",
+        "markingScheme": [
+          {
+            "id": "bio-e-q01-m1",
+            "step": "(A) Starch",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-e-q02",
+      "questionNumber": 2,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Human Digestive System",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Body System Function MCQ",
+      "prompt": "Which enzyme present in human saliva initiates the breakdown of complex starch into simple sugars in the buccal cavity?",
+      "options": [
+        "Pepsin",
+        "Salivary amylase",
+        "Trypsin",
+        "Lipase"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Salivary amylase",
+        "detailedExplanation": "Saliva contains salivary amylase (ptyalin), which digests starch into maltose in a slightly alkaline/neutral mouth medium.",
+        "ncertConcept": "Class 10 Science Ch 5: Digestion in Humans",
+        "markingScheme": [
+          {
+            "id": "bio-e-q02-m1",
+            "step": "(B) Salivary amylase",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-e-q03",
+      "questionNumber": 3,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Respiration & Gaseous Exchange",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Direct Concept MCQ",
+      "prompt": "Balloon-like structures in human lungs that provide a huge surface area for the exchange of oxygen and carbon dioxide are:",
+      "options": [
+        "Bronchi",
+        "Trachea",
+        "Alveoli",
+        "Nephron"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Alveoli",
+        "detailedExplanation": "Alveoli are thin-walled, richly vascularised microscopic air sacs at the end of bronchioles where O2 diffuses into blood and CO2 diffuses out.",
+        "ncertConcept": "Class 10 Science Ch 5: Human Respiratory System",
+        "markingScheme": [
+          {
+            "id": "bio-e-q03-m1",
+            "step": "(C) Alveoli",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-e-q04",
+      "questionNumber": 4,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Human Brain & Nervous System",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Body System MCQ",
+      "prompt": "Which part of the human brain maintains posture, balance, and precision of voluntary actions like walking in a straight line?",
+      "options": [
+        "Medulla oblongata",
+        "Hypothalamus",
+        "Pons",
+        "Cerebellum"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "Cerebellum",
+        "detailedExplanation": "The cerebellum, a part of the hindbrain, coordinates voluntary muscular activity, equilibrium, and body posture.",
+        "ncertConcept": "Class 10 Science Ch 6: Human Brain",
+        "markingScheme": [
+          {
+            "id": "bio-e-q04-m1",
+            "step": "(D) Cerebellum",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-e-q05",
+      "questionNumber": 5,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Endocrine Glands & Hormones",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Direct Definition MCQ",
+      "prompt": "Iodine is essential in our diet because it is required by the thyroid gland to synthesise:",
+      "options": [
+        "Thyroxin",
+        "Insulin",
+        "Adrenaline",
+        "Growth hormone"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Thyroxin",
+        "detailedExplanation": "The thyroid gland uses iodine to make thyroxin, which regulates carbohydrate, protein, and fat metabolism; iodine deficiency leads to goitre.",
+        "ncertConcept": "Class 10 Science Ch 6: Hormones in Animals",
+        "markingScheme": [
+          {
+            "id": "bio-e-q05-m1",
+            "step": "(A) Thyroxin",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-e-q06",
+      "questionNumber": 6,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "Asexual Reproduction",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Direct NCERT MCQ",
+      "prompt": "Identify the organism from NCERT that reproduces by multiple fission inside a protective cyst during unfavourable conditions:",
+      "options": [
+        "Hydra",
+        "Plasmodium",
+        "Spirogyra",
+        "Rhizopus"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Plasmodium",
+        "detailedExplanation": "The malarial parasite Plasmodium divides simultaneously into many daughter cells by multiple fission.",
+        "ncertConcept": "Class 10 Science Ch 7: Fission",
+        "markingScheme": [
+          {
+            "id": "bio-e-q06-m1",
+            "step": "(B) Plasmodium",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-e-q07",
+      "questionNumber": 7,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 8,
+      "topic": "Sex Determination in Humans",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Heredity Foundation MCQ",
+      "prompt": "How many pairs of chromosomes are present in a normal human somatic (body) cell?",
+      "options": [
+        "22 pairs",
+        "46 pairs",
+        "23 pairs",
+        "21 pairs"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "23 pairs",
+        "detailedExplanation": "Humans have 46 chromosomes arranged as 23 pairs: 22 pairs of autosomes and 1 pair of sex chromosomes (XX or XY).",
+        "ncertConcept": "Class 10 Science Ch 8: Sex Determination",
+        "markingScheme": [
+          {
+            "id": "bio-e-q07-m1",
+            "step": "(C) 23 pairs",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-e-q08",
+      "questionNumber": 8,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 13,
+      "topic": "Food Chains & Trophic Levels",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Ecosystem Basic MCQ",
+      "prompt": "In a terrestrial food chain (Grass → Grasshopper → Frog → Snake), which organism occupies the second trophic level?",
+      "options": [
+        "Grass",
+        "Frog",
+        "Snake",
+        "Grasshopper"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "Grasshopper",
+        "detailedExplanation": "Producers (Grass) form the 1st trophic level, and primary consumers/herbivores (Grasshopper) form the 2nd trophic level.",
+        "ncertConcept": "Class 10 Science Ch 13: Food Chains",
+        "markingScheme": [
+          {
+            "id": "bio-e-q08-m1",
+            "step": "(D) Grasshopper",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-e-q09",
+      "questionNumber": 9,
+      "section": "B",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Stomata & Transpiration",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Diagram Labelling & Function",
+      "prompt": "Observe the diagram of the stomatal apparatus below:\n(a) Identify the parts labelled (A) and (B).\n(b) State two functions performed by structure (A) in plants.",
+      "diagramId": "leaf-stomata",
+      "diagramCaption": "Open stomatal apparatus from lower leaf epidermis",
+      "solution": {
+        "correctAnswer": "(a) (A) Stomatal pore, (B) Guard cell.\n(b) Functions: (i) Massive gaseous exchange (CO2 intake & O2 release) for photosynthesis/respiration, (ii) Loss of excess water as water vapour (transpiration).",
+        "detailedExplanation": "Guard cells swell when water flows in, opening the stomatal pore, and shrink when flaccid to close it.",
+        "ncertConcept": "Class 10 Science Ch 5: Stomata",
+        "diagramId": "leaf-stomata",
+        "diagramCaption": "Stomatal pore flanked by chloroplast-rich guard cells",
+        "markingScheme": [
+          {
+            "id": "bio-e-q09-m1",
+            "step": "Identifies (A) Stomatal pore and (B) Guard cell (½ + ½ mark)",
+            "marks": 1,
+            "matchGroups": [
+              ["stomatal pore", "stoma"],
+              ["guard cell"]
+            ]
+          },
+          {
+            "id": "bio-e-q09-m2",
+            "step": "States two functions: gaseous exchange and transpiration (½ + ½ mark)",
+            "marks": 1,
+            "matchGroups": [
+              ["gas", "co2", "o2"],
+              ["transpiration", "water vapour"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-e-q10",
+      "questionNumber": 10,
+      "section": "B",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Plant Hormones & Tropism",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Definitions & Functions",
+      "prompt": "Define phototropism. Name the plant hormone responsible for bending a plant shoot towards sunlight.",
+      "solution": {
+        "correctAnswer": "Phototropism is the directional growth movement of a plant part in response to light. Auxin is the hormone responsible for shoot bending towards sunlight.",
+        "detailedExplanation": "When light falls from one side, auxin diffuses to the shady side of the shoot tip, stimulating cell elongation there so the shoot bends toward light.",
+        "ncertConcept": "Class 10 Science Ch 6: Coordination in Plants",
+        "markingScheme": [
+          {
+            "id": "bio-e-q10-m1",
+            "step": "Defines phototropism as directional growth response to light",
+            "marks": 1,
+            "matchGroups": [
+              ["growth", "directional", "movement"],
+              ["light"]
+            ]
+          },
+          {
+            "id": "bio-e-q10-m2",
+            "step": "Names Auxin as the plant hormone",
+            "marks": 1,
+            "matchGroups": [
+              ["auxin"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-e-q11",
+      "questionNumber": 11,
+      "section": "B",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Basic Reasoning Question",
+      "prompt": "Distinguish between self-pollination and cross-pollination in flowering plants (give two points).",
+      "solution": {
+        "correctAnswer": "1. Self-pollination transfers pollen grains from anther to stigma of the same flower or another flower on the same plant; cross-pollination transfers pollen to the stigma of a flower on a different plant of the same species.\n2. Self-pollination does not require external pollinating agents reliably and produces less genetic variation, whereas cross-pollination requires agents (wind, water, insects) and produces greater variation.",
+        "detailedExplanation": "Bisexual flowers like pea undergo self-pollination easily, while unisexual flowers such as papaya rely strictly on cross-pollination.",
+        "ncertConcept": "Class 10 Science Ch 7: Sexual Reproduction in Flowering Plants",
+        "markingScheme": [
+          {
+            "id": "bio-e-q11-m1",
+            "step": "Same flower/plant transfer for self vs different plant for cross-pollination",
+            "marks": 1,
+            "matchGroups": [
+              ["same flower", "same plant"],
+              ["different plant", "another plant"]
+            ]
+          },
+          {
+            "id": "bio-e-q11-m2",
+            "step": "Mentions pollinating agents or variation difference",
+            "marks": 1,
+            "matchGroups": [
+              ["variation", "agent", "insect", "wind"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-e-q12",
+      "questionNumber": 12,
+      "section": "C",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Transportation in Plants",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Application — Plant Transport",
+      "prompt": "A student cuts off a ring of bark (containing phloem) from a healthy herbaceous twig while keeping xylem intact. Answer:\n(a) Which transport tissue carries water from roots to leaves, and which carries prepared food?\n(b) What happens to food transport below the cut ring and why?\n(c) Name the process that supplies food from leaves to growing buds.",
+      "solution": {
+        "correctAnswer": "(a) Xylem transports water and minerals; phloem transports prepared food (sucrose/amino acids).\n(b) Food accumulates just above the ring because downward/bidirectional phloem transport is blocked, causing swelling above the cut.\n(c) Translocation.",
+        "detailedExplanation": "Xylem moves water upward via transpiration pull and root pressure, whereas living phloem sieve tubes translocate food using ATP energy.",
+        "ncertConcept": "Class 10 Science Ch 5: Transportation in Plants",
+        "markingScheme": [
+          {
+            "id": "bio-e-q12-m1",
+            "step": "Xylem = water/minerals; Phloem = food",
+            "marks": 1,
+            "matchGroups": [
+              ["xylem"],
+              ["phloem"]
+            ]
+          },
+          {
+            "id": "bio-e-q12-m2",
+            "step": "Food transport below ring stops / accumulates above the ring",
+            "marks": 1,
+            "matchGroups": [
+              ["accumulat", "blocked", "stops", "swell"]
+            ]
+          },
+          {
+            "id": "bio-e-q12-m3",
+            "step": "Names translocation",
+            "marks": 1,
+            "matchGroups": [
+              ["translocation"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-e-q13",
+      "questionNumber": 13,
+      "section": "C",
+      "subject": "biology",
+      "chapterId": 13,
+      "topic": "Ozone Layer & Energy Flow",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Application — Environmental Protection",
+      "prompt": "(a) How is ozone (O3) formed in the upper atmosphere? Write the chemical steps.\n(b) Why is damage to the ozone layer a serious concern for human health?\n(c) Name the synthetic chemicals mainly responsible for ozone depletion.",
+      "solution": {
+        "correctAnswer": "(a) High-energy UV radiations split molecular oxygen (O2) into free oxygen atoms (O), which combine with O2 to form ozone: O2 --UV--> O + O; O + O2 -> O3.\n(b) Ozone shields the Earth from harmful ultraviolet (UV) radiations; its thinning increases skin cancer, cataracts, and immune damage.\n(c) Chlorofluorocarbons (CFCs).",
+        "detailedExplanation": "In 1987, UNEP forged the Montreal Protocol to freeze CFC production.",
+        "ncertConcept": "Class 10 Science Ch 13: Ozone Layer and How it is Getting Depleted",
+        "chemicalEquations": [
+          "O2 --(UV)--> O + O",
+          "O + O2 -> O3 (Ozone)"
+        ],
+        "markingScheme": [
+          {
+            "id": "bio-e-q13-m1",
+            "step": "UV splits O2 into free O atoms; O + O2 -> O3",
+            "marks": 1,
+            "matchGroups": [
+              ["uv"],
+              ["o3", "ozone"]
+            ]
+          },
+          {
+            "id": "bio-e-q13-m2",
+            "step": "UV exposure causes skin cancer / cataracts",
+            "marks": 1,
+            "matchGroups": [
+              ["skin cancer", "cataract", "uv"]
+            ]
+          },
+          {
+            "id": "bio-e-q13-m3",
+            "step": "Names Chlorofluorocarbons (CFCs)",
+            "marks": 1,
+            "matchGroups": [
+              ["cfc", "chlorofluorocarbon"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-e-q14",
+      "questionNumber": 14,
+      "section": "D",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "Sexual Reproduction in Flowers",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Competency — Flower Structure & Fertilisation",
+      "prompt": "Refer to the longitudinal section of a bisexual flower:\n(a) Name the four labelled parts (1, 2, 3, 4).\n(b) Differentiate between unisexual and bisexual flowers with one NCERT example each.\n(c) What do the ovary and ovule develop into after successful fertilisation?",
+      "diagramId": "flower-ls",
+      "diagramCaption": "Longitudinal section of a typical angiosperm flower",
+      "solution": {
+        "correctAnswer": "(a) 1. Stigma, 2. Anther, 3. Style, 4. Ovary & Ovule.\n(b) Unisexual flowers contain either stamens OR pistil (e.g., Papaya, Watermelon); bisexual flowers contain both stamens AND pistil (e.g., Hibiscus, Mustard).\n(c) After fertilisation, the ovary develops into the fruit and the ovule develops into the seed.",
+        "detailedExplanation": "Following pollination, the pollen tube grows through the style into the ovary so the male germ-cell fuses with the female gamete inside the ovule.",
+        "ncertConcept": "Class 10 Science Ch 7: Flower Structure & Post-Fertilisation Changes",
+        "diagramId": "flower-ls",
+        "diagramCaption": "Pistil (stigma, style, ovary) and stamen (anther, filament)",
+        "markingScheme": [
+          {
+            "id": "bio-e-q14-m1",
+            "step": "Labels 1. Stigma, 2. Anther, 3. Style, 4. Ovary/Ovule (½ × 4 = 2 marks)",
+            "marks": 2,
+            "matchGroups": [
+              ["stigma"],
+              ["anther"],
+              ["style"],
+              ["ovary"]
+            ]
+          },
+          {
+            "id": "bio-e-q14-m2",
+            "step": "Defines unisexual (e.g. papaya/watermelon) vs bisexual (e.g. hibiscus/mustard) with examples",
+            "marks": 2,
+            "matchGroups": [
+              ["unisexual", "either"],
+              ["bisexual", "both"],
+              ["papaya", "watermelon", "hibiscus", "mustard"]
+            ]
+          },
+          {
+            "id": "bio-e-q14-m3",
+            "step": "Ovary -> Fruit and Ovule -> Seed (½ + ½ mark)",
+            "marks": 1,
+            "matchGroups": [
+              ["fruit"],
+              ["seed"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-e-q15",
+      "questionNumber": 15,
+      "section": "D",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Human Digestive System & Liver/Pancreas",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Competency — Human Nutrition Systems",
+      "prompt": "(a) State two vital roles of hydrochloric acid (HCl) secreted inside the human stomach.\n(b) Explain the role of bile juice in digesting fats even though it contains no digestive enzymes.\n(c) What are villi and how do they maximise nutrient absorption in the small intestine?",
+      "solution": {
+        "correctAnswer": "(a) HCl: (1) creates an acidic medium required for the activation/action of enzyme pepsin, and (2) kills harmful bacteria entering with food.\n(b) Bile makes acidic chime coming from stomach alkaline for pancreatic enzymes to act, and bile salts emulsify large fat globules into tiny droplets so lipase can digest them rapidly.\n(c) Villi are millions of finger-like projections on the inner lining of the small intestine that enormously increase the surface area for absorption and are richly supplied with blood vessels to transport absorbed food.",
+        "detailedExplanation": "The small intestine is the site of complete digestion of carbohydrates (to glucose), proteins (to amino acids), and fats (to fatty acids and glycerol).",
+        "ncertConcept": "Class 10 Science Ch 5: Human Alimentary Canal",
+        "markingScheme": [
+          {
+            "id": "bio-e-q15-m1",
+            "step": "Two roles of HCl: acidic medium for pepsin + kills bacteria (1 + 1 mark)",
+            "marks": 2,
+            "matchGroups": [
+              ["acidic", "pepsin"],
+              ["bacteria", "germ", "microbe"]
+            ]
+          },
+          {
+            "id": "bio-e-q15-m2",
+            "step": "Bile makes food alkaline + emulsifies large fat globules for lipase action",
+            "marks": 1.5,
+            "matchGroups": [
+              ["alkaline"],
+              ["emulsif", "fat globule"]
+            ]
+          },
+          {
+            "id": "bio-e-q15-m3",
+            "step": "Villi are finger-like projections that increase surface area + rich blood vessel supply",
+            "marks": 1.5,
+            "matchGroups": [
+              ["villi", "finger"],
+              ["surface area"],
+              ["blood"]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

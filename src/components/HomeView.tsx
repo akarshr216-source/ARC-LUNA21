@@ -26,6 +26,7 @@ import { CHAPTERS, getAllQuestions } from '../utils/questionBank';
 import { computeLifetimeAnalytics } from '../utils/analytics';
 import { SUBJECT_THEME, SafeImage } from './SubjectBadge';
 import { ThreeLevelPaperCards } from './BoardPapersView';
+import { ScienceSubjectCardsStrip } from './SubjectMiniTestsView';
 
 interface HomeViewProps {
   progress: UserProgressState;
@@ -37,6 +38,7 @@ interface HomeViewProps {
   onStartBoardExam: (level: BoardPaperLevel, forceFresh?: boolean) => void;
   onDownloadBoardPdf: (level: BoardPaperLevel) => void;
   onViewBoardSolutions: (level: BoardPaperLevel) => void;
+  onOpenSubjectTests: (subject?: SubjectId) => void;
 }
 
 export function HomeView({
@@ -49,6 +51,7 @@ export function HomeView({
   onStartBoardExam,
   onDownloadBoardPdf,
   onViewBoardSolutions,
+  onOpenSubjectTests,
 }: HomeViewProps) {
   const [subjectFilter, setSubjectFilter] = useState<SubjectId | 'all'>('all');
   const [searchTerm, setSearchTerm] = useState('');
@@ -263,6 +266,12 @@ export function HomeView({
         onStartBoardExam={onStartBoardExam}
         onDownloadBoardPdf={onDownloadBoardPdf}
         onViewBoardSolutions={onViewBoardSolutions}
+      />
+
+      {/* Science Subject-Wise 30-Minute Mini Tests */}
+      <ScienceSubjectCardsStrip
+        subjectMiniAttempts={progress.subjectMiniAttempts}
+        onSelectSubject={(sub) => onOpenSubjectTests(sub)}
       />
 
       {/* Three Subject Pillars */}

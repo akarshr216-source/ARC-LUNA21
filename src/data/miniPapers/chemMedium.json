@@ -1,0 +1,634 @@
+{
+  "id": "chem-medium",
+  "subject": "chemistry",
+  "level": "medium",
+  "title": "Chemistry — Medium Level Mini Question Paper",
+  "subtitle": "Reaction Analysis, Equation Applications, Assertion-Reason & Case Studies",
+  "paperCode": "086/CHEM-M2",
+  "className": "Class X",
+  "maxMarks": 30,
+  "durationMinutes": 30,
+  "questionCount": 15,
+  "patternNote": "Custom 30-Minute Practice Paper: 8 MCQs including Assertion-Reason (1M) · 3 Short Answer (2M) · 2 Application (3M) · 2 Competency/Case Studies (5M) = 30 Marks.",
+  "generalInstructions": [
+    "All 15 questions are compulsory. Time allowed: 30 minutes. Maximum Marks: 30.",
+    "Section A (Q.1–Q.8): 8 MCQs (1 mark each), including Assertion-Reason questions.",
+    "Section B (Q.9–Q.11): 3 Conceptual Short-Answer Questions (2 marks each).",
+    "Section C (Q.12–Q.13): 2 Chemical Process & Equation Questions (3 marks each).",
+    "Section D (Q.14–Q.15): 2 Competency & Case-Based Questions (5 marks each).",
+    "Strictly follows CBSE Class 10 Science (086) 2026–27 Chapters 1–4."
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Section A — MCQs & Assertion-Reason (8 × 1 = 8 Marks)",
+      "subjectLabel": "MCQs",
+      "questionRange": "Q.1–Q.8",
+      "totalMarks": 8
+    },
+    {
+      "id": "B",
+      "title": "Section B — Short-Answer Questions (3 × 2 = 6 Marks)",
+      "subjectLabel": "Short Answer",
+      "questionRange": "Q.9–Q.11",
+      "totalMarks": 6
+    },
+    {
+      "id": "C",
+      "title": "Section C — Application Questions (2 × 3 = 6 Marks)",
+      "subjectLabel": "Application",
+      "questionRange": "Q.12–Q.13",
+      "totalMarks": 6
+    },
+    {
+      "id": "D",
+      "title": "Section D — Competency & Case Studies (2 × 5 = 10 Marks)",
+      "subjectLabel": "Competency / HOTS",
+      "questionRange": "Q.14–Q.15",
+      "totalMarks": 10
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem-m-q01",
+      "questionNumber": 1,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Redox Reactions — Oxidising & Reducing Agents",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Reaction Analysis MCQ",
+      "prompt": "In the reaction CuO + H2 --Heat--> Cu + H2O, which substance acts as the oxidising agent and which gets oxidised respectively?",
+      "options": [
+        "CuO is oxidising agent; H2 gets oxidised",
+        "H2 is oxidising agent; CuO gets oxidised",
+        "Cu is oxidising agent; H2O gets oxidised",
+        "CuO is reducing agent; Cu gets reduced"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "CuO is oxidising agent; H2 gets oxidised",
+        "detailedExplanation": "CuO supplies oxygen to H2 and gets reduced to Cu (so CuO is the oxidising agent); H2 gains oxygen to form H2O (so H2 gets oxidised).",
+        "ncertConcept": "Class 10 Science Ch 1: Oxidation and Reduction",
+        "chemicalEquations": [
+          "CuO(s) + H2(g) --(Heat)--> Cu(s) + H2O(l)"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-m-q01-m1",
+            "step": "(A) CuO is oxidising agent; H2 gets oxidised",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-m-q02",
+      "questionNumber": 2,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Aqua Regia Composition",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Chemical Knowledge MCQ",
+      "prompt": "Aqua regia, a freshly prepared fuming corrosive mixture capable of dissolving noble metals like gold and platinum, is a 3 : 1 volume mixture of:",
+      "options": [
+        "Conc. HNO3 and Conc. HCl",
+        "Conc. HCl and Conc. HNO3",
+        "Conc. H2SO4 and Conc. HCl",
+        "Dil. HCl and Dil. HNO3"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Conc. HCl and Conc. HNO3",
+        "detailedExplanation": "Aqua regia ('royal water') consists of 3 parts concentrated hydrochloric acid (HCl) and 1 part concentrated nitric acid (HNO3).",
+        "ncertConcept": "Class 10 Science Ch 3: Aqua Regia (NCERT Box/Text)",
+        "markingScheme": [
+          {
+            "id": "chem-m-q02-m1",
+            "step": "(B) Conc. HCl and Conc. HNO3 (3:1)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-m-q03",
+      "questionNumber": 3,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Amphoteric Oxides",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Chemical Property MCQ",
+      "prompt": "Aluminium oxide (Al2O3) reacts with hot concentrated NaOH solution to produce water and soluble salt:",
+      "options": [
+        "Sodium hydroxide (NaOH)",
+        "Aluminium hydroxide (Al(OH)3)",
+        "Sodium aluminate (NaAlO2)",
+        "Sodium oxide (Na2O)"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Sodium aluminate (NaAlO2)",
+        "detailedExplanation": "Al2O3 + 2NaOH → 2NaAlO2 + H2O. Because Al2O3 reacts with both acids and bases to form salt and water, it is amphoteric.",
+        "ncertConcept": "Class 10 Science Ch 3: Amphoteric Oxides",
+        "chemicalEquations": [
+          "Al2O3(s) + 2NaOH(aq) -> 2NaAlO2(aq) + H2O(l)"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-m-q03-m1",
+            "step": "(C) Sodium aluminate (NaAlO2)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-m-q04",
+      "questionNumber": 4,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Baking Powder vs Baking Soda",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Application MCQ",
+      "prompt": "Commercial baking powder makes cakes soft and spongy without leaving a bitter taste because it is a mixture of baking soda (NaHCO3) and a mild edible acid such as:",
+      "options": [
+        "Hydrochloric acid",
+        "Sulphuric acid",
+        "Formic acid",
+        "Tartaric acid"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "Tartaric acid",
+        "detailedExplanation": "Tartaric acid neutralises the bitter alkaline sodium carbonate formed when NaHCO3 is heated during baking while producing fluffy CO2 gas.",
+        "ncertConcept": "Class 10 Science Ch 2: Baking Soda Uses",
+        "markingScheme": [
+          {
+            "id": "chem-m-q04-m1",
+            "step": "(D) Tartaric acid",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-m-q05",
+      "questionNumber": 5,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "IUPAC Nomenclature — Ketone",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Structural Analysis MCQ",
+      "prompt": "Identify the functional group and IUPAC name of the four-carbon compound CH3–CO–CH2–CH3:",
+      "options": [
+        "Ketone; Butanone",
+        "Aldehyde; Butanal",
+        "Alcohol; Butanol",
+        "Carboxylic acid; Butanoic acid"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Ketone; Butanone",
+        "detailedExplanation": "The >C=O carbonyl group is flanked on both sides by carbon atoms (internal position), making it a ketone (-one); 4 carbons -> Butanone.",
+        "ncertConcept": "Class 10 Science Ch 4: Nomenclature of Carbon Compounds",
+        "markingScheme": [
+          {
+            "id": "chem-m-q05-m1",
+            "step": "(A) Ketone; Butanone",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-m-q06",
+      "questionNumber": 6,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Addition Reaction — Hydrogenation",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Reaction Application MCQ",
+      "prompt": "Vegetable oils containing long unsaturated carbon chains are converted into solid saturated fats (vanaspati ghee) industrially by adding hydrogen in the presence of which catalyst?",
+      "options": [
+        "Alkaline potassium permanganate",
+        "Nickel or Palladium catalyst",
+        "Concentrated sulphuric acid",
+        "Acidified potassium dichromate"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Nickel or Palladium catalyst",
+        "detailedExplanation": "Hydrogenation is an addition reaction where H2 adds across C=C double bonds using finely divided Nickel or Palladium as catalyst.",
+        "ncertConcept": "Class 10 Science Ch 4: Addition Reaction",
+        "markingScheme": [
+          {
+            "id": "chem-m-q06-m1",
+            "step": "(B) Nickel or Palladium catalyst",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-m-q07",
+      "questionNumber": 7,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Dry HCl vs Aqueous HCl",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason MCQ",
+      "prompt": "Assertion (A): Dry hydrogen chloride (HCl) gas does not change the colour of dry blue litmus paper.\nReason (R): Acids produce hydrogen ions [H+(aq) / H3O+] only in the presence of water, which is essential to show acidic behaviour.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Both A and R are true, and R is the correct explanation of A",
+        "detailedExplanation": "Without water molecules to ionise HCl into hydronium ions (H3O+), dry HCl gas shows no acidic colour change on dry litmus.",
+        "ncertConcept": "Class 10 Science Ch 2: Activity 2.9 (What Happens to Acid in Water Solution)",
+        "markingScheme": [
+          {
+            "id": "chem-m-q07-m1",
+            "step": "(A) Both A and R true, R explains A",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-m-q08",
+      "questionNumber": 8,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Dilution of Concentrated Acid",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason MCQ",
+      "prompt": "Assertion (A): While diluting concentrated sulphuric acid, water should be added rapidly to the acid in a glass beaker.\nReason (R): Mixing concentrated acid with water is highly exothermic, so adding water to acid can cause the mixture to splash out and break the glass.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "A is false, but R is true",
+        "detailedExplanation": "Concentrated ACID must always be added SLOWLY to WATER with constant stirring—never water to acid—because high exothermic heat can boil water locally and splash acid.",
+        "ncertConcept": "Class 10 Science Ch 2: Safety Rule for Dilution of Acids",
+        "markingScheme": [
+          {
+            "id": "chem-m-q08-m1",
+            "step": "(D) A is false, R is true",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-m-q09",
+      "questionNumber": 9,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Types of Decomposition Reactions",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Equation Comparison",
+      "prompt": "Write one balanced chemical equation each for:\n(a) Thermal decomposition of calcium carbonate.\n(b) Photochemical (sunlight) decomposition of silver bromide, and name its practical application.",
+      "solution": {
+        "correctAnswer": "(a) CaCO3(s) --Heat--> CaO(s) + CO2(g)\n(b) 2AgBr(s) --Sunlight--> 2Ag(s) + Br2(g); used in black-and-white photography.",
+        "detailedExplanation": "Decomposition reactions are endothermic and require heat, light, or electricity to break reactant bonds.",
+        "ncertConcept": "Class 10 Science Ch 1: Decomposition Reactions",
+        "chemicalEquations": [
+          "CaCO3(s) --(Heat)--> CaO(s) + CO2(g)",
+          "2AgBr(s) --(Sunlight)--> 2Ag(s) + Br2(g)"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-m-q09-m1",
+            "step": "Equation CaCO3 -> CaO + CO2 (Heat)",
+            "marks": 1,
+            "matchGroups": [
+              ["caco3"],
+              ["cao"],
+              ["co2"]
+            ]
+          },
+          {
+            "id": "chem-m-q09-m2",
+            "step": "Equation 2AgBr -> 2Ag + Br2 (Sunlight) + black-and-white photography",
+            "marks": 1,
+            "matchGroups": [
+              ["agbr", "2ag"],
+              ["photography"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-m-q10",
+      "questionNumber": 10,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Corrosion Prevention & Anodising",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Conceptual Comparison",
+      "prompt": "Distinguish between galvanisation of iron and anodising of aluminium as methods of corrosion prevention.",
+      "solution": {
+        "correctAnswer": "Galvanisation coats steel/iron with a thin protective layer of more reactive Zinc (sacrificial protection even if scratched).\nAnodising is an electrolytic process that thickens the natural tough protective oxide layer (Al2O3) on clean aluminium made the anode in dilute H2SO4.",
+        "detailedExplanation": "Zinc sacrifices itself anodically to protect iron, whereas thickened Al2O3 passivates aluminium and accepts attractive dyes.",
+        "ncertConcept": "Class 10 Science Ch 3: Prevention of Corrosion & Anodising",
+        "markingScheme": [
+          {
+            "id": "chem-m-q10-m1",
+            "step": "Galvanisation: coating iron/steel with a thin layer of Zinc",
+            "marks": 1,
+            "matchGroups": [
+              ["zinc", "zn"],
+              ["iron", "steel"]
+            ]
+          },
+          {
+            "id": "chem-m-q10-m2",
+            "step": "Anodising: forming a thick protective aluminium oxide layer on Al electrolytically",
+            "marks": 1,
+            "matchGroups": [
+              ["aluminium", "al2o3", "oxide"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-m-q11",
+      "questionNumber": 11,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Reactions of Ethanol",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Chemical Equation Question",
+      "prompt": "Write balanced chemical equations for the reaction of ethanol (CH3CH2OH) with:\n(a) Metallic sodium at room temperature.\n(b) Excess hot concentrated sulphuric acid at 443 K.",
+      "solution": {
+        "correctAnswer": "(a) 2Na + 2CH3CH2OH → 2CH3CH2ONa (Sodium ethoxide) + H2(g)\n(b) CH3CH2OH --(Hot conc. H2SO4, 443 K)--> CH2=CH2 (Ethene) + H2O",
+        "detailedExplanation": "In reaction (b), concentrated H2SO4 acts as a dehydrating agent removing water from ethanol.",
+        "ncertConcept": "Class 10 Science Ch 4: Reactions of Ethanol",
+        "chemicalEquations": [
+          "2Na + 2CH3CH2OH -> 2CH3CH2ONa + H2(g)",
+          "CH3CH2OH --(Hot conc. H2SO4, 443 K)--> CH2=CH2 + H2O"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-m-q11-m1",
+            "step": "2Na + 2CH3CH2OH -> 2CH3CH2ONa + H2",
+            "marks": 1,
+            "matchGroups": [
+              ["ethoxide", "ch3ch2ona", "c2h5ona"],
+              ["h2"]
+            ]
+          },
+          {
+            "id": "chem-m-q11-m2",
+            "step": "CH3CH2OH -> CH2=CH2 + H2O (conc. H2SO4, 443 K)",
+            "marks": 1,
+            "matchGroups": [
+              ["ethene", "ch2=ch2", "c2h4"],
+              ["h2o"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-m-q12",
+      "questionNumber": 12,
+      "section": "C",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Chlor-Alkali Process Products",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Application — Industrial Electrolysis",
+      "prompt": "Refer to the Chlor-alkali brine electrolysis cell below:\n(a) Write the balanced chemical equation for the overall chlor-alkali process.\n(b) How is Gas X (formed at Anode) converted into bleaching powder? Give the chemical equation.\n(c) State one industrial use each for Gas Y (Hydrogen) and Alkali Z (NaOH).",
+      "diagramId": "chloralkali-cell",
+      "diagramCaption": "Electrolysis of aqueous sodium chloride (brine) with products X, Y, Z",
+      "solution": {
+        "correctAnswer": "(a) 2NaCl(aq) + 2H2O(l) --Electricity--> 2NaOH(aq) + Cl2(g) + H2(g).\n(b) Gas X is Chlorine (Cl2). Passing dry Cl2 over dry slaked lime [Ca(OH)2] produces bleaching powder: Ca(OH)2 + Cl2 → Ca(ClO)2 / CaOCl2 + H2O.\n(c) Hydrogen (Y): hydrogenation of oils / ammonia fertilisers / rocket fuel; NaOH (Z): soap & detergent manufacture / paper making / de-greasing metals.",
+        "detailedExplanation": "Chlor-alkali links industrial production of chlorine, hydrogen, and sodium hydroxide directly to downstream products.",
+        "ncertConcept": "Class 10 Science Ch 2: Chlor-Alkali Process & Bleaching Powder",
+        "chemicalEquations": [
+          "2NaCl(aq) + 2H2O(l) -> 2NaOH(aq) + Cl2(g) + H2(g)",
+          "Ca(OH)2 + Cl2 -> CaOCl2 + H2O"
+        ],
+        "diagramId": "chloralkali-cell",
+        "diagramCaption": "Cl2 at Anode (+), H2 and NaOH near Cathode (-)",
+        "markingScheme": [
+          {
+            "id": "chem-m-q12-m1",
+            "step": "Equation: 2NaCl + 2H2O -> 2NaOH + Cl2 + H2",
+            "marks": 1,
+            "matchGroups": [
+              ["2naoh", "naoh"],
+              ["cl2"],
+              ["h2"]
+            ]
+          },
+          {
+            "id": "chem-m-q12-m2",
+            "step": "Dry slaked lime Ca(OH)2 + Cl2 -> CaOCl2 / Ca(ClO)2 + H2O",
+            "marks": 1,
+            "matchGroups": [
+              ["ca(oh)2", "slaked lime"],
+              ["caocl2", "ca(clo)2", "bleaching"]
+            ]
+          },
+          {
+            "id": "chem-m-q12-m3",
+            "step": "One use each of H2 and NaOH (½ + ½ mark)",
+            "marks": 1,
+            "matchGroups": [
+              ["fertilis", "margarine", "fuel", "ammonia", "hydrogenation"],
+              ["soap", "paper", "detergent", "degreas"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-m-q13",
+      "questionNumber": 13,
+      "section": "C",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Water of Crystallisation & Washing Soda",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Application — Hydrated Salts",
+      "prompt": "(a) Define 'water of crystallisation' with reference to hydrated copper sulphate crystals (CuSO4·5H2O).\n(b) What colour change is observed when blue CuSO4·5H2O crystals are heated gently in a dry boiling tube, and then re-moistened with a drop of water?\n(c) Write the chemical formula of washing soda and state its role in softening hard water.",
+      "solution": {
+        "correctAnswer": "(a) Water of crystallisation is the fixed number of water molecules chemically bound inside one formula unit of a crystalline salt (5 water molecules per unit of CuSO4·5H2O).\n(b) On heating, blue crystals lose water and turn dirty WHITE (anhydrous CuSO4); adding a drop of water restores the original BLUE colour.\n(c) Washing soda formula: Na2CO3·10H2O. It is used to remove permanent hardness of water by precipitating dissolved calcium and magnesium salts as insoluble carbonates.",
+        "detailedExplanation": "Activity 2.15 visually demonstrates reversible hydration of copper sulphate.",
+        "ncertConcept": "Class 10 Science Ch 2: Are the Crystals of Salts Really Dry?",
+        "chemicalEquations": [
+          "CuSO4·5H2O(s) [Blue] <--Heat / +H2O--> CuSO4(s) [White] + 5H2O(g)"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-m-q13-m1",
+            "step": "Fixed number of water molecules in one formula unit of a salt",
+            "marks": 1,
+            "matchGroups": [
+              ["fixed"],
+              ["water"],
+              ["formula unit", "crystal"]
+            ]
+          },
+          {
+            "id": "chem-m-q13-m2",
+            "step": "Heating turns blue -> white; adding water restores blue colour",
+            "marks": 1,
+            "matchGroups": [
+              ["white"],
+              ["blue"]
+            ]
+          },
+          {
+            "id": "chem-m-q13-m3",
+            "step": "Formula Na2CO3·10H2O + removes permanent hardness of water",
+            "marks": 1,
+            "matchGroups": [
+              ["10h2o", "na2co3"],
+              ["hardness", "hard water"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-m-q14",
+      "questionNumber": 14,
+      "section": "D",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Metallurgy — Copper Extraction, Refining & Thermite",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Case-Based — Metallurgy Processes",
+      "prompt": "Case Study: Extraction & Refining of Metals\nCopper occurs naturally as copper glance (Cu2S), a low-reactivity sulphide ore, and is refined electrolytically to 99.9% purity for electrical wiring. Meanwhile, railway engineers join cracked steel tracks using aluminium powder and iron(III) oxide.\n(a) Write the two balanced chemical equations showing how copper is extracted from Cu2S simply by heating in air. (2M)\n(b) In electrolytic refining of crude copper, specify: (i) Anode material, (ii) Cathode material, and (iii) Electrolyte used. (1.5M)\n(c) Write the balanced equation for the Thermite reaction used to weld railway tracks and identify the oxidising agent in it. (1.5M)",
+      "solution": {
+        "correctAnswer": "(a) Step 1 (Roasting partial Cu2S): 2Cu2S(s) + 3O2(g) --Heat--> 2Cu2O(s) + 2SO2(g).\nStep 2 (Self-reduction): 2Cu2O(s) + Cu2S(s) --Heat--> 6Cu(s) + SO2(g).\n(b) Anode: Thick block of impure copper; Cathode: Thin strip of pure copper; Electrolyte: Acidified aqueous copper sulphate (CuSO4) solution.\n(c) Fe2O3(s) + 2Al(s) → 2Fe(l) + Al2O3(s) + Heat. Fe2O3 is the oxidising agent (gets reduced to molten iron).",
+        "detailedExplanation": "Comprehensive coverage of low-reactivity sulphide extraction, electro-refining, and exothermic thermite displacement.",
+        "ncertConcept": "Class 10 Science Ch 3: Extracting Low Metals, Electrolytic Refining & Thermite",
+        "chemicalEquations": [
+          "2Cu2S + 3O2 -> 2Cu2O + 2SO2",
+          "2Cu2O + Cu2S -> 6Cu + SO2",
+          "Fe2O3(s) + 2Al(s) -> 2Fe(l) + Al2O3(s) + Heat"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-m-q14-m1",
+            "step": "Two equations: 2Cu2S + 3O2 -> 2Cu2O + 2SO2 AND 2Cu2O + Cu2S -> 6Cu + SO2 (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["2cu2o", "cu2o"],
+              ["6cu", "so2"]
+            ]
+          },
+          {
+            "id": "chem-m-q14-m2",
+            "step": "Anode = impure Cu; Cathode = pure Cu; Electrolyte = acidified CuSO4",
+            "marks": 1.5,
+            "matchGroups": [
+              ["impure"],
+              ["pure"],
+              ["cuso4", "copper sulphate"]
+            ]
+          },
+          {
+            "id": "chem-m-q14-m3",
+            "step": "Thermite Fe2O3 + 2Al -> 2Fe + Al2O3 + Heat; oxidising agent Fe2O3",
+            "marks": 1.5,
+            "matchGroups": [
+              ["fe2o3"],
+              ["al2o3"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-m-q15",
+      "questionNumber": 15,
+      "section": "D",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Esterification vs Saponification & Ethanoic Acid",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Competency — Organic Reactions",
+      "prompt": "(a) Distinguish clearly between esterification and saponification by writing ONE balanced chemical equation for each. (2M)\n(b) Identify the characteristic smell of an ester and mention two commercial uses of esters. (1.5M)\n(c) Why is pure ethanoic acid often called 'glacial acetic acid', and how does it react with sodium hydrogen carbonate (NaHCO3)? Write the equation. (1.5M)",
+      "solution": {
+        "correctAnswer": "(a) Esterification: CH3COOH + CH3CH2OH <--Acid (conc. H2SO4)--> CH3COOC2H5 (Ethyl ethanoate ester) + H2O.\nSaponification (alkaline hydrolysis of ester): CH3COOC2H5 + NaOH → CH3COONa (Sodium ethanoate) + C2H5OH.\n(b) Esters have a sweet, fruity smell. Uses: making perfumes and synthetic flavouring agents.\n(c) Melting point of pure ethanoic acid is 290 K (17 °C), so it freezes like ice during cold winters in cold climates, earning the name 'glacial acetic acid'. With NaHCO3 it produces brisk CO2 effervescence: CH3COOH + NaHCO3 → CH3COONa + H2O + CO2.",
+        "detailedExplanation": "Contrasts ester formation vs soap-making hydrolysis and reviews key diagnostic reactions of CH3COOH.",
+        "ncertConcept": "Class 10 Science Ch 4: Properties of Ethanoic Acid",
+        "chemicalEquations": [
+          "CH3COOH + CH3CH2OH --(Acid)--> CH3COOC2H5 + H2O",
+          "CH3COOC2H5 + NaOH -> CH3COONa + C2H5OH",
+          "CH3COOH + NaHCO3 -> CH3COONa + H2O + CO2"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-m-q15-m1",
+            "step": "Balanced esterification and saponification equations (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["ch3cooc2h5", "ch3cooch2ch3"],
+              ["ch3coona"]
+            ]
+          },
+          {
+            "id": "chem-m-q15-m2",
+            "step": "Sweet/fruity smell + uses in perfumes and flavouring agents",
+            "marks": 1.5,
+            "matchGroups": [
+              ["sweet", "fruity"],
+              ["perfume", "flavour"]
+            ]
+          },
+          {
+            "id": "chem-m-q15-m3",
+            "step": "Glacial acetic acid freezes at 290 K + reaction with NaHCO3 producing CO2",
+            "marks": 1.5,
+            "matchGroups": [
+              ["290", "freez"],
+              ["co2"]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

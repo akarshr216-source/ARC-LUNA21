@@ -1,0 +1,616 @@
+{
+  "id": "phy-medium",
+  "subject": "physics",
+  "level": "medium",
+  "title": "Physics — Medium Level Mini Question Paper",
+  "subtitle": "Standard Numericals, Circuit Analysis, Ray Interpretation & Assertion-Reason",
+  "paperCode": "086/PHY-M2",
+  "className": "Class X",
+  "maxMarks": 30,
+  "durationMinutes": 30,
+  "questionCount": 15,
+  "patternNote": "Custom 30-Minute Practice Paper: 8 MCQs including Assertion-Reason (1M) · 3 Short Answer (2M) · 2 Numerical Application (3M) · 2 Competency/Case-Based (5M) = 30 Marks.",
+  "generalInstructions": [
+    "All 15 questions are compulsory. Time allowed: 30 minutes. Maximum Marks: 30.",
+    "Section A (Q.1–Q.8): 8 MCQs (1 mark each), including Assertion-Reason items.",
+    "Section B (Q.9–Q.11): 3 Conceptual Short-Answer Questions (2 marks each).",
+    "Section C (Q.12–Q.13): 2 Formula & Circuit Application Questions (3 marks each).",
+    "Section D (Q.14–Q.15): 2 Competency & Case-Based Questions (5 marks each).",
+    "Follow strictly the CBSE Class 10 Science (086) 2026–27 syllabus."
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Section A — MCQs & Assertion-Reason (8 × 1 = 8 Marks)",
+      "subjectLabel": "MCQs",
+      "questionRange": "Q.1–Q.8",
+      "totalMarks": 8
+    },
+    {
+      "id": "B",
+      "title": "Section B — Short-Answer Questions (3 × 2 = 6 Marks)",
+      "subjectLabel": "Short Answer",
+      "questionRange": "Q.9–Q.11",
+      "totalMarks": 6
+    },
+    {
+      "id": "C",
+      "title": "Section C — Application Numericals (2 × 3 = 6 Marks)",
+      "subjectLabel": "Application",
+      "questionRange": "Q.12–Q.13",
+      "totalMarks": 6
+    },
+    {
+      "id": "D",
+      "title": "Section D — Competency & Case Studies (2 × 5 = 10 Marks)",
+      "subjectLabel": "Competency / HOTS",
+      "questionRange": "Q.14–Q.15",
+      "totalMarks": 10
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-m-q01",
+      "questionNumber": 1,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Lens Power Calculation",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Formula Numerical MCQ",
+      "prompt": "A convex lens has a focal length of +25 cm. What is its optical power?",
+      "options": [
+        "+4.0 D",
+        "-4.0 D",
+        "+0.25 D",
+        "+2.5 D"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "+4.0 D",
+        "detailedExplanation": "Convert focal length to metres: f = +25 cm = +0.25 m. Power P = 1 / f = 1 / 0.25 = +4.0 D.",
+        "ncertConcept": "Class 10 Science Ch 9: Power of a Lens",
+        "formulaAndCalculation": "P = 1 / (+0.25 m) = +4.0 D",
+        "markingScheme": [
+          {
+            "id": "phy-m-q01-m1",
+            "step": "(A) +4.0 D",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-m-q02",
+      "questionNumber": 2,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Wire Folding & Resistance Change",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Application Numerical MCQ",
+      "prompt": "A uniform resistance wire of 16 Ω is bent in the middle by 180° and its two halves are twisted together to form a single thicker conductor of half the length and double the cross-sectional area. Its new resistance is:",
+      "options": [
+        "8 Ω",
+        "4 Ω",
+        "32 Ω",
+        "2 Ω"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "4 Ω",
+        "detailedExplanation": "Since l' = l/2 and A' = 2A, new resistance R' = ρ(l/2)/(2A) = (1/4)R = 16/4 = 4 Ω.",
+        "ncertConcept": "Class 10 Science Ch 11: Resistance Proportionality",
+        "formulaAndCalculation": "R' = R / 4 = 16 / 4 = 4 Ω",
+        "markingScheme": [
+          {
+            "id": "phy-m-q02-m1",
+            "step": "(B) 4 Ω",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-m-q03",
+      "questionNumber": 3,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Mirror Magnification Sign",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Sign Convention MCQ",
+      "prompt": "The magnification produced by a spherical mirror is +0.5. What type of mirror is it and what is the nature of the image?",
+      "options": [
+        "Concave mirror forming a real inverted diminished image",
+        "Concave mirror forming a magnified virtual image",
+        "Convex mirror forming a virtual, erect, diminished image",
+        "Plane mirror forming an inverted image"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Convex mirror forming a virtual, erect, diminished image",
+        "detailedExplanation": "Positive magnification (m > 0) means the image is virtual and erect; |m| < 1 (0.5) means it is diminished, which is characteristic of a convex mirror.",
+        "ncertConcept": "Class 10 Science Ch 9: Magnification of Spherical Mirrors",
+        "markingScheme": [
+          {
+            "id": "phy-m-q03-m1",
+            "step": "(C) Convex mirror, virtual erect diminished",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-m-q04",
+      "questionNumber": 4,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 10,
+      "topic": "Atmospheric Scattering — Sky Colour",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Conceptual Optics MCQ",
+      "prompt": "If Earth had no atmosphere at all, how would the sky appear to an observer on the ground during daytime?",
+      "options": [
+        "Bright white",
+        "Deep blue",
+        "Orange-red",
+        "Dark / Black"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "Dark / Black",
+        "detailedExplanation": "Without atmospheric air molecules and fine particles to scatter short-wavelength blue sunlight toward the eye, no light comes from off-sun directions, making the sky appear dark.",
+        "ncertConcept": "Class 10 Science Ch 10: Why is the Colour of Clear Sky Blue?",
+        "markingScheme": [
+          {
+            "id": "phy-m-q04-m1",
+            "step": "(D) Dark / Black",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-m-q05",
+      "questionNumber": 5,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Commercial Energy Unit Conversion",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Standard Unit MCQ",
+      "prompt": "One commercial unit (1 kWh) of electrical energy is equal to:",
+      "options": [
+        "3.6 × 10^6 J",
+        "3.6 × 10^5 J",
+        "3.6 × 10^3 J",
+        "1000 J"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "3.6 × 10^6 J",
+        "detailedExplanation": "1 kWh = 1000 W × 3600 s = 3,600,000 J = 3.6 × 10^6 J.",
+        "ncertConcept": "Class 10 Science Ch 11: Commercial Unit of Electric Energy",
+        "formulaAndCalculation": "1 kWh = 1000 J/s × 3600 s = 3.6 × 10^6 J",
+        "markingScheme": [
+          {
+            "id": "phy-m-q05-m1",
+            "step": "(A) 3.6 × 10^6 J",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-m-q06",
+      "questionNumber": 6,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Fleming's Left-Hand Rule",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Magnetic Force Direction MCQ",
+      "prompt": "A positively charged proton moves vertically downward into a horizontal magnetic field pointing toward the North. According to Fleming's Left-Hand Rule, the force deflects the proton toward:",
+      "options": [
+        "West",
+        "East",
+        "South",
+        "Vertically upward"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "East",
+        "detailedExplanation": "Positive charge motion = conventional current (Middle finger pointing Down). Magnetic field (Forefinger pointing North). Thumb points East!",
+        "ncertConcept": "Class 10 Science Ch 12: Force on a Current-Carrying Conductor",
+        "markingScheme": [
+          {
+            "id": "phy-m-q06-m1",
+            "step": "(B) East",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-m-q07",
+      "questionNumber": 7,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Alloys in Heating Devices",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason MCQ",
+      "prompt": "Assertion (A): Alloys such as nichrome are commonly used as heating elements in electric toasters and irons rather than pure copper.\nReason (R): Alloys generally have higher resistivity than their constituent pure metals and do not oxidise (burn) readily at high temperatures.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Both A and R are true, and R is the correct explanation of A",
+        "detailedExplanation": "High resistivity generates more heat (H = I^2Rt) and oxidation resistance prevents element burnout when red-hot.",
+        "ncertConcept": "Class 10 Science Ch 11: Practical Applications of Heating Effect",
+        "markingScheme": [
+          {
+            "id": "phy-m-q07-m1",
+            "step": "(A) Both A and R true, R explains A",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-m-q08",
+      "questionNumber": 8,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Short-Circuit Current Spike",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason MCQ",
+      "prompt": "Assertion (A): During a domestic short circuit, the current flowing through the wires drops almost to zero.\nReason (R): Direct contact between the bare live wire and neutral wire makes circuit resistance extremely small.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "A is false, but R is true",
+        "detailedExplanation": "When live and neutral wires touch directly, circuit resistance drops drastically, causing current I = V/R to SURGE abruptly to a dangerously high value.",
+        "ncertConcept": "Class 10 Science Ch 12: Overloading and Short-Circuiting",
+        "markingScheme": [
+          {
+            "id": "phy-m-q08-m1",
+            "step": "(D) A is false, R is true",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-m-q09",
+      "questionNumber": 9,
+      "section": "B",
+      "subject": "physics",
+      "chapterId": 10,
+      "topic": "Twinkling of Stars vs Planets",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Conceptual Reasoning",
+      "prompt": "Why do stars twinkle on a clear night, whereas planets do not appear to twinkle?",
+      "solution": {
+        "correctAnswer": "Stars are very far away and act as point-sized sources of light; continuously changing refractive indices in Earth's atmosphere shift the apparent starlight intensity rapidly, causing twinkling. Planets are much closer and act as extended sources made of a collection of many point sources, so the total variation in light entering our eyes averages out to zero.",
+        "detailedExplanation": "Atmospheric refraction causes twinkling only when the source has negligible angular size.",
+        "ncertConcept": "Class 10 Science Ch 10: Atmospheric Refraction — Twinkling of Stars",
+        "markingScheme": [
+          {
+            "id": "phy-m-q09-m1",
+            "step": "Stars act as point-sized sources; varying atmospheric refraction fluctuates brightness",
+            "marks": 1,
+            "matchGroups": [
+              ["point", "far"],
+              ["refract", "atmosphere"]
+            ]
+          },
+          {
+            "id": "phy-m-q09-m2",
+            "step": "Planets are closer extended sources (many point sources) whose fluctuations average out to zero",
+            "marks": 1,
+            "matchGroups": [
+              ["extended", "collection", "closer"],
+              ["average", "zero", "cancel"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-m-q10",
+      "questionNumber": 10,
+      "section": "B",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Electric Fuse Selection Numerical",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Application Numerical",
+      "prompt": "An electric geyser rated 2 kW is operated in a 220 V domestic circuit. Which fuse rating should be selected from 5 A, 10 A, or 15 A? Justify with calculation.",
+      "solution": {
+        "correctAnswer": "Current drawn I = P / V = 2000 W / 220 V = 9.09 A. A 5 A fuse would blow immediately, while a 10 A (or 15 A) fuse safely carries 9.09 A; a 10 A fuse is the closest safe rating above 9.09 A (15 A is standard for heavy-duty sockets).",
+        "detailedExplanation": "A fuse rating must be slightly greater than the appliance's normal operating current.",
+        "ncertConcept": "Class 10 Science Ch 11: Electric Fuse & Safe Current",
+        "formulaAndCalculation": "P = 2 kW = 2000 W, V = 220 V\nI = P / V = 2000 / 220 = 9.09 A => Choose 10 A fuse (or 15 A heavy power fuse).",
+        "markingScheme": [
+          {
+            "id": "phy-m-q10-m1",
+            "step": "Calculates operating current I = 2000/220 = 9.09 A",
+            "marks": 1,
+            "matchGroups": [
+              ["9.09", "9.1"]
+            ]
+          },
+          {
+            "id": "phy-m-q10-m2",
+            "step": "Selects 10 A (or 15 A) since 5 A < 9.09 A would melt immediately",
+            "marks": 1,
+            "matchGroups": [
+              ["10", "15"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-m-q11",
+      "questionNumber": 11,
+      "section": "B",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Solenoid Magnetic Field",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Diagram Interpretation Question",
+      "prompt": "Observe the current-carrying solenoid diagram below:\n(a) Describe the nature of magnetic field lines inside the solenoid.\n(b) State two ways to increase the strength of the magnetic field inside this solenoid.",
+      "diagramId": "solenoid-field",
+      "diagramCaption": "Current-carrying cylindrical copper coil (solenoid)",
+      "solution": {
+        "correctAnswer": "(a) Inside the solenoid, magnetic field lines are parallel straight lines, indicating that the magnetic field is uniform at all points inside.\n(b) Strength increases by: (i) increasing the magnitude of electric current, (ii) increasing the number of turns per unit length (or inserting a soft iron core inside).",
+        "detailedExplanation": "A current-carrying solenoid behaves magnetically identical to a bar magnet and forms the basis of an electromagnet when a soft iron core is inserted.",
+        "ncertConcept": "Class 10 Science Ch 12: Magnetic Field due to a Solenoid",
+        "diagramId": "solenoid-field",
+        "diagramCaption": "Uniform parallel field lines inside a solenoid",
+        "markingScheme": [
+          {
+            "id": "phy-m-q11-m1",
+            "step": "Parallel straight lines / uniform magnetic field inside",
+            "marks": 1,
+            "matchGroups": [
+              ["parallel", "uniform", "straight"]
+            ]
+          },
+          {
+            "id": "phy-m-q11-m2",
+            "step": "Two ways: increase current, increase turns, or insert soft iron core",
+            "marks": 1,
+            "matchGroups": [
+              ["current"],
+              ["turn", "iron"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-m-q12",
+      "questionNumber": 12,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Convex Lens Formula Numerical",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Ray & Lens Formula Numerical",
+      "prompt": "A 4 cm tall candle flame is placed perpendicular to the principal axis of a convex lens of focal length +15 cm at a distance of 30 cm from the optical centre O (refer to diagram):\n(a) Use the lens formula to find the image position v.\n(b) Calculate the magnification and height of the image.\n(c) State the nature of the image formed.",
+      "diagramId": "convex-lens-ray",
+      "diagramCaption": "Convex lens with object located at 2F1",
+      "solution": {
+        "correctAnswer": "(a) f = +15 cm, u = -30 cm. Using 1/v - 1/u = 1/f: 1/v = 1/15 + 1/(-30) = +1/30 => v = +30 cm (on the other side of lens at 2F2).\n(b) Magnification m = v / u = 30 / (-30) = -1. Image height h' = m × h = -1 × 4 = -4 cm.\n(c) Real, inverted, and of the exact same size as the object.",
+        "detailedExplanation": "When an object is at 2F1 of a convex lens, a real inverted image of equal size forms at 2F2.",
+        "ncertConcept": "Class 10 Science Ch 9: Lens Formula and Magnification",
+        "formulaAndCalculation": "f = +15 cm, u = -30 cm, h = +4 cm\n1/v = 1/f + 1/u = 1/15 - 1/30 = 1/30 => v = +30 cm\nm = v/u = 30/(-30) = -1\nh' = m × h = -4 cm",
+        "diagramId": "convex-lens-ray",
+        "diagramCaption": "Object at 2F1 produces equal-sized image at 2F2",
+        "markingScheme": [
+          {
+            "id": "phy-m-q12-m1",
+            "step": "Applies lens formula to obtain v = +30 cm",
+            "marks": 1,
+            "matchGroups": [
+              ["30"]
+            ]
+          },
+          {
+            "id": "phy-m-q12-m2",
+            "step": "Calculates m = -1 and h' = -4 cm",
+            "marks": 1,
+            "matchGroups": [
+              ["-1"],
+              ["-4", "4"]
+            ]
+          },
+          {
+            "id": "phy-m-q12-m3",
+            "step": "States real, inverted, same size",
+            "marks": 1,
+            "matchGroups": [
+              ["real"],
+              ["inverted"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-m-q13",
+      "questionNumber": 13,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Parallel Branch Circuit Numerical",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Circuit Numerical",
+      "prompt": "In the parallel circuit network below connected to a 12 V supply, the top branch contains 4 Ω and 8 Ω in series, while the bottom branch contains 6 Ω and 6 Ω in series. Calculate:\n(a) Effective resistance of each branch and total equivalent resistance of the circuit.\n(b) Reading of the main ammeter A.\n(c) Current flowing through the 8 Ω resistor.",
+      "diagramId": "resistor-network-med",
+      "diagramCaption": "Two parallel branches (4 Ω + 8 Ω) and (6 Ω + 6 Ω) across 12 V supply",
+      "solution": {
+        "correctAnswer": "(a) Top branch R1 = 4 + 8 = 12 Ω. Bottom branch R2 = 6 + 6 = 12 Ω. Since they are in parallel: 1/Rp = 1/12 + 1/12 = 2/12 => Rp = 6 Ω.\n(b) Total main current I = V / Rp = 12 / 6 = 2 A.\n(c) Current in top branch = V / R1 = 12 / 12 = 1 A (so 1 A flows through both 4 Ω and 8 Ω resistors).",
+        "detailedExplanation": "Resistors in series within one branch add linearly, then parallel branches receive full 12 V across each branch.",
+        "ncertConcept": "Class 10 Science Ch 11: Combined Series & Parallel Circuits",
+        "formulaAndCalculation": "R1 = 4 + 8 = 12 Ω; R2 = 6 + 6 = 12 Ω\n1/Rp = 1/12 + 1/12 => Rp = 6 Ω\nI_total = 12 / 6 = 2 A\nI_top(8 Ω) = 12 / 12 = 1 A",
+        "diagramId": "resistor-network-med",
+        "diagramCaption": "Total equivalent resistance = 6 Ω, Total I = 2 A",
+        "markingScheme": [
+          {
+            "id": "phy-m-q13-m1",
+            "step": "R1 = 12 Ω, R2 = 12 Ω, and Rp = 6 Ω",
+            "marks": 1,
+            "matchGroups": [
+              ["12"],
+              ["6"]
+            ]
+          },
+          {
+            "id": "phy-m-q13-m2",
+            "step": "Main ammeter reading I = 2 A",
+            "marks": 1,
+            "matchGroups": [
+              ["2 a", "2a", "i = 2"]
+            ]
+          },
+          {
+            "id": "phy-m-q13-m3",
+            "step": "Current in 8 Ω resistor = 1 A",
+            "marks": 1,
+            "matchGroups": [
+              ["1 a", "1a", "1"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-m-q14",
+      "questionNumber": 14,
+      "section": "D",
+      "subject": "physics",
+      "chapterId": 10,
+      "topic": "Prism Dispersion & Newton's Recombination",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Case-Based — Optics & Dispersion",
+      "prompt": "Case Study: Study the prism dispersion diagram and answer all parts.\nA beam of sunlight entering a triangular glass prism splits into a seven-colour spectrum between extreme rays X (top) and Y (bottom).\n(a) Name the colours corresponding to extreme rays X and Y, and explain WHY Y bends through a larger angle than X inside glass. (2M)\n(b) How did Isaac Newton use a second identical glass prism to prove sunlight is made up of seven colours rather than the prism itself creating colours? (2M)\n(c) State one natural phenomenon in the sky caused by dispersion of sunlight by tiny water droplets acting like prisms. (1M)",
+      "diagramId": "prism-dispersion",
+      "diagramCaption": "Dispersion of white light into a spectrum through a triangular glass prism",
+      "solution": {
+        "correctAnswer": "(a) X (Top, least deviated) = Red; Y (Bottom, most deviated) = Violet. Different colours travel at different speeds inside glass; red has longest wavelength/fastest speed in glass so bends least, whereas violet has shortest wavelength/slowest speed so bends most.\n(b) Newton placed a second identical prism in an inverted position relative to the first prism. The emergent colours recombined through the inverted prism to give a beam of white light on the opposite screen.\n(c) Formation of a rainbow after a rain shower (always opposite the Sun).",
+        "detailedExplanation": "Reinforces prism wavelength-dependent refraction, Newton's double-prism recombination experiment, and natural rainbow dispersion.",
+        "ncertConcept": "Class 10 Science Ch 10: Dispersion of White Light by a Glass Prism",
+        "diagramId": "prism-dispersion",
+        "diagramCaption": "Red (X) deviates least; Violet (Y) deviates most",
+        "markingScheme": [
+          {
+            "id": "phy-m-q14-m1",
+            "step": "X = Red, Y = Violet + Violet travels slower / shorter wavelength so bends most (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["red"],
+              ["violet"],
+              ["speed", "wavelength", "bends"]
+            ]
+          },
+          {
+            "id": "phy-m-q14-m2",
+            "step": "Second identical prism placed inverted recombines spectrum back into white light",
+            "marks": 2,
+            "matchGroups": [
+              ["inverted"],
+              ["white light", "recombin"]
+            ]
+          },
+          {
+            "id": "phy-m-q14-m3",
+            "step": "Names rainbow formation",
+            "marks": 1,
+            "matchGroups": [
+              ["rainbow"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-m-q15",
+      "questionNumber": 15,
+      "section": "D",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Domestic Circuit Safety & Electricity Bill",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Competency — Domestic Wiring & Cost Numerical",
+      "prompt": "Study the domestic wiring schematic below:\n(a) State the potential difference between the Live wire and Neutral wire in India, and explain the crucial safety function of the green Earth wire for metallic appliances. (2M)\n(b) Give two reasons why household lights and appliances are connected in parallel rather than in series. (1M)\n(c) A house uses 5 LED bulbs of 40 W each for 6 hours/day and one refrigerator of 200 W for 10 hours/day. Calculate the monthly electricity bill for 30 days at ₹6 per kWh unit. (2M)",
+      "diagramId": "domestic-circuit",
+      "diagramCaption": "Household Live (Red), Neutral (Black), Earth (Green), and Fuse layout",
+      "solution": {
+        "correctAnswer": "(a) Potential difference = 220 V. The green Earth wire connects the metallic body of appliances directly to a metal plate deep in the earth, providing a low-resistance path so any accidental live-wire leakage discharges safely to ground without giving the user a severe electric shock.\n(b) (i) Every appliance gets full 220 V independently; (ii) Independent switches allow operating each appliance separately without turning off others (plus lower equivalent resistance).\n(c) Bulbs daily = 5 × 40 W × 6 h = 1200 Wh = 1.2 kWh. Fridge daily = 200 W × 10 h = 2000 Wh = 2.0 kWh. Total/day = 3.2 kWh. For 30 days = 3.2 × 30 = 96 kWh. Cost = 96 × ₹6 = ₹576.",
+        "detailedExplanation": "Connects Ch 12 domestic safety earthing/parallel advantages with Ch 11 energy tariff calculations.",
+        "ncertConcept": "Class 10 Science Ch 11 & 12: Commercial Energy & Domestic Circuits",
+        "formulaAndCalculation": "Bulbs = 5 × 0.04 kW × 6 h = 1.2 kWh/day\nFridge = 0.2 kW × 10 h = 2.0 kWh/day\n30-day energy = 3.2 × 30 = 96 kWh\nBill = 96 × ₹6 = ₹576",
+        "diagramId": "domestic-circuit",
+        "diagramCaption": "Domestic parallel distribution with fuse and earth safety line",
+        "markingScheme": [
+          {
+            "id": "phy-m-q15-m1",
+            "step": "220 V + Earth wire provides low-resistance path to ground preventing electric shock (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["220"],
+              ["low-resistance", "low resistance", "shock", "leakage"]
+            ]
+          },
+          {
+            "id": "phy-m-q15-m2",
+            "step": "Two parallel circuit advantages (full 220 V & independent switching)",
+            "marks": 1,
+            "matchGroups": [
+              ["220", "voltage", "independent", "switch"]
+            ]
+          },
+          {
+            "id": "phy-m-q15-m3",
+            "step": "96 kWh total energy & ₹576 monthly bill (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["96"],
+              ["576"]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

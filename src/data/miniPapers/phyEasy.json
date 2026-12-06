@@ -1,0 +1,606 @@
+{
+  "id": "phy-easy",
+  "subject": "physics",
+  "level": "easy",
+  "title": "Physics — Easy Level Mini Question Paper",
+  "subtitle": "Basic Definitions, Laws, SI Units, Simple Numericals & Ray Diagrams",
+  "paperCode": "086/PHY-E1",
+  "className": "Class X",
+  "maxMarks": 30,
+  "durationMinutes": 30,
+  "questionCount": 15,
+  "patternNote": "Custom 30-Minute Practice Paper: 8 MCQs (1M) · 3 Short Answer (2M) · 2 Application (3M) · 2 Competency/HOTS (5M) = 30 Marks.",
+  "generalInstructions": [
+    "All 15 questions are compulsory. Total time allowed is 30 minutes and maximum marks are 30.",
+    "Section A (Q.1–Q.8): 8 MCQs carrying 1 mark each.",
+    "Section B (Q.9–Q.11): 3 Short-Answer Questions carrying 2 marks each.",
+    "Section C (Q.12–Q.13): 2 Application-Based Questions carrying 3 marks each.",
+    "Section D (Q.14–Q.15): 2 Competency Numerical/Ray Questions carrying 5 marks each.",
+    "Show step-by-step formulas and correct SI units in numerical problems."
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Section A — Multiple Choice Questions (8 × 1 = 8 Marks)",
+      "subjectLabel": "MCQs",
+      "questionRange": "Q.1–Q.8",
+      "totalMarks": 8
+    },
+    {
+      "id": "B",
+      "title": "Section B — Short-Answer Questions (3 × 2 = 6 Marks)",
+      "subjectLabel": "Short Answer",
+      "questionRange": "Q.9–Q.11",
+      "totalMarks": 6
+    },
+    {
+      "id": "C",
+      "title": "Section C — Application-Based Questions (2 × 3 = 6 Marks)",
+      "subjectLabel": "Application",
+      "questionRange": "Q.12–Q.13",
+      "totalMarks": 6
+    },
+    {
+      "id": "D",
+      "title": "Section D — Competency & Numerical Questions (2 × 5 = 10 Marks)",
+      "subjectLabel": "Competency / HOTS",
+      "questionRange": "Q.14–Q.15",
+      "totalMarks": 10
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-e-q01",
+      "questionNumber": 1,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Power of a Lens & SI Unit",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "SI Units MCQ",
+      "prompt": "What is the SI unit of the power of a spherical lens?",
+      "options": [
+        "Dioptre (D)",
+        "Joule (J)",
+        "Watt (W)",
+        "Coulomb (C)"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Dioptre (D)",
+        "detailedExplanation": "1 dioptre (D) = 1 m^-1, the power of a lens whose focal length is 1 metre.",
+        "ncertConcept": "Class 10 Science Ch 9: Power of a Lens",
+        "markingScheme": [
+          {
+            "id": "phy-e-q01-m1",
+            "step": "(A) Dioptre (D)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-e-q02",
+      "questionNumber": 2,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Spherical Mirrors — R and f",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Formula MCQ",
+      "prompt": "If the radius of curvature of a concave mirror is 24 cm, what is its focal length?",
+      "options": [
+        "48 cm",
+        "12 cm",
+        "24 cm",
+        "6 cm"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "12 cm",
+        "detailedExplanation": "For small-aperture spherical mirrors, R = 2f, so f = R/2 = 24/2 = 12 cm.",
+        "ncertConcept": "Class 10 Science Ch 9: Spherical Mirrors",
+        "formulaAndCalculation": "f = R / 2 = 24 / 2 = 12 cm",
+        "markingScheme": [
+          {
+            "id": "phy-e-q02-m1",
+            "step": "(B) 12 cm",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-e-q03",
+      "questionNumber": 3,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 10,
+      "topic": "Human Eye — Image Formation",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Direct Concept MCQ",
+      "prompt": "On which light-sensitive screen inside the human eye does the eye lens form an inverted real image?",
+      "options": [
+        "Cornea",
+        "Iris",
+        "Retina",
+        "Pupil"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Retina",
+        "detailedExplanation": "The retina contains rod and cone light-sensitive cells that generate electrical signals sent to the brain via the optic nerve.",
+        "ncertConcept": "Class 10 Science Ch 10: The Human Eye",
+        "markingScheme": [
+          {
+            "id": "phy-e-q03-m1",
+            "step": "(C) Retina",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-e-q04",
+      "questionNumber": 4,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 10,
+      "topic": "Least Distance of Distinct Vision",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Basic Fact MCQ",
+      "prompt": "For a young adult with normal vision, the near point (least distance of distinct vision) is approximately:",
+      "options": [
+        "2.5 cm",
+        "50 cm",
+        "Infinity",
+        "25 cm"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "25 cm",
+        "detailedExplanation": "The human eye can see objects clearly from infinity down to the near point at 25 cm without strain.",
+        "ncertConcept": "Class 10 Science Ch 10: Power of Accommodation",
+        "markingScheme": [
+          {
+            "id": "phy-e-q04-m1",
+            "step": "(D) 25 cm",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-e-q05",
+      "questionNumber": 5,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "SI Unit of Resistivity",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "SI Units MCQ",
+      "prompt": "The SI unit of electrical resistivity (ρ) of a metallic conductor is:",
+      "options": [
+        "Ohm-metre (Ω·m)",
+        "Ohm (Ω)",
+        "Volt per ampere (V/A)",
+        "Ohm per metre (Ω/m)"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Ohm-metre (Ω·m)",
+        "detailedExplanation": "From R = ρl/A, ρ = RA/l = (Ω × m^2) / m = Ω·m.",
+        "ncertConcept": "Class 10 Science Ch 11: Factors on Which Resistance Depends",
+        "markingScheme": [
+          {
+            "id": "phy-e-q05-m1",
+            "step": "(A) Ohm-metre (Ω·m)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-e-q06",
+      "questionNumber": 6,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Measuring Instruments",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Circuit Convention MCQ",
+      "prompt": "How are an ammeter and a voltmeter always connected in an electric circuit to measure current and potential difference across a resistor?",
+      "options": [
+        "Both in series",
+        "Ammeter in series and voltmeter in parallel",
+        "Ammeter in parallel and voltmeter in series",
+        "Both in parallel"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Ammeter in series and voltmeter in parallel",
+        "detailedExplanation": "An ammeter has very low resistance and is connected in series to carry full current; a voltmeter has very high resistance and is connected in parallel across the component.",
+        "ncertConcept": "Class 10 Science Ch 11: Electric Current & Potential Difference",
+        "markingScheme": [
+          {
+            "id": "phy-e-q06-m1",
+            "step": "(B) Ammeter in series and voltmeter in parallel",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-e-q07",
+      "questionNumber": 7,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Right-Hand Thumb Rule",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Rule Identification MCQ",
+      "prompt": "Which rule helps determine the direction of magnetic field lines around a straight current-carrying conductor?",
+      "options": [
+        "Fleming's Left-Hand Rule",
+        "Ohm's Law",
+        "Maxwell's Right-Hand Thumb Rule",
+        "Joule's Law of Heating"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Maxwell's Right-Hand Thumb Rule",
+        "detailedExplanation": "If the right-hand thumb points along current direction, the curled fingers give the circular direction of magnetic field lines.",
+        "ncertConcept": "Class 10 Science Ch 12: Right-Hand Thumb Rule",
+        "markingScheme": [
+          {
+            "id": "phy-e-q07-m1",
+            "step": "(C) Maxwell's Right-Hand Thumb Rule",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-e-q08",
+      "questionNumber": 8,
+      "section": "A",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Domestic AC Frequency in India",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Direct Fact MCQ",
+      "prompt": "What is the standard frequency of alternating current (AC) supplied to domestic households in India?",
+      "options": [
+        "100 Hz",
+        "220 Hz",
+        "60 Hz",
+        "50 Hz"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "50 Hz",
+        "detailedExplanation": "Indian household AC mains operate at 220 V and 50 Hz (reversing direction 100 times per second).",
+        "ncertConcept": "Class 10 Science Ch 12: Domestic Electric Circuits",
+        "markingScheme": [
+          {
+            "id": "phy-e-q08-m1",
+            "step": "(D) 50 Hz",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-e-q09",
+      "questionNumber": 9,
+      "section": "B",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Electric Current Numerical",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Simple Formula Numerical",
+      "prompt": "A current of 0.5 A is drawn by a filament of an electric bulb for 10 minutes. Find the total amount of electric charge that flows through the circuit.",
+      "solution": {
+        "correctAnswer": "300 C (Coulomb).",
+        "detailedExplanation": "Convert time from minutes to seconds first: t = 10 × 60 = 600 s. Then Q = I × t = 0.5 × 600 = 300 C.",
+        "ncertConcept": "Class 10 Science Ch 11: NCERT Solved Example 11.1",
+        "formulaAndCalculation": "Given: I = 0.5 A, t = 10 min = 600 s\nQ = I × t = 0.5 × 600 = 300 C",
+        "markingScheme": [
+          {
+            "id": "phy-e-q09-m1",
+            "step": "Writes Q = I × t and converts t = 600 s",
+            "marks": 1,
+            "matchGroups": [
+              ["600"],
+              ["i", "q"]
+            ]
+          },
+          {
+            "id": "phy-e-q09-m2",
+            "step": "Calculates Q = 300 C with SI unit C / Coulomb",
+            "marks": 1,
+            "matchGroups": [
+              ["300"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-e-q10",
+      "questionNumber": 10,
+      "section": "B",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Concave Mirror Ray Diagram & Convex Uses",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Basic Ray Concept",
+      "prompt": "Observe the concave mirror setup showing object AB placed between pole (P) and principal focus (F):\n(a) State the position and nature of the image formed.\n(b) Name one practical everyday application of this exact object position.",
+      "diagramId": "concave-mirror-ray",
+      "diagramCaption": "Object AB placed between Focus F and Pole P of a concave mirror",
+      "solution": {
+        "correctAnswer": "(a) Position: Behind the mirror. Nature: Virtual, erect, and enlarged (magnified).\n(b) Used as a shaving/makeup mirror or dentist's mirror to see a magnified upright image.",
+        "detailedExplanation": "When an object lies closer than F to a concave mirror, reflected rays diverge and appear to meet behind the mirror.",
+        "ncertConcept": "Class 10 Science Ch 9: Image Formation by Concave Mirror",
+        "diagramId": "concave-mirror-ray",
+        "diagramCaption": "Virtual erect enlarged image behind the mirror",
+        "markingScheme": [
+          {
+            "id": "phy-e-q10-m1",
+            "step": "Behind mirror + Virtual, erect, magnified/enlarged",
+            "marks": 1,
+            "matchGroups": [
+              ["behind"],
+              ["virtual"],
+              ["erect"]
+            ]
+          },
+          {
+            "id": "phy-e-q10-m2",
+            "step": "Application: Dentist mirror / Shaving mirror / Makeup mirror",
+            "marks": 1,
+            "matchGroups": [
+              ["shaving", "dentist", "makeup"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-e-q11",
+      "questionNumber": 11,
+      "section": "B",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Magnetic Field Lines Properties",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Law & Reasoning Question",
+      "prompt": "Why don't two magnetic field lines ever intersect each other? Also state their direction outside a bar magnet.",
+      "solution": {
+        "correctAnswer": "If two magnetic field lines intersected, a compass needle placed at the point of intersection would have to point towards two different directions simultaneously, which is impossible. Outside a bar magnet, field lines emerge from the North pole and merge at the South pole.",
+        "detailedExplanation": "Magnetic field at any point in space has a single unique direction.",
+        "ncertConcept": "Class 10 Science Ch 12: Magnetic Field and Field Lines",
+        "markingScheme": [
+          {
+            "id": "phy-e-q11-m1",
+            "step": "At intersection compass would point in two directions at once, which is impossible",
+            "marks": 1,
+            "matchGroups": [
+              ["two direction", "compass", "impossible"]
+            ]
+          },
+          {
+            "id": "phy-e-q11-m2",
+            "step": "Outside magnet: North pole to South pole",
+            "marks": 1,
+            "matchGroups": [
+              ["north"],
+              ["south"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-e-q12",
+      "questionNumber": 12,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Refractive Index & Speed of Light",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Application Numerical — Optics",
+      "prompt": "Light enters from air into crown glass having refractive index n = 1.50. Given speed of light in vacuum c = 3 × 10^8 m/s:\n(a) Define absolute refractive index of a medium.\n(b) Calculate the speed of light inside crown glass.\n(c) Between water (n = 1.33) and diamond (n = 2.42), in which medium is light slowest and why?",
+      "solution": {
+        "correctAnswer": "(a) Absolute refractive index of a medium is the ratio of the speed of light in vacuum/air (c) to the speed of light in that medium (v): n = c/v.\n(b) v = c / n = (3 × 10^8) / 1.50 = 2 × 10^8 m/s.\n(c) Light travels slowest in diamond (n = 2.42) because speed of light is inversely proportional to refractive index (highest optical density).",
+        "detailedExplanation": "Refractive index is a dimensionless ratio comparing light speed in vacuum against a transparent medium.",
+        "ncertConcept": "Class 10 Science Ch 9: Refractive Index",
+        "formulaAndCalculation": "n = c / v\nv = (3 × 10^8) / 1.50 = 2 × 10^8 m/s",
+        "markingScheme": [
+          {
+            "id": "phy-e-q12-m1",
+            "step": "Defines n = c / v clearly",
+            "marks": 1,
+            "matchGroups": [
+              ["c/v", "c / v", "speed of light in vacuum"]
+            ]
+          },
+          {
+            "id": "phy-e-q12-m2",
+            "step": "Calculates v = 2 × 10^8 m/s",
+            "marks": 1,
+            "matchGroups": [
+              ["2", "108", "10^8"]
+            ]
+          },
+          {
+            "id": "phy-e-q12-m3",
+            "step": "Identifies diamond (highest refractive index -> lowest speed)",
+            "marks": 1,
+            "matchGroups": [
+              ["diamond"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-e-q13",
+      "questionNumber": 13,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Series-Parallel Resistor Circuit",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Application — Circuit Analysis",
+      "prompt": "In the circuit diagram below, a 6 Ω resistor is connected in series with two parallel 4 Ω resistors across an 8 V battery. Calculate:\n(a) Total equivalent resistance of the circuit.\n(b) Total current flowing from the battery.\n(c) Potential difference across the 6 Ω resistor.",
+      "diagramId": "resistor-network-easy",
+      "diagramCaption": "6 Ω series resistor with parallel 4 Ω || 4 Ω across 8 V battery",
+      "solution": {
+        "correctAnswer": "(a) Parallel block Rp = (4×4)/(4+4) = 2 Ω. Total R = 6 + 2 = 8 Ω.\n(b) Total current I = V / R = 8 / 8 = 1 A.\n(c) Voltage across 6 Ω resistor: V1 = I × R1 = 1 × 6 = 6 V.",
+        "detailedExplanation": "First reduce parallel branches to a single equivalent resistor, add series resistance, then apply Ohm's Law V = IR.",
+        "ncertConcept": "Class 10 Science Ch 11: Resistance of a System of Resistors",
+        "formulaAndCalculation": "1/Rp = 1/4 + 1/4 = 2/4 => Rp = 2 Ω\nR_total = 6 + 2 = 8 Ω\nI = V/R = 8/8 = 1 A\nV(6 Ω) = I × 6 = 1 × 6 = 6 V",
+        "diagramId": "resistor-network-easy",
+        "diagramCaption": "Stepwise reduction gives R_eq = 8 Ω",
+        "markingScheme": [
+          {
+            "id": "phy-e-q13-m1",
+            "step": "Rp = 2 Ω and R_total = 8 Ω",
+            "marks": 1,
+            "matchGroups": [
+              ["2"],
+              ["8"]
+            ]
+          },
+          {
+            "id": "phy-e-q13-m2",
+            "step": "Current I = 8 / 8 = 1 A",
+            "marks": 1,
+            "matchGroups": [
+              ["1 a", "1a", "i = 1"]
+            ]
+          },
+          {
+            "id": "phy-e-q13-m3",
+            "step": "Potential difference across 6 Ω = 6 V",
+            "marks": 1,
+            "matchGroups": [
+              ["6 v", "6v"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-e-q14",
+      "questionNumber": 14,
+      "section": "D",
+      "subject": "physics",
+      "chapterId": 10,
+      "topic": "Myopia Defect & Lens Correction",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Competency — Eye Defect & Power Numerical",
+      "prompt": "Refer to the eye defect ray diagram below showing parallel rays from a distant object focusing in front of the retina:\n(a) Identify the eye defect and state two possible physical causes. (2M)\n(b) Name the lens type used to correct this defect and explain how it restores sharp vision. (1M)\n(c) A student with this defect has a far point of 80 cm in front of the eye. Calculate the focal length (in metres) and power (in Dioptres) of the lens needed to see distant objects clearly. (2M)",
+      "diagramId": "myopia-ray",
+      "diagramCaption": "Uncorrected eye defect focusing parallel rays from infinity before the retina",
+      "solution": {
+        "correctAnswer": "(a) Myopia (Near-sightedness). Causes: (1) Excessive curvature of the eye lens, (2) Elongation of the eyeball.\n(b) Concave (diverging) lens; it diverges incoming parallel rays slightly before they enter the eye so the eye lens focuses them accurately onto the retina.\n(c) u = -∞, v = -80 cm = -0.8 m. Using 1/f = 1/v - 1/u = -1/0.8 - 0 = -1.25 m^-1. Thus f = -0.8 m (-80 cm) and Power P = -1.25 D.",
+        "detailedExplanation": "Myopia reduces the far point from infinity to a finite distance; a diverging lens creates a virtual image of distant objects at the person's far point.",
+        "ncertConcept": "Class 10 Science Ch 10: Defects of Vision and Their Correction",
+        "formulaAndCalculation": "u = -∞, v = -80 cm = -0.80 m\n1/f = 1/v - 1/u = -1/0.80 - 0 => f = -0.80 m\nP = 1/f(m) = -1/0.80 = -1.25 D",
+        "diagramId": "myopia-ray",
+        "diagramCaption": "Image formed in front of retina in myopia",
+        "markingScheme": [
+          {
+            "id": "phy-e-q14-m1",
+            "step": "Identifies Myopia + two causes (excessive curvature & eyeball elongation) (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["myopia", "near-sighted", "nearsighted"],
+              ["curvature", "elongat"]
+            ]
+          },
+          {
+            "id": "phy-e-q14-m2",
+            "step": "Concave lens diverges rays to focus back onto the retina",
+            "marks": 1,
+            "matchGroups": [
+              ["concave"],
+              ["retina"]
+            ]
+          },
+          {
+            "id": "phy-e-q14-m3",
+            "step": "Calculates f = -0.8 m (or -80 cm) and Power P = -1.25 D (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["-0.8", "-80"],
+              ["-1.25"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phy-e-q15",
+      "questionNumber": 15,
+      "section": "D",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Electric Power & Commercial Energy",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Competency — Heating & Electrical Energy",
+      "prompt": "An electric iron is rated 880 W when operated at 220 V.\n(a) Calculate the electric current drawn by the iron and the resistance of its heating element. (2M)\n(b) State Joule's Law of Heating and write its mathematical equation. (2M)\n(c) Calculate the electrical energy consumed in kilowatt-hour (kWh) if the iron operates for 2 hours, and convert that energy into Joules. (1M)",
+      "solution": {
+        "correctAnswer": "(a) Current I = P / V = 880 / 220 = 4 A. Resistance R = V / I = 220 / 4 = 55 Ω.\n(b) Joule's Law states heat produced in a resistor is directly proportional to (i) square of current (I^2), (ii) resistance (R), and (iii) time (t) for which current flows: H = I^2 R t.\n(c) Energy E = P(kW) × t(h) = 0.88 kW × 2 h = 1.76 kWh = 1.76 × 3.6 × 10^6 = 6.336 × 10^6 J.",
+        "detailedExplanation": "Combines electric power ratings, Ohm's law, Joule's law formula, and SI energy conversion (1 kWh = 3.6 × 10^6 J).",
+        "ncertConcept": "Class 10 Science Ch 11: Heating Effect & Electric Power",
+        "formulaAndCalculation": "I = P/V = 880/220 = 4 A\nR = V/I = 220/4 = 55 Ω\nE = 0.88 kW × 2 h = 1.76 kWh = 6.336 × 10^6 J",
+        "markingScheme": [
+          {
+            "id": "phy-e-q15-m1",
+            "step": "Calculates I = 4 A and R = 55 Ω (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["4"],
+              ["55"]
+            ]
+          },
+          {
+            "id": "phy-e-q15-m2",
+            "step": "States proportionality to I^2, R, t and formula H = I^2 R t",
+            "marks": 2,
+            "matchGroups": [
+              ["i2rt", "i^2rt", "i2 r t", "i^2 r t"],
+              ["square of current", "proportional"]
+            ]
+          },
+          {
+            "id": "phy-e-q15-m3",
+            "step": "E = 1.76 kWh = 6.336 × 10^6 J",
+            "marks": 1,
+            "matchGroups": [
+              ["1.76"]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,629 @@
+{
+  "id": "chem-easy",
+  "subject": "chemistry",
+  "level": "easy",
+  "title": "Chemistry — Easy Level Mini Question Paper",
+  "subtitle": "Basic Reactions, Balanced Equations, Acids-Bases, Metals & Carbon Basics",
+  "paperCode": "086/CHEM-E1",
+  "className": "Class X",
+  "maxMarks": 30,
+  "durationMinutes": 30,
+  "questionCount": 15,
+  "patternNote": "Custom 30-Minute Practice Paper: 8 MCQs (1M) · 3 Short Answer (2M) · 2 Application (3M) · 2 Competency/HOTS (5M) = 30 Marks.",
+  "generalInstructions": [
+    "All 15 questions are compulsory. Total time allowed is 30 minutes and maximum marks are 30.",
+    "Section A (Q.1–Q.8): 8 MCQs carrying 1 mark each.",
+    "Section B (Q.9–Q.11): 3 Short-Answer Questions carrying 2 marks each.",
+    "Section C (Q.12–Q.13): 2 Application-Based Questions carrying 3 marks each.",
+    "Section D (Q.14–Q.15): 2 Competency Questions carrying 5 marks each.",
+    "Strictly follows CBSE Class 10 Science (086) 2026–27 Chapters 1–4 (deleted Periodic Classification excluded)."
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Section A — Multiple Choice Questions (8 × 1 = 8 Marks)",
+      "subjectLabel": "MCQs",
+      "questionRange": "Q.1–Q.8",
+      "totalMarks": 8
+    },
+    {
+      "id": "B",
+      "title": "Section B — Short-Answer Questions (3 × 2 = 6 Marks)",
+      "subjectLabel": "Short Answer",
+      "questionRange": "Q.9–Q.11",
+      "totalMarks": 6
+    },
+    {
+      "id": "C",
+      "title": "Section C — Application-Based Questions (2 × 3 = 6 Marks)",
+      "subjectLabel": "Application",
+      "questionRange": "Q.12–Q.13",
+      "totalMarks": 6
+    },
+    {
+      "id": "D",
+      "title": "Section D — Competency & Equations (2 × 5 = 10 Marks)",
+      "subjectLabel": "Competency / HOTS",
+      "questionRange": "Q.14–Q.15",
+      "totalMarks": 10
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem-e-q01",
+      "questionNumber": 1,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Combination Reaction — Burning Magnesium",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Basic Reaction MCQ",
+      "prompt": "When a clean magnesium ribbon is burnt in air, it burns with a dazzling white flame and forms a white powder of:",
+      "options": [
+        "Magnesium oxide (MgO)",
+        "Magnesium carbonate (MgCO3)",
+        "Magnesium hydroxide (Mg(OH)2)",
+        "Magnesium nitride (MgN)"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Magnesium oxide (MgO)",
+        "detailedExplanation": "2Mg(s) + O2(g) → 2MgO(s). This is a classic exothermic combination reaction forming basic white MgO ash.",
+        "ncertConcept": "Class 10 Science Ch 1: Activity 1.1",
+        "chemicalEquations": [
+          "2Mg(s) + O2(g) -> 2MgO(s)"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-e-q01-m1",
+            "step": "(A) Magnesium oxide (MgO)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-e-q02",
+      "questionNumber": 2,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Double Displacement & Precipitation",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Reaction Identification MCQ",
+      "prompt": "Mixing aqueous solutions of sodium sulphate (Na2SO4) and barium chloride (BaCl2) immediately yields an insoluble white precipitate of:",
+      "options": [
+        "Sodium chloride (NaCl)",
+        "Barium sulphate (BaSO4)",
+        "Barium hydroxide (Ba(OH)2)",
+        "Sulphur dioxide (SO2)"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Barium sulphate (BaSO4)",
+        "detailedExplanation": "Na2SO4(aq) + BaCl2(aq) → BaSO4(s)↓ + 2NaCl(aq). Ion exchange forms insoluble white BaSO4 precipitate.",
+        "ncertConcept": "Class 10 Science Ch 1: Double Displacement Reaction",
+        "chemicalEquations": [
+          "Na2SO4(aq) + BaCl2(aq) -> BaSO4(s) + 2NaCl(aq)"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-e-q02-m1",
+            "step": "(B) Barium sulphate (BaSO4)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-e-q03",
+      "questionNumber": 3,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Olfactory & Natural Indicators",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Acids & Bases MCQ",
+      "prompt": "Which of the following substances acts as an olfactory indicator whose characteristic odour vanishes when mixed with a strong base like NaOH?",
+      "options": [
+        "Litmus solution",
+        "Phenolphthalein",
+        "Finely chopped onion / vanilla essence",
+        "Methyl orange"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Finely chopped onion / vanilla essence",
+        "detailedExplanation": "Olfactory indicators (onion, vanilla essence, clove oil) change smell in acidic vs basic media — losing their odour in NaOH while retaining it in dil. HCl.",
+        "ncertConcept": "Class 10 Science Ch 2: Olfactory Indicators",
+        "markingScheme": [
+          {
+            "id": "chem-e-q03-m1",
+            "step": "(C) Finely chopped onion / vanilla essence",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-e-q04",
+      "questionNumber": 4,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "pH Scale Neutral Point",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Basic pH MCQ",
+      "prompt": "On the pH scale at 298 K (25 °C), a strictly neutral aqueous solution such as pure distilled water has a pH value equal to:",
+      "options": [
+        "0",
+        "14",
+        "5.5",
+        "7"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "7",
+        "detailedExplanation": "Neutral solutions have pH = 7, acidic solutions have pH < 7, and basic/alkaline solutions have pH > 7.",
+        "ncertConcept": "Class 10 Science Ch 2: How Strong are Acid or Base Solutions?",
+        "markingScheme": [
+          {
+            "id": "chem-e-q04-m1",
+            "step": "(D) 7",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-e-q05",
+      "questionNumber": 5,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Physical Properties of Non-Metals",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Chemical Properties MCQ",
+      "prompt": "Identify the ONLY non-metal that exists in the liquid state at room temperature:",
+      "options": [
+        "Bromine",
+        "Mercury",
+        "Gallium",
+        "Iodine"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Bromine",
+        "detailedExplanation": "Bromine is the only liquid non-metal at room temperature, whereas mercury is the only liquid metal at room temperature.",
+        "ncertConcept": "Class 10 Science Ch 3: Physical Properties of Metals & Non-Metals",
+        "markingScheme": [
+          {
+            "id": "chem-e-q05-m1",
+            "step": "(A) Bromine",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-e-q06",
+      "questionNumber": 6,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Metals Reacting with Cold Water",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Reactivity MCQ",
+      "prompt": "Which metal reacts so violently with cold water that the evolved hydrogen gas immediately catches fire, and is therefore stored immersed in kerosene oil?",
+      "options": [
+        "Magnesium",
+        "Sodium",
+        "Copper",
+        "Iron"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Sodium",
+        "detailedExplanation": "Potassium and sodium react vigorously with cold water (2Na + 2H2O → 2NaOH + H2 + Heat), igniting hydrogen in air; hence both are stored under kerosene.",
+        "ncertConcept": "Class 10 Science Ch 3: Reaction of Metals with Water",
+        "chemicalEquations": [
+          "2Na(s) + 2H2O(l) -> 2NaOH(aq) + H2(g) + Heat"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-e-q06-m1",
+            "step": "(B) Sodium",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-e-q07",
+      "questionNumber": 7,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Allotropes of Carbon",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Carbon Properties MCQ",
+      "prompt": "Which crystalline allotrope of carbon is a good conductor of electricity despite carbon being a non-metal?",
+      "options": [
+        "Diamond",
+        "Coal",
+        "Graphite",
+        "Coke"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Graphite",
+        "detailedExplanation": "In graphite, each carbon bonds to three other carbons in hexagonal layers leaving one free delocalised valence electron per atom to conduct electricity.",
+        "ncertConcept": "Class 10 Science Ch 4: Allotropes of Carbon",
+        "markingScheme": [
+          {
+            "id": "chem-e-q07-m1",
+            "step": "(C) Graphite",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-e-q08",
+      "questionNumber": 8,
+      "section": "A",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Functional Groups — Carboxylic Acid",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Organic Chemistry MCQ",
+      "prompt": "The functional group present in ethanoic acid (CH3COOH) is:",
+      "options": [
+        "Aldehyde (-CHO)",
+        "Alcohol (-OH)",
+        "Ketone (>C=O)",
+        "Carboxylic acid (-COOH)"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "Carboxylic acid (-COOH)",
+        "detailedExplanation": "Carbon compounds ending with '-oic acid' contain the carboxylic acid functional group -COOH.",
+        "ncertConcept": "Class 10 Science Ch 4: Functional Groups",
+        "markingScheme": [
+          {
+            "id": "chem-e-q08-m1",
+            "step": "(D) Carboxylic acid (-COOH)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-e-q09",
+      "questionNumber": 9,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Balancing Chemical Equations",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Equation Balancing",
+      "prompt": "Write balanced chemical equations for the following reactions:\n(a) Steam passed over red-hot iron to form magnetic iron oxide (Fe3O4) and hydrogen gas.\n(b) Heating solid lead nitrate crystals strongly to give lead(II) oxide, brown nitrogen dioxide gas, and oxygen.",
+      "solution": {
+        "correctAnswer": "(a) 3Fe(s) + 4H2O(g) → Fe3O4(s) + 4H2(g)\n(b) 2Pb(NO3)2(s) --Heat--> 2PbO(s) + 4NO2(g) + O2(g)",
+        "detailedExplanation": "Balancing conserves mass by equalising atoms of every element on reactant and product sides.",
+        "ncertConcept": "Class 10 Science Ch 1: Balanced Chemical Equations",
+        "chemicalEquations": [
+          "3Fe(s) + 4H2O(g) -> Fe3O4(s) + 4H2(g)",
+          "2Pb(NO3)2(s) --(Heat)--> 2PbO(s) + 4NO2(g) + O2(g)"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-e-q09-m1",
+            "step": "Balanced equation: 3Fe + 4H2O -> Fe3O4 + 4H2",
+            "marks": 1,
+            "matchGroups": [
+              ["3fe", "3 fe"],
+              ["4h2o", "4 h2o"],
+              ["fe3o4"]
+            ]
+          },
+          {
+            "id": "chem-e-q09-m2",
+            "step": "Balanced equation: 2Pb(NO3)2 -> 2PbO + 4NO2 + O2",
+            "marks": 1,
+            "matchGroups": [
+              ["2pb", "2 pb"],
+              ["4no2", "4 no2"],
+              ["o2"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-e-q10",
+      "questionNumber": 10,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "pH Change as Cause of Tooth Decay",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Everyday Chemistry",
+      "prompt": "Explain how tooth decay starts when the pH inside the mouth falls below 5.5, and state how brushing with toothpaste prevents it.",
+      "solution": {
+        "correctAnswer": "Bacteria present in the mouth degrade leftover sugar and food particles to produce acids, lowering mouth pH below 5.5, which corrodes tooth enamel made of hard calcium hydroxyapatite. Using toothpaste (which is basic/alkaline) neutralises the excess acid and prevents decay.",
+        "detailedExplanation": "Calcium hydroxyapatite, the hardest substance in the body, dissolves when mouth acid drops pH < 5.5.",
+        "ncertConcept": "Class 10 Science Ch 2: Importance of pH in Everyday Life",
+        "markingScheme": [
+          {
+            "id": "chem-e-q10-m1",
+            "step": "Mouth bacteria produce acids from sugar lowering pH < 5.5 and corroding calcium hydroxyapatite enamel",
+            "marks": 1,
+            "matchGroups": [
+              ["5.5", "acid"],
+              ["enamel", "corrod"]
+            ]
+          },
+          {
+            "id": "chem-e-q10-m2",
+            "step": "Toothpaste is basic/alkaline and neutralises excess acid",
+            "marks": 1,
+            "matchGroups": [
+              ["basic", "alkaline"],
+              ["neutralis"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-e-q11",
+      "questionNumber": 11,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Rancidity and Prevention",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Definitions & Properties",
+      "prompt": "Define rancidity. State two practical methods used by food manufacturers or households to prevent rancidity in fats and oils.",
+      "solution": {
+        "correctAnswer": "Rancidity is the slow aerial oxidation of oils and fats present in food items, changing their smell and taste unpleasantly.\nPrevention methods: (i) Flushing bags of chips with inert Nitrogen gas to exclude oxygen; (ii) Adding antioxidants or keeping food in airtight containers/refrigerators.",
+        "detailedExplanation": "Rancidity is a common oxidation effect highlighted in Ch 1.",
+        "ncertConcept": "Class 10 Science Ch 1: Rancidity",
+        "markingScheme": [
+          {
+            "id": "chem-e-q11-m1",
+            "step": "Defines rancidity as oxidation of fats/oils spoiling taste and smell",
+            "marks": 1,
+            "matchGroups": [
+              ["oxid", "fats", "oil"]
+            ]
+          },
+          {
+            "id": "chem-e-q11-m2",
+            "step": "States two methods: flushing with nitrogen, antioxidants, or airtight storage",
+            "marks": 1,
+            "matchGroups": [
+              ["nitrogen", "antioxidant", "airtight", "refrigerat"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-e-q12",
+      "questionNumber": 12,
+      "section": "C",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Electrolysis of Water",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Application — Electrolytic Decomposition",
+      "prompt": "Study the apparatus for electrolysis of water acidified with a few drops of dilute sulphuric acid:\n(a) Write the balanced chemical equation for the decomposition reaction.\n(b) Identify the gas collected in double volume inside Tube A (Cathode) and the gas in Tube B (Anode).\n(c) Why are a few drops of dilute sulphuric acid added to water before switching on current?",
+      "diagramId": "electrolysis-water",
+      "diagramCaption": "Voltameter collecting 2:1 gas volume ratio over cathode and anode",
+      "solution": {
+        "correctAnswer": "(a) 2H2O(l) --Electric current--> 2H2(g) + O2(g).\n(b) Tube A (Cathode, 2 volumes) = Hydrogen gas (H2); Tube B (Anode, 1 volume) = Oxygen gas (O2).\n(c) Pure water is a poor conductor of electricity; adding a few drops of acid provides ions to make it a good conductor.",
+        "detailedExplanation": "Since water contains H and O atoms in a 2:1 molar/volume ratio, H2 volume at cathode is twice O2 volume at anode.",
+        "ncertConcept": "Class 10 Science Ch 1: Activity 1.7 (Electrolysis of Water)",
+        "chemicalEquations": [
+          "2H2O(l) --(Electricity)--> 2H2(g) + O2(g)"
+        ],
+        "diagramId": "electrolysis-water",
+        "diagramCaption": "2 volumes H2 at cathode : 1 volume O2 at anode",
+        "markingScheme": [
+          {
+            "id": "chem-e-q12-m1",
+            "step": "Balanced equation 2H2O -> 2H2 + O2",
+            "marks": 1,
+            "matchGroups": [
+              ["2h2o", "2 h2o"],
+              ["2h2", "2 h2"],
+              ["o2"]
+            ]
+          },
+          {
+            "id": "chem-e-q12-m2",
+            "step": "Tube A (Cathode) = Hydrogen (H2), Tube B (Anode) = Oxygen (O2)",
+            "marks": 1,
+            "matchGroups": [
+              ["hydrogen", "h2"],
+              ["oxygen", "o2"]
+            ]
+          },
+          {
+            "id": "chem-e-q12-m3",
+            "step": "Acid improves electrical conductivity of pure water by providing ions",
+            "marks": 1,
+            "matchGroups": [
+              ["conduct", "ion"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-e-q13",
+      "questionNumber": 13,
+      "section": "C",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Plaster of Paris Preparation & Uses",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Application — Salts Chemistry",
+      "prompt": "(a) How is Plaster of Paris prepared from gypsum? Write its chemical name and formula.\n(b) Write the balanced equation showing why Plaster of Paris must be stored in a moisture-proof container.\n(c) State two common uses of Plaster of Paris.",
+      "solution": {
+        "correctAnswer": "(a) Prepared by heating gypsum (CaSO4·2H2O) carefully at 373 K so it loses 3/2 water molecules. Chemical name: Calcium sulphate hemihydrate; Formula: CaSO4·½H2O.\n(b) Moisture reacts with Plaster of Paris converting it back into a hard solid mass (gypsum): CaSO4·½H2O + 1½H2O → CaSO4·2H2O.\n(c) Uses: (i) Supporting fractured bones in the right position as medical plaster; (ii) Making toys, decorative materials, and smooth ceiling surfaces.",
+        "detailedExplanation": "Heating above 373 K yields anhydrous 'dead burnt plaster' (CaSO4) which loses setting ability.",
+        "ncertConcept": "Class 10 Science Ch 2: Plaster of Paris",
+        "chemicalEquations": [
+          "CaSO4·2H2O --(373 K)--> CaSO4·½H2O + 1½H2O",
+          "CaSO4·½H2O + 1½H2O -> CaSO4·2H2O (Gypsum)"
+        ],
+        "markingScheme": [
+          {
+            "id": "chem-e-q13-m1",
+            "step": "Heating gypsum at 373 K + Calcium sulphate hemihydrate (CaSO4·½H2O)",
+            "marks": 1,
+            "matchGroups": [
+              ["gypsum", "373"],
+              ["hemihydrate", "caso4"]
+            ]
+          },
+          {
+            "id": "chem-e-q13-m2",
+            "step": "Equation showing setting with water back to hard solid gypsum",
+            "marks": 1,
+            "matchGroups": [
+              ["2h2o", "gypsum", "hard"]
+            ]
+          },
+          {
+            "id": "chem-e-q13-m3",
+            "step": "Two uses (fractured bones, toys/decoration/smooth surfaces)",
+            "marks": 1,
+            "matchGroups": [
+              ["fracture", "bone"],
+              ["toy", "surface", "decor", "statue"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-e-q14",
+      "questionNumber": 14,
+      "section": "D",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Ionic Bonding & Metal-Steam Reaction",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Competency — Ionic Compounds & Metal Reactivity",
+      "prompt": "(a) Show the formation of Magnesium Chloride (MgCl2) from magnesium atom (Z = 12) and chlorine atoms (Z = 17) by electron transfer. Name the cation and anion formed. (2M)\n(b) Explain why solid MgCl2 does NOT conduct electricity whereas molten MgCl2 conducts electricity readily. (1M)\n(c) Observe the steam-action apparatus below: Magnesium reacts slowly with hot water, while Iron/Zinc/Aluminium react only with steam. Write the balanced equation for Aluminium reacting with steam, and name the gas collected in the inverted tube. (2M)",
+      "diagramId": "metal-steam-apparatus",
+      "diagramCaption": "Apparatus showing heated metal sample reacting with steam from wet glass wool",
+      "solution": {
+        "correctAnswer": "(a) Mg (2,8,2) loses 2 valence electrons to form Mg^2+ cation (2,8). Two Cl atoms (2,8,7) gain 1 electron each to form two Cl^- anions (2,8,8), creating electrovalent MgCl2.\n(b) In solid state, oppositely charged ions are held in rigid positions by strong electrostatic attraction and cannot move; in molten state, heat breaks electrostatic rigidity so ions become free to move and conduct.\n(c) 2Al(s) + 3H2O(g) → Al2O3(s) + 3H2(g). The gas collected is Hydrogen (H2).",
+        "detailedExplanation": "Connects NCERT Ch 3 ionic bond electron transfer and conductivity properties with metal-steam equations.",
+        "ncertConcept": "Class 10 Science Ch 3: Formation & Properties of Ionic Compounds + Steam Reaction",
+        "chemicalEquations": [
+          "Mg -> Mg2+ + 2e-; 2Cl + 2e- -> 2Cl- => MgCl2",
+          "2Al(s) + 3H2O(g) -> Al2O3(s) + 3H2(g)"
+        ],
+        "diagramId": "metal-steam-apparatus",
+        "diagramCaption": "Hydrogen gas collects over water when steam reacts with hot metal",
+        "markingScheme": [
+          {
+            "id": "chem-e-q14-m1",
+            "step": "Electron transfer Mg -> Mg2+ + 2e- and 2Cl + 2e- -> 2Cl-; names cation Mg2+ & anion Cl- (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["mg2+", "2,8,2", "loses 2"],
+              ["cl-", "2,8,7", "cation", "anion"]
+            ]
+          },
+          {
+            "id": "chem-e-q14-m2",
+            "step": "Solid has rigid fixed ions; molten has free mobile ions",
+            "marks": 1,
+            "matchGroups": [
+              ["rigid", "fixed", "cannot move"],
+              ["free", "mobile", "molten"]
+            ]
+          },
+          {
+            "id": "chem-e-q14-m3",
+            "step": "Equation 2Al + 3H2O -> Al2O3 + 3H2 + names Hydrogen gas (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["al2o3"],
+              ["hydrogen", "h2"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem-e-q15",
+      "questionNumber": 15,
+      "section": "D",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Homologous Series & Hydrocarbons",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Competency — Carbon Foundations",
+      "prompt": "(a) Define a homologous series of carbon compounds. State the molecular formula difference and molecular mass difference between any two consecutive members. (2M)\n(b) Write the molecular formula and general formula of the third member of the alkene homologous series (propene is C3H6; write the member with 4 carbons). (1M)\n(c) Compare saturated and unsaturated hydrocarbons on the basis of: (i) bond type between carbon atoms, and (ii) colour/soot of flame on burning in air. (2M)",
+      "solution": {
+        "correctAnswer": "(a) A homologous series is a family of organic compounds having the same functional group and similar chemical properties where successive members differ by a -CH2- unit (molecular mass difference = 14 u).\n(b) General formula of alkenes = CnH2n. The member with 4 carbons (third alkene: Ethene C2H4, Propene C3H6, Butene) is C4H8 (Butene).\n(c) (i) Saturated hydrocarbons (alkanes) have ONLY single C–C covalent bonds; unsaturated hydrocarbons (alkenes/alkynes) contain double (C=C) or triple (C≡C) carbon bonds.\n(ii) Saturated hydrocarbons normally burn with a clean blue flame, whereas unsaturated hydrocarbons burn with a yellow flame producing lots of black soot.",
+        "detailedExplanation": "Covers homologous series progression, alkene general formula, and combustion diagnostic behaviour.",
+        "ncertConcept": "Class 10 Science Ch 4: Homologous Series & Combustion",
+        "markingScheme": [
+          {
+            "id": "chem-e-q15-m1",
+            "step": "Same functional group/chemical properties + -CH2- unit and 14 u mass difference (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["functional group"],
+              ["ch2"],
+              ["14"]
+            ]
+          },
+          {
+            "id": "chem-e-q15-m2",
+            "step": "General formula CnH2n and C4H8 (Butene)",
+            "marks": 1,
+            "matchGroups": [
+              ["cnh2n"],
+              ["c4h8", "butene"]
+            ]
+          },
+          {
+            "id": "chem-e-q15-m3",
+            "step": "Single C-C vs Double/Triple bond + Clean blue flame vs Yellow sooty flame (1 + 1M)",
+            "marks": 2,
+            "matchGroups": [
+              ["single"],
+              ["double", "triple"],
+              ["blue", "sooty", "yellow"]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

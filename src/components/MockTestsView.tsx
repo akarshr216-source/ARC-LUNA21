@@ -4,24 +4,31 @@ import {
   BoardPaperAttemptResult,
   BoardPaperLevel,
   QuizConfig,
+  SubjectId,
+  SubjectMiniAttemptResult,
 } from '../types/science';
 import { CHAPTERS } from '../utils/questionBank';
 import { ThreeLevelPaperCards } from './BoardPapersView';
+import { ScienceSubjectCardsStrip } from './SubjectMiniTestsView';
 
 interface MockTestsViewProps {
   boardPaperAttempts: BoardPaperAttemptResult[];
+  subjectMiniAttempts: Record<SubjectId, SubjectMiniAttemptResult[]>;
   onStartBoardExam: (level: BoardPaperLevel, forceFresh?: boolean) => void;
   onDownloadBoardPdf: (level: BoardPaperLevel) => void;
   onViewBoardSolutions: (level: BoardPaperLevel) => void;
+  onOpenSubjectTests: (subject?: SubjectId) => void;
   onStartPresetQuiz: (config: QuizConfig) => void;
   onOpenCustomSetup: () => void;
 }
 
 export function MockTestsView({
   boardPaperAttempts,
+  subjectMiniAttempts,
   onStartBoardExam,
   onDownloadBoardPdf,
   onViewBoardSolutions,
+  onOpenSubjectTests,
   onStartPresetQuiz,
   onOpenCustomSetup,
 }: MockTestsViewProps) {
@@ -128,6 +135,12 @@ export function MockTestsView({
         onStartBoardExam={onStartBoardExam}
         onDownloadBoardPdf={onDownloadBoardPdf}
         onViewBoardSolutions={onViewBoardSolutions}
+      />
+
+      {/* Science Subject-Wise 30-Minute Mini Tests */}
+      <ScienceSubjectCardsStrip
+        subjectMiniAttempts={subjectMiniAttempts}
+        onSelectSubject={(sub) => onOpenSubjectTests(sub)}
       />
 
       {/* Preset Test Length Cards */}

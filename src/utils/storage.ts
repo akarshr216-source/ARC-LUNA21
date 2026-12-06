@@ -3,6 +3,8 @@ import {
   BoardPaperLevel,
   ImportedPdfRecord,
   QuizQuestion,
+  SubjectId,
+  SubjectMiniExamDraft,
   UserProgressState,
 } from '../types/science';
 
@@ -10,6 +12,7 @@ const PROGRESS_KEY = 'ncert_c10_science_progress_v1';
 const IMPORTED_QUESTIONS_KEY = 'ncert_c10_imported_questions_v1';
 const IMPORTED_PDF_META_KEY = 'ncert_c10_imported_pdfs_v1';
 const BOARD_EXAM_DRAFT_PREFIX = 'ncert_c10_board_exam_draft_v1_';
+const SUBJECT_MINI_DRAFT_PREFIX = 'ncert_c10_subject_mini_draft_v1_';
 
 const PDF_DB_NAME = 'ncert_c10_pdf_vault';
 const PDF_STORE_NAME = 'pdfs';
@@ -24,6 +27,11 @@ export function getDefaultProgressState(): UserProgressState {
     bookmarks: [],
     completedAttempts: [],
     boardPaperAttempts: [],
+    subjectMiniAttempts: {
+      biology: [],
+      physics: [],
+      chemistry: [],
+    },
     dailyStreak: {
       lastCompletedDate: null,
       streakCount: 0,
@@ -40,6 +48,7 @@ export function loadProgressState(): UserProgressState {
     if (!raw) return getDefaultProgressState();
     const parsed = JSON.parse(raw) as Partial<UserProgressState>;
     const defaults = getDefaultProgressState();
+    const parsedMini = parsed.subjectMiniAttempts;
     return {
       bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : defaults.bookmarks,
       completedAttempts: Array.isArray(parsed.completedAttempts)
@@ -48,6 +57,11 @@ export function loadProgressState(): UserProgressState {
       boardPaperAttempts: Array.isArray(parsed.boardPaperAttempts)
         ? parsed.boardPaperAttempts
         : defaults.boardPaperAttempts,
+      subjectMiniAttempts: {
+        biology: Array.isArray(parsedMini?.biology) ? parsedMini.biology : [],
+        physics: Array.isArray(parsedMini?.physics) ? parsedMini.physics : [],
+        chemistry: Array.isArray(parsedMini?.chemistry) ? parsedMini.chemistry : [],
+      },
       dailyStreak: parsed.dailyStreak ?? defaults.dailyStreak,
       masteredFlashcards: Array.isArray(parsed.masteredFlashcards)
         ? parsed.masteredFlashcards
@@ -227,3 +241,39 @@ export function clearBoardExamDraft(level: BoardPaperLevel): void {
     // Ignore storage errors
   }
 }
+
+export function loadSubjectMiniDraft(
+  subject: SubjectId,
+  level: BoardPaperLevel
+): SubjectMiniExamDraft | null {
+  try {
+    const raw = localStorage.getItem(`${SUBJECT_MINI_DRAFT_PREFIX}${subject}_${level}`);
+    if (!raw) return null;
+    return JSON.parse(raw) as SubjectMiniExamDraft;
+  } catch {
+    return null;
+  }
+}
+
+export function saveSubjectMiniDraft(draft: SubjectMiniExamDraft): void {
+  try {
+    localStorage.setItem(
+      `${SUBJECT_MINI_DRAFT_PREFIX}${draft.subject}_${draft.level}`,
+      JSON.stringify(draft)
+    );
+  } catch {
+    // Ignore quota errors
+  }
+}
+
+export function clearSubjectMiniDraft(
+  subject: SubjectId,
+  level: BoardPaperLevel
+): void {
+  try {
+    localStorage.removeItem(`${SUBJECT_MINI_DRAFT_PREFIX}${subject}_${level}`);
+  } catch {
+    // Ignore storage errors
+  }
+}
+
