@@ -1,0 +1,1685 @@
+[
+  {
+    "id": "c8-q001",
+    "chapterId": 8,
+    "topic": "Accumulation of Variation & Inherited Traits",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are variations much more prominent in sexually reproducing populations than in asexually reproducing ones like sugarcane fields?",
+    "options": [
+      "Asexual plants do not grow in soil",
+      "Sugarcane has no chromosomes",
+      "Asexual plants lack DNA",
+      "Sexual reproduction mixes genetic material from two different parents and introduces meiotic recombination"
+    ],
+    "correctIndex": 3,
+    "explanation": "In asexual reproduction, only minor DNA-copying inaccuracies occur; sexual reproduction creates huge variety via two parents and meiosis."
+  },
+  {
+    "id": "c8-q002",
+    "chapterId": 8,
+    "topic": "Accumulation of Variation & Inherited Traits",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In humans, free vs attached earlobes are examples of:",
+    "options": [
+      "Environmental damage",
+      "Inherited traits controlled by genes",
+      "Acquired habits",
+      "Dietary deficiencies"
+    ],
+    "correctIndex": 1,
+    "explanation": "Free and attached earlobes are heritable variations determined by dominant/recessive alleles passed from parents."
+  },
+  {
+    "id": "c8-q003",
+    "chapterId": 8,
+    "topic": "Accumulation of Variation & Inherited Traits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If a trait A exists in 10% of a population of an asexually reproducing species and a trait B exists in 60% of the same population, which trait is likely to have arisen earlier? (NCERT Intext)",
+    "options": [
+      "Trait A",
+      "Trait B",
+      "Both arose simultaneously",
+      "Neither can be inherited"
+    ],
+    "correctIndex": 1,
+    "explanation": "In asexual reproduction, successful traits multiply over successive generations; the wider prevalence (60%) indicates trait B originated earlier."
+  },
+  {
+    "id": "c8-q004",
+    "chapterId": 8,
+    "topic": "Accumulation of Variation & Inherited Traits",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Both father and mother contribute practically equal amounts of genetic material (DNA) to the child.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Each parent contributes one haploid set of 23 chromosomes via sperm and ovum to form the 46-chromosome zygote."
+  },
+  {
+    "id": "c8-q005",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): In Mendel's monohybrid cross between pure tall (TT) and pure dwarf (tt) pea plants, all F1 plants are tall.\nReason (R): Tallness (T) is a dominant trait that expresses phenotypically even in the heterozygous (Tt) condition.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "A single copy of the dominant allele 'T' produces enough functional growth enzyme for tallness, masking the recessive allele 't' in F1 hybrids."
+  },
+  {
+    "id": "c8-q006",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which plant did Gregor Johann Mendel choose for his classic laws of inheritance?",
+    "options": [
+      "Oryza sativa (rice)",
+      "Pisum sativum (garden pea)",
+      "Solanum tuberosum (potato)",
+      "Hibiscus rosa-sinensis"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mendel used garden pea (Pisum sativum) because of its distinct contrasting traits, short life cycle, and ease of controlled pollination."
+  },
+  {
+    "id": "c8-q007",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When Mendel crossed pure tall (TT) pea plants with pure short/dwarf (tt) pea plants, what were all the F1 progeny?",
+    "options": [
+      "All tall (Tt)",
+      "50% tall, 50% short",
+      "All short",
+      "Medium height"
+    ],
+    "correctIndex": 0,
+    "explanation": "All F1 hybrids (Tt) appeared tall because the tall allele (T) is completely dominant over the recessive short allele (t)."
+  },
+  {
+    "id": "c8-q008",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why were there NO medium-height pea plants in Mendel's F1 generation when crossing tall and dwarf parents?",
+    "options": [
+      "Dwarf plants died",
+      "One trait (tallness) completely dominated the recessive trait (dwarfness) without blending",
+      "Tall and dwarf traits blended partly",
+      "Soil nutrients made them tall"
+    ],
+    "correctIndex": 1,
+    "explanation": "Only one functional copy of the dominant gene 'T' is enough to make the plant fully tall; traits do not blend."
+  },
+  {
+    "id": "c8-q009",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the phenotypic ratio observed in the F2 generation of a monohybrid cross after self-pollinating F1 (Tt × Tt)?",
+    "options": [
+      "9 : 3 : 3 : 1",
+      "3 : 1",
+      "2 : 1",
+      "1 : 1"
+    ],
+    "correctIndex": 1,
+    "explanation": "In F2 (TT, Tt, Tt, tt), three-quarters appear tall and one-quarter appear dwarf (3 : 1)."
+  },
+  {
+    "id": "c8-q010",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the genotypic ratio in the F2 generation of Mendel's monohybrid cross (Tt × Tt)?",
+    "options": [
+      "1 : 2 : 1 (TT : Tt : tt)",
+      "1 : 1",
+      "3 : 1",
+      "9 : 3 : 3 : 1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Genotypes are 1 homozygous tall (TT) : 2 heterozygous tall (Tt) : 1 homozygous dwarf (tt)."
+  },
+  {
+    "id": "c8-q011",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A Mendelian experiment consisted of breeding tall pea plants bearing violet flowers with short pea plants bearing white flowers. All progeny bore violet flowers, but almost half were short. What is the genetic make-up of the tall parent? (NCERT Ex 8.1)",
+    "options": [
+      "TtWw",
+      "TTww",
+      "TTWW",
+      "TtWW"
+    ],
+    "correctIndex": 3,
+    "explanation": "Since all offspring have violet flowers, the tall parent must be homozygous dominant WW; since half are short, it must be heterozygous Tt. Hence TtWW."
+  },
+  {
+    "id": "c8-q012",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of traits in pea plants did Mendel find to be recessive?",
+    "options": [
+      "Dwarf stem and Wrinkled seed",
+      "Tall stem and Round seed",
+      "Violet flower and Green pod",
+      "Axial flower and Yellow seed"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tall, Round, Yellow seed, Violet flower, Inflated green pod are dominant; dwarf, wrinkled, green seed, white flower are recessive."
+  },
+  {
+    "id": "c8-q013",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "In a cross between a pure violet-flowered pea plant (VV) and a white-flowered pea plant (vv), 800 plants are obtained in F2 after selfing F1. How many plants are expected to be homozygous violet (VV) and how many white (vv)?",
+    "options": [
+      "100 VV and 300 vv",
+      "600 VV and 200 vv",
+      "200 VV and 200 vv",
+      "400 VV and 400 vv"
+    ],
+    "correctIndex": 2,
+    "explanation": "From the 1:2:1 genotypic ratio (1/4 VV : 2/4 Vv : 1/4 vv), 1/4 of 800 = 200 VV and 1/4 of 800 = 200 vv."
+  },
+  {
+    "id": "c8-q014",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "A recessive trait expresses phenotypically only when both alleles in the organism are recessive (e.g., tt).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. In heterozygous Tt, the dominant allele masks the expression of the recessive allele."
+  },
+  {
+    "id": "c8-q015",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): In Mendel's F1 tall hybrids (Tt), the dwarf trait is not lost even though all plants appear tall.\nReason (R): In human beings, females have two X chromosomes (XX) while males have XY chromosomes.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both A and R are true statements, but human sex determination (XX/XY) does not explain why the recessive allele t persists unexpressed in heterozygous F1 pea plants and reappears in F2."
+  },
+  {
+    "id": "c8-q016",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When Mendel crossed pure Round Yellow (RRYY) pea plants with Wrinkled Green (rryy) pea plants, what was the phenotype of all F1 seeds?",
+    "options": [
+      "Wrinkled Green",
+      "Round Green",
+      "Wrinkled Yellow",
+      "Round Yellow (RrYy)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Round (R) dominates wrinkled (r) and Yellow (Y) dominates green (y), so all F1 seeds (RrYy) are Round Yellow."
+  },
+  {
+    "id": "c8-q017",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What phenotypic ratio did Mendel obtain in the F2 generation of his dihybrid cross (RrYy × RrYy)?",
+    "options": [
+      "9 : 3 : 3 : 1",
+      "3 : 1",
+      "1 : 2 : 1",
+      "1 : 1 : 1 : 1"
+    ],
+    "correctIndex": 0,
+    "explanation": "9 Round Yellow : 3 Round Green : 3 Wrinkled Yellow : 1 Wrinkled Green."
+  },
+  {
+    "id": "c8-q018",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What did the appearance of new combinations (Round Green and Wrinkled Yellow) in the F2 dihybrid cross prove?",
+    "options": [
+      "Traits always stay permanently linked",
+      "Dominance fails in F2",
+      "Green colour turns wrinkled",
+      "Seed shape and seed colour are inherited independently of each other (Law of Independent Assortment)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because R/r and Y/y alleles assort independently into gametes, new recombinant phenotypes appear in the 9:3:3:1 ratio."
+  },
+  {
+    "id": "c8-q019",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many distinct types of gametes are produced by a dihybrid F1 plant with genotype RrYy?",
+    "options": [
+      "2",
+      "4 (RY, Ry, rY, ry)",
+      "8",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Independent assortment produces 4 equally frequent gamete combinations: RY, Ry, rY, ry."
+  },
+  {
+    "id": "c8-q020",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "In an F2 dihybrid cross producing 320 pea seeds, approximately how many seeds are expected to be Round Green?",
+    "options": [
+      "180",
+      "60",
+      "100",
+      "20"
+    ],
+    "correctIndex": 1,
+    "explanation": "Round Green accounts for 3/16 of total F2 progeny: (3/16) × 320 = 60 seeds."
+  },
+  {
+    "id": "c8-q021",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "In Mendel's dihybrid F2 Punnett square of 16 combinations, how many genotypes are pure double recessive (rryy) and pure double dominant (RRYY) respectively?",
+    "options": [
+      "2 and 2",
+      "4 and 4",
+      "1 and 1",
+      "3 and 9"
+    ],
+    "correctIndex": 2,
+    "explanation": "Out of 16 squares, exactly 1 is RRYY (top-left) and 1 is rryy (bottom-right)."
+  },
+  {
+    "id": "c8-q022",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "In a dihybrid cross, two independent traits are always inherited together as a fixed package.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Mendel proved independent inheritance (assortment) of separate traits on different chromosomes."
+  },
+  {
+    "id": "c8-q023",
+    "chapterId": 8,
+    "topic": "How Traits Get Expressed (Genes & Proteins)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is a 'gene' at the molecular level according to NCERT?",
+    "options": [
+      "A functional section of cellular DNA that provides information for making one protein",
+      "A type of fat droplet",
+      "An organelle wall",
+      "A sugar molecule in cytoplasm"
+    ],
+    "correctIndex": 0,
+    "explanation": "A gene is a specific segment of DNA encoding instructions to synthesise a particular protein/enzyme."
+  },
+  {
+    "id": "c8-q024",
+    "chapterId": 8,
+    "topic": "How Traits Get Expressed (Genes & Proteins)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does a gene control a visible trait such as plant tallness?",
+    "options": [
+      "The gene produces an enzyme that triggers production of plant growth hormone; efficient enzyme yields more hormone and tall growth",
+      "Hormones rewrite DNA",
+      "The DNA stretches out physically",
+      "The gene absorbs sunlight directly"
+    ],
+    "correctIndex": 0,
+    "explanation": "If the enzyme gene is altered to work less efficiently, less hormone is made and the plant remains short."
+  },
+  {
+    "id": "c8-q025",
+    "chapterId": 8,
+    "topic": "How Traits Get Expressed (Genes & Proteins)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do normal body (somatic) cells carry TWO copies of each gene, whereas germ cells (gametes) carry only ONE?",
+    "options": [
+      "Each parent contributes one set of chromosomes at fertilisation; meiosis restores single-copy sets in gametes before the next generation",
+      "Body cells lose one copy later",
+      "Bacteria eat one copy",
+      "Gametes do not need proteins"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chromosomes occur in homologous pairs in diploid somatic cells and separate independently during meiosis so each gamete takes one copy from each pair."
+  },
+  {
+    "id": "c8-q026",
+    "chapterId": 8,
+    "topic": "How Traits Get Expressed (Genes & Proteins)",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Cellular proteins carry all heritable blueprints directly and independently replicate without any role for DNA.\nReason (R): Cellular DNA is the information source for making proteins, which act as enzymes to control traits.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 3,
+    "explanation": "A is false (DNA—not protein—is the heritable genetic information source that directs protein synthesis). R is true."
+  },
+  {
+    "id": "c8-q027",
+    "chapterId": 8,
+    "topic": "How Traits Get Expressed (Genes & Proteins)",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "In humans, the maternal and paternal copies of DNA are stored as continuous single long threads rather than discrete chromosomes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. If DNA were one single thread, independent assortment of traits would be impossible; DNA is packaged as distinct chromosomes."
+  },
+  {
+    "id": "c8-q028",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many total chromosomes and pairs of chromosomes are present in a normal human body cell?",
+    "options": [
+      "44 chromosomes (22 pairs)",
+      "48 chromosomes (24 pairs)",
+      "46 chromosomes (23 pairs)",
+      "23 chromosomes (11.5 pairs)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Humans have 22 pairs of autosomes plus 1 pair of sex chromosomes = 23 pairs (46 chromosomes)."
+  },
+  {
+    "id": "c8-q029",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the sex chromosomes present in human females and human males respectively?",
+    "options": [
+      "Female: YY; Male: XX",
+      "Female: XX; Male: XY",
+      "Female: XO; Male: XY",
+      "Female: XY; Male: XX"
+    ],
+    "correctIndex": 1,
+    "explanation": "Females have a homologous pair of X chromosomes (XX); males have one normal X and one shorter Y chromosome (XY)."
+  },
+  {
+    "id": "c8-q030",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In humans, who determines the biological sex of the unborn child?",
+    "options": [
+      "Mother's diet",
+      "The mother's ovum",
+      "The father's sperm (whether it carries X or Y)",
+      "Temperature during pregnancy"
+    ],
+    "correctIndex": 2,
+    "explanation": "All eggs carry an X chromosome; half of sperms carry X (yielding XX girl) and half carry Y (yielding XY boy)."
+  },
+  {
+    "id": "c8-q031",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the statistical probability that a human couple's next child will be a boy?",
+    "options": [
+      "100%",
+      "50%",
+      "25%",
+      "75%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Since 50% of sperms carry X and 50% carry Y, each pregnancy independently has a 50% chance of a boy or girl."
+  },
+  {
+    "id": "c8-q032",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In which group of animals does environmental incubation temperature of fertilised eggs determine whether offspring become male or female?",
+    "options": [
+      "Birds",
+      "Garden peas",
+      "Humans and dogs",
+      "Certain reptiles (such as turtles and crocodiles)"
+    ],
+    "correctIndex": 3,
+    "explanation": "NCERT notes that in some reptiles, egg incubation temperature determines sex, showing sex determination is not purely genetic in all species."
+  },
+  {
+    "id": "c8-q033",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which organism can change its biological sex during its lifetime, showing sex is not genetically fixed?",
+    "options": [
+      "Frog",
+      "Pea plant",
+      "Human",
+      "Snails"
+    ],
+    "correctIndex": 3,
+    "explanation": "NCERT states that snails can change sex, indicating non-genetic sex determination."
+  },
+  {
+    "id": "c8-q034",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why is blaming the mother for the birth of a girl child scientifically completely wrong?",
+    "options": [
+      "Both X and Y come from mother",
+      "Mother contributes Y chromosome",
+      "Mother always gives only X chromosome; the child's sex depends solely on whether the father's sperm carries X or Y",
+      "Y chromosome comes from food"
+    ],
+    "correctIndex": 2,
+    "explanation": "Every female gamete (egg) has an X chromosome; the paternal gamete (X or Y) determines XX or XY."
+  },
+  {
+    "id": "c8-q035",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "In human males, the Y chromosome is much longer than the X chromosome.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. In human males, X is normal-sized while Y is noticeably shorter."
+  },
+  {
+    "id": "c8-q036",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "If a couple already has three daughters and is expecting a fourth child, what is the probability that the fourth child is a son?",
+    "options": [
+      "50%",
+      "75%",
+      "12.5%",
+      "100%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each fertilisation event is independent; the probability remains 50% (1 in 2)."
+  },
+  {
+    "id": "c8-q037",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What did Mendel observe when he self-pollinated F1 tall plants (Tt) compared to pure parental tall plants (TT)?",
+    "options": [
+      "Both produced only tall offspring",
+      "TT gave 3:1 ratio",
+      "Pure TT gave only tall offspring, while F1 Tt produced tall and dwarf in 3:1 ratio",
+      "F1 Tt gave only dwarf offspring"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mendel deduced that F1 tall plants carry a hidden recessive allele (Tt), unlike homozygous pure tall parents (TT)."
+  },
+  {
+    "id": "c8-q038",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A cross between a pure-breeding round-seeded pea plant (RR) and a wrinkled-seeded pea plant (rr) produces 100 F1 seeds. How many will be wrinkled?",
+    "options": [
+      "25",
+      "50",
+      "75",
+      "0"
+    ],
+    "correctIndex": 3,
+    "explanation": "All F1 seeds are heterozygous Rr and phenotypically round; zero seeds will be wrinkled."
+  },
+  {
+    "id": "c8-q039",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "application",
+    "difficulty": "hard",
+    "question": "A man with blood group A marries a woman with blood group O and their daughter has blood group O. Is this information enough to tell you which of the traits—blood group A or O—is dominant? Why? (NCERT Ex 8.2)",
+    "options": [
+      "Yes, O is dominant",
+      "Yes, A is always recessive",
+      "Blood group is not inherited",
+      "No, because if A is dominant and father is heterozygous (I^A i), the daughter can still inherit 'i' from both parents to be group O; similarly if O were dominant, father could also pass it"
+    ],
+    "correctIndex": 3,
+    "explanation": "NCERT Ex 8.2: Not enough information! A could be dominant (father I^A i × mother ii -> daughter ii), OR O could hypothetically dominate if father carried O. Additional family pedigree data is needed."
+  },
+  {
+    "id": "c8-q040",
+    "chapterId": 8,
+    "topic": "Accumulation of Variation & Inherited Traits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is 'heredity'?",
+    "options": [
+      "Transmission of traits and characteristics from parents to offspring across generations",
+      "Learning to ride a bicycle",
+      "Loss of hair with age",
+      "Growth of muscles from exercise"
+    ],
+    "correctIndex": 0,
+    "explanation": "Heredity refers to the passing of genetic traits from one generation to the next."
+  },
+  {
+    "id": "c8-q041",
+    "chapterId": 8,
+    "topic": "Accumulation of Variation & Inherited Traits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are skills like swimming or a scar from an accident NOT inherited by children?",
+    "options": [
+      "Children refuse to inherit them",
+      "They are acquired changes in non-reproductive somatic tissues that do not alter DNA in germ cells (gametes)",
+      "DNA erases scars",
+      "They affect germ cells"
+    ],
+    "correctIndex": 1,
+    "explanation": "Only changes occurring in the DNA of reproductive germ cells are passed to offspring."
+  },
+  {
+    "id": "c8-q042",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In Mendel's experiments, what does the letter 'F1' stand for?",
+    "options": [
+      "Final 1",
+      "First Filial generation",
+      "Female 1",
+      "Fertile 1"
+    ],
+    "correctIndex": 1,
+    "explanation": "P represents parental generation; F1 stands for first filial generation (progeny of P cross); F2 is second filial generation."
+  },
+  {
+    "id": "c8-q043",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which term describes an organism having two identical alleles for a trait (e.g. TT or tt)?",
+    "options": [
+      "Hybrid",
+      "Homozygous",
+      "Phenotype",
+      "Heterozygous"
+    ],
+    "correctIndex": 1,
+    "explanation": "Homozygous individuals carry identical alleles (TT or tt), whereas heterozygous carries contrasting alleles (Tt)."
+  },
+  {
+    "id": "c8-q044",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Distinguish between 'phenotype' and 'genotype'.",
+    "options": [
+      "Phenotype is DNA sequence; genotype is height",
+      "Both mean the exact same thing",
+      "Genotype is visible only in leaves",
+      "Phenotype is the observable physical trait (e.g. tall); genotype is the underlying genetic makeup (e.g. TT or Tt)"
+    ],
+    "correctIndex": 3,
+    "explanation": "TT and Tt share the same phenotype (tall) while having distinct genotypes."
+  },
+  {
+    "id": "c8-q045",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In Mendel's dihybrid cross (RRYY × rryy), which traits are dominant?",
+    "options": [
+      "Round shape and Green colour",
+      "Round shape and Yellow colour",
+      "Wrinkled shape and Green colour",
+      "Wrinkled shape and Yellow colour"
+    ],
+    "correctIndex": 1,
+    "explanation": "Round seed coat and yellow cotyledon colour dominate wrinkled and green in F1."
+  },
+  {
+    "id": "c8-q046",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If a pea plant with genotype RrYy is crossed with rryy (test cross), what phenotypic ratio is obtained?",
+    "options": [
+      "3 : 1",
+      "1 : 2 : 1",
+      "9 : 3 : 3 : 1",
+      "1 : 1 : 1 : 1"
+    ],
+    "correctIndex": 3,
+    "explanation": "RrYy makes 4 gametes (RY, Ry, rY, ry) and rryy makes only ry, yielding equal proportions of all 4 phenotypes."
+  },
+  {
+    "id": "c8-q047",
+    "chapterId": 8,
+    "topic": "How Traits Get Expressed (Genes & Proteins)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does a recessive allele for dwarfness (t) differ functionally from the dominant allele (T)?",
+    "options": [
+      "It produces a less efficient enzyme (or none), resulting in less plant growth hormone and shorter stem",
+      "It changes leaf colour",
+      "It destroys chlorophyll",
+      "It eats auxin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Less efficient enzyme activity reduces hormone synthesis, leading to dwarf stature when no functional 'T' copy is present."
+  },
+  {
+    "id": "c8-q048",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What chromosome combination is present in a normal human egg cell (ovum)?",
+    "options": [
+      "44 + XX",
+      "44 + XY",
+      "22 + X",
+      "22 + Y"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gametes are haploid (23 chromosomes): every normal human ovum has 22 autosomes + 1 X chromosome."
+  },
+  {
+    "id": "c8-q049",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What chromosome combinations are possible in human sperm cells?",
+    "options": [
+      "44 + XY",
+      "Either 22 + X or 22 + Y in equal proportions",
+      "Only 22 + X",
+      "Only 22 + Y"
+    ],
+    "correctIndex": 1,
+    "explanation": "Meiosis in males (44 + XY) produces 50% (22 + X) and 50% (22 + Y) sperms."
+  },
+  {
+    "id": "c8-q050",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why did Mendel ensure his starting tall and dwarf pea plants were true-breeding (pure lines)?",
+    "options": [
+      "To guarantee parental plants were homozygous (TT and tt) and produced only one type of gamete",
+      "Pure lines grow taller",
+      "To reduce pollination",
+      "To avoid seeds"
+    ],
+    "correctIndex": 0,
+    "explanation": "Self-pollinating parents for several generations ensured genetically pure TT and tt stocks for unambiguous results."
+  },
+  {
+    "id": "c8-q051",
+    "chapterId": 8,
+    "topic": "Accumulation of Variation & Inherited Traits",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which organism shows minimal variation across generations: bacteria reproducing by binary fission or dogs reproducing sexually?",
+    "options": [
+      "Both show equal variation",
+      "Dogs",
+      "Bacteria",
+      "Neither shows any DNA"
+    ],
+    "correctIndex": 2,
+    "explanation": "Asexual binary fission in bacteria introduces only slight replication errors, yielding very similar daughter bacteria."
+  },
+  {
+    "id": "c8-q052",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are garden pea plants normally self-pollinating in nature?",
+    "options": [
+      "Their bisexual flowers enclose stamens and pistil tightly inside petals until pollination occurs",
+      "Insects never visit pea flowers",
+      "They have no seeds",
+      "They have no anthers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Closed flower structure promotes natural self-pollination, while Mendel could easily open buds to cross-pollinate manually."
+  },
+  {
+    "id": "c8-q053",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "In a monohybrid cross of heterozygous tall plants (Tt × Tt), 75% of F2 offspring are expected to be genetically homozygous.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. 50% are homozygous (25% TT + 25% tt), while 50% are heterozygous (Tt); 75% are phenotypically tall."
+  },
+  {
+    "id": "c8-q054",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In Mendel's dihybrid cross, which of the 16 F2 squares represents Wrinkled Green seeds?",
+    "options": [
+      "4/16",
+      "3/16",
+      "9/16",
+      "1/16"
+    ],
+    "correctIndex": 3,
+    "explanation": "Double recessive rryy occurs in only 1 out of 16 offspring."
+  },
+  {
+    "id": "c8-q055",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "What happens if you cross a pure tall round-seeded plant (TTRR) with a pure dwarf wrinkled-seeded plant (ttrr)? What is the F1 genotype and phenotype?",
+    "options": [
+      "TTRR, Tall Round",
+      "ttRR, Dwarf Round",
+      "TtRr, Tall Round",
+      "Ttrr, Tall Wrinkled"
+    ],
+    "correctIndex": 2,
+    "explanation": "TTRR produces TR gametes and ttrr produces tr gametes; F1 is TtRr (Tall and Round)."
+  },
+  {
+    "id": "c8-q056",
+    "chapterId": 8,
+    "topic": "How Traits Get Expressed (Genes & Proteins)",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "What happens if a mutation alters a gene sequence so it produces a completely non-functional enzyme in a biochemical pathway?",
+    "options": [
+      "The biochemical reaction slows or stops, manifesting the recessive phenotype if the second allele is also non-functional",
+      "The cell becomes prokaryotic",
+      "Another chromosome replaces it",
+      "The dominant trait strengthens"
+    ],
+    "correctIndex": 0,
+    "explanation": "A recessive phenotype typically appears when both alleles fail to produce adequate functional enzyme."
+  },
+  {
+    "id": "c8-q057",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of chromosomes in human males is NOT a perfect matched pair in size and gene content?",
+    "options": [
+      "Pair 11",
+      "Pair 23 (X and Y sex chromosomes)",
+      "Pair 1",
+      "Pair 21"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 22 pairs of autosomes are matched, while the 23rd pair in males consists of a normal X and a mismatched shorter Y chromosome."
+  },
+  {
+    "id": "c8-q058",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "All human children inherit an X chromosome from their mother regardless of whether they are boys or girls.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Mother (XX) only produces X-bearing ova, so every child gets one maternal X chromosome."
+  },
+  {
+    "id": "c8-q059",
+    "chapterId": 8,
+    "topic": "Accumulation of Variation & Inherited Traits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During sexual reproduction, which event halves the chromosome number to prevent doubling every generation?",
+    "options": [
+      "Budding",
+      "Mitosis",
+      "Binary fission",
+      "Meiosis (reduction division) during germ-cell formation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Meiosis reduces diploid (2n) germ cells to haploid (n) gametes."
+  },
+  {
+    "id": "c8-q060",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is NOT one of the 7 contrasting traits studied by Mendel in pea plants?",
+    "options": [
+      "Seed shape (Round/Wrinkled)",
+      "Pod colour (Green/Yellow)",
+      "Leaf size (Large/Small)",
+      "Stem height (Tall/Dwarf)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mendel studied height, flower colour, flower position, pod shape, pod colour, seed shape, and seed colour—not leaf size."
+  },
+  {
+    "id": "c8-q061",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "If a tall pea plant (Tt) is crossed with a dwarf pea plant (tt), what percentage of the progeny will be dwarf?",
+    "options": [
+      "50%",
+      "75%",
+      "0%",
+      "25%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tt × tt gives 50% Tt (tall) and 50% tt (dwarf)."
+  },
+  {
+    "id": "c8-q062",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which law states that alleles of two or more different genes get sorted into gametes independently of one another?",
+    "options": [
+      "Law of Conservation",
+      "Law of Segregation",
+      "Law of Independent Assortment",
+      "Law of Dominance"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mendel's Law of Independent Assortment applies to genes on separate chromosomes."
+  },
+  {
+    "id": "c8-q063",
+    "chapterId": 8,
+    "topic": "How Traits Get Expressed (Genes & Proteins)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why do children resemble both their mother and father yet look slightly different from either?",
+    "options": [
+      "Nutrition creates DNA",
+      "Only dominant traits are copied",
+      "Each child inherits a unique combination of one copy of every chromosome from each parent",
+      "Chromosomes disappear"
+    ],
+    "correctIndex": 2,
+    "explanation": "Independent maternal and paternal chromosome sorting creates novel blends of parental traits."
+  },
+  {
+    "id": "c8-q064",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "In turtles, eggs incubated at warmer temperatures (~31–33 °C) hatch mostly as females while cooler temperatures yield males. What does this illustrate?",
+    "options": [
+      "Turtles have XY chromosomes like humans",
+      "Temperature mutates parents",
+      "Turtles lack DNA",
+      "Environmental cues can determine biological sex in certain species"
+    ],
+    "correctIndex": 3,
+    "explanation": "Reptiles like turtles and crocodiles exhibit temperature-dependent sex determination."
+  },
+  {
+    "id": "c8-q065",
+    "chapterId": 8,
+    "topic": "Accumulation of Variation & Inherited Traits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which factor ensures that all individuals of a species maintain the same characteristic number of chromosomes across generations?",
+    "options": [
+      "Spore formation",
+      "Mitosis in gametes",
+      "Meiosis to form haploid gametes + fertilisation restoring diploid number",
+      "Vegetative cutting"
+    ],
+    "correctIndex": 2,
+    "explanation": "Alternation of meiosis (2n -> n) and fertilisation (n + n -> 2n) keeps species chromosome count constant."
+  },
+  {
+    "id": "c8-q066",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When Mendel obtained 1,064 plants in one F2 monohybrid height experiment, roughly how many were tall vs short?",
+    "options": [
+      "900 tall, 164 short",
+      "1000 tall, 64 short",
+      "532 tall, 532 short",
+      "787 tall, 277 short (approx 3:1)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mendel's historical counts showed 787 tall and 277 dwarf plants—a 2.84:1 (~3:1) ratio."
+  },
+  {
+    "id": "c8-q067",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Mendel's Law of Segregation states that paired alleles separate during gamete formation.\nReason (R): Each gamete receives only one allele from each pair.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Segregation ensures pure gametes carrying a single allele per trait."
+  },
+  {
+    "id": "c8-q068",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "In a cross between Yellow Round (YYRR) and Green Wrinkled (yyrr) peas, if 1,600 F2 seeds are harvested, how many are expected to show recombinant phenotypes (Yellow Wrinkled + Green Round)?",
+    "options": [
+      "1200",
+      "100",
+      "900",
+      "600 (300 + 300)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Recombinants occupy 3/16 + 3/16 = 6/16 of F2 progeny; (6/16) × 1600 = 600 seeds."
+  },
+  {
+    "id": "c8-q069",
+    "chapterId": 8,
+    "topic": "How Traits Get Expressed (Genes & Proteins)",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "A single change in DNA sequence can change the structure of the protein it codes for.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Altered DNA blueprints can change amino acid sequences, altering protein/enzyme efficiency."
+  },
+  {
+    "id": "c8-q070",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the 22 pairs of chromosomes that are identical in shape and size in both human males and females called?",
+    "options": [
+      "Allosomes",
+      "Plasmids",
+      "Sex chromosomes",
+      "Autosomes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Autosomes (pairs 1–22) govern somatic traits identically in both sexes; pair 23 comprises sex chromosomes."
+  },
+  {
+    "id": "c8-q071",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which cross is used to determine whether a tall pea plant is homozygous (TT) or heterozygous (Tt)?",
+    "options": [
+      "Crossing with red flower",
+      "Crossing it with a homozygous recessive dwarf plant (tt) (Test cross)",
+      "Selfing twice blindly",
+      "Crossing it with another TT"
+    ],
+    "correctIndex": 1,
+    "explanation": "With tt, TT produces 100% tall offspring while Tt produces 50% tall and 50% dwarf."
+  },
+  {
+    "id": "c8-q072",
+    "chapterId": 8,
+    "topic": "Accumulation of Variation & Inherited Traits",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which type of variation has a higher chance of helping a bacterium survive sudden boiling-like pond warming?",
+    "options": [
+      "Slower division",
+      "Loss of flagella",
+      "Larger cell wall",
+      "Heat-tolerance variation"
+    ],
+    "correctIndex": 3,
+    "explanation": "NCERT illustrates how heat-resistant bacterial variants survive a temperature rise while non-resistant ones perish."
+  },
+  {
+    "id": "c8-q073",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which F2 phenotype in Mendel's dihybrid cross appears in the highest proportion (9/16)?",
+    "options": [
+      "Wrinkled Yellow",
+      "Round Yellow",
+      "Round Green",
+      "Wrinkled Green"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both dominant traits together (Round Yellow) constitute 9 out of 16 combinations."
+  },
+  {
+    "id": "c8-q074",
+    "chapterId": 8,
+    "topic": "How Traits Get Expressed (Genes & Proteins)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why did Mendel NOT know about DNA or chromosomes when he discovered his laws in 1865?",
+    "options": [
+      "DNA and chromosomes had not yet been discovered as the physical carriers of 'factors' (genes)",
+      "Pea plants lack DNA",
+      "He never used a microscope",
+      "He worked only on animals"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mendel deduced abstract 'factors' mathematically decades before chromosomes and DNA were discovered."
+  },
+  {
+    "id": "c8-q075",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Which sex chromosome is absent in human females?",
+    "options": [
+      "Y chromosome",
+      "X chromosome",
+      "Autosome 21",
+      "Both X and Y"
+    ],
+    "correctIndex": 0,
+    "explanation": "Human females are XX and completely lack a Y chromosome."
+  },
+  {
+    "id": "c8-q076",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "If two heterozygous green-pod pea plants (Gg × Gg) are crossed, what fraction of offspring will have yellow pods (gg)?",
+    "options": [
+      "1/8",
+      "1/2",
+      "1/4",
+      "3/4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gg × Gg yields 1 GG : 2 Gg : 1 gg, so 1/4 (25%) are homozygous recessive yellow pods."
+  },
+  {
+    "id": "c8-q077",
+    "chapterId": 8,
+    "topic": "Accumulation of Variation & Inherited Traits",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Earlobes that hang freely are generally dominant over attached earlobes in humans.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Free earlobes represent the dominant allele and attached earlobes represent the recessive allele."
+  },
+  {
+    "id": "c8-q078",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "assertion-reason",
+    "difficulty": "hard",
+    "question": "Assertion (A): Mendel's dihybrid cross (RRYY x rryy) produced four different phenotypes in the F2 generation in a 9:3:3:1 ratio.\nReason (R): In the F2 generation of a dihybrid cross, round-yellow and wrinkled-green traits always remain tightly linked together and never form new combinations.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "A is true, but R is false because traits assort independently, forming recombinant phenotypes (round-green and wrinkled-yellow) alongside parental types."
+  },
+  {
+    "id": "c8-q079",
+    "chapterId": 8,
+    "topic": "How Traits Get Expressed (Genes & Proteins)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In sexually reproducing organisms, how many copies of the gene for a trait are found in a single pollen grain?",
+    "options": [
+      "One",
+      "Two",
+      "Four",
+      "Zero"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pollen grains carry haploid male gametes containing only one allele (copy) of each gene."
+  },
+  {
+    "id": "c8-q080",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What determines the sex of a fertilised zygote in humans at the moment of conception?",
+    "options": [
+      "Mother's blood type",
+      "Season of birth",
+      "Age of the mother",
+      "Whether an X-carrying sperm or a Y-carrying sperm fertilises the X-carrying ovum"
+    ],
+    "correctIndex": 3,
+    "explanation": "X-sperm + X-egg -> XX (female); Y-sperm + X-egg -> XY (male)."
+  },
+  {
+    "id": "c8-q081",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What term did Mendel use for what we now call 'genes'?",
+    "options": [
+      "Chromatids",
+      "Factors",
+      "Ribosomes",
+      "Proteins"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mendel referred to inherited units as 'factors' passed cleanly from parents to offspring."
+  },
+  {
+    "id": "c8-q082",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "A pea plant with violet flowers is crossed with a white-flowered plant (vv). Out of 100 offspring, 48 are violet and 52 are white. What is the genotype of the violet parent?",
+    "options": [
+      "vv",
+      "VV",
+      "Vv",
+      "Cannot be determined"
+    ],
+    "correctIndex": 2,
+    "explanation": "Roughly 1:1 offspring ratio with a homozygous recessive (vv) proves the violet parent is heterozygous (Vv)."
+  },
+  {
+    "id": "c8-q083",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a dihybrid cross AaBb × AaBb, which genotype is homozygous dominant for BOTH traits?",
+    "options": [
+      "aabb",
+      "AAbb",
+      "AABB",
+      "AaBb"
+    ],
+    "correctIndex": 2,
+    "explanation": "AABB carries two dominant alleles for both traits."
+  },
+  {
+    "id": "c8-q084",
+    "chapterId": 8,
+    "topic": "How Traits Get Expressed (Genes & Proteins)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why must every cell maintain distinct maternal and paternal chromosome sets before gamete formation?",
+    "options": [
+      "To double cell size",
+      "So that each parent's genes can recombine and assort into new combinations during meiosis",
+      "To block enzymes",
+      "To make the nucleus heavier"
+    ],
+    "correctIndex": 1,
+    "explanation": "Holding pairs of chromosomes allows independent segregation of maternal and paternal traits into gametes."
+  },
+  {
+    "id": "c8-q085",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "In birds and reptiles, sex determination works identically to humans (XX female, XY male).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Some reptiles use temperature cues; humans use XX/XY."
+  },
+  {
+    "id": "c8-q086",
+    "chapterId": 8,
+    "topic": "Accumulation of Variation & Inherited Traits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement best explains why variations are useful for long-term species survival?",
+    "options": [
+      "Variations prevent reproduction",
+      "Variations stop mutations",
+      "All variations immediately make animals stronger",
+      "A diverse pool of variations increases the odds that some individuals survive unexpected environmental shifts"
+    ],
+    "correctIndex": 3,
+    "explanation": "Genetic diversity buffers populations against environmental catastrophes or diseases."
+  },
+  {
+    "id": "c8-q087",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In pea plants, if 'R' stands for round seeds and 'r' for wrinkled seeds, what will be the phenotype of 'Rr'?",
+    "options": [
+      "Wrinkled",
+      "Round",
+      "Oval",
+      "Half-wrinkled"
+    ],
+    "correctIndex": 1,
+    "explanation": "Since R is dominant over r, heterozygous Rr seeds appear round."
+  },
+  {
+    "id": "c8-q088",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "When pure-bred tall (TT) pea plants are crossed with pure-bred short (tt) plants, why did short plants reappear in F2 after disappearing completely in F1?",
+    "options": [
+      "Tallness weakened in F2",
+      "Shortness mutated back randomly",
+      "F1 plants were heterozygous (Tt) and passed the recessive 't' allele to gametes, so 25% F2 inherited 't' from both gametes (tt)",
+      "Water shortage stunted F2"
+    ],
+    "correctIndex": 2,
+    "explanation": "The recessive allele was masked in F1 (Tt), not destroyed, and segregated in F2."
+  },
+  {
+    "id": "c8-q089",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many offspring phenotypes are seen when two traits assort independently in an F2 dihybrid cross?",
+    "options": [
+      "9",
+      "4",
+      "3",
+      "2"
+    ],
+    "correctIndex": 1,
+    "explanation": "4 distinct phenotypes appear in the 9:3:3:1 ratio."
+  },
+  {
+    "id": "c8-q090",
+    "chapterId": 8,
+    "topic": "How Traits Get Expressed (Genes & Proteins)",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "If a couple of tall parents has a short child, what must the parents' genotypes be (assuming tall T is dominant over short t)?",
+    "options": [
+      "One TT and one tt",
+      "Both tt",
+      "Both Tt (heterozygous)",
+      "Both TT"
+    ],
+    "correctIndex": 2,
+    "explanation": "For a recessive tt child to inherit 't' from both parents while both parents are tall, both must be Tt."
+  },
+  {
+    "id": "c8-q091",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which parent passes on the Y chromosome to a son?",
+    "options": [
+      "Father only",
+      "Mother only",
+      "Neither parent",
+      "Either parent"
+    ],
+    "correctIndex": 0,
+    "explanation": "Only males carry a Y chromosome, so a son always inherits his Y chromosome from his father and X from his mother."
+  },
+  {
+    "id": "c8-q092",
+    "chapterId": 8,
+    "topic": "Accumulation of Variation & Inherited Traits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do siblings (except identical twins) look somewhat similar yet not identical?",
+    "options": [
+      "They have different parents",
+      "One gets only maternal DNA",
+      "They inherit different random combinations of their parents' 23 chromosome pairs",
+      "They live in different climates"
+    ],
+    "correctIndex": 2,
+    "explanation": "Independent assortment during meiosis produces millions of distinct egg and sperm combinations."
+  },
+  {
+    "id": "c8-q093",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which generation is obtained by self-pollinating the F1 generation?",
+    "options": [
+      "F2 generation",
+      "P generation",
+      "F0 generation",
+      "Clone generation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Selfing F1 hybrids produces the second filial (F2) generation."
+  },
+  {
+    "id": "c8-q094",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "In a dihybrid cross of RRYY × rryy, the F1 generation carries both dominant and recessive alleles for both traits.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. F1 has genotype RrYy, holding one dominant and one recessive allele for both seed shape and seed colour."
+  },
+  {
+    "id": "c8-q095",
+    "chapterId": 8,
+    "topic": "How Traits Get Expressed (Genes & Proteins)",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "What happens if an error in DNA copying changes the enzyme structure only slightly?",
+    "options": [
+      "Only RNA changes",
+      "All chromosomes vanish",
+      "The organism dies immediately",
+      "It introduces a mild heritable variation in the resulting trait"
+    ],
+    "correctIndex": 3,
+    "explanation": "Slight variations in DNA alter enzyme efficiency, generating natural trait diversity."
+  },
+  {
+    "id": "c8-q096",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of sex chromosomes is found in a zygote that will develop into a human female?",
+    "options": [
+      "XO",
+      "XX",
+      "XY",
+      "YY"
+    ],
+    "correctIndex": 1,
+    "explanation": "XX produces a female; XY produces a male."
+  },
+  {
+    "id": "c8-q097",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Who is known as the 'Father of Genetics' for formulating the basic laws of inheritance?",
+    "options": [
+      "Louis Pasteur",
+      "Robert Hooke",
+      "Charles Darwin",
+      "Gregor Johann Mendel"
+    ],
+    "correctIndex": 3,
+    "explanation": "Austrian monk and scientist Gregor Mendel discovered the foundational rules of heredity in pea plants."
+  },
+  {
+    "id": "c8-q098",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "If 640 plants are produced in the F2 generation of a dihybrid cross (RrYy × RrYy), how many will show BOTH recessive traits (wrinkled green)?",
+    "options": [
+      "120",
+      "160",
+      "40",
+      "360"
+    ],
+    "correctIndex": 2,
+    "explanation": "Double recessive (rryy) is 1/16 of total: 640 / 16 = 40 plants."
+  },
+  {
+    "id": "c8-q099",
+    "chapterId": 8,
+    "topic": "Accumulation of Variation & Inherited Traits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does a sugarcane plant raised from a stem cutting closely resemble its parent plant?",
+    "options": [
+      "Vegetative propagation is asexual and produces genetically identical clones (barring rare copy errors)",
+      "Sugarcane lacks genes",
+      "Stem cuttings undergo meiosis",
+      "Soil copies parent traits"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mitotic propagation copies the parent genome without sexual mixing."
+  },
+  {
+    "id": "c8-q100",
+    "chapterId": 8,
+    "topic": "How Traits Get Expressed (Genes & Proteins)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement is true about dominant and recessive alleles?",
+    "options": [
+      "Dominant allele expresses its trait in both homozygous (TT) and heterozygous (Tt) states; recessive expresses only in homozygous (tt)",
+      "Dominant allele destroys recessive allele physically",
+      "Recessive alleles are never passed to children",
+      "Dominant alleles are always commoner in every population"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dominance refers to expression in heterozygotes, not physical destruction or population frequency."
+  },
+  {
+    "id": "c8-q101",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "From whom does a human male inherit his X chromosome?",
+    "options": [
+      "Mother",
+      "Father",
+      "Either parent",
+      "Grandfather only"
+    ],
+    "correctIndex": 0,
+    "explanation": "A male (XY) must receive his Y chromosome from his father and therefore always inherits his single X chromosome from his mother."
+  },
+  {
+    "id": "c8-q102",
+    "chapterId": 8,
+    "topic": "Mendel's Monohybrid Cross & Laws",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Mendel's laws apply only to pea plants and not to animals or humans.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. The fundamental principles of segregation and dominance apply across sexually reproducing eukaryotes including humans."
+  },
+  {
+    "id": "c8-q103",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which gamete CANNOT be produced by a pea plant of genotype TtRr?",
+    "options": [
+      "TR",
+      "Tr",
+      "Tt",
+      "tR"
+    ],
+    "correctIndex": 2,
+    "explanation": "A gamete must receive one allele per gene (one of T/t and one of R/r), so 'Tt' is impossible in a normal haploid gamete."
+  },
+  {
+    "id": "c8-q104",
+    "chapterId": 8,
+    "topic": "Accumulation of Variation & Inherited Traits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which term refers to alternative forms of the same gene controlling contrasting expressions of a character (e.g. T and t)?",
+    "options": [
+      "Autosomes",
+      "Zygotes",
+      "Chromatids",
+      "Alleles"
+    ],
+    "correctIndex": 3,
+    "explanation": "Contrasting versions of a gene at the same locus are called alleles."
+  },
+  {
+    "id": "c8-q105",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE SQP Pattern",
+    "isImportant": true,
+    "question": "Contrast the genetic sex-determination mechanism in humans with temperature-dependent sex determination in some reptiles.",
+    "options": [
+      "Humans use temperature",
+      "Reptiles lack DNA",
+      "Humans determine sex genetically at fertilisation via X/Y sperm, whereas reptiles like certain turtles/crocodiles determine sex by egg incubation temperature",
+      "Both use X and Y chromosomes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Humans rely strictly on XX/XY chromosomal inheritance, while some reptiles rely on environmental thermal cues."
+  }
+]

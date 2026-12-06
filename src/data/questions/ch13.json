@@ -1,0 +1,1686 @@
+[
+  {
+    "id": "c13-q001",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is an example of a human-made (artificial) ecosystem?",
+    "options": [
+      "Forest",
+      "Crop field (and aquarium)",
+      "Lake",
+      "Pond"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gardens, crop fields, and aquariums are engineered and maintained by humans, unlike natural forests, ponds, and lakes."
+  },
+  {
+    "id": "c13-q002",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair lists ONLY abiotic components of an ecosystem?",
+    "options": [
+      "Herbivores and carnivores",
+      "Plants and bacteria",
+      "Fungi and earthworms",
+      "Temperature, rainfall, wind, soil, and minerals"
+    ],
+    "correctIndex": 3,
+    "explanation": "Abiotic components are non-living physical and chemical factors; plants, animals, and microbes are biotic."
+  },
+  {
+    "id": "c13-q003",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which organisms belong to the 'producers' (autotrophs) group in a pond or terrestrial ecosystem?",
+    "options": [
+      "Green plants and certain photosynthetic blue-green algae (cyanobacteria)",
+      "Lions and hawks",
+      "Deer and rabbits",
+      "Fungi and bacteria"
+    ],
+    "correctIndex": 0,
+    "explanation": "Producers synthesise organic sugars from inorganic CO2 and water using solar energy."
+  },
+  {
+    "id": "c13-q004",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the crucial ecological role of decomposers (bacteria and fungi) in any ecosystem?",
+    "options": [
+      "They produce sunlight",
+      "They deplete ozone",
+      "They break down dead remains and wastes into simple inorganic substances that return to soil for reuse by plants",
+      "They eat only living lions"
+    ],
+    "correctIndex": 2,
+    "explanation": "Without decomposers, dead organic matter would pile up and mineral nutrients would stay locked away from plants."
+  },
+  {
+    "id": "c13-q005",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why does an aquarium have to be cleaned periodically, whereas natural ponds or lakes do not?",
+    "options": [
+      "Ponds use chlorine",
+      "An aquarium is an incomplete artificial ecosystem lacking natural decomposers and self-sustaining nutrient recycling",
+      "Ponds have no fish",
+      "Aquarium glass creates waste"
+    ],
+    "correctIndex": 1,
+    "explanation": "Natural ponds contain rich decomposer communities and balanced food webs that recycle wastes continuously."
+  },
+  {
+    "id": "c13-q006",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Every ecosystem consists of interacting biotic (living) and abiotic (non-living) components.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Together they form a functional self-sustaining ecological unit."
+  },
+  {
+    "id": "c13-q007",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Decomposers play an indispensable role in natural ecosystems.\nReason (R): Decomposers convert inorganic soil minerals directly into sunlight energy for herbivores.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "A is true, while R is false because decomposers break down dead complex organic matter into simple inorganic nutrients in soil; they do not generate sunlight energy."
+  },
+  {
+    "id": "c13-q008",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following constitutes a valid food chain? (NCERT Ex 13.2)",
+    "options": [
+      "Grass, goat and human",
+      "Goat, cow and elephant",
+      "Grass, fish and goat",
+      "Grass, wheat and mango"
+    ],
+    "correctIndex": 0,
+    "explanation": "Grass (producer) -> Goat (primary consumer/herbivore) -> Human (secondary consumer/omnivore)."
+  },
+  {
+    "id": "c13-q009",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a grassland food chain (Grass -> Grasshopper -> Frog -> Snake -> Eagle), which trophic level does the Frog occupy?",
+    "options": [
+      "First trophic level (T1)",
+      "Second trophic level (T2)",
+      "Third trophic level (T3 / secondary consumer)",
+      "Fourth trophic level (T4)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Grass = T1 (producer); Grasshopper = T2 (primary consumer); Frog = T3 (secondary consumer / small carnivore)."
+  },
+  {
+    "id": "c13-q010",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are green plants always placed at the first trophic level (T1) of every grazing food chain?",
+    "options": [
+      "They are largest",
+      "They move slowly",
+      "They capture solar energy and convert inorganic matter into chemical food energy for all other levels",
+      "They eat insects"
+    ],
+    "correctIndex": 2,
+    "explanation": "Autotrophic producers form the energetic base of food chains."
+  },
+  {
+    "id": "c13-q011",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is a 'food web', and why does it make an ecosystem more stable than an isolated single food chain?",
+    "options": [
+      "A network of interconnected food chains providing alternative food paths so removal of one species doesn't collapse the whole ecosystem",
+      "A spider's net",
+      "A single linear chain",
+      "A list of abiotic factors"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because most organisms eat and are eaten by multiple species, branching food webs buffer ecosystems against population fluctuations."
+  },
+  {
+    "id": "c13-q012",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Approximately what percentage of solar energy falling on terrestrial green leaves is captured and converted into food energy?",
+    "options": [
+      "90%",
+      "50%",
+      "1%",
+      "10%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Green plants capture only about 1% of incident sunlight energy; the 10% rule applies between subsequent trophic transfers."
+  },
+  {
+    "id": "c13-q013",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What would happen if all organisms in ONE trophic level (say all frogs in Grass -> Grasshopper -> Frog -> Snake) were completely killed?",
+    "options": [
+      "Snakes would turn into herbivores",
+      "Grass would stop growing instantly",
+      "Grasshoppers would multiply unchecked destroying grass, while snakes would starve or decline—disrupting the whole chain",
+      "Ecosystem becomes healthier"
+    ],
+    "correctIndex": 2,
+    "explanation": "NCERT Intext: Every trophic link regulates both prey below it and predators above it."
+  },
+  {
+    "id": "c13-q014",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "In which category of consumers are humans, bears, and crows placed because they eat both plant and animal foods?",
+    "options": [
+      "Herbivores",
+      "Carnivores",
+      "Decomposers",
+      "Omnivores"
+    ],
+    "correctIndex": 3,
+    "explanation": "Omnivores feed across multiple trophic levels (both producers and consumers)."
+  },
+  {
+    "id": "c13-q015",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "In a typical terrestrial ecosystem, the number of top carnivores (T4) is much larger than the number of green plant producers (T1).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Due to 90% energy loss at each trophic step, the number of organisms generally decreases sharply from producers (T1) to top carnivores (T4)."
+  },
+  {
+    "id": "c13-q016",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Who proposed the 10% law of energy transfer across trophic levels in an ecosystem?",
+    "options": [
+      "Charles Darwin",
+      "Louis Pasteur",
+      "Raymond Lindeman (1942)",
+      "Gregor Mendel"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lindeman's 10% law states only ~10% of organic energy at one trophic level transfers to the next level's biomass."
+  },
+  {
+    "id": "c13-q017",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is the flow of energy in a food chain strictly UNIDIRECTIONAL?",
+    "options": [
+      "Water flows downhill",
+      "Plants eat carnivores",
+      "Sun rotates",
+      "Energy captured by autotrophs cannot revert to solar input, and energy passed to herbivores never returns to plants; heat lost at each step cannot be reused"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unlike mineral nutrients (which cycle), energy dissipates continuously as unusable heat."
+  },
+  {
+    "id": "c13-q018",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If 10,000 J of solar energy falls on green plants, and plants capture 1% of it, how much energy is available to a hawk in the chain: Plants -> Deer -> Hawk? (3-step chain)",
+    "options": [
+      "100 J",
+      "10 J",
+      "1000 J",
+      "1 J"
+    ],
+    "correctIndex": 3,
+    "explanation": "Plants capture 1% of 10,000 J = 100 J (T1). By the 10% law, Deer (T2) gets 10 J and Hawk (T3) gets 1 J."
+  },
+  {
+    "id": "c13-q019",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the food chain Grass -> Insect -> Frog -> Snake -> Hawk, if 5 J of energy is available to the Hawk, how much energy was present at the Producer (Grass) level?",
+    "options": [
+      "50,000 J",
+      "50 J",
+      "5,000 J",
+      "500 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "Working backwards by ×10 each step: Hawk 5 J <- Snake 50 J <- Frog 500 J <- Insect 5,000 J <- Grass 50,000 J."
+  },
+  {
+    "id": "c13-q020",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why do food chains generally have only 3 or 4 trophic steps?",
+    "options": [
+      "Because ~90% of energy is lost at every transfer, so very little usable energy remains after 4 steps",
+      "Earth is too small",
+      "Sun shines only 12 hours",
+      "Animals refuse to eat more"
+    ],
+    "correctIndex": 0,
+    "explanation": "Steep energy loss (~90% per step) prevents ecosystems from sustaining long food chains beyond 4–5 levels."
+  },
+  {
+    "id": "c13-q021",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "If 20,000 J of energy is already stored in Producers (T1), how much energy reaches Tertiary Consumers (T4)?",
+    "options": [
+      "20 J",
+      "2000 J",
+      "2 J",
+      "200 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "T1 (20,000 J) -> T2 (2,000 J) -> T3 (200 J) -> T4 (20 J)."
+  },
+  {
+    "id": "c13-q022",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "About 90% of the energy consumed at a trophic level is used for the organism's own life processes (respiration, movement, growth) or lost as heat.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Only ~10% is converted into new body tissue available to the next consumer."
+  },
+  {
+    "id": "c13-q023",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Longer food chains with five or six trophic levels capture more usable solar energy for top carnivores than short two-step chains.\nReason (R): Approximately 90% of available energy is lost at each trophic transfer according to the 10% law.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 3,
+    "explanation": "A is false because shorter food chains retain much more energy, whereas very little energy remains after four or five trophic steps. R is true."
+  },
+  {
+    "id": "c13-q024",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is 'biological magnification' (biomagnification)?",
+    "options": [
+      "Growing giant vegetables with manure",
+      "Enlargement of cells under microscope",
+      "Increase of oxygen in rivers",
+      "Progressive increase in concentration of harmful non-biodegradable chemicals (like DDT/pesticides) at each higher trophic level"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because non-biodegradable toxins cannot be metabolised or excreted, they accumulate at ever higher concentrations up the food chain."
+  },
+  {
+    "id": "c13-q025",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In an aquatic food chain: Water (0.002 ppm DDT) -> Zooplankton -> Small fish -> Large fish -> Fish-eating birds, which organism contains the HIGHEST concentration of DDT?",
+    "options": [
+      "Small fish",
+      "Fish-eating birds (top trophic level)",
+      "Zooplankton",
+      "Large fish"
+    ],
+    "correctIndex": 1,
+    "explanation": "Top carnivores/omnivores at the highest trophic level accumulate maximum toxin concentration."
+  },
+  {
+    "id": "c13-q026",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do human beings often suffer the highest levels of pesticide accumulation in agricultural ecosystems?",
+    "options": [
+      "Humans drink less water",
+      "Humans lack kidneys",
+      "Humans occupy the top trophic level in most terrestrial food chains",
+      "Humans spray pesticides on themselves"
+    ],
+    "correctIndex": 2,
+    "explanation": "Accumulated toxins from grains, vegetables, milk, and meat concentrate most heavily in humans at the top."
+  },
+  {
+    "id": "c13-q027",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why cannot washing vegetables or peeling fruit completely eliminate pesticide danger according to NCERT?",
+    "options": [
+      "Boiling destroys vitamins",
+      "Systemic pesticides absorbed from soil and irrigation water enter plant tissues internally and cannot be washed off the surface",
+      "Soap reacts with DDT",
+      "Water turns pesticides poisonous"
+    ],
+    "correctIndex": 1,
+    "explanation": "Plants take up dissolved pesticides alongside water and minerals from soil into their tissues."
+  },
+  {
+    "id": "c13-q028",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Biological magnification occurs primarily with biodegradable organic wastes like vegetable peels.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Biodegradable substances break down naturally; biomagnification happens with persistent non-biodegradable chemicals like DDT and heavy metals."
+  },
+  {
+    "id": "c13-q029",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the chemical formula of ozone, and in which atmospheric layer is the protective ozone shield located?",
+    "options": [
+      "O3, Stratosphere",
+      "O4, Mesosphere",
+      "O2, Troposphere",
+      "CO3, Thermosphere"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ozone (O3) forms a protective shield in the upper atmosphere (stratosphere)."
+  },
+  {
+    "id": "c13-q030",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How does ozone form naturally in the upper atmosphere?",
+    "options": [
+      "From nitrogen lightning only",
+      "From plant respiration",
+      "High-energy UV radiation splits O2 molecules into free oxygen atoms (O), which then combine with O2 to form O3",
+      "By burning coal"
+    ],
+    "correctIndex": 2,
+    "explanation": "O2 --UV--> O + O; then O + O2 -> O3."
+  },
+  {
+    "id": "c13-q031",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which harmful radiation from the Sun does the stratospheric ozone layer shield Earth from?",
+    "options": [
+      "Ultraviolet (UV) radiation",
+      "Radio waves",
+      "Visible green light",
+      "Infrared warmth"
+    ],
+    "correctIndex": 0,
+    "explanation": "Excessive UV radiation damages DNA, causing skin cancer, cataracts, and harm to crops and plankton."
+  },
+  {
+    "id": "c13-q032",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which synthetic chemical group used in older refrigerators and fire extinguishers is the major culprit behind ozone layer depletion?",
+    "options": [
+      "Methane",
+      "Chlorofluorocarbons (CFCs)",
+      "Nitrogen gas",
+      "Carbon dioxide"
+    ],
+    "correctIndex": 1,
+    "explanation": "CFCs rise to the stratosphere where UV breaks off chlorine radicals that catalytically destroy thousands of O3 molecules."
+  },
+  {
+    "id": "c13-q033",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In which year did the United Nations Environment Programme (UNEP) forge an international agreement to freeze CFC production at 1986 levels?",
+    "options": [
+      "2005",
+      "1987",
+      "1972",
+      "1995"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 1987 UNEP Montreal Protocol froze CFC production and mandated CFC-free refrigerators worldwide."
+  },
+  {
+    "id": "c13-q034",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Contrast ozone's role at ground level (troposphere) vs high altitude (stratosphere):",
+    "options": [
+      "Deadly everywhere",
+      "Harmless at ground level; toxic in stratosphere",
+      "Deadly poison at ground level; vital UV shield in stratosphere",
+      "Beneficial everywhere"
+    ],
+    "correctIndex": 2,
+    "explanation": "NCERT notes ozone is a deadly poison near the surface, yet essential in the upper atmosphere to block UV rays."
+  },
+  {
+    "id": "c13-q035",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which group of items contains ONLY biodegradable substances? (NCERT Ex 13.1)",
+    "options": [
+      "Cake, wood and glass",
+      "Grass, wood and plastic",
+      "Grass, flowers and plastic",
+      "Fruit-peels, cake and lime-juice"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fruit-peels, cake, and lime-juice are natural organic substances readily broken down by microbial enzymes, whereas plastic and glass are non-biodegradable."
+  },
+  {
+    "id": "c13-q036",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are plastic bags, glass bottles, and DDT non-biodegradable?",
+    "options": [
+      "They are too heavy",
+      "Bacteria eat them too fast",
+      "They dissolve in rain",
+      "Decomposer enzymes are specific in action and cannot break the synthetic chemical bonds in plastics and man-made polymers"
+    ],
+    "correctIndex": 3,
+    "explanation": "Biological enzymes recognise natural organic linkages (cellulose, starch, proteins) and fail to digest synthetic polymers."
+  },
+  {
+    "id": "c13-q037",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is an eco-friendly practice? (NCERT Ex 13.3)",
+    "options": [
+      "Switching off unnecessary lights and fans",
+      "Carrying cloth bags to put purchases in while shopping",
+      "All three practices (carrying cloth bags, switching off lights, and walking)",
+      "Walking to school instead of getting dropped on a motorised scooter"
+    ],
+    "correctIndex": 2,
+    "explanation": "Reducing plastic bags, conserving electricity, and cutting fossil fuel use are all eco-friendly practices."
+  },
+  {
+    "id": "c13-q038",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why were disposable clay cups (kulhads) abandoned in Indian trains in favour of disposable paper cups?",
+    "options": [
+      "Making millions of clay kulhads daily caused massive loss of fertile top-soil; paper cups are biodegradable without depleting topsoil",
+      "Paper cups last 100 years",
+      "Clay reacted with tea to form poison",
+      "Clay kulhads broke easily in wind"
+    ],
+    "correctIndex": 0,
+    "explanation": "NCERT explains that making clay kulhads on a massive scale resulted in the loss of fertile top-soil, whereas disposable paper cups avoid plastic and protect topsoil."
+  },
+  {
+    "id": "c13-q039",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Enzymes are specific in their action, which is why human digestive enzymes cannot digest coal even though both coal and bread contain carbon.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. NCERT uses this analogy to explain why microbial enzymes break down natural food wastes but not synthetic plastics."
+  },
+  {
+    "id": "c13-q040",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Depletion of the stratospheric ozone layer increases cases of skin cancer in humans.\nReason (R): Ozone absorbs harmful solar ultraviolet radiation before it reaches Earth's surface.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thinner ozone admits higher UV flux, damaging skin DNA."
+  },
+  {
+    "id": "c13-q041",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which organisms break down dead plants and animals AND act as nature's scavengers/recyclers?",
+    "options": [
+      "Tertiary consumers",
+      "Herbivores",
+      "Primary producers",
+      "Decomposers (saprotrophic bacteria and fungi)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Saprotrophic bacteria and fungi mineralise dead organic matter."
+  },
+  {
+    "id": "c13-q042",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Arrange these organisms into a correct 4-step aquatic food chain: Small fish, Phytoplankton, Stork/Kingfisher, Zooplankton.",
+    "options": [
+      "Zooplankton -> Phytoplankton -> Stork -> Small fish",
+      "Phytoplankton -> Zooplankton -> Small fish -> Stork",
+      "Stork -> Small fish -> Zooplankton -> Phytoplankton",
+      "Small fish -> Phytoplankton -> Zooplankton -> Stork"
+    ],
+    "correctIndex": 1,
+    "explanation": "Microscopic photosynthetic phytoplankton are T1 producers, followed by zooplankton (T2), small fish (T3), and fish-eating birds (T4)."
+  },
+  {
+    "id": "c13-q043",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "In a given ecosystem, suppose 50,000 J of solar energy hits a cornfield. Corn plants convert 1% to food. If cattle eat the corn and humans eat beef, how much energy reaches humans vs if humans ate the corn directly?",
+    "options": [
+      "5 J via beef vs 50 J directly",
+      "50 J via beef vs 500 J directly",
+      "Both give 500 J",
+      "500 J via beef vs 5000 J directly"
+    ],
+    "correctIndex": 0,
+    "explanation": "Corn captures 1% of 50,000 J = 500 J. Direct (Corn -> Human): 10% of 500 = 50 J. Via beef (Corn -> Cattle -> Human): 500 -> 50 -> 5 J!"
+  },
+  {
+    "id": "c13-q044",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do persistent pesticides like DDT enter aquatic food chains in farmland areas?",
+    "options": [
+      "Fish breathe DDT from air",
+      "Rainwater runoff washes pesticides from crop fields into nearby ponds, rivers, and lakes",
+      "Sun creates DDT in water",
+      "Clouds rain DDT naturally"
+    ],
+    "correctIndex": 1,
+    "explanation": "Agricultural runoff carries persistent chemicals into water bodies where algae/plankton absorb them."
+  },
+  {
+    "id": "c13-q045",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which waste disposal practice separates kitchen vegetable peels from plastic wrappers and metal cans at home?",
+    "options": [
+      "Burying plastic in garden",
+      "Open burning",
+      "Dumping in rivers",
+      "Segregation at source into biodegradable (wet) and non-biodegradable (dry) bins"
+    ],
+    "correctIndex": 3,
+    "explanation": "Source segregation allows wet waste to be composted into manure while dry plastics/metals are recycled."
+  },
+  {
+    "id": "c13-q046",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which organism in a garden ecosystem is a primary consumer (herbivore)?",
+    "options": [
+      "Rose plant",
+      "Eagle",
+      "Grasshopper / Caterpillar",
+      "Frog"
+    ],
+    "correctIndex": 2,
+    "explanation": "Grasshoppers and caterpillars feed directly on green plant leaves (T1), placing them at T2."
+  },
+  {
+    "id": "c13-q047",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why can't an organism like a snake or hawk be placed at the first trophic level?",
+    "options": [
+      "They are too fast",
+      "They are heterotrophs incapable of converting solar energy and inorganic CO2/H2O into food",
+      "They live in trees",
+      "They lack chloroplasts only at night"
+    ],
+    "correctIndex": 1,
+    "explanation": "Only autotrophic producers occupy T1."
+  },
+  {
+    "id": "c13-q048",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Energy in an ecosystem is recycled repeatedly back from top carnivores to plants, whereas matter flows in one direction only.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Matter (nutrients) is recycled between living organisms and soil/air, whereas energy flows unidirectionally from the Sun through trophic levels and is lost as heat."
+  },
+  {
+    "id": "c13-q049",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "Suppose a pond has 0.01 ppm pesticide in water, 0.2 ppm in plankton, 4 ppm in small fish, and 25 ppm in pelicans. What does this trend illustrate?",
+    "options": [
+      "Decomposition",
+      "Energy pyramid",
+      "Biological magnification",
+      "Ozone formation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Steady rise in chemical concentration up successive trophic levels is biological magnification."
+  },
+  {
+    "id": "c13-q050",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "How can individuals reduce the problem of non-biodegradable waste generation at home?",
+    "options": [
+      "Flush wrappers down drains",
+      "Follow the 3Rs/5Rs—Refuse single-use plastics, Reduce, Reuse, Repurpose, and Recycle dry wastes",
+      "Burn plastics in backyard",
+      "Buy more packaged water"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refusing disposable plastics, reusing containers, and recycling dry waste cut landfill and environmental pollution."
+  },
+  {
+    "id": "c13-q051",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which group of organisms converts inorganic nutrients into organic biomass?",
+    "options": [
+      "Carnivores",
+      "Decomposers",
+      "Herbivores",
+      "Producers (Autotrophs)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Autotrophs fix inorganic carbon and mineral salts into carbohydrates, proteins, and fats."
+  },
+  {
+    "id": "c13-q052",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a food web, if a frog feeds on both grasshoppers and beetles, what happens to the hawk population if grasshoppers vanish but beetles remain?",
+    "options": [
+      "Hawks eat grass",
+      "Food web flexibility lets frogs rely on beetles, buffering hawks from immediate starvation",
+      "Hawks vanish immediately",
+      "Beetles turn into frogs"
+    ],
+    "correctIndex": 1,
+    "explanation": "Alternative feeding pathways in food webs maintain ecosystem resilience."
+  },
+  {
+    "id": "c13-q053",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are organisms at higher trophic levels fewer in number than producers?",
+    "options": [
+      "They hide better",
+      "Producers reproduce slower",
+      "Less energy reaches higher levels (10% per step), supporting far smaller populations",
+      "Top predators live underwater"
+    ],
+    "correctIndex": 2,
+    "explanation": "Energy availability narrows sharply up the ecological pyramid."
+  },
+  {
+    "id": "c13-q054",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Pesticides sprayed on crops to kill pests can harm fish-eating birds many kilometres away.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Runoff enters waterways and biomagnifies through fish into fish-eating birds."
+  },
+  {
+    "id": "c13-q055",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What did the 1980s satellite measurements over Antarctica reveal about the ozone layer?",
+    "options": [
+      "UV rays stopped completely",
+      "Ozone tripled in thickness",
+      "Ozone turned blue",
+      "A sharp drop (thinning/'ozone hole') in stratospheric ozone concentration linked to CFC emissions"
+    ],
+    "correctIndex": 3,
+    "explanation": "Severe ozone thinning over Antarctica spurred the 1987 Montreal Protocol."
+  },
+  {
+    "id": "c13-q056",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In an artificial aquarium, why do we add an aerator (air pump) and aquatic plants?",
+    "options": [
+      "To remove glass algae",
+      "To supply dissolved oxygen for fish respiration and absorb CO2 via photosynthesis",
+      "To make fish swim faster",
+      "To heat the water"
+    ],
+    "correctIndex": 1,
+    "explanation": "Plants and aerators maintain dissolved oxygen balance in closed aquariums."
+  },
+  {
+    "id": "c13-q057",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is each step or level of a food chain where transfer of energy takes place called?",
+    "options": [
+      "Habitat",
+      "Trophic level",
+      "Niche",
+      "Biome"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each feeding step in a food chain is a trophic level (T1, T2, T3, T4)."
+  },
+  {
+    "id": "c13-q058",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If 200 J of energy is available to secondary consumers (T3) in a food chain, how much solar energy originally fell on the producers (assuming 1% solar capture by producers)?",
+    "options": [
+      "2,000 J",
+      "20,000 J",
+      "200,000 J",
+      "2,000,000 J (20 lakh J)"
+    ],
+    "correctIndex": 3,
+    "explanation": "T3 = 200 J -> T2 = 2,000 J -> T1 (plants) = 20,000 J. Since 20,000 J is 1% of incident sunlight, total incident solar energy = 20,000 × 100 = 2,000,000 J."
+  },
+  {
+    "id": "c13-q059",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Which property of a chemical causes it to undergo biological magnification in food chains?",
+    "options": [
+      "Being non-biodegradable and fat-soluble/persistent so it is neither digested nor excreted easily",
+      "Bright colour",
+      "High evaporation rate",
+      "Rapid breakdown by bacteria"
+    ],
+    "correctIndex": 0,
+    "explanation": "Persistence and inability of organisms to break down or excrete the toxin lead to accumulation up trophic levels."
+  },
+  {
+    "id": "c13-q060",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which two gases/substances react in the presence of UV light in the stratosphere to keep the natural ozone layer balanced?",
+    "options": [
+      "O2 molecules and free oxygen atoms (O)",
+      "N2 and H2",
+      "SO2 and NH3",
+      "CO2 and H2O"
+    ],
+    "correctIndex": 0,
+    "explanation": "UV splits O2 into atomic O which combines with O2 to form O3 continuously."
+  },
+  {
+    "id": "c13-q061",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Without producers, no food chain can sustain itself even if decomposers are present.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Producers alone capture external solar energy to drive the entire ecosystem."
+  },
+  {
+    "id": "c13-q062",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which animals are classified as secondary consumers (T3)?",
+    "options": [
+      "Top eagles only",
+      "Green plants",
+      "Small carnivores like frogs, lizards, and foxes that feed on herbivores",
+      "Deer and goats"
+    ],
+    "correctIndex": 2,
+    "explanation": "Primary carnivores eating herbivores sit at the 3rd trophic level (T3)."
+  },
+  {
+    "id": "c13-q063",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Why do ecologists say energy pyramids are ALWAYS upright, never inverted?",
+    "options": [
+      "Because energy must decrease at every successive trophic transfer (~90% lost as heat), T1 always holds more energy than T2, T3, T4",
+      "Top carnivores sleep more",
+      "Plants are taller than animals",
+      "Sun shines from above"
+    ],
+    "correctIndex": 0,
+    "explanation": "By thermodynamics and the 10% law, each higher level strictly receives a fraction of the level below it."
+  },
+  {
+    "id": "c13-q064",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What happens when non-biodegradable heavy metals like mercury enter river ecosystems?",
+    "options": [
+      "They decompose in 2 days",
+      "They feed plants",
+      "They accumulate in algae -> small fish -> large fish -> humans (biomagnification)",
+      "They turn into oxygen"
+    ],
+    "correctIndex": 2,
+    "explanation": "Heavy metals persist and concentrate dangerously up aquatic food chains."
+  },
+  {
+    "id": "c13-q065",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does composting kitchen and garden waste help both waste management and agriculture?",
+    "options": [
+      "Creates plastic",
+      "Microbes decompose biodegradable matter into nutrient-rich natural manure, reducing landfill load",
+      "Kills soil bacteria",
+      "Releases CFCs"
+    ],
+    "correctIndex": 1,
+    "explanation": "Composting recycles organic waste safely back into fertile humus."
+  },
+  {
+    "id": "c13-q066",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a biotic component?",
+    "options": [
+      "Sunlight",
+      "Soil pH",
+      "Decomposer bacteria",
+      "Humidity"
+    ],
+    "correctIndex": 2,
+    "explanation": "Living bacteria are biotic; humidity, sunlight, and pH are abiotic."
+  },
+  {
+    "id": "c13-q067",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "In the food chain: Green plants -> Deer -> Tiger, if tigers are wiped out completely by poaching, what is the immediate consequence?",
+    "options": [
+      "Tigers reappear automatically",
+      "Grass grows taller forever",
+      "Plants turn into carnivores",
+      "Deer population explodes rapidly due to lack of predation, leading to overgrazing and eventual starvation/soil erosion"
+    ],
+    "correctIndex": 3,
+    "explanation": "Removing top predators destabilises herbivore populations and damages vegetation."
+  },
+  {
+    "id": "c13-q068",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a 4-level food chain, what fraction of producer (T1) energy reaches the 4th trophic level (T4)?",
+    "options": [
+      "1/1000 (0.1%)",
+      "1/10 (10%)",
+      "1/100 (1%)",
+      "1/10000 (0.01%)"
+    ],
+    "correctIndex": 0,
+    "explanation": "10% × 10% × 10% = 0.1% (1/1000) of T1 energy reaches T4."
+  },
+  {
+    "id": "c13-q069",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of these practices reduces pesticide biomagnification in food crops?",
+    "options": [
+      "Promoting integrated pest management, biological pest control, and biodegradable alternatives",
+      "Spraying double doses of DDT",
+      "Dumping chemicals in rivers",
+      "Burning leaves"
+    ],
+    "correctIndex": 0,
+    "explanation": "Biological and biodegradable pest control avoids persistent chemical accumulation."
+  },
+  {
+    "id": "c13-q070",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Electronic waste (e-waste) like discarded mobile phones and batteries should be thrown in wet compost pits.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. E-waste contains non-biodegradable toxic heavy metals (lead, cadmium, mercury) and must go to authorised e-waste recycling centres."
+  },
+  {
+    "id": "c13-q071",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why must we avoid adding large carnivorous fish along with small herbivores in a small home aquarium without separate feeding?",
+    "options": [
+      "Plants eat fish",
+      "Small fish grow larger",
+      "The predator will quickly consume all small fish in a confined artificial space, collapsing the tank balance",
+      "Water turns sour"
+    ],
+    "correctIndex": 2,
+    "explanation": "Artificial aquariums lack vast hiding refuges and rapid prey replenishment."
+  },
+  {
+    "id": "c13-q072",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which organism could occupy BOTH T3 (secondary consumer) and T4 (tertiary consumer) in a food web?",
+    "options": [
+      "Phytoplankton",
+      "Grass",
+      "Goat",
+      "Peacock or Snake (eating insects/herbivores OR eating frogs/mice)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Animals feeding across multiple consumer levels occupy different trophic positions depending on the specific chain."
+  },
+  {
+    "id": "c13-q073",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Where does the ~90% of energy that is NOT passed to the next trophic level go?",
+    "options": [
+      "Used in digestion, cellular respiration, movement, growth, reproduction, and lost to the environment as heat",
+      "Sent to the ozone layer",
+      "Stored in rocks",
+      "Converted back into sunlight"
+    ],
+    "correctIndex": 0,
+    "explanation": "Metabolic work and thermal dissipation consume ~90% of energy at each level."
+  },
+  {
+    "id": "c13-q074",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "Why is burning mixed municipal plastic waste in open dumps harmful to health and the environment?",
+    "options": [
+      "It turns plastic into compost",
+      "It creates ozone",
+      "Burning plastics releases toxic fumes (dioxins, CO, heavy metals) causing severe air pollution and respiratory illness",
+      "It cools the city"
+    ],
+    "correctIndex": 2,
+    "explanation": "Open burning of plastics emits carcinogenic and toxic pollutants."
+  },
+  {
+    "id": "c13-q075",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "How is ozone formed and why is its presence in the stratosphere crucial for life on Earth?",
+    "options": [
+      "Formed from CO2; warms poles",
+      "Formed from CFCs; creates rain",
+      "Formed by volcanoes; produces oxygen",
+      "Formed when UV splits O2 into O atoms that combine with O2 to give O3; absorbs lethal UV rays preventing skin cancer and DNA damage"
+    ],
+    "correctIndex": 3,
+    "explanation": "Stratospheric ozone acts as Earth's natural UV filter."
+  },
+  {
+    "id": "c13-q076",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which term describes organisms that feed on dead and decaying organic matter by secreting digestive enzymes externally?",
+    "options": [
+      "Parasites",
+      "Herbivores",
+      "Saprotrophs (decomposers)",
+      "Autotrophs"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fungi and saprotrophic bacteria digest dead biomass externally and recycle mineral ions."
+  },
+  {
+    "id": "c13-q077",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "In any food chain, the total biomass of top carnivores is typically much greater than the biomass of green plants.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Because energy shrinks by 90% per step, producer biomass far exceeds top-carnivore biomass."
+  },
+  {
+    "id": "c13-q078",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If 100 J of energy is available to a lion in the chain Plants -> Deer -> Lion, how much energy was available to the deer?",
+    "options": [
+      "100 J",
+      "1000 J",
+      "10,000 J",
+      "10 J"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lion (T3) gets 10% of Deer (T2), so Deer had 100 × 10 = 1000 J."
+  },
+  {
+    "id": "c13-q079",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which chemical was historically banned or heavily restricted worldwide after causing eggshell thinning in birds of prey via biomagnification?",
+    "options": [
+      "Sodium chloride",
+      "Urea",
+      "Baking soda",
+      "DDT"
+    ],
+    "correctIndex": 3,
+    "explanation": "DDT accumulated in top predatory birds, interfering with calcium metabolism and thinning eggshells."
+  },
+  {
+    "id": "c13-q080",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "List two environmental impacts of non-biodegradable plastic waste accumulation.",
+    "options": [
+      "Fertile soil enrichment and faster rain",
+      "Clogs urban drains causing flooding, chokes grazing stray animals/marine life, and persists in soil blocking water percolation",
+      "Produces oxygen",
+      "Increases ozone thickness"
+    ],
+    "correctIndex": 1,
+    "explanation": "Plastics persist for centuries, blocking drainage, harming wildlife, and degrading soil health."
+  },
+  {
+    "id": "c13-q081",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a natural terrestrial ecosystem?",
+    "options": [
+      "Crop field",
+      "Aquarium",
+      "Hydroponic greenhouse",
+      "Desert / Forest / Grassland"
+    ],
+    "correctIndex": 3,
+    "explanation": "Forests, deserts, and grasslands operate naturally without human engineering."
+  },
+  {
+    "id": "c13-q082",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a forest food chain, which trophic level has the MAXIMUM number of individuals?",
+    "options": [
+      "Producers (T1, trees/grasses)",
+      "Top carnivores (T4)",
+      "Primary consumers (T2)",
+      "Secondary consumers (T3)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Producers hold the maximum energy and generally support the largest base (in grasslands/ponds)."
+  },
+  {
+    "id": "c13-q083",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): The flow of energy through a terrestrial food chain is unidirectional.\nReason (R): Ozone (O3) is formed in the upper atmosphere when UV radiation splits molecular oxygen (O2).",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both A and R are true NCERT Ch 13 statements, but stratospheric ozone formation does not explain why ecosystem energy flow is unidirectional (energy lost as heat cannot return to autotrophs)."
+  },
+  {
+    "id": "c13-q084",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Why does an adult human consuming 1 kg of tuna/large predator fish ingest far more mercury/pesticide than consuming 1 kg of seaweed or rice from the same region?",
+    "options": [
+      "Rice has no water",
+      "Seaweed destroys mercury",
+      "Fish absorb sunlight",
+      "Tuna sits at T4/T5 and has biomagnified toxins from millions of plankton and smaller fish, whereas seaweed/rice sit at T1"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each trophic jump amplifies persistent toxin concentration per unit mass."
+  },
+  {
+    "id": "c13-q085",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which type of shopping bag is biodegradable AND reusable, helping curb landfill waste?",
+    "options": [
+      "PVC vinyl bag",
+      "Polystyrene foam box",
+      "Thin single-use polythene bag",
+      "Jute or cotton cloth bag"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cloth and jute bags are durable, reusable, and naturally biodegradable."
+  },
+  {
+    "id": "c13-q086",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "All green plants, algae, and chemosynthetic bacteria are classified as autotrophs/producers.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Autotrophs synthesise organic food from simple inorganic raw materials."
+  },
+  {
+    "id": "c13-q087",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which organism fits best in the missing trophic level: Grass -> _____ -> Snake -> Peacock?",
+    "options": [
+      "Eagle",
+      "Rat or Rabbit (primary consumer)",
+      "Shark",
+      "Lion"
+    ],
+    "correctIndex": 1,
+    "explanation": "A herbivore/primary consumer like a rat or rabbit bridges Grass (T1) and Snake (T3)."
+  },
+  {
+    "id": "c13-q088",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do most food chains rarely exceed 4 trophic levels?",
+    "options": [
+      "Energy diminishes ~10x at each step, leaving insufficient energy at T5",
+      "Animals dislike long chains",
+      "Sun sets early",
+      "Decomposers eat T5"
+    ],
+    "correctIndex": 0,
+    "explanation": "By T5, available energy drops to 0.01% of T1, unable to sustain viable predator populations."
+  },
+  {
+    "id": "c13-q089",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What replaced CFCs in modern eco-friendly refrigerators and air conditioners after the Montreal Protocol?",
+    "options": [
+      "Carbon monoxide",
+      "Lead vapour",
+      "DDT",
+      "Hydrofluorocarbons (HFCs) / hydrocarbons like isobutane that do not contain ozone-destroying chlorine"
+    ],
+    "correctIndex": 3,
+    "explanation": "Chlorine-free refrigerants avoid catalytic ozone destruction in the stratosphere."
+  },
+  {
+    "id": "c13-q090",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Biological magnification is highest at the producer level (T1) and lowest at top carnivores (T4).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. It is lowest at T1 and reaches maximum concentration at the top trophic level."
+  },
+  {
+    "id": "c13-q091",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If all decomposers disappeared from a forest overnight, what would happen within months?",
+    "options": [
+      "Rain would stop",
+      "Dead leaves, animal carcasses, and wastes would pile up undecayed while soil mineral nutrients would become depleted",
+      "Oxygen would vanish instantly",
+      "Trees would grow twice as tall"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nutrient locking and waste accumulation would choke plant growth and ecosystem health."
+  },
+  {
+    "id": "c13-q092",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What distinguishes a 'carnivore' from a 'herbivore'?",
+    "options": [
+      "Carnivores are decomposers",
+      "Herbivores make their own food",
+      "Carnivores eat only plants; herbivores eat meat",
+      "Herbivores eat producers directly (T2); carnivores eat other animals (T3+)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Herbivores are primary consumers; carnivores are secondary/tertiary consumers."
+  },
+  {
+    "id": "c13-q093",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which source provides the ultimate initial energy input for almost all ecosystems on Earth?",
+    "options": [
+      "The Sun (solar radiation)",
+      "Ocean tides",
+      "Moonlight",
+      "Geothermal vents"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sunlight fuels photosynthesis at T1, powering virtually all food webs."
+  },
+  {
+    "id": "c13-q094",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following items is biodegradable?",
+    "options": [
+      "Vegetable and fruit peels",
+      "Polythene bag",
+      "Aluminium foil",
+      "Glass bottle"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fruit and vegetable peels are broken down rapidly by saprotrophic microbes."
+  },
+  {
+    "id": "c13-q095",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are aerosol spray cans and foam packaging regulated under ozone-protection treaties?",
+    "options": [
+      "They absorb water",
+      "They rust quickly",
+      "Historically they used CFC propellants/blowing agents that escaped into the stratosphere",
+      "They smell bad"
+    ],
+    "correctIndex": 2,
+    "explanation": "Phasing out CFC propellants helped halt growth of the stratospheric ozone hole."
+  },
+  {
+    "id": "c13-q096",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In an agricultural food chain (Soil -> Wheat -> Rat -> Owl), where is pesticide concentration lowest and highest?",
+    "options": [
+      "Lowest in Wheat (or Soil), highest in Owl",
+      "Lowest in Owl, highest in Soil",
+      "Zero in Rat",
+      "Equal in all four"
+    ],
+    "correctIndex": 0,
+    "explanation": "Persistent toxins concentrate steadily up each consumer step, peaking in the top predator (Owl)."
+  },
+  {
+    "id": "c13-q097",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement best defines an 'ecosystem'?",
+    "options": [
+      "Only weather patterns",
+      "A self-contained functional unit where all living organisms interact with one another and with their non-living physical environment",
+      "A zoo cage",
+      "Only plants in a park"
+    ],
+    "correctIndex": 1,
+    "explanation": "Biotic communities + abiotic environment interacting via energy flow and nutrient cycling define an ecosystem."
+  },
+  {
+    "id": "c13-q098",
+    "chapterId": 13,
+    "topic": "Food Chains, Food Webs & Trophic Levels",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "A food chain always begins with a producer (autotroph) capturing energy from the environment.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Grazing food chains start with photosynthetic producers."
+  },
+  {
+    "id": "c13-q099",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "Why is vegetarianism sometimes cited as more energy-efficient for feeding large human populations?",
+    "options": [
+      "Meat has no protein",
+      "Consuming plant crops directly eliminates an extra animal trophic step that would otherwise lose ~90% of crop energy",
+      "Plants need no water",
+      "Plants contain CFCs"
+    ],
+    "correctIndex": 1,
+    "explanation": "By eating at T2 instead of T3, 10× more food energy per hectare of cropland reaches humans."
+  },
+  {
+    "id": "c13-q100",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What health condition is directly elevated when stratospheric ozone thins and more UV-B rays reach Earth?",
+    "options": [
+      "Skin cancer and eye cataracts",
+      "Goitre",
+      "Diabetes",
+      "Tooth decay"
+    ],
+    "correctIndex": 0,
+    "explanation": "UV-B radiation damages skin cell DNA and eye lenses, increasing skin cancer and cataract risk."
+  },
+  {
+    "id": "c13-q101",
+    "chapterId": 13,
+    "topic": "Biological Magnification",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why should farmers avoid indiscriminate overuse of synthetic non-biodegradable insecticides?",
+    "options": [
+      "They turn insects into plants",
+      "They persist in soil/water, kill beneficial pollinators, and biomagnify into human food chains",
+      "They freeze soil",
+      "They evaporate oxygen"
+    ],
+    "correctIndex": 1,
+    "explanation": "Excess persistent pesticides poison ecosystems and accumulate in crops and livestock."
+  },
+  {
+    "id": "c13-q102",
+    "chapterId": 13,
+    "topic": "Ecosystem Components (Biotic & Abiotic)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair represents natural vs artificial ecosystems respectively?",
+    "options": [
+      "Crop field vs Aquarium",
+      "Garden vs Pond",
+      "Forest vs Crop field",
+      "Aquarium vs Garden"
+    ],
+    "correctIndex": 2,
+    "explanation": "A forest is natural; a crop field is human-created and managed."
+  },
+  {
+    "id": "c13-q103",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "How can biodegradable and non-biodegradable wastes be managed responsibly in cities?",
+    "options": [
+      "Bury plastics in farms",
+      "Mix all garbage and dump in rivers",
+      "Separate wet biodegradable waste for composting/biogas and dry non-biodegradable waste (plastics, glass, metals) for recycling",
+      "Burn tyres openly"
+    ],
+    "correctIndex": 2,
+    "explanation": "Segregated composting/biogas recovery and systematic recycling prevent land and water pollution."
+  },
+  {
+    "id": "c13-q104",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If producers store 1000 J of chemical energy, how much energy is transferred to herbivores (primary consumers)?",
+    "options": [
+      "10 J",
+      "1000 J",
+      "1 J",
+      "100 J"
+    ],
+    "correctIndex": 3,
+    "explanation": "10% of 1000 J = 100 J."
+  },
+  {
+    "id": "c13-q105",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE SQP Pattern",
+    "isImportant": true,
+    "question": "Explain why the accumulation of wastes has accelerated drastically with modern lifestyle changes.",
+    "options": [
+      "Sunlight weakens bacteria",
+      "Greater use of disposable single-use plastics, synthetic packaging, and non-biodegradable materials that decomposer enzymes cannot break down",
+      "Microbes stopped working",
+      "Plants produce plastic"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shifts toward synthetic, disposable packaging outpace natural microbial decomposition."
+  }
+]

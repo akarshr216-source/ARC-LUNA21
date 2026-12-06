@@ -1,0 +1,1690 @@
+[
+  {
+    "id": "c7-q001",
+    "chapterId": 7,
+    "topic": "DNA Copying & Significance of Variation",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why do organisms look similar to their parents in basic body design?",
+    "options": [
+      "They eat the same food",
+      "Because they live in the same habitat",
+      "Because cells never divide",
+      "Because DNA copying creates similar blueprints for protein synthesis"
+    ],
+    "correctIndex": 3,
+    "explanation": "Chromosomes in the nucleus carry DNA blueprints for making proteins that control body design."
+  },
+  {
+    "id": "c7-q002",
+    "chapterId": 7,
+    "topic": "DNA Copying & Significance of Variation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is an exact, 100% error-free copy of DNA during cell division NOT guaranteed?",
+    "options": [
+      "Water dissolves DNA",
+      "No biochemical reaction is absolutely reliable, introducing subtle variations in copied DNA",
+      "Cells forget to divide",
+      "Mitochondria block copying"
+    ],
+    "correctIndex": 1,
+    "explanation": "Biochemical DNA replication always carries minor variations, making daughter cells similar yet subtly different."
+  },
+  {
+    "id": "c7-q003",
+    "chapterId": 7,
+    "topic": "DNA Copying & Significance of Variation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What happens if a newly formed DNA copy does NOT inherit an organised cellular apparatus alongside it?",
+    "options": [
+      "It divides faster",
+      "It turns into a plant",
+      "The cell cannot survive or carry out life processes",
+      "It becomes a virus"
+    ],
+    "correctIndex": 2,
+    "explanation": "DNA replication must be accompanied by creation of additional cellular apparatus so each daughter cell has machinery to stay alive."
+  },
+  {
+    "id": "c7-q004",
+    "chapterId": 7,
+    "topic": "DNA Copying & Significance of Variation",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why is variation beneficial to a species over generations even if not critical to a single individual?",
+    "options": [
+      "If environmental niches shift drastically (e.g. temperature spike), variants tolerant to new conditions survive to continue the species",
+      "It shortens lifespan",
+      "It stops reproduction",
+      "It makes all individuals identical"
+    ],
+    "correctIndex": 0,
+    "explanation": "For example, heat-resistant variants in a bacterial population survive global warming of their pond niche while others perish."
+  },
+  {
+    "id": "c7-q005",
+    "chapterId": 7,
+    "topic": "DNA Copying & Significance of Variation",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Reproduction is strictly necessary to maintain the life of an individual organism, just like nutrition and respiration.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Unlike nutrition or respiration, an individual can survive without reproducing, though reproduction is essential to continue the species."
+  },
+  {
+    "id": "c7-q006",
+    "chapterId": 7,
+    "topic": "DNA Copying & Significance of Variation",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): DNA copying is an essential event before a cell divides to reproduce.\nReason (R): Spirogyra breaks up into smaller pieces upon maturation, and each fragment grows into a new individual.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both A and R are true NCERT facts, but R describes fragmentation in Spirogyra rather than explaining why DNA copying is necessary to pass genetic blueprints to daughter cells."
+  },
+  {
+    "id": "c7-q007",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which organism divides by binary fission along a definite longitudinal orientation due to its whip-like flagellum?",
+    "options": [
+      "Plasmodium",
+      "Amoeba",
+      "Leishmania",
+      "Spirogyra"
+    ],
+    "correctIndex": 2,
+    "explanation": "Leishmania (causative agent of kala-azar) has a whip-like structure at one end, restricting binary fission to a specific plane."
+  },
+  {
+    "id": "c7-q008",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The malarial parasite Plasmodium reproduces by:",
+    "options": [
+      "Fragmentation",
+      "Spore formation",
+      "Budding",
+      "Multiple fission"
+    ],
+    "correctIndex": 3,
+    "explanation": "Plasmodium divides simultaneously into many daughter cells inside a protective cyst via multiple fission."
+  },
+  {
+    "id": "c7-q009",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Asexual reproduction takes place through budding in: (NCERT Ex 7.1)",
+    "options": [
+      "Plasmodium",
+      "Yeast",
+      "Amoeba",
+      "Leishmania"
+    ],
+    "correctIndex": 1,
+    "explanation": "Yeast (and Hydra) form small outgrowths called buds that grow and detach as new individuals."
+  },
+  {
+    "id": "c7-q010",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How does filamentous Spirogyra reproduce asexually when mature?",
+    "options": [
+      "Spore formation",
+      "Multiple fission",
+      "Grafting",
+      "Fragmentation—breaking into smaller pieces that each grow into new individuals"
+    ],
+    "correctIndex": 3,
+    "explanation": "Simple multicellular Spirogyra breaks into fragments upon maturation, each growing into a complete filament."
+  },
+  {
+    "id": "c7-q011",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why can complex multicellular organisms like humans NOT reproduce simply by fragmentation or regeneration?",
+    "options": [
+      "Complex organisms have specialised tissues organised into organs at fixed positions, so a cut piece cannot regrow all organs",
+      "Humans have no water",
+      "Human cells lack DNA",
+      "Human cells cannot divide"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cell-by-cell division is impractical when tissues and organs are highly specialised and interdependent."
+  },
+  {
+    "id": "c7-q012",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which flatworm can regrow complete new individuals from several cut body pieces using specialised cells?",
+    "options": [
+      "Leech",
+      "Earthworm",
+      "Planaria",
+      "Tapeworm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Planaria (and Hydra) show high regenerative ability where specialised cells proliferate and differentiate into missing body parts."
+  },
+  {
+    "id": "c7-q013",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does Hydra use regenerative cells for budding?",
+    "options": [
+      "By binary fission",
+      "Repeated cell division at one specific site produces a bud that develops into a tiny Hydra and detaches",
+      "By forming spores inside leaves",
+      "By cutting itself in half"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hydra forms a localised bud via mitosis that matures while attached and breaks free once independent."
+  },
+  {
+    "id": "c7-q014",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Bryophyllum, adventitious buds capable of growing into new plantlets arise along:",
+    "options": [
+      "Root tips",
+      "Bark of old stems",
+      "Notches on the leaf margins",
+      "Flower petals"
+    ],
+    "correctIndex": 2,
+    "explanation": "Leaf notches of Bryophyllum produce miniature plantlets that drop onto moist soil and take root."
+  },
+  {
+    "id": "c7-q015",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is NOT an advantage of vegetative propagation (layering, grafting, cutting)?",
+    "options": [
+      "Produces large genetic variation in every offspring",
+      "Offspring are genetically identical clones preserving desired parent traits",
+      "Plants bear flowers and fruits earlier than seed-grown plants",
+      "Enables propagation of seedless plants like banana, rose, and jasmine"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vegetative propagation preserves parental traits without introducing sexual variation."
+  },
+  {
+    "id": "c7-q016",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In bread mould (Rhizopus), tiny blob-on-a-stick structures called sporangia contain:",
+    "options": [
+      "Seeds",
+      "Spores covered by thick protective walls",
+      "Zygotes",
+      "Pollen grains"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thick-walled spores survive unfavourable dry conditions until landing on moist bread/surfaces to germinate."
+  },
+  {
+    "id": "c7-q017",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During binary fission in Amoeba, which cellular event occurs first before the cytoplasm splits into two daughter cells?",
+    "options": [
+      "Division of the nucleus into two nuclei",
+      "Development of buds along the outer membrane",
+      "Formation of sporangia",
+      "Formation of thick cyst around pseudopodia"
+    ],
+    "correctIndex": 0,
+    "explanation": "During binary fission in Amoeba, nuclear division (karyokinesis) happens first, followed by division of the cytoplasm into two daughter cells."
+  },
+  {
+    "id": "c7-q018",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Distinguish between regeneration in Planaria and true reproduction:",
+    "options": [
+      "Regeneration produces spores",
+      "Regeneration only happens in dead animals",
+      "Regeneration is not normally a mode of reproduction because organisms do not depend on being accidentally cut to reproduce",
+      "Regeneration needs two parents"
+    ],
+    "correctIndex": 2,
+    "explanation": "Planaria does not rely on getting sliced up as its primary life cycle strategy, though cut pieces can regenerate."
+  },
+  {
+    "id": "c7-q019",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "In Amoeba, splitting of the parent cell during binary fission can occur strictly along one fixed longitudinal plane only.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. In Amoeba, binary fission can take place in any plane; Leishmania splits along a definite longitudinal orientation."
+  },
+  {
+    "id": "c7-q020",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "A gardener wants to cultivate seedless orange trees that retain the exact sweet flavour of a prize parent tree. Which method should he use?",
+    "options": [
+      "Growing from wild seeds",
+      "Vegetative propagation via grafting or stem cuttings",
+      "Cross-pollination",
+      "Spore dispersal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Grafting/vegetative propagation reproduces genetically identical plants rapidly even when seeds are absent."
+  },
+  {
+    "id": "c7-q021",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the male and female reproductive parts of a typical angiosperm flower?",
+    "options": [
+      "Stamen and Pistil (Carpel)",
+      "Sepals and Petals",
+      "Pollen and Root",
+      "Ovule and Fruit"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stamens (filament + anther) are male parts; pistil/carpel (stigma + style + ovary) is the female part."
+  },
+  {
+    "id": "c7-q022",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The anther of a flower contains: (NCERT Ex 7.3)",
+    "options": [
+      "Sepals",
+      "Pollen grains",
+      "Ovules",
+      "Pistil"
+    ],
+    "correctIndex": 1,
+    "explanation": "The bilobed anther produces yellowish powdery pollen grains carrying male germ cells."
+  },
+  {
+    "id": "c7-q023",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair represents unisexual flowers (containing either stamens OR pistil, not both)?",
+    "options": [
+      "Papaya and Watermelon",
+      "Hibiscus and Mustard",
+      "Sunflower and Hibiscus",
+      "Rose and Pea"
+    ],
+    "correctIndex": 0,
+    "explanation": "Papaya and watermelon bear unisexual flowers; Hibiscus and mustard bear bisexual flowers."
+  },
+  {
+    "id": "c7-q024",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What distinguishes self-pollination from cross-pollination?",
+    "options": [
+      "Self-pollination transfers pollen within the same flower (or same plant); cross-pollination transfers pollen to a flower on another plant of the same species",
+      "Self-pollination requires insects; cross-pollination does not",
+      "Self-pollination forms no seeds",
+      "Cross-pollination occurs only underwater"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cross-pollination is aided by wind, water, insects, or birds and increases genetic variation."
+  },
+  {
+    "id": "c7-q025",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "After pollen lands on a suitable stigma, how does the male germ cell reach the female egg inside the ovule?",
+    "options": [
+      "Petals push it down",
+      "It swims through xylem",
+      "Wind blows it inside the ovary",
+      "A pollen tube grows down through the style directly into the ovary and ovule"
+    ],
+    "correctIndex": 3,
+    "explanation": "Germination of pollen forms a pollen tube guided chemotropically through the style to the ovule."
+  },
+  {
+    "id": "c7-q026",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Following fertilisation in a flower, what do the ovule and ovary develop into respectively?",
+    "options": [
+      "Ovule -> Seed; Ovary -> Fruit",
+      "Ovule -> Stigma; Ovary -> Anther",
+      "Ovule -> Petal; Ovary -> Root",
+      "Ovule -> Fruit; Ovary -> Seed"
+    ],
+    "correctIndex": 0,
+    "explanation": "The fertilised ovule forms a tough-coated seed containing the embryo, while the ovary enlarges and ripens into the fruit."
+  },
+  {
+    "id": "c7-q027",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a germinating dicot seed (e.g. Bengal gram), which parts give rise to the future shoot and future root?",
+    "options": [
+      "Style -> shoot; Sepal -> root",
+      "Cotyledon -> shoot; Testa -> root",
+      "Radicle -> future shoot; Plumule -> future root",
+      "Plumule -> future shoot; Radicle -> future root"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cotyledons store food; the embryonic axis has plumule (shoots) and radicle (roots)."
+  },
+  {
+    "id": "c7-q028",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why is it essential that germ cells (pollen and egg) carry only half the number of chromosomes compared to normal body cells?",
+    "options": [
+      "Because plants lack nuclei",
+      "To save energy during mitosis",
+      "To make seeds smaller",
+      "So that when male and female gametes fuse at fertilisation, the normal diploid chromosome number of the species is restored rather than doubling each generation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Meiosis halves chromosome count in gametes so fusion restores the exact species DNA content."
+  },
+  {
+    "id": "c7-q029",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Sepals and petals usually shrivel and fall off after fertilisation in most flowering plants.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Petals, sepals, stamens, style, and stigma typically wither once fertilisation succeeds."
+  },
+  {
+    "id": "c7-q030",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): A bisexual flower like Hibiscus can produce seeds even if pollinators are absent, whereas papaya cannot.\nReason (R): Hibiscus possesses both stamens and pistil in the same flower, while papaya bears unisexual flowers.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bisexual flowers can self-pollinate; unisexual plants require cross-pollination agents."
+  },
+  {
+    "id": "c7-q031",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are human testes located outside the abdominal cavity inside the scrotum?",
+    "options": [
+      "To increase blood supply",
+      "To store urine",
+      "Sperm formation requires a temperature lower than normal internal body temperature",
+      "To avoid digestion"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spermatogenesis needs a temperature ~2–3 °C cooler than 37 °C core body heat."
+  },
+  {
+    "id": "c7-q032",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which tube carries sperms from the testes and unites with the tube coming from the urinary bladder?",
+    "options": [
+      "Fallopian tube",
+      "Vas deferens",
+      "Ureter",
+      "Epididymis only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vas deferens transports sperm to join the urethra, forming a common passage for both urine and semen."
+  },
+  {
+    "id": "c7-q033",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the function of the prostate gland and seminal vesicles in the male reproductive system?",
+    "options": [
+      "Break down testosterone",
+      "Filter blood",
+      "Produce ova",
+      "Add fluid secretions making sperm transport easier and providing nourishment"
+    ],
+    "correctIndex": 3,
+    "explanation": "Their alkaline nutrient-rich secretions mix with sperm to form semen."
+  },
+  {
+    "id": "c7-q034",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the human female reproductive system, where does fertilisation of egg and sperm normally occur?",
+    "options": [
+      "Oviduct (Fallopian tube)",
+      "Vagina",
+      "Ovary",
+      "Uterus"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sperms swim up through uterus into the oviduct (fallopian tube) where fertilisation takes place."
+  },
+  {
+    "id": "c7-q035",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Where does the growing embryo implant and develop into a foetus?",
+    "options": [
+      "Ovary",
+      "Thick spongy lining of the uterus",
+      "Cervix",
+      "Oviduct"
+    ],
+    "correctIndex": 1,
+    "explanation": "The dividing ball of cells (embryo) travels down to implant in the blood-rich uterine wall."
+  },
+  {
+    "id": "c7-q036",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the disc-like special tissue embedded in the uterine wall that nourishes the developing embryo?",
+    "options": [
+      "Corpus luteum",
+      "Placenta",
+      "Ovule",
+      "Amnion"
+    ],
+    "correctIndex": 1,
+    "explanation": "The placenta contains villi on the embryo's side and maternal blood spaces on the mother's side for glucose, oxygen, and waste exchange."
+  },
+  {
+    "id": "c7-q037",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the approximate gestation period (time from fertilisation to childbirth) in humans?",
+    "options": [
+      "12 months",
+      "6 months",
+      "9 months",
+      "3 months"
+    ],
+    "correctIndex": 2,
+    "explanation": "Development of the child inside the mother's uterus takes approximately 9 months (about 36–40 weeks)."
+  },
+  {
+    "id": "c7-q038",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What happens in a female if the egg released by the ovary is NOT fertilised?",
+    "options": [
+      "The thick spongy uterine lining slowly breaks down and exits through the vagina as blood and mucus (menstruation)",
+      "Another egg immediately fuses with it",
+      "The egg stays forever in uterus",
+      "The ovary stops working permanently"
+    ],
+    "correctIndex": 0,
+    "explanation": "Every month the uterus prepares for pregnancy; without fertilisation, the lining sheds over 2–8 days in menstruation."
+  },
+  {
+    "id": "c7-q039",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "How does a human embryo obtain oxygen and glucose while removing carbon dioxide and wastes inside the uterus?",
+    "options": [
+      "Via umbilical skin pores",
+      "By diffusion across the large surface area of placental villi between maternal blood and embryonic blood",
+      "By breathing air through lungs",
+      "Through digestive tract"
+    ],
+    "correctIndex": 1,
+    "explanation": "Placental villi provide massive surface area for exchange of nutrients, O2, and metabolic wastes without mixing maternal and foetal blood directly."
+  },
+  {
+    "id": "c7-q040",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "A girl is born with thousands of immature eggs already present in her ovaries.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Unlike sperm production which begins at puberty, ovaries already contain thousands of immature eggs at birth that begin maturing at puberty."
+  },
+  {
+    "id": "c7-q041",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Human sperms possess a long tail and very little cytoplasm.\nReason (R): Sperms are produced in the ovaries after puberty at a lower temperature than the body.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "A is true (a streamlined sperm swims easily toward the egg), while R is false because sperms are produced in the testes located in the scrotum, not in the ovaries."
+  },
+  {
+    "id": "c7-q042",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair lists two BACTERIAL sexually transmitted diseases (STDs)?",
+    "options": [
+      "Gonorrhoea and Syphilis",
+      "Warts and Gonorrhoea",
+      "HIV-AIDS and Syphilis",
+      "Warts and HIV-AIDS"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gonorrhoea and syphilis are caused by bacteria; genital warts and HIV-AIDS are viral infections."
+  },
+  {
+    "id": "c7-q043",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which contraceptive device is placed inside the uterus to prevent implantation of a fertilised egg?",
+    "options": [
+      "Condom",
+      "Oral pill",
+      "Vasectomy",
+      "Copper-T (IUCD)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Intra-uterine contraceptive devices like the loop or Copper-T sit inside the uterus to prevent pregnancy."
+  },
+  {
+    "id": "c7-q044",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How do oral contraceptive pills prevent pregnancy?",
+    "options": [
+      "They block the fallopian tube surgically",
+      "They act as mechanical barriers",
+      "They alter the hormonal balance of the body so eggs are not released from the ovary",
+      "They dissolve sperm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hormonal pills inhibit ovulation and alter cervical mucus, though they can have side effects due to hormonal shifts."
+  },
+  {
+    "id": "c7-q045",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which surgical contraceptive method blocks the vas deferens in males and which blocks the fallopian tubes in females?",
+    "options": [
+      "Diaphragm in males; Loop in females",
+      "Vasectomy in males; Tubectomy in females",
+      "Copper-T in males; Condom in females",
+      "Tubectomy in males; Vasectomy in females"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vasectomy ties/blocks the vas deferens; tubectomy ties/blocks the oviducts (fallopian tubes)."
+  },
+  {
+    "id": "c7-q046",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which contraceptive method also protects against transmission of HIV-AIDS and other STDs?",
+    "options": [
+      "Oral pills",
+      "Tubectomy",
+      "Copper-T",
+      "Condom (mechanical barrier)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Condoms block exchange of body fluids, preventing both unintended pregnancy and STD transmission."
+  },
+  {
+    "id": "c7-q047",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why is prenatal sex determination strictly banned by law in India?",
+    "options": [
+      "To reduce hospital crowding",
+      "Ultrasound harms mothers",
+      "To prevent reckless female foeticide and maintain a healthy male-female sex ratio in society",
+      "Because sex cannot be detected"
+    ],
+    "correctIndex": 2,
+    "explanation": "Misuse of prenatal sex determination led to selective abortion of female foetuses, severely skewing the child sex ratio."
+  },
+  {
+    "id": "c7-q048",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Copper-T is an effective contraceptive device that also prevents HIV transmission.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Copper-T prevents pregnancy inside the uterus but offers no barrier protection against STDs."
+  },
+  {
+    "id": "c7-q049",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "If a woman has undergone tubectomy (both fallopian tubes blocked), does she still produce eggs and menstruate?",
+    "options": [
+      "No, ovaries stop working",
+      "Menopause starts immediately",
+      "Yes, ovaries still release eggs and hormone cycles continue, though sperm cannot reach the egg for fertilisation",
+      "Eggs exit through kidneys"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tubectomy blocks only the passage of the oviduct; ovarian hormone secretion and egg release continue normally."
+  },
+  {
+    "id": "c7-q050",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is NOT part of the female reproductive system in human beings? (NCERT Ex 7.2)",
+    "options": [
+      "Uterus",
+      "Fallopian tube",
+      "Vas deferens",
+      "Ovary"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vas deferens is part of the male reproductive tract."
+  },
+  {
+    "id": "c7-q051",
+    "chapterId": 7,
+    "topic": "DNA Copying & Significance of Variation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do two individuals produced by sexual reproduction differ from each other even within the same family?",
+    "options": [
+      "They live in different rooms",
+      "Only mothers pass DNA",
+      "They have different numbers of chromosomes",
+      "Sexual reproduction combines DNA from two distinct individuals, shuffling variations"
+    ],
+    "correctIndex": 3,
+    "explanation": "Combining two independent sets of parental variations creates novel genetic combinations in offspring."
+  },
+  {
+    "id": "c7-q052",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What causes the fine white cottony thread growth on moist stale bread after 2–3 days?",
+    "options": [
+      "Bacteria crystals",
+      "Starch fibres",
+      "Yeast buds",
+      "Hyphae of Rhizopus (bread mould) growing from airborne spores"
+    ],
+    "correctIndex": 3,
+    "explanation": "Airborne Rhizopus spores germinate on moist bread into thread-like hyphae bearing upright sporangia."
+  },
+  {
+    "id": "c7-q053",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does a potato tuber reproduce vegetatively?",
+    "options": [
+      "From 'eyes' (axillary buds in notches on the tuber surface) that sprout shoots and roots",
+      "Through fungal spores",
+      "Through flowers only",
+      "By binary fission"
+    ],
+    "correctIndex": 0,
+    "explanation": "Potato pieces containing at least one bud ('eye') develop into complete new potato plants."
+  },
+  {
+    "id": "c7-q054",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the two central reproductive whorls of a complete flower, and which two are accessory whorls?",
+    "options": [
+      "Stamens & Pistil are reproductive; Sepals & Petals are accessory",
+      "Only roots are reproductive",
+      "Only petals are reproductive",
+      "Sepals & Petals are reproductive; Stamens & Pistil are accessory"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stamens and carpels directly produce gametes; sepals protect the bud and petals attract pollinators."
+  },
+  {
+    "id": "c7-q055",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How is the female germ-cell (egg) inside an ovule different from a pollen grain?",
+    "options": [
+      "Egg is motile; pollen is stationary",
+      "Egg is stationary inside the ovule and stores food reserves; pollen travels to the stigma",
+      "Both swim in water",
+      "Egg has a flagellum"
+    ],
+    "correctIndex": 1,
+    "explanation": "Across both plants and animals, the female gamete is large and food-rich while the male gamete is small and motile/transported."
+  },
+  {
+    "id": "c7-q056",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "If you remove all the stamens from a bisexual pea flower before the anthers mature and cover it with a paper bag, what happens?",
+    "options": [
+      "Leaves turn yellow",
+      "Neither self- nor cross-pollination can occur while bagged, so no seeds form unless manually pollinated",
+      "Self-pollination occurs faster",
+      "The petals turn into seeds"
+    ],
+    "correctIndex": 1,
+    "explanation": "Emasculation removes pollen source and bagging blocks external pollen, preventing fertilisation."
+  },
+  {
+    "id": "c7-q057",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are two changes common to BOTH boys and girls during puberty?",
+    "options": [
+      "Widening of hips and deep voice",
+      "Growth of thick hair in armpits and genital region, and oily skin with pimples",
+      "Voice cracking and menstruation",
+      "Breast enlargement and beard growth"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both sexes experience axillary/pubic hair growth, increased sebaceous gland activity (acne), and heightened awareness."
+  },
+  {
+    "id": "c7-q058",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Besides producing eggs, what is the other major endocrine role of the human ovaries?",
+    "options": [
+      "Producing bile",
+      "Producing female hormones (oestrogen and progesterone)",
+      "Producing insulin",
+      "Producing testosterone only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ovaries produce ova and secrete oestrogen to drive female puberty and prepare the uterine lining."
+  },
+  {
+    "id": "c7-q059",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Besides producing sperms, what hormone do testes secrete at puberty?",
+    "options": [
+      "Oestrogen",
+      "Testosterone",
+      "Adrenaline",
+      "Thyroxine"
+    ],
+    "correctIndex": 1,
+    "explanation": "Testes secrete testosterone, regulating sperm production and male secondary sexual traits."
+  },
+  {
+    "id": "c7-q060",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "If a sperm does not reach the oviduct when an egg is present, the egg lives for only about one day before degenerating.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. An ovulated egg survives roughly 24 hours; if unfertilised, menstruation follows ~2 weeks later."
+  },
+  {
+    "id": "c7-q061",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why can Copper-T sometimes cause side effects like irritation of the uterus?",
+    "options": [
+      "It blocks urine",
+      "It stops heartbeat",
+      "Because it is a foreign physical device placed inside the uterine cavity",
+      "It is made of acid"
+    ],
+    "correctIndex": 2,
+    "explanation": "While highly effective, IUCDs like Copper-T can occasionally cause uterine irritation or heavier bleeding in some users."
+  },
+  {
+    "id": "c7-q062",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Why is spacing between children important for maternal health?",
+    "options": [
+      "To stop menstruation permanently",
+      "To reduce oxygen in air",
+      "To make children taller",
+      "Frequent pregnancies take a severe toll on the mother's body and nutritional reserves"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pregnancy makes heavy physiological demands; reproductive spacing protects maternal and infant health."
+  },
+  {
+    "id": "c7-q063",
+    "chapterId": 7,
+    "topic": "DNA Copying & Significance of Variation",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Why does an asexually reproducing species show very little variation from parent to offspring compared to sexually reproducing species?",
+    "options": [
+      "In asexual reproduction, only one parent copies its DNA, so only minor DNA copying errors arise without mixing two genomes",
+      "Asexual organisms lack DNA",
+      "Sexual reproduction deletes half the genes permanently",
+      "Asexual organisms never live on land"
+    ],
+    "correctIndex": 0,
+    "explanation": "Without meiosis and fusion of gametes from two different individuals, variation is limited to rare replication inaccuracies."
+  },
+  {
+    "id": "c7-q064",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which organism reproduces by budding as well as regeneration?",
+    "options": [
+      "Amoeba",
+      "Rhizopus",
+      "Plasmodium",
+      "Hydra"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hydra buds off new individuals under normal conditions and can regenerate from cut parts."
+  },
+  {
+    "id": "c7-q065",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are spores of Rhizopus NOT reproductive organs like seeds, yet very effective at dispersal?",
+    "options": [
+      "Spores contain embryos",
+      "Spores have petals",
+      "Spores are tiny single-celled structures with thick walls easily carried by air currents to moist food",
+      "Spores grow only underwater"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unlike multicellular seeds formed sexually, spores are hardy asexual single cells built for survival and wind dispersal."
+  },
+  {
+    "id": "c7-q066",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is germination of a seed?",
+    "options": [
+      "Transfer of pollen",
+      "Resumption of growth by the embryo inside a seed into a seedling under appropriate moisture, warmth, and oxygen",
+      "Falling of leaves",
+      "Ripening of fruit"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under suitable water, temperature, and air conditions, the embryo develops radicle and plumule into a young plant."
+  },
+  {
+    "id": "c7-q067",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "In a flower, if the petals and sepals are removed, can the flower still form a fruit?",
+    "options": [
+      "Only in watermelon",
+      "Only if roots are cut",
+      "Yes, provided the stamens/pollen and pistil (ovary/ovules) remain intact and pollination occurs",
+      "No, never"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sepals and petals are accessory parts; as long as pistil receives compatible pollen, fertilisation and fruit formation can proceed."
+  },
+  {
+    "id": "c7-q068",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the role of the cervix in the female reproductive system?",
+    "options": [
+      "Produces milk",
+      "Site of egg production",
+      "Filters urine",
+      "Lower narrow opening of the uterus leading into the vagina"
+    ],
+    "correctIndex": 3,
+    "explanation": "The uterus opens into the vagina through the muscular cervix."
+  },
+  {
+    "id": "c7-q069",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does the lining of the uterus become thick and spongy every month?",
+    "options": [
+      "To push eggs out",
+      "To store blood for arms",
+      "To receive, nourish, and support a fertilised embryo if implantation occurs",
+      "To digest food"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rich blood capillary supply prepares the endometrium to nourish a newly implanted embryo."
+  },
+  {
+    "id": "c7-q070",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Surgical contraception methods like vasectomy and tubectomy work by killing gametes using chemical spermicides.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Vasectomy (blocking vas deferens) and tubectomy (blocking fallopian tubes) mechanically block the path of gametes and are generally irreversible."
+  },
+  {
+    "id": "c7-q071",
+    "chapterId": 7,
+    "topic": "DNA Copying & Significance of Variation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What would happen to a species' DNA count if gametes divided by mitosis instead of meiosis before fertilisation?",
+    "options": [
+      "DNA quantity would double in every subsequent generation, destabilising cellular control",
+      "Offspring would be clones",
+      "DNA would halve every generation",
+      "No cells would form"
+    ],
+    "correctIndex": 0,
+    "explanation": "Specialised germ-cell division (meiosis) halves chromosome number so fertilisation preserves constant species DNA across generations."
+  },
+  {
+    "id": "c7-q072",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which crop plants are routinely propagated by stem cuttings or layering?",
+    "options": [
+      "Wheat and Maize",
+      "Sugarcane, Rose, and Grapes",
+      "Rice and Mustard",
+      "Pea and Gram"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sugarcane, rose, bougainvillea, and grapes grow easily from stem cuttings or layering."
+  },
+  {
+    "id": "c7-q073",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "In Rhizopus (bread mould), thread-like hyphae are non-reproductive parts while tiny blob-on-a-stick sporangia contain reproductive spores.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Hyphae absorb nutrients from moist bread, whereas sporangia carry thick-walled spores that develop into new Rhizopus individuals."
+  },
+  {
+    "id": "c7-q074",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which part of a seed stores food for the early growth of the seedling?",
+    "options": [
+      "Cotyledons",
+      "Radicle",
+      "Plumule",
+      "Seed coat"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cotyledons (seed leaves) store starch/proteins to nourish the emerging seedling before green leaves photosynthesise."
+  },
+  {
+    "id": "c7-q075",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Why are wind-pollinated flowers usually small, dull-coloured, and scentless, whereas insect-pollinated flowers are bright and fragrant?",
+    "options": [
+      "Insects eat green sepals",
+      "Wind dislikes bright colours",
+      "Insects are attracted by showy petals, scent, and nectar; wind only needs light dry abundant pollen",
+      "Wind-pollinated flowers lack ovules"
+    ],
+    "correctIndex": 2,
+    "explanation": "Floral adaptations match pollination vectors: bright petals and nectar reward animal pollinators."
+  },
+  {
+    "id": "c7-q076",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is 'puberty'?",
+    "options": [
+      "Fertilisation of egg",
+      "Period of adolescence when reproductive tissues begin to mature and secondary sexual traits develop",
+      "Old age cessation of fertility",
+      "Birth of a baby"
+    ],
+    "correctIndex": 1,
+    "explanation": "Puberty marks sexual maturation accompanied by hormonal shifts and bodily growth."
+  },
+  {
+    "id": "c7-q077",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How long does a typical menstrual bleeding phase last, and how long is the overall cycle?",
+    "options": [
+      "Bleeding 15 days; cycle 60 days",
+      "Bleeding 1 hour; cycle 7 days",
+      "Bleeding 28 days; cycle 365 days",
+      "Bleeding 2–8 days; full cycle ~28 days"
+    ],
+    "correctIndex": 3,
+    "explanation": "Menstruation occurs roughly every 28 days (about once a month) and lasts 2 to 8 days."
+  },
+  {
+    "id": "c7-q078",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why can surgical abortion (MTP) be misused if combined with prenatal sex determination?",
+    "options": [
+      "It increases twins",
+      "It can lead to illegal female foeticide if used to terminate healthy female pregnancies",
+      "It prevents puberty",
+      "It speeds up labour"
+    ],
+    "correctIndex": 1,
+    "explanation": "While safe legal termination protects maternal health, sex-selective abortion is unethical and illegal."
+  },
+  {
+    "id": "c7-q079",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In yeast budding, why can a chain of attached buds sometimes be seen under a microscope?",
+    "options": [
+      "Yeast has roots",
+      "Yeast divides by meiosis",
+      "Daughter buds start producing new buds rapidly before detaching from the parent cell",
+      "Yeast eats bread starch"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rapid mitosis in favourable sugary medium forms chains of yeast buds."
+  },
+  {
+    "id": "c7-q080",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "What is the role of the style in a carpel?",
+    "options": [
+      "Elongated middle tube connecting stigma to ovary through which the pollen tube grows",
+      "Protects the bud",
+      "Produces pollen grains",
+      "Attracts bees with nectar"
+    ],
+    "correctIndex": 0,
+    "explanation": "The style supports the stigma and guides the pollen tube down to the ovary."
+  },
+  {
+    "id": "c7-q081",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Which organ produces both male gametes (sperms) and male sex hormone (testosterone)?",
+    "options": [
+      "Scrotum",
+      "Prostate gland",
+      "Seminal vesicle",
+      "Testes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Testes have dual gamete-forming and endocrine functions."
+  },
+  {
+    "id": "c7-q082",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "Why is it important to consult a qualified doctor before taking oral contraceptive pills?",
+    "options": [
+      "Pills need refrigeration",
+      "Pills only work once a year",
+      "Pills dissolve teeth",
+      "Because oral pills alter body hormone levels and can cause side effects if unmonitored"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hormonal contraceptives affect endocrine balance and require medical guidance."
+  },
+  {
+    "id": "c7-q083",
+    "chapterId": 7,
+    "topic": "DNA Copying & Significance of Variation",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Where is DNA located inside a eukaryotic cell?",
+    "options": [
+      "Chromosomes inside the nucleus",
+      "Vacuole",
+      "Ribosome",
+      "Cell wall"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nuclear chromosomes pack cellular DNA."
+  },
+  {
+    "id": "c7-q084",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does bread mould grow quickly on moist bread kept in a warm dark cupboard rather than on dry biscuits in a sealed tin?",
+    "options": [
+      "Biscuits kill spores",
+      "Darkness creates spores from flour",
+      "Spores need moisture and organic nutrients to germinate into hyphae",
+      "Sealed tins lack gravity"
+    ],
+    "correctIndex": 2,
+    "explanation": "Moisture activates spore germination and nutrient absorption."
+  },
+  {
+    "id": "c7-q085",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Self-pollination requires two different plants of the same species.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Self-pollination occurs within the same flower or between flowers on the same plant; cross-pollination involves two separate plants."
+  },
+  {
+    "id": "c7-q086",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does a pair of human ovaries alternate in releasing eggs?",
+    "options": [
+      "Eggs are released from the uterus",
+      "One mature egg is released by one of the ovaries roughly every month",
+      "Only the left ovary ever works",
+      "Both release 10 eggs daily"
+    ],
+    "correctIndex": 1,
+    "explanation": "Typically one mature ovum is ovulated each month into the adjacent oviduct."
+  },
+  {
+    "id": "c7-q087",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which viral STD weakens the human immune system severely over time?",
+    "options": [
+      "Gonorrhoea",
+      "Syphilis",
+      "Typhoid",
+      "HIV-AIDS"
+    ],
+    "correctIndex": 3,
+    "explanation": "HIV (Human Immunodeficiency Virus) attacks immune cells, leading to AIDS."
+  },
+  {
+    "id": "c7-q088",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Compare binary fission in Amoeba with multiple fission in Plasmodium:",
+    "options": [
+      "Amoeba uses spores",
+      "Both form only 2 daughters",
+      "Amoeba forms 2 daughters at once; Plasmodium divides its nucleus repeatedly inside a cyst to release many daughters simultaneously",
+      "Plasmodium forms buds on leaves"
+    ],
+    "correctIndex": 2,
+    "explanation": "Multiple fission allows rapid multiplication inside a protective cyst during unfavourable conditions."
+  },
+  {
+    "id": "c7-q089",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which part of a flower becomes the tough protective seed coat?",
+    "options": [
+      "Ovary wall",
+      "Filament",
+      "Stigma",
+      "Outer layers of the ovule"
+    ],
+    "correctIndex": 3,
+    "explanation": "The ovule's integuments harden into the seed coat while the ovary wall forms the pericarp (fruit wall)."
+  },
+  {
+    "id": "c7-q090",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What structure connects the embryo directly to the placenta?",
+    "options": [
+      "Ureter",
+      "Vas deferens",
+      "Oviduct",
+      "Umbilical cord"
+    ],
+    "correctIndex": 3,
+    "explanation": "The umbilical cord carries blood vessels between the foetus and the placenta."
+  },
+  {
+    "id": "c7-q091",
+    "chapterId": 7,
+    "topic": "DNA Copying & Significance of Variation",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Variations arising during DNA copying always guarantee survival of the individual organism.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Some variations may be neutral or harmful to an individual; useful ones help populations adapt when environments shift."
+  },
+  {
+    "id": "c7-q092",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which plant is classically cited in NCERT for vegetative propagation through leaf margins?",
+    "options": [
+      "Bryophyllum",
+      "Mango",
+      "Pea",
+      "Mustard"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bryophyllum bears epiphyllous buds along leaf notches."
+  },
+  {
+    "id": "c7-q093",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the swollen bottom part of the pistil containing ovules called?",
+    "options": [
+      "Style",
+      "Anther",
+      "Ovary",
+      "Stigma"
+    ],
+    "correctIndex": 2,
+    "explanation": "The basal swollen ovary houses one or more ovules, each containing an egg cell."
+  },
+  {
+    "id": "c7-q094",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Why does the male urethra serve as a common passage for both sperm and urine, while in females urinary and reproductive openings are separate?",
+    "options": [
+      "Males lack vas deferens",
+      "Males lack kidneys",
+      "Females have no bladder",
+      "In males, vas deferens joins the urethra below the bladder; in females, vagina and urethra open separately"
+    ],
+    "correctIndex": 3,
+    "explanation": "Anatomically, male vas deferens merges into the urethra, whereas female reproductive tract (vagina) is distinct from the urethra."
+  },
+  {
+    "id": "c7-q095",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which mechanical barrier method besides condoms can be placed by females over the cervix to block sperm entry?",
+    "options": [
+      "Antibiotics",
+      "Diaphragm / cervical cap",
+      "Oral pill",
+      "Vasectomy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Diaphragms and cervical caps act as mechanical barriers blocking sperm from entering the uterus."
+  },
+  {
+    "id": "c7-q096",
+    "chapterId": 7,
+    "topic": "DNA Copying & Significance of Variation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why can an individual organism survive without reproducing, unlike eating or breathing?",
+    "options": [
+      "Parents are immortal",
+      "DNA disappears after birth",
+      "Reproduction produces new individuals for species continuity, not metabolic maintenance of the parent's cells",
+      "Reproduction requires no energy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nutrition, respiration, and excretion sustain the individual; reproduction maintains the population across generations."
+  },
+  {
+    "id": "c7-q097",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why is Hydra able to regenerate a whole organism from a piece, whereas a lizard can only regrow its tail?",
+    "options": [
+      "Hydra has simple unspecialised/totipotent regenerative cells throughout its body, whereas complex vertebrates have restricted tissue repair",
+      "Hydra lives in land",
+      "Lizards reproduce by spores",
+      "Lizards lack DNA"
+    ],
+    "correctIndex": 0,
+    "explanation": "Simpler body plans retain pluripotent regenerative cells capable of rebuilding entire organisms."
+  },
+  {
+    "id": "c7-q098",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which sticky terminal part of the carpel receives pollen grains?",
+    "options": [
+      "Stigma",
+      "Anther",
+      "Ovary",
+      "Sepal"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sticky stigma traps pollen grains during pollination."
+  },
+  {
+    "id": "c7-q099",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): During pregnancy, menstruation continues normally every 28 days to nourish the developing embryo.\nReason (R): The thick, blood-rich uterine lining is maintained during pregnancy to support the implanted embryo via the placenta.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 3,
+    "explanation": "A is false because menstruation stops during pregnancy. R is true."
+  },
+  {
+    "id": "c7-q100",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Bacterial STDs like gonorrhoea and syphilis can generally be treated with proper antibiotics, whereas viral HIV-AIDS has no complete cure.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Bacterial infections respond to prescribed antibiotics, while HIV requires lifelong antiretroviral management."
+  },
+  {
+    "id": "c7-q101",
+    "chapterId": 7,
+    "topic": "Modes of Asexual Reproduction",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which method of reproduction involves only one parent and no fusion of gametes?",
+    "options": [
+      "Cross-pollination",
+      "Sexual reproduction",
+      "Asexual reproduction",
+      "Double fertilisation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Asexual modes produce offspring from a single parent without gamete formation or fusion."
+  },
+  {
+    "id": "c7-q102",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "Why are fruits like mangoes and peaches fleshy and sweet around the seed?",
+    "options": [
+      "To feed the seed directly",
+      "To attract animals and birds that eat the fruit and disperse the tough seeds far away",
+      "To rot the seed",
+      "To block sunlight"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fleshy fruits promote animal-mediated seed dispersal away from the parent tree."
+  },
+  {
+    "id": "c7-q103",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is a 'zygote'?",
+    "options": [
+      "Single-celled diploid cell formed immediately upon fusion of male and female gametes",
+      "Unfertilised egg",
+      "Multi-celled placenta",
+      "Pollen tube"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fusion of haploid sperm/pollen nucleus with haploid egg nucleus produces the diploid zygote."
+  },
+  {
+    "id": "c7-q104",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair lists two barrier methods of contraception?",
+    "options": [
+      "Copper-T and Oral pills",
+      "Vasectomy and Tubectomy",
+      "Hormonal patches and Injections",
+      "Condoms and Diaphragms"
+    ],
+    "correctIndex": 3,
+    "explanation": "Condoms and diaphragms physically prevent sperm and egg from meeting."
+  },
+  {
+    "id": "c7-q105",
+    "chapterId": 7,
+    "topic": "Human Reproductive Systems & Fertilisation",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE SQP Pattern",
+    "isImportant": true,
+    "question": "How does the placenta ensure waste removal from the human embryo?",
+    "options": [
+      "Through mother's lungs and kidneys after metabolic wastes diffuse across placental villi from embryonic blood to maternal blood",
+      "Through embryonic kidneys into stomach",
+      "Wastes stay stored until birth",
+      "Through amniotic fluid directly"
+    ],
+    "correctIndex": 0,
+    "explanation": "Embryonic CO2 and urea cross the placental membrane into maternal circulation and are excreted by the mother's lungs and kidneys."
+  }
+]

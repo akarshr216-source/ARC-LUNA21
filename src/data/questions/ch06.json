@@ -1,0 +1,1691 @@
+[
+  {
+    "id": "c6-q001",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which part of a neuron receives incoming information from a receptor or previous neuron?",
+    "options": [
+      "Dendrite",
+      "Axon",
+      "Myelin sheath",
+      "Synaptic knob"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dendritic tips acquire sensory stimuli and trigger an electrical impulse along the neuron."
+  },
+  {
+    "id": "c6-q002",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the microscopic gap between the axon terminal of one neuron and the dendrite of the next neuron called?",
+    "options": [
+      "Axon hillock",
+      "Nephron",
+      "Impulse",
+      "Synapse"
+    ],
+    "correctIndex": 3,
+    "explanation": "NCERT Ex 6.1: The junction/gap between two neurons across which chemical signals pass is called a synapse."
+  },
+  {
+    "id": "c6-q003",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In what form does an impulse travel along a neuron's axon, and in what form does it cross a synapse?",
+    "options": [
+      "Electrical along axon; chemical (neurotransmitter) across synapse",
+      "Mechanical along both",
+      "Magnetic along both",
+      "Chemical along axon; electrical across synapse"
+    ],
+    "correctIndex": 0,
+    "explanation": "An electrical impulse triggers release of chemical neurotransmitters at the axon terminal; these diffuse across the synapse to spark a fresh electrical impulse in the next dendrite."
+  },
+  {
+    "id": "c6-q004",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do reflex arcs primarily route through the spinal cord rather than waiting for conscious thought in the brain?",
+    "options": [
+      "The brain cannot receive pain signals",
+      "Spinal cord has more memory",
+      "Thinking in the cerebral cortex takes too long and could result in tissue injury (e.g. severe burns)",
+      "Muscles are attached only to the spinal cord"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spinal reflex arcs provide rapid, automatic protective responses without wasting precious milliseconds on conscious deliberation."
+  },
+  {
+    "id": "c6-q005",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Arrange the correct pathway of a reflex arc when touching a hot object:",
+    "options": [
+      "Effector -> Motor neuron -> Spinal cord -> Sensory neuron -> Receptor",
+      "Motor neuron -> Receptor -> Spinal cord -> Effector",
+      "Brain -> Receptor -> Effector -> Spinal cord",
+      "Receptor -> Sensory neuron -> Spinal cord (relay neuron) -> Motor neuron -> Effector"
+    ],
+    "correctIndex": 3,
+    "explanation": "Thermoreceptors in skin send signals via sensory neuron to spinal cord, which relays via motor neuron to arm muscles (effector)."
+  },
+  {
+    "id": "c6-q006",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which specialised sensory receptors in the nose and tongue detect smell and taste respectively?",
+    "options": [
+      "Olfactory receptors and Gustatory receptors",
+      "Thermoreceptors and Mechanoreceptors",
+      "Photoreceptors and Phonoreceptors",
+      "Baroreceptors and Chemoreceptors"
+    ],
+    "correctIndex": 0,
+    "explanation": "Olfactory receptors (nose) detect smell; gustatory receptors (tongue) detect taste."
+  },
+  {
+    "id": "c6-q007",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does an electrical impulse travel from the cell body toward the axon ending?",
+    "options": [
+      "Through blood vessels",
+      "Reversibly in both directions across synapse",
+      "Only during sleep",
+      "Strictly unidirectionally across synapses because neurotransmitters are released only from axon terminals"
+    ],
+    "correctIndex": 3,
+    "explanation": "Synaptic vesicles exist only at the axonal end and receptors only on the dendritic side, guaranteeing one-way impulse transmission."
+  },
+  {
+    "id": "c6-q008",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "How do animal muscle cells actually move in response to a nervous electrical impulse?",
+    "options": [
+      "Water boils inside them",
+      "Specialised muscle proteins change their shape and arrangement in response to the impulse, shortening the cell",
+      "Bones pull muscles",
+      "They grow longer overnight"
+    ],
+    "correctIndex": 1,
+    "explanation": "Muscle fibres contain contractile proteins that slide/rearrange upon receiving a nerve impulse, causing contraction."
+  },
+  {
+    "id": "c6-q009",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "All reflex actions are completely unknown to the brain; the brain never receives information about them.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. While the immediate reflex arc completes at the spinal cord, nerve signals still reach the brain afterward so you feel the pain or heat."
+  },
+  {
+    "id": "c6-q010",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Reflex arcs are controlled directly by the cerebrum so that conscious thinking speeds up the withdrawal response.\nReason (R): Thinking involves complex neural networks in the brain, which would take too long during sudden danger.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 3,
+    "explanation": "A is false because reflex arcs are formed mainly in the spinal cord rather than the thinking part of the brain (cerebrum). R is true."
+  },
+  {
+    "id": "c6-q011",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the three major regions of the human brain?",
+    "options": [
+      "Cerebrum, Axon, Dendrite",
+      "Forebrain, Midbrain, and Hindbrain",
+      "Medulla, Thyroid, Pons",
+      "Cortex, Spinal cord, Pituitary"
+    ],
+    "correctIndex": 1,
+    "explanation": "The human brain is divided anatomically into forebrain, midbrain, and hindbrain."
+  },
+  {
+    "id": "c6-q012",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which part of the brain is the main thinking part and handles voluntary actions, memory, and sensory interpretation?",
+    "options": [
+      "Pons",
+      "Cerebellum",
+      "Forebrain (Cerebrum)",
+      "Medulla"
+    ],
+    "correctIndex": 2,
+    "explanation": "The forebrain has specialised areas for hearing, smell, sight, association, hunger sensation, and voluntary movement."
+  },
+  {
+    "id": "c6-q013",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which part of the brain is responsible for maintaining posture, balance, and precision of voluntary actions like walking in a straight line or picking up a pencil? (NCERT Ex 6.2)",
+    "options": [
+      "Hypothalamus",
+      "Pons",
+      "Cerebellum",
+      "Medulla"
+    ],
+    "correctIndex": 2,
+    "explanation": "The cerebellum in the hindbrain coordinates smooth, balanced voluntary motor movements."
+  },
+  {
+    "id": "c6-q014",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Involuntary actions such as blood pressure, salivation, and vomiting are controlled by which region of the hindbrain?",
+    "options": [
+      "Olfactory lobe",
+      "Cerebrum",
+      "Medulla",
+      "Cerebellum"
+    ],
+    "correctIndex": 2,
+    "explanation": "The medulla oblongata regulates vital involuntary autonomic functions."
+  },
+  {
+    "id": "c6-q015",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which sensation—telling you that your stomach is full so you stop eating—is associated with a specific centre in the forebrain?",
+    "options": [
+      "Hunger / satiety centre",
+      "Balance centre",
+      "Optic lobe",
+      "Reflex arc"
+    ],
+    "correctIndex": 0,
+    "explanation": "A separate centre in the forebrain processes the feeling of fullness (satiety) associated with hunger."
+  },
+  {
+    "id": "c6-q016",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How are the delicate human brain and spinal cord protected from mechanical shocks?",
+    "options": [
+      "By cartilage rings",
+      "By muscles only",
+      "By rib cage",
+      "Brain by the bony cranium (skull) + fluid-filled balloon (CSF); spinal cord by the vertebral column (backbone)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cerebrospinal fluid acts as a shock absorber inside the skull and vertebral column."
+  },
+  {
+    "id": "c6-q017",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What constitutes the Central Nervous System (CNS) and Peripheral Nervous System (PNS) respectively?",
+    "options": [
+      "CNS: cranial + spinal nerves; PNS: brain + spinal cord",
+      "CNS: brain + spinal cord; PNS: cranial nerves (from brain) + spinal nerves (from spinal cord)",
+      "CNS: cerebrum only; PNS: cerebellum",
+      "CNS: heart + brain; PNS: muscles"
+    ],
+    "correctIndex": 1,
+    "explanation": "CNS comprises brain and spinal cord; PNS consists of 12 pairs of cranial nerves and 31 pairs of spinal nerves connecting CNS to the body."
+  },
+  {
+    "id": "c6-q018",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "After a minor head injury affecting the hindbrain, a person struggles to ride a bicycle smoothly and spills water while pouring into a glass. Which specific structure is likely impaired?",
+    "options": [
+      "Spinal cord",
+      "Cerebellum",
+      "Forebrain",
+      "Medulla"
+    ],
+    "correctIndex": 1,
+    "explanation": "Loss of fine motor coordination, balance, and precision points directly to cerebellum dysfunction."
+  },
+  {
+    "id": "c6-q019",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Mouth watering when smelling delicious food is an involuntary reflex controlled by the hindbrain (medulla) and autonomic pathways.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Salivation is an involuntary action regulated by the medulla."
+  },
+  {
+    "id": "c6-q020",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Compare 'walking' and 'digestion of food' in terms of neural control:",
+    "options": [
+      "Both are controlled by cerebellum",
+      "Walking is a voluntary action initiated by forebrain & coordinated by cerebellum; digestion is involuntary",
+      "Both are spinal reflexes",
+      "Walking is involuntary; digestion is voluntary"
+    ],
+    "correctIndex": 1,
+    "explanation": "Walking can be consciously started, stopped, or sped up (voluntary), whereas digestion proceeds involuntarily."
+  },
+  {
+    "id": "c6-q021",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why do the leaves of the 'touch-me-not' plant (Mimosa pudica) fold up immediately when touched?",
+    "options": [
+      "Because auxin destroys leaves",
+      "Because of rapid cell growth",
+      "Because plant cells change shape by altering the amount of water (turgor pressure) in them",
+      "Because of muscle contraction"
+    ],
+    "correctIndex": 2,
+    "explanation": "Electrical-chemical signals trigger water exit from swollen pulvinus cells at leaf bases, making leaflets droop rapidly—a growth-independent movement."
+  },
+  {
+    "id": "c6-q022",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is a 'tropic movement' in plants?",
+    "options": [
+      "Falling of dry leaves in autumn",
+      "Opening of flowers only at night",
+      "Fast non-directional leaf folding",
+      "Directional growth movement of a plant part either toward or away from an external stimulus"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tropisms are slow, growth-dependent directional responses to light, gravity, water, chemicals, or touch."
+  },
+  {
+    "id": "c6-q023",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Roots growing downward into soil and shoots growing upward into air illustrate:",
+    "options": [
+      "Nastic movement",
+      "Positive geotropism (roots) & negative geotropism (shoots)",
+      "Positive phototropism & negative hydrotropism",
+      "Chemotropism"
+    ],
+    "correctIndex": 1,
+    "explanation": "Roots grow toward gravity (positively geotropic) while shoots grow away from gravity (negatively geotropic)."
+  },
+  {
+    "id": "c6-q024",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a potted plant placed sideways with light entering from one side, the shoot bends toward light. This response is:",
+    "options": [
+      "Negative phototropism",
+      "Positive geotropism",
+      "Thigmonasty",
+      "Positive phototropism"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shoots show positive phototropism (bending toward light) while roots generally show negative phototropism."
+  },
+  {
+    "id": "c6-q025",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is an example of chemotropism in flowering plants?",
+    "options": [
+      "Folding of Mimosa leaves",
+      "Coiling of pea tendrils around support",
+      "Growth of the pollen tube down the style toward the ovule",
+      "Bending of sunflower toward sun"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pollen tubes grow directionally in response to chemical substances secreted by the ovule/pistil."
+  },
+  {
+    "id": "c6-q026",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How do pea plant tendrils coil around a wooden support? (Thigmotropism)",
+    "options": [
+      "Auxin moves to the side touching the support making it grow faster",
+      "Auxin concentrates on the side away from the support, making that side grow faster so the tendril coils around the object",
+      "Roots pull the tendril",
+      "Tendril shrinks when touched"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cells away from contact elongate faster than cells touching the support, causing the tendril to circle and cling."
+  },
+  {
+    "id": "c6-q027",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "A potted plant is kept inside a dark box with a small window on the right side. After 4 days, the stem bends toward the window. Which tropism is this?",
+    "options": [
+      "Hydrotropism",
+      "Geotropism",
+      "Positive phototropism",
+      "Chemotropism"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unilateral light causes shoot growth toward the light window—positive phototropism."
+  },
+  {
+    "id": "c6-q028",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Movement of Mimosa pudica leaves on touching is a slow growth-dependent tropic movement.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Folding of Mimosa leaves is rapid and growth-independent (turgor/nastic movement)."
+  },
+  {
+    "id": "c6-q029",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "If water is placed in a porous pot buried beside a dry germinating seed, the root bends toward the porous pot even against gravity slightly. This demonstrates that:",
+    "options": [
+      "Hydrotropism in roots can be stronger than geotropism",
+      "Light pulls roots",
+      "Auxin kills roots",
+      "Shoots grow underground"
+    ],
+    "correctIndex": 0,
+    "explanation": "Roots grow strongly toward moisture (positive hydrotropism), even overriding vertical geotropic pull locally."
+  },
+  {
+    "id": "c6-q030",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which plant hormone is synthesised at shoot tips and promotes cell elongation?",
+    "options": [
+      "Auxin",
+      "Thyroxine",
+      "Insulin",
+      "Abscisic acid"
+    ],
+    "correctIndex": 0,
+    "explanation": "Auxin is produced at growing shoot apices and stimulates cell elongation."
+  },
+  {
+    "id": "c6-q031",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does auxin cause a plant shoot to bend toward unilateral sunlight?",
+    "options": [
+      "Auxin diffuses toward the shady side of the shoot, making shaded cells grow longer than sunlit cells",
+      "Light destroys auxin completely",
+      "Auxin forces sunlit cells to swell",
+      "Auxin moves into roots"
+    ],
+    "correctIndex": 0,
+    "explanation": "Higher auxin concentration on the shaded side accelerates cell elongation there, curving the stem toward light."
+  },
+  {
+    "id": "c6-q032",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which plant hormone primarily helps in stem growth and elongation (like auxin)?",
+    "options": [
+      "Adrenaline",
+      "Glucagon",
+      "Gibberellin",
+      "Abscisic acid"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gibberellins promote stem elongation and seed germination alongside auxins."
+  },
+  {
+    "id": "c6-q033",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which plant hormone promotes rapid cell division and is found in high concentrations in fruits and seeds? (NCERT Ex 6.1)",
+    "options": [
+      "Thyroxine",
+      "Abscisic acid",
+      "Cytokinin",
+      "Auxin"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cytokinins accelerate cell division (cytokinesis), especially in areas of rapid growth such as developing fruits and seeds."
+  },
+  {
+    "id": "c6-q034",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which plant hormone acts as a growth inhibitor and causes wilting of leaves?",
+    "options": [
+      "Abscisic acid",
+      "Auxin",
+      "Gibberellin",
+      "Cytokinin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Abscisic acid (ABA) inhibits growth, promotes stomatal closure under drought, and induces wilting/senescence of leaves."
+  },
+  {
+    "id": "c6-q035",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why are plant hormones (phytohormones) important when plants lack a nervous system?",
+    "options": [
+      "They pump water through veins",
+      "They act as chemical messengers diffusing to target regions to coordinate growth, flowering, and environmental responses",
+      "They form bones",
+      "They conduct electrical impulses at 100 m/s"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chemical coordination via diffused hormones regulates slow growth and developmental responses across plant tissues."
+  },
+  {
+    "id": "c6-q036",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Wilting of leaves during severe drought helps protect the plant.\nReason (R): Abscisic acid inhibits growth and signals wilting/closure to reduce water loss.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "ABA is the stress hormone that halts growth and promotes leaf wilting/stomatal closure."
+  },
+  {
+    "id": "c6-q037",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Auxins, gibberellins, and cytokinins are all growth-promoting plant hormones.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Those three promote growth, whereas abscisic acid acts as a growth inhibitor."
+  },
+  {
+    "id": "c6-q038",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which endocrine gland secretes the 'fight-or-flight' hormone adrenaline during emergencies?",
+    "options": [
+      "Pituitary gland",
+      "Pancreas",
+      "Adrenal gland",
+      "Thyroid gland"
+    ],
+    "correctIndex": 2,
+    "explanation": "Paired adrenal glands atop the kidneys secrete adrenaline directly into the bloodstream in stressful situations."
+  },
+  {
+    "id": "c6-q039",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which physiological effects are triggered by adrenaline surge during danger?",
+    "options": [
+      "Blood sugar drops to zero",
+      "Heart slows down and digestion speeds up",
+      "Muscles go limp",
+      "Heart beats faster, breathing rate rises, blood diverts from gut/skin to skeletal muscles"
+    ],
+    "correctIndex": 3,
+    "explanation": "Adrenaline prepares the body to run or fight by boosting oxygen and blood supply to skeletal muscles while reducing non-essential digestive flow."
+  },
+  {
+    "id": "c6-q040",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which mineral element is essential for the thyroid gland to synthesise thyroxine hormone?",
+    "options": [
+      "Sodium",
+      "Iodine",
+      "Calcium",
+      "Iron"
+    ],
+    "correctIndex": 1,
+    "explanation": "Iodine is required for thyroxine synthesis; deficiency causes enlargement of the thyroid gland (goitre)."
+  },
+  {
+    "id": "c6-q041",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the main physiological role of thyroxine in the human body?",
+    "options": [
+      "Lowers heart rate",
+      "Produces bile",
+      "Regulates carbohydrate, protein, and fat metabolism for balanced growth",
+      "Triggers ovulation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thyroxine sets the basal metabolic rate across macronutrients to support normal body growth."
+  },
+  {
+    "id": "c6-q042",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Deficiency of iodine in the diet leads to which disease characterised by a swollen neck?",
+    "options": [
+      "Diabetes",
+      "Rickets",
+      "Dwarfism",
+      "Goitre"
+    ],
+    "correctIndex": 3,
+    "explanation": "Goitre results from thyroid enlargement trying to compensate for insufficient thyroxine production."
+  },
+  {
+    "id": "c6-q043",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which hormone is secreted by the pituitary gland to regulate body growth and development?",
+    "options": [
+      "Oestrogen",
+      "Insulin",
+      "Growth hormone",
+      "Adrenaline"
+    ],
+    "correctIndex": 2,
+    "explanation": "Deficiency of growth hormone in childhood causes dwarfism; excess causes gigantism."
+  },
+  {
+    "id": "c6-q044",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which hormone regulates blood sugar levels, and which gland secretes it?",
+    "options": [
+      "Oestrogen by Ovary",
+      "Adrenaline by Adrenal",
+      "Insulin by Pancreas",
+      "Thyroxine by Thyroid"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pancreatic cells secrete insulin to lower elevated blood glucose; insufficient insulin causes diabetes."
+  },
+  {
+    "id": "c6-q045",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Name the male and female sex hormones responsible for puberty changes.",
+    "options": [
+      "Auxin and Cytokinin",
+      "Insulin and Thyroxine",
+      "Testosterone (testes) and Oestrogen (ovaries)",
+      "Adrenaline and Growth hormone"
+    ],
+    "correctIndex": 2,
+    "explanation": "Testes secrete testosterone in males; ovaries secrete oestrogen in females during puberty."
+  },
+  {
+    "id": "c6-q046",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are endocrine glands called 'ductless glands'?",
+    "options": [
+      "They have thick pipes",
+      "They work only in plants",
+      "They pour their hormones directly into the bloodstream rather than through ducts",
+      "They produce enzymes for digestion"
+    ],
+    "correctIndex": 2,
+    "explanation": "Endocrine secretions enter blood circulation directly to reach distant target organs."
+  },
+  {
+    "id": "c6-q047",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "How is the timing and amount of insulin released into blood precisely regulated?",
+    "options": [
+      "At fixed 4-hour intervals regardless of meals",
+      "By a feedback mechanism: rising blood sugar stimulates more insulin secretion; falling blood sugar lowers it",
+      "By stomach HCl",
+      "By conscious thought"
+    ],
+    "correctIndex": 1,
+    "explanation": "Feedback control ensures hormone levels rise only when needed and stop once homeostasis is restored."
+  },
+  {
+    "id": "c6-q048",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): People living in hilly regions are especially advised to use iodised salt.\nReason (R): Iodine is required by the adrenal gland to secrete adrenaline during stress.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "A is true, but R is false because iodine is essential for the thyroid gland to synthesise thyroxin hormone, preventing goitre."
+  },
+  {
+    "id": "c6-q049",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "The pancreas functions purely as an endocrine gland and plays no role in producing digestive enzymes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. The pancreas is a dual gland: its exocrine part secretes pancreatic digestive enzymes into the small intestine, while its endocrine part secretes insulin and glucagon into blood."
+  },
+  {
+    "id": "c6-q050",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "Why are some diabetic patients advised to reduce sugar intake and take insulin injections?",
+    "options": [
+      "Sugar stops heartbeats",
+      "Insulin replaces water",
+      "Insulin digests fat in stomach",
+      "Their pancreas produces insufficient insulin, so injected insulin helps cells absorb glucose and keep blood sugar normal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Without adequate insulin, blood glucose climbs dangerously; dietary control and exogenous insulin regulate blood sugar."
+  },
+  {
+    "id": "c6-q051",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which part of the neuron contains the nucleus and cytoplasm?",
+    "options": [
+      "Cell body (cyton)",
+      "Myelin",
+      "Synapse",
+      "Axon terminal"
+    ],
+    "correctIndex": 0,
+    "explanation": "The cell body (cyton/soma) houses the nucleus and organelles; the electrical impulse travels from dendrites through the cell body down the axon."
+  },
+  {
+    "id": "c6-q052",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is a 'neuromuscular junction'?",
+    "options": [
+      "Connection between brain and skull",
+      "Connection between two bones",
+      "Junction of two veins",
+      "Contact site where a motor neuron's axon ending meets a muscle fibre to stimulate contraction"
+    ],
+    "correctIndex": 3,
+    "explanation": "Neurotransmitters released at the neuromuscular junction trigger muscle proteins to contract."
+  },
+  {
+    "id": "c6-q053",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does food taste bland when you have a blocked nose from a cold?",
+    "options": [
+      "Smell (olfactory) and taste (gustatory) receptors work together for flavour perception; mucus blocks olfactory reception",
+      "Saliva dries up",
+      "Tongue loses papillae",
+      "Brain stops functioning"
+    ],
+    "correctIndex": 0,
+    "explanation": "NCERT Activity 6.1 shows holding your nose dulls taste perception because olfaction contributes heavily to flavour."
+  },
+  {
+    "id": "c6-q054",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which part of the brain relays signals between the forebrain and hindbrain and controls eye/head visual-auditory reflexes?",
+    "options": [
+      "Cerebellum",
+      "Medulla",
+      "Midbrain",
+      "Pons"
+    ],
+    "correctIndex": 2,
+    "explanation": "The midbrain connects forebrain and hindbrain and mediates involuntary visual and auditory reflexes."
+  },
+  {
+    "id": "c6-q055",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which three components together make up the human hindbrain?",
+    "options": [
+      "Cerebrum, Thalamus, Hypothalamus",
+      "Spinal cord, Skull, CSF",
+      "Midbrain, Pituitary, Pineal",
+      "Pons, Cerebellum, and Medulla"
+    ],
+    "correctIndex": 3,
+    "explanation": "The hindbrain consists of the pons, cerebellum, and medulla."
+  },
+  {
+    "id": "c6-q056",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "The brain receives signals from all body parts and integrates them before sending commands out via motor nerves.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. The brain acts as the central coordinating hub integrating sensory inputs and motor outputs."
+  },
+  {
+    "id": "c6-q057",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the directional growth of plant roots toward water called?",
+    "options": [
+      "Phototropism",
+      "Thigmotropism",
+      "Hydrotropism",
+      "Geotropism"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hydrotropism is growth response driven by moisture gradients."
+  },
+  {
+    "id": "c6-q058",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How do electrical-chemical impulses in Mimosa pudica travel from the touched leaflet to the leaf base without animal nerve tissue?",
+    "options": [
+      "Via insects",
+      "Via wind",
+      "Through xylem wood",
+      "From cell to cell via plasmodesmata/tissues using electrical-chemical means"
+    ],
+    "correctIndex": 3,
+    "explanation": "Plants lack specialised nerve tissue yet transmit electrical-chemical signals from cell to cell to trigger rapid water shifts."
+  },
+  {
+    "id": "c6-q059",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the apical bud (shoot tip) of a potted plant is cut off, what happens to phototropism toward side light?",
+    "options": [
+      "The shoot stops bending toward light because auxin is synthesised at the shoot tip",
+      "Leaves turn red",
+      "Roots grow out of the top",
+      "The shoot bends twice as fast"
+    ],
+    "correctIndex": 0,
+    "explanation": "Removing the auxin-producing tip halts differential elongation toward light unless auxin is supplied externally."
+  },
+  {
+    "id": "c6-q060",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement distinguishes electrical impulses in animals from hormonal (chemical) coordination in plants/animals?",
+    "options": [
+      "Both travel at the exact same speed",
+      "Hormones reach only connected cells; impulses reach all cells",
+      "Impulses work without energy",
+      "Impulses are fast but reach only nerve-connected cells and need reset time; hormones diffuse/circulate slowly to reach every cell continuously"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nervous signals are rapid but limited to innervated cells with refractory recovery periods; hormones reach all cells steadily."
+  },
+  {
+    "id": "c6-q061",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which gland secretes 'releasing hormones' that stimulate the pituitary gland to release its own hormones?",
+    "options": [
+      "Adrenal",
+      "Pancreas",
+      "Thyroid",
+      "Hypothalamus"
+    ],
+    "correctIndex": 3,
+    "explanation": "The hypothalamus secretes releasing hormones (like growth hormone releasing factor) acting on the pituitary."
+  },
+  {
+    "id": "c6-q062",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A child grows to be 2.2 metres tall at age 15 due to hypersecretion of a hormone from the pituitary gland. Which hormone is over-secreted?",
+    "options": [
+      "Adrenaline",
+      "Thyroxine",
+      "Insulin",
+      "Growth hormone"
+    ],
+    "correctIndex": 3,
+    "explanation": "Excess growth hormone during childhood leads to gigantism, while deficiency causes dwarfism."
+  },
+  {
+    "id": "c6-q063",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "During a stressful stage performance, a student's heart pounds, palms sweat, and breathing accelerates. Immediately after leaving the stage, breathing returns to normal. Which gland drove the initial response?",
+    "options": [
+      "Adrenal gland",
+      "Thyroid gland",
+      "Salivary gland",
+      "Pancreas"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adrenaline secreted by adrenal glands prepares the body for acute stress and fades once the stressor passes."
+  },
+  {
+    "id": "c6-q064",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Which type of neuron carries impulses from the spinal cord/brain to muscles or glands?",
+    "options": [
+      "Olfactory neuron",
+      "Sensory neuron",
+      "Relay (interneuron)",
+      "Motor neuron"
+    ],
+    "correctIndex": 3,
+    "explanation": "Motor neurons transmit effector commands from the CNS to muscles and glands."
+  },
+  {
+    "id": "c6-q065",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the knee-jerk reflex or pulling a hand from a flame, which tissue acts as the effector?",
+    "options": [
+      "Spinal cord",
+      "Cerebrum",
+      "Skeletal muscle",
+      "Skin receptor"
+    ],
+    "correctIndex": 2,
+    "explanation": "Muscles contract (or glands secrete) as effectors executing the response."
+  },
+  {
+    "id": "c6-q066",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are tropic movements considered 'directional' whereas nastic movements (like Mimosa folding) are 'non-directional'?",
+    "options": [
+      "Nastic movements only happen in roots",
+      "Tropic growth direction is determined by the direction of the stimulus; nastic movement occurs the same way regardless of where touched",
+      "Tropic movements use water",
+      "Nastic movements depend on sunlight angle"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Mimosa leaf folds the same predetermined way regardless of which side is touched, whereas a shoot bends specifically toward light."
+  },
+  {
+    "id": "c6-q067",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Which hormone is responsible for the appearance of facial hair and deeper voice in boys at puberty?",
+    "options": [
+      "Oestrogen",
+      "Testosterone",
+      "Insulin",
+      "Thyroxine"
+    ],
+    "correctIndex": 1,
+    "explanation": "Testosterone secreted by testes drives male secondary sexual characteristics."
+  },
+  {
+    "id": "c6-q068",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which gland is located in the neck region closely attached to the trachea?",
+    "options": [
+      "Pituitary",
+      "Thyroid",
+      "Adrenal",
+      "Pancreas"
+    ],
+    "correctIndex": 1,
+    "explanation": "The bilobed thyroid gland sits in the neck just below the larynx around the windpipe."
+  },
+  {
+    "id": "c6-q069",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "A neuron is the longest cell in the human body, often extending up to a metre in length.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Motor/sensory axons running from the spinal cord to the toes can exceed 1 metre."
+  },
+  {
+    "id": "c6-q070",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which hormone breaks seed dormancy and helps in elongation of dwarf pea stems?",
+    "options": [
+      "Gibberellin",
+      "Abscisic acid",
+      "Oestrogen",
+      "Adrenaline"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gibberellins promote stem internode elongation and germination."
+  },
+  {
+    "id": "c6-q071",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which fluid surrounds the brain inside the skull to cushion it from bumps?",
+    "options": [
+      "Bile",
+      "Cerebrospinal fluid (CSF)",
+      "Blood plasma",
+      "Lymph"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cerebrospinal fluid fills the space inside the meninges around the brain and spinal cord for shock absorption."
+  },
+  {
+    "id": "c6-q072",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which part of the brain regulates breathing rhythm along with the medulla?",
+    "options": [
+      "Olfactory bulb",
+      "Thalamus",
+      "Pons",
+      "Pituitary"
+    ],
+    "correctIndex": 2,
+    "explanation": "The pons in the hindbrain participates in regulating respiration."
+  },
+  {
+    "id": "c6-q073",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "A seed is planted upside down in moist soil so the radicle initially points upward and the plumule downward. What happens after germination?",
+    "options": [
+      "Radicle curves downward (positive geotropism) and plumule curves upward (negative geotropism)",
+      "Both grow sideways",
+      "The plant dies upside down",
+      "Plumule becomes root"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gravity-sensing mechanisms ensure roots turn downward and shoots turn upward regardless of initial seed orientation."
+  },
+  {
+    "id": "c6-q074",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do endocrine hormones act only on specific 'target organs' even though blood carries them everywhere?",
+    "options": [
+      "Other organs destroy blood",
+      "Only target cells carry specific protein receptors matching that hormone",
+      "Hormones stop flowing near non-targets",
+      "Target organs have larger blood vessels"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hormones bind selectively to cells bearing complementary receptor molecules."
+  },
+  {
+    "id": "c6-q075",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What happens when a nerve cell reaches the end of an electrical impulse and must fire again?",
+    "options": [
+      "It permanently dies",
+      "It requires a short recovery time to reset its electrical-ion mechanism before generating the next impulse",
+      "It turns into a hormone",
+      "It fires instantly without recovery"
+    ],
+    "correctIndex": 1,
+    "explanation": "NCERT notes that cells cannot continually create and transmit electrical impulses—each neuron needs reset time between impulses."
+  },
+  {
+    "id": "c6-q076",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Why do gardeners pinch off the topmost apical bud of hedge plants or rose bushes to make them bushier?",
+    "options": [
+      "To kill the roots",
+      "To add abscisic acid",
+      "To stop photosynthesis",
+      "Removing apical auxin source allows lateral axillary buds to grow out into side branches"
+    ],
+    "correctIndex": 3,
+    "explanation": "Apical auxin suppresses side buds; removing the tip stimulates branching."
+  },
+  {
+    "id": "c6-q077",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Over-secretion of insulin causes diabetes mellitus.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Insufficient secretion (deficiency) of insulin causes blood sugar to rise, resulting in diabetes."
+  },
+  {
+    "id": "c6-q078",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which structures detect environmental stimuli like light, sound, or heat in animals?",
+    "options": [
+      "Synapses",
+      "Effectors",
+      "Receptors (specialised tips of nerve cells)",
+      "Hormones"
+    ],
+    "correctIndex": 2,
+    "explanation": "Receptors located in sense organs (eyes, ears, nose, tongue, skin) detect stimuli."
+  },
+  {
+    "id": "c6-q079",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Which action is controlled by the forebrain rather than the hindbrain?",
+    "options": [
+      "Vomiting",
+      "Blood pressure",
+      "Solving a mathematics problem",
+      "Salivation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Higher cognitive thinking and reasoning occur in the cerebral cortex of the forebrain."
+  },
+  {
+    "id": "c6-q080",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the stimulus for thigmotropism?",
+    "options": [
+      "Water",
+      "Touch / physical contact",
+      "Light",
+      "Chemicals"
+    ],
+    "correctIndex": 1,
+    "explanation": "Climbing plants use touch-sensitive tendrils (thigmotropism) to wrap around supports."
+  },
+  {
+    "id": "c6-q081",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is NOT a plant hormone?",
+    "options": [
+      "Cytokinin",
+      "Auxin",
+      "Gibberellin",
+      "Insulin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Insulin is an animal pancreatic hormone, not a phytohormone."
+  },
+  {
+    "id": "c6-q082",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which endocrine gland is located at the base of the brain inside the skull?",
+    "options": [
+      "Pituitary",
+      "Pancreas",
+      "Thyroid",
+      "Adrenal"
+    ],
+    "correctIndex": 0,
+    "explanation": "The pea-sized pituitary gland lies right beneath the hypothalamus at the base of the brain."
+  },
+  {
+    "id": "c6-q083",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "assertion-reason",
+    "difficulty": "hard",
+    "question": "Assertion (A): Nerve impulses travel in a single direction across a synapse from one neuron to the next.\nReason (R): The cerebellum maintains posture and balance of the human body during walking.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both A and R are true, but cerebellum balance control does not explain unidirectional synaptic transmission (which occurs because neurotransmitters are released only at axonal endings and detected at the next dendrite)."
+  },
+  {
+    "id": "c6-q084",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which two systems together perform control and coordination in humans?",
+    "options": [
+      "Skeletal and Respiratory systems",
+      "Nervous system and Endocrine (hormonal) system",
+      "Lymphatic and Circulatory systems",
+      "Digestive and Excretory systems"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rapid neural signals and sustained hormonal messengers integrate human physiological coordination."
+  },
+  {
+    "id": "c6-q085",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "In Mimosa pudica, water flows INTO the cells at the leaf base when touched, causing the leaves to droop.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Water flows OUT of the swollen pulvinus cells, reducing turgor pressure so the leaflets fold and droop."
+  },
+  {
+    "id": "c6-q086",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair correctly represents one growth-promoting hormone and one growth-inhibiting hormone in plants?",
+    "options": [
+      "Auxin (promoting) and Gibberellin (inhibiting)",
+      "Auxin (promoting) and Abscisic acid (inhibiting)",
+      "Cytokinin (promoting) and Auxin (inhibiting)",
+      "Abscisic acid (promoting) and Cytokinin (inhibiting)"
+    ],
+    "correctIndex": 1,
+    "explanation": "In NCERT Class 10, auxin, gibberellins, and cytokinins promote plant growth, whereas abscisic acid acts as a growth inhibitor causing leaf wilting."
+  },
+  {
+    "id": "c6-q087",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "What causes dwarfism in humans?",
+    "options": [
+      "Excess adrenaline",
+      "Lack of insulin",
+      "Deficiency of growth hormone secreted by the pituitary in childhood",
+      "Lack of iodine in childhood"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hyposecretion of pituitary growth hormone during childhood stunts skeletal growth (dwarfism)."
+  },
+  {
+    "id": "c6-q088",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Where does the spinal cord originate from?",
+    "options": [
+      "Pituitary",
+      "Cerebellum",
+      "Cerebrum",
+      "Medulla oblongata at the base of the hindbrain"
+    ],
+    "correctIndex": 3,
+    "explanation": "The spinal cord continues downward from the medulla through the vertebral canal."
+  },
+  {
+    "id": "c6-q089",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which part of the neuron insulates some axons to speed up electrical conduction?",
+    "options": [
+      "Cell body",
+      "Myelin sheath",
+      "Synapse",
+      "Dendrite"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fatty myelin sheaths speed impulse propagation along myelinated axons."
+  },
+  {
+    "id": "c6-q090",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Shoots are _____ phototropic and _____ geotropic.",
+    "options": [
+      "Negatively, positively",
+      "Positively, positively",
+      "Negatively, negatively",
+      "Positively, negatively"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shoots grow toward light (+ phototropism) and away from gravity (- geotropism)."
+  },
+  {
+    "id": "c6-q091",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Roots are _____ geotropic and _____ phototropic.",
+    "options": [
+      "Positively, negatively",
+      "Negatively, positively",
+      "Positively, positively",
+      "Negatively, negatively"
+    ],
+    "correctIndex": 0,
+    "explanation": "Roots grow toward gravity (+ geotropism) and away from light (- phototropism)."
+  },
+  {
+    "id": "c6-q092",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which hormone increases heart rate and diverts blood away from the digestive system and skin during danger?",
+    "options": [
+      "Adrenaline",
+      "Thyroxine",
+      "Insulin",
+      "Oestrogen"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adrenaline contracts small arteries around digestive tract/skin to channel blood toward skeletal muscles."
+  },
+  {
+    "id": "c6-q093",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "A patient complains of extreme lethargy, weight gain, and a swelling in the front of the neck. Which blood hormone is likely deficient?",
+    "options": [
+      "Adrenaline",
+      "Thyroxine",
+      "Testosterone",
+      "Insulin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Neck swelling (goitre) and slowed metabolism indicate low thyroxine due to iodine deficiency."
+  },
+  {
+    "id": "c6-q094",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do plants respond much more slowly to stimuli than animals?",
+    "options": [
+      "Plant tropic responses depend on cell division/elongation growth and chemical diffusion rather than nerves and muscles",
+      "Plants have thick bark",
+      "Plants lack water",
+      "Plants do not respire"
+    ],
+    "correctIndex": 0,
+    "explanation": "Growth-based hormonal responses take hours or days, unlike millisecond neural reflexes."
+  },
+  {
+    "id": "c6-q095",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "If a person's sensory nerves from the left hand are damaged while motor nerves are intact, what happens when their left hand touches a hot iron?",
+    "options": [
+      "They move the right hand instead",
+      "They pull away immediately without feeling pain",
+      "Muscles turn into bone",
+      "They feel no heat/pain and do NOT pull the hand away automatically (risking burns)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Without intact sensory neurons, the hot stimulus never reaches the spinal cord to trigger the reflex arc or reach the brain."
+  },
+  {
+    "id": "c6-q096",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the role of the cranium?",
+    "options": [
+      "Secretes hormones",
+      "Bony box that protects the brain from mechanical injury",
+      "Produces cerebrospinal fluid",
+      "Connects muscles to spinal cord"
+    ],
+    "correctIndex": 1,
+    "explanation": "The cranium (skull) provides a rigid protective casing around the soft brain."
+  },
+  {
+    "id": "c6-q097",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Ovaries produce oestrogen, which regulates female secondary sexual traits and the menstrual cycle.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Ovarian oestrogen drives female puberty changes and reproductive cycling."
+  },
+  {
+    "id": "c6-q098",
+    "chapterId": 6,
+    "topic": "Plant Hormones (Phytohormones)",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Which plant hormone is sprayed to prevent premature fruit drop and promote rooting in stem cuttings?",
+    "options": [
+      "Auxin",
+      "Abscisic acid",
+      "Insulin",
+      "Glucagon"
+    ],
+    "correctIndex": 0,
+    "explanation": "Auxins stimulate adventitious root formation and cell elongation."
+  },
+  {
+    "id": "c6-q099",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Blinking when a bright light flashes suddenly in the eyes is an example of:",
+    "options": [
+      "Voluntary thinking",
+      "Tropic movement",
+      "Cranial reflex action",
+      "Hormonal feedback"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sudden blinking or pupil constriction is a fast protective reflex."
+  },
+  {
+    "id": "c6-q100",
+    "chapterId": 6,
+    "topic": "Human Brain Structure & Function",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which lobe/part of the forebrain receives visual, auditory, and olfactory signals separately?",
+    "options": [
+      "Spinal cord",
+      "Specific sensory association areas in the cerebral cortex",
+      "Pons",
+      "Medulla oblongata"
+    ],
+    "correctIndex": 1,
+    "explanation": "The forebrain has distinct sensory regions for hearing, smell, sight, and integrative association."
+  },
+  {
+    "id": "c6-q101",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is chemical signalling via hormones slower than electrical impulses yet indispensable?",
+    "options": [
+      "Hormones can reach every cell in the body steadily regardless of nerve wiring",
+      "Hormones work only in sleep",
+      "Hormones are solid",
+      "Nerves cannot reach muscles"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hormonal signalling broadcasts chemical instructions widely across non-innervated tissues for sustained growth and metabolism."
+  },
+  {
+    "id": "c6-q102",
+    "chapterId": 6,
+    "topic": "Coordination & Tropic Movements in Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair correctly matches the plant response? (1) Shoot toward light, (2) Root toward water, (3) Pollen tube toward ovule.",
+    "options": [
+      "1-Phototropism, 2-Hydrotropism, 3-Chemotropism",
+      "1-Nastic, 2-Tropic, 3-Reflex",
+      "1-Geotropism, 2-Chemotropism, 3-Phototropism",
+      "1-Thigmotropism, 2-Phototropism, 3-Geotropism"
+    ],
+    "correctIndex": 0,
+    "explanation": "Light -> phototropism; water -> hydrotropism; chemical signals to pollen tube -> chemotropism."
+  },
+  {
+    "id": "c6-q103",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of gland and hormone is INCORRECTLY matched?",
+    "options": [
+      "Pituitary -> Oestrogen",
+      "Thyroid -> Thyroxine",
+      "Adrenal -> Adrenaline",
+      "Pancreas -> Insulin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Oestrogen is secreted by the ovaries, whereas the pituitary secretes growth hormone and tropic hormones."
+  },
+  {
+    "id": "c6-q104",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Where are gustatory receptors located in the human body?",
+    "options": [
+      "Retina",
+      "Nasal epithelium",
+      "Inner ear",
+      "Taste buds of the tongue"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gustatory receptors on the tongue detect sweet, salty, sour, and bitter tastes."
+  },
+  {
+    "id": "c6-q105",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE SQP Pattern",
+    "isImportant": true,
+    "question": "How do animal hormones differ from digestive enzymes?",
+    "options": [
+      "Hormones are chemical messengers poured directly into blood acting on distant targets; enzymes catalyse reactions locally often via ducts",
+      "Hormones are broken down before reaching blood",
+      "Hormones are always secreted through ducts",
+      "Enzymes travel only in blood"
+    ],
+    "correctIndex": 0,
+    "explanation": "Endocrine hormones enter blood directly to regulate distant organs, while digestive enzymes act locally in the gut lumen."
+  }
+]

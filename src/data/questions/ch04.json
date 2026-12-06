@@ -1,0 +1,1696 @@
+[
+  {
+    "id": "c4-q001",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the atomic number of carbon and how many valence electrons does it possess?",
+    "options": [
+      "12 and 6",
+      "4 and 6",
+      "6 and 4",
+      "6 and 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Carbon has atomic number 6 with electronic configuration 2,4—meaning 4 valence electrons in its outermost shell."
+  },
+  {
+    "id": "c4-q002",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does carbon form covalent bonds rather than C4+ or C4- ionic bonds?",
+    "options": [
+      "Carbon has no protons",
+      "Gaining 4 electrons destabilises the 6-proton nucleus, and losing 4 electrons requires too much energy",
+      "Carbon is a metal",
+      "Carbon prefers metallic bonding"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both forming C4- (10 electrons around 6 protons) and forming C4+ (removing 4 electrons) are energetically unfavourable, so carbon shares 4 electrons."
+  },
+  {
+    "id": "c4-q003",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many covalent bonds are present between the two atoms in a nitrogen molecule (N2)?",
+    "options": [
+      "Ionic bond",
+      "Single bond",
+      "Double bond",
+      "Triple bond"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nitrogen (2,5) needs 3 electrons to complete an octet, so two N atoms share three electron pairs forming a triple covalent bond (N≡N)."
+  },
+  {
+    "id": "c4-q004",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In an oxygen molecule (O2), how many pairs of electrons are shared between the two oxygen atoms?",
+    "options": [
+      "1 pair",
+      "2 pairs",
+      "4 pairs",
+      "3 pairs"
+    ],
+    "correctIndex": 1,
+    "explanation": "Oxygen (2,6) shares 2 pairs of electrons with another oxygen atom to form a double bond (O=O)."
+  },
+  {
+    "id": "c4-q005",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do covalently bonded compounds generally have low melting and boiling points and poor electrical conductivity?",
+    "options": [
+      "They contain free electrons",
+      "They have strong ionic lattices",
+      "Intermolecular forces are weak and no charged particles (ions) are formed",
+      "They decompose at 0 °C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Strong bonds exist within molecules, but intermolecular forces are weak and electron sharing creates no free ions."
+  },
+  {
+    "id": "c4-q006",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How do diamond and graphite differ in their bonding geometry around each carbon atom?",
+    "options": [
+      "Both have 2 bonds per carbon",
+      "Diamond is ionic; Graphite is metallic",
+      "Diamond: 3 bonds in hexagons; Graphite: 4 bonds in tetrahedra",
+      "Diamond: 4 bonds in rigid 3D tetrahedra; Graphite: 3 bonds in flat hexagonal layers + 1 free electron"
+    ],
+    "correctIndex": 3,
+    "explanation": "Diamond's rigid 3D network makes it ultra-hard and non-conducting; graphite's layered structure with delocalised electrons makes it slippery and conductive."
+  },
+  {
+    "id": "c4-q007",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which allotrope of carbon is structured like a geodesic dome or soccer ball made of 60 carbon atoms?",
+    "options": [
+      "Coke",
+      "Graphite",
+      "Buckminsterfullerene (C-60)",
+      "Diamond"
+    ],
+    "correctIndex": 2,
+    "explanation": "Buckminsterfullerene (C-60) has 60 carbon atoms arranged in interlocking pentagons and hexagons resembling a football."
+  },
+  {
+    "id": "c4-q008",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "How many covalent bonds are present in a single molecule of ethane (C2H6)?",
+    "options": [
+      "7",
+      "9",
+      "6",
+      "8"
+    ],
+    "correctIndex": 0,
+    "explanation": "NCERT Ex 4.1: Ethane has 1 C–C single bond and 6 C–H single bonds, making a total of 7 covalent bonds."
+  },
+  {
+    "id": "c4-q009",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Diamond and graphite have completely different physical properties despite both being made exclusively of carbon atoms.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Different spatial bonding arrangements produce vastly different hardness, density, and conductivity, yet both burn to give only CO2."
+  },
+  {
+    "id": "c4-q010",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Graphite is a good conductor of electricity.\nReason (R): Carbon exhibits catenation, forming long chains, branched chains, and rings.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both A and R are true, but catenation does not explain graphite conductivity. Graphite conducts electricity because each carbon atom bonds to three others, leaving one free delocalised electron per atom."
+  },
+  {
+    "id": "c4-q011",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The unique ability of carbon atoms to link with other carbon atoms forming long chains, branched chains, or rings is called:",
+    "options": [
+      "Isomerism",
+      "Catenation",
+      "Saponification",
+      "Polymerisation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Catenation is self-linking of carbon atoms via strong C–C covalent bonds."
+  },
+  {
+    "id": "c4-q012",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does silicon show catenation only up to 7–8 atoms while carbon forms unlimited stable chains?",
+    "options": [
+      "Silicon has 6 valence electrons",
+      "Carbon forms ionic bonds",
+      "Silicon is radioactive",
+      "The C–C bond is much stronger than the Si–Si bond due to carbon's small atomic size"
+    ],
+    "correctIndex": 3,
+    "explanation": "Carbon's small nucleus holds shared electron pairs tightly, making C–C bonds exceptionally strong compared to larger silicon atoms."
+  },
+  {
+    "id": "c4-q013",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the general formula of saturated hydrocarbons (alkanes)?",
+    "options": [
+      "CnHn",
+      "CnH2n-2",
+      "CnH2n+2",
+      "CnH2n"
+    ],
+    "correctIndex": 2,
+    "explanation": "Alkanes are saturated hydrocarbons with general formula CnH2n+2 (e.g., CH4, C2H6, C3H8)."
+  },
+  {
+    "id": "c4-q014",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the general formula of alkynes (hydrocarbons with one triple bond)?",
+    "options": [
+      "CnH2n-2",
+      "CnH2n",
+      "CnH2n+2",
+      "CnH2n+1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Alkynes contain a C≡C triple bond and follow CnH2n-2 (starting with ethyne, C2H2)."
+  },
+  {
+    "id": "c4-q015",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is an unsaturated hydrocarbon?",
+    "options": [
+      "Propene (C3H6)",
+      "Butane (C4H10)",
+      "Cyclopentane (C5H10)",
+      "Propane (C3H8)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Propene contains a C=C double bond, making it unsaturated; cyclopentane has only single C–C bonds in a ring."
+  },
+  {
+    "id": "c4-q016",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the chemical formula and structure of benzene?",
+    "options": [
+      "C5H10, cyclic",
+      "C6H14, straight chain",
+      "C6H12, saturated ring",
+      "C6H6, 6-carbon ring with alternating single and double bonds"
+    ],
+    "correctIndex": 3,
+    "explanation": "Benzene (C6H6) is a cyclic unsaturated aromatic hydrocarbon with three alternating C=C double bonds."
+  },
+  {
+    "id": "c4-q017",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many structural isomers are possible for butane (C4H10)?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Butane has 2 structural isomers: n-butane (straight chain) and isobutane / 2-methylpropane (branched chain)."
+  },
+  {
+    "id": "c4-q018",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many structural isomers can be drawn for pentane (C5H12)?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pentane has 3 structural isomers: n-pentane, isopentane (2-methylbutane), and neopentane (2,2-dimethylpropane)."
+  },
+  {
+    "id": "c4-q019",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Which of the following pairs represents structural isomers?",
+    "options": [
+      "n-Butane and Isobutane",
+      "Ethane and Ethene",
+      "Propene and Propyne",
+      "Methane and Ethane"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both n-butane and isobutane share the exact molecular formula C4H10 but differ in carbon skeleton connectivity."
+  },
+  {
+    "id": "c4-q020",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Cyclohexane (C6H12) is an unsaturated hydrocarbon because its formula fits CnH2n.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Cyclohexane is a saturated cyclic alkane containing only C–C and C–H single bonds; its ring structure reduces hydrogen count by 2."
+  },
+  {
+    "id": "c4-q021",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "How many single covalent bonds are present in a molecule of cyclohexane (C6H12)?",
+    "options": [
+      "16",
+      "18",
+      "20",
+      "12"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cyclohexane has 6 C–C single bonds in the ring plus 12 C–H single bonds = 18 single covalent bonds."
+  },
+  {
+    "id": "c4-q022",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is a 'heteroatom' in organic compounds?",
+    "options": [
+      "A metal catalyst",
+      "An extra hydrogen atom",
+      "A radioactive carbon isotope",
+      "An atom (like Cl, O, N, S) that replaces hydrogen in a hydrocarbon chain"
+    ],
+    "correctIndex": 3,
+    "explanation": "Heteroatoms like halogens, oxygen, nitrogen, or sulphur substitute hydrogen in carbon chains and impart specific chemical properties."
+  },
+  {
+    "id": "c4-q023",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Butanone is a four-carbon compound with which functional group? (NCERT Ex 4.2)",
+    "options": [
+      "Alcohol",
+      "Ketone",
+      "Carboxylic acid",
+      "Aldehyde"
+    ],
+    "correctIndex": 1,
+    "explanation": "The suffix '-one' in butanone (CH3COCH2CH3) denotes the ketone (>C=O) functional group."
+  },
+  {
+    "id": "c4-q024",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which functional group is represented by –CHO and what suffix does it take in IUPAC naming?",
+    "options": [
+      "Aldehyde, -al",
+      "Alcohol, -ol",
+      "Ketone, -one",
+      "Carboxylic acid, -oic acid"
+    ],
+    "correctIndex": 0,
+    "explanation": "The aldehyde group (–CHO) uses the suffix '-al' (e.g., methanal, ethanal, propanal)."
+  },
+  {
+    "id": "c4-q025",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "By what group and molecular mass do successive members of any homologous series differ?",
+    "options": [
+      "–CH3 and 15 u",
+      "–OH and 17 u",
+      "–CH2– and 12 u",
+      "–CH2– and 14 u"
+    ],
+    "correctIndex": 3,
+    "explanation": "Adjacent members differ by one –CH2– unit, whose atomic mass sum is 12 + 2(1) = 14 u."
+  },
+  {
+    "id": "c4-q026",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following sets forms a valid homologous series?",
+    "options": [
+      "C2H2, C2H4, C2H6",
+      "CH3COOH, CH3CHO, CH3OH",
+      "CH3OH, C2H5OH, C3H7OH",
+      "CH4, C2H4, C3H4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Methanol, ethanol, and propanol all share the –OH group and each differs by –CH2– (14 u)."
+  },
+  {
+    "id": "c4-q027",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a homologous series, as the molecular mass increases, what happens to the melting and boiling points?",
+    "options": [
+      "They decrease steadily",
+      "They drop to zero",
+      "They remain constant",
+      "They show a gradual increase"
+    ],
+    "correctIndex": 3,
+    "explanation": "Larger molecular size increases intermolecular forces, causing melting and boiling points to rise gradually while chemical properties remain similar."
+  },
+  {
+    "id": "c4-q028",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the IUPAC name of CH3–CH2–COOH?",
+    "options": [
+      "Propanal",
+      "Butanoic acid",
+      "Propanoic acid",
+      "Ethanoic acid"
+    ],
+    "correctIndex": 2,
+    "explanation": "A 3-carbon chain with a carboxylic acid group (including the carbon in –COOH) is named propanoic acid."
+  },
+  {
+    "id": "c4-q029",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the next higher homologue after propanone (CH3COCH3)?",
+    "options": [
+      "Ethanone",
+      "Butanal",
+      "Pentanoic acid",
+      "Butanone (CH3COCH2CH3)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Adding one –CH2– unit to 3-carbon propanone yields 4-carbon butanone."
+  },
+  {
+    "id": "c4-q030",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Write the molecular formula of the second and third members of the alkyne homologous series.",
+    "options": [
+      "C2H2 and C3H4",
+      "C3H4 and C4H6",
+      "C2H4 and C3H6",
+      "C3H6 and C4H8"
+    ],
+    "correctIndex": 1,
+    "explanation": "The first alkyne is ethyne (C2H2); therefore the second is propyne (C3H4) and third is butyne (C4H6)."
+  },
+  {
+    "id": "c4-q031",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "All members of a homologous series have similar chemical properties because they possess the same functional group.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Chemical behaviour is governed primarily by the functional group, which stays identical across the series."
+  },
+  {
+    "id": "c4-q032",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Ethanol and propanol have completely different chemical reactions despite having the same functional group.\nReason (R): Both ethanol and propanol belong to the alcohol homologous series and contain the -OH functional group.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 3,
+    "explanation": "A is false because members of the same homologous series share very similar chemical properties. R is true."
+  },
+  {
+    "id": "c4-q033",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Saturated hydrocarbons generally burn in air with a _____ flame, while unsaturated hydrocarbons give a _____ flame.",
+    "options": [
+      "Clean blue; yellow sooty",
+      "Green; red",
+      "Yellow sooty; clean blue",
+      "White; violet"
+    ],
+    "correctIndex": 0,
+    "explanation": "Saturated hydrocarbons undergo complete combustion with a clean blue flame; unsaturated ones have higher carbon percentage and burn with a yellow, sooty flame."
+  },
+  {
+    "id": "c4-q034",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "While cooking, if the bottom of a vessel gets blackened on the outside, it means: (NCERT Ex 4.3)",
+    "options": [
+      "The fuel is burning completely",
+      "The fuel is wet",
+      "The food is not cooked completely",
+      "The fuel is not burning completely"
+    ],
+    "correctIndex": 3,
+    "explanation": "Soot (unburnt carbon) deposits when air holes are blocked and incomplete combustion occurs due to insufficient oxygen."
+  },
+  {
+    "id": "c4-q035",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which reagents oxidise ethanol (CH3CH2OH) directly into ethanoic acid (CH3COOH)?",
+    "options": [
+      "Alkaline KMnO4 or acidified K2Cr2O7",
+      "Concentrated NaOH",
+      "Dilute HCl",
+      "Nickel catalyst"
+    ],
+    "correctIndex": 0,
+    "explanation": "Alkaline potassium permanganate or acidified potassium dichromate act as strong oxidising agents supplying nascent oxygen."
+  },
+  {
+    "id": "c4-q036",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reaction converts liquid unsaturated vegetable oils into solid saturated fats using nickel or palladium catalyst?",
+    "options": [
+      "Hydrogenation (addition reaction)",
+      "Esterification",
+      "Saponification",
+      "Substitution"
+    ],
+    "correctIndex": 0,
+    "explanation": "Addition of H2 across C=C double bonds in the presence of Ni/Pd catalyst saturates vegetable oils into vanaspati ghee."
+  },
+  {
+    "id": "c4-q037",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are animal fats considered less healthy than unsaturated vegetable oils?",
+    "options": [
+      "Vegetable oils are ionic",
+      "Animal fats generally contain saturated fatty acids which are harmful to health, whereas vegetable oils have unsaturated chains",
+      "Animal fats have no calories",
+      "Vegetable oils contain saturated chains"
+    ],
+    "correctIndex": 1,
+    "explanation": "NCERT notes that oils containing unsaturated fatty acids should be chosen for cooking over saturated animal fats."
+  },
+  {
+    "id": "c4-q038",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the presence of sunlight, methane reacts with chlorine to form chloromethane and HCl: CH4 + Cl2 --sunlight--> CH3Cl + HCl. This is a:",
+    "options": [
+      "Esterification",
+      "Dehydration reaction",
+      "Substitution reaction",
+      "Addition reaction"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chlorine atoms replace hydrogen atoms one by one in saturated alkanes—a substitution reaction."
+  },
+  {
+    "id": "c4-q039",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What gas is evolved when a small piece of sodium metal is dropped into pure ethanol?",
+    "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Methane",
+      "Hydrogen"
+    ],
+    "correctIndex": 3,
+    "explanation": "2Na + 2CH3CH2OH -> 2CH3CH2O-Na+ (sodium ethoxide) + H2(g)."
+  },
+  {
+    "id": "c4-q040",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Heating ethanol with excess concentrated H2SO4 at 443 K gives ethene. What role does concentrated H2SO4 play?",
+    "options": [
+      "Dehydrating agent",
+      "Oxidising agent",
+      "Reducing agent",
+      "Neutralising base"
+    ],
+    "correctIndex": 0,
+    "explanation": "Concentrated H2SO4 removes a water molecule from ethanol (CH3CH2OH -> CH2=CH2 + H2O), acting as a dehydrating agent."
+  },
+  {
+    "id": "c4-q041",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is 'vinegar' used as a food preservative?",
+    "options": [
+      "5–8% aqueous solution of ethanoic acid",
+      "Pure ethanol",
+      "Mixture of methanol and water",
+      "100% pure ethanoic acid"
+    ],
+    "correctIndex": 0,
+    "explanation": "A 5–8% solution of acetic (ethanoic) acid in water is called vinegar and is widely used in pickles."
+  },
+  {
+    "id": "c4-q042",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is pure ethanoic acid often called 'glacial acetic acid'?",
+    "options": [
+      "It is extracted from glaciers",
+      "It lowers water boiling point",
+      "Its melting point is 290 K, so it freezes in cold winter climates into ice-like crystals",
+      "It is always blue"
+    ],
+    "correctIndex": 2,
+    "explanation": "At temperatures below 290 K (17 °C), pure ethanoic acid solidifies into glassy crystals resembling ice."
+  },
+  {
+    "id": "c4-q043",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What sweet-smelling substance is produced when ethanoic acid reacts with absolute ethanol in the presence of an acid catalyst?",
+    "options": [
+      "Ketone",
+      "Soap",
+      "Ester (ethyl ethanoate)",
+      "Aldehyde"
+    ],
+    "correctIndex": 2,
+    "explanation": "CH3COOH + CH3CH2OH --H+--> CH3COOCH2CH3 (ethyl ethanoate, an ester) + H2O."
+  },
+  {
+    "id": "c4-q044",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is 'saponification'?",
+    "options": [
+      "Dehydration of ethanol",
+      "Burning ethanol in oxygen",
+      "Neutralisation of HCl",
+      "Hydrolysis of an ester by NaOH to form alcohol and sodium salt of carboxylic acid (soap)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Esters treated with alkali (NaOH) convert back to alcohol and sodium carboxylate (soap), used in soap manufacturing."
+  },
+  {
+    "id": "c4-q045",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How can you experimentally distinguish between ethanol and ethanoic acid using sodium carbonate or NaHCO3?",
+    "options": [
+      "Ethanoic acid gives brisk effervescence of CO2; ethanol shows no reaction",
+      "Both turn pink",
+      "Both produce H2 gas",
+      "Ethanol gives brisk effervescence of CO2; ethanoic acid does not"
+    ],
+    "correctIndex": 0,
+    "explanation": "2CH3COOH + Na2CO3 -> 2CH3COONa + H2O + CO2 (brisk effervescence), whereas ethanol is neutral and does not react with carbonates."
+  },
+  {
+    "id": "c4-q046",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Compound 'A' (CH3COOH) reacts with ethanol in the presence of concentrated H2SO4 to form a sweet-smelling ester 'B'. Heating 'B' with NaOH yields back ethanol and sodium salt 'C'. Identify 'B' and 'C'.",
+    "options": [
+      "B = Methanal, C = Sodium carbonate",
+      "B = Ethane, C = Sodium hydroxide",
+      "B = Ethene, C = Sodium ethoxide",
+      "B = Ethyl ethanoate (CH3COOC2H5), C = Sodium ethanoate (CH3COONa)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Esterification yields ethyl ethanoate (B), and alkaline hydrolysis (saponification) converts the ester into ethanol and sodium ethanoate (C)."
+  },
+  {
+    "id": "c4-q047",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Saturated hydrocarbons are relatively unreactive toward most reagents.\nReason (R): Saturated hydrocarbons undergo addition reactions rapidly with hydrogen in the dark.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Saturated hydrocarbons are quite unreactive (A is true), but they undergo substitution (not addition) and cannot add hydrogen (R is false)."
+  },
+  {
+    "id": "c4-q048",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Ethanoic acid is a stronger acid than hydrochloric acid because it ionises completely in water.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Ethanoic acid (a carboxylic acid) is a weak acid that ionises only partially in water, whereas HCl is a strong mineral acid that ionises completely."
+  },
+  {
+    "id": "c4-q049",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "An organic compound A (C2H6O) reacts with sodium to evolve H2. On warming with conc. H2SO4 at 443 K it gives an unsaturated compound B (C2H4). Oxidation of A with alkaline KMnO4 yields C (C2H4O2). Identify A, B, C.",
+    "options": [
+      "A=Methanol, B=Ethyne, C=Methanoic acid",
+      "A=Ethanol, B=Ethene, C=Ethanoic acid",
+      "A=Ethanoic acid, B=Ethene, C=Ethanol",
+      "A=Propanol, B=Propene, C=Propanoic acid"
+    ],
+    "correctIndex": 1,
+    "explanation": "C2H5OH (A) dehydrates to C2H4 (B) and oxidises to CH3COOH (C)."
+  },
+  {
+    "id": "c4-q050",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Chemically, soaps are:",
+    "options": [
+      "Esters of glycerol",
+      "Sodium or potassium salts of long-chain carboxylic acids",
+      "Calcium salts of sulphuric acid",
+      "Ammonium salts of benzene"
+    ],
+    "correctIndex": 1,
+    "explanation": "Soaps are sodium or potassium salts of long-chain fatty (carboxylic) acids, e.g., sodium stearate."
+  },
+  {
+    "id": "c4-q051",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a soap molecule, which end is hydrophilic (water-loving) and which end is hydrophobic (water-repelling)?",
+    "options": [
+      "Ionic head (–COO-Na+) is hydrophilic; long hydrocarbon chain is hydrophobic",
+      "Hydrocarbon tail is hydrophilic; ionic head is hydrophobic",
+      "Both ends are hydrophobic",
+      "Both ends are hydrophilic"
+    ],
+    "correctIndex": 0,
+    "explanation": "The polar ionic carboxylate head dissolves in water, while the non-polar hydrocarbon tail dissolves in oil/grease."
+  },
+  {
+    "id": "c4-q052",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How are soap molecules oriented inside a spherical 'micelle' formed around an oil droplet in water?",
+    "options": [
+      "Ionic heads point inward toward oil; hydrocarbon tails point outward",
+      "Randomly scattered",
+      "Tails and heads alternate in air",
+      "Hydrophobic hydrocarbon tails point inward into the oil droplet; ionic heads face outward into water"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tails embed in the oily dirt while charged ionic heads stay in water, suspending the oil droplet as an emulsion that washes away."
+  },
+  {
+    "id": "c4-q053",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do soaps NOT form micelles in pure ethanol?",
+    "options": [
+      "Ethanol freezes soap",
+      "Soap decomposes in ethanol",
+      "The hydrocarbon tail of soap is soluble in ethanol, so there is no hydrophobic repulsion forcing micelle clustering",
+      "Ethanol is denser than water"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because both ends of soap interact well with organic ethanol, molecules remain dispersed instead of aggregating into micelles."
+  },
+  {
+    "id": "c4-q054",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does soap form an insoluble white curdy precipitate (scum) in hard water?",
+    "options": [
+      "Water is too cold",
+      "Soap reacts with dissolved nitrogen",
+      "Soap reacts with Ca2+ and Mg2+ ions present in hard water",
+      "Soap reacts with Na+ ions"
+    ],
+    "correctIndex": 2,
+    "explanation": "Calcium and magnesium ions in hard water displace sodium from soap to form insoluble calcium/magnesium fatty acid salts (scum)."
+  },
+  {
+    "id": "c4-q055",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why do synthetic detergents remain effective for washing clothes even in hard water?",
+    "options": [
+      "They contain hydrochloric acid",
+      "They turn hard water into ethanol",
+      "They boil hard water",
+      "Their charged ends (sulphonate or ammonium salts) do not form insoluble precipitates with Ca2+ and Mg2+ ions"
+    ],
+    "correctIndex": 3,
+    "explanation": "Detergents are sodium salts of sulphonic acids or ammonium salts with Cl-/Br- ions, which stay soluble in hard water."
+  },
+  {
+    "id": "c4-q056",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why is agitation (scrubbing or beating clothes) necessary when washing with soap?",
+    "options": [
+      "To break covalent bonds in cloth",
+      "To heat the water to 100 °C",
+      "To dislodge oil/dirt trapped inside micelles from fabric fibres so water rinses them away",
+      "To add oxygen to soap"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mechanical agitation helps pull emulsified oil-micelle droplets off the fabric surface into the rinse water."
+  },
+  {
+    "id": "c4-q057",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Soap solution appears cloudy because large micelle clusters scatter light.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Micelles are colloidal-sized aggregates large enough to scatter visible light (Tyndall effect), making soap water look cloudy."
+  },
+  {
+    "id": "c4-q058",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Detergents are preferred over soaps for washing in hard water.\nReason (R): Detergents do not form insoluble scum with calcium and magnesium ions in hard water.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because sulphonate/ammonium detergents stay soluble in the presence of Ca2+/Mg2+, they lather and clean effectively."
+  },
+  {
+    "id": "c4-q059",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which electron-dot representation correctly shows the shared electrons in a methane (CH4) molecule?",
+    "options": [
+      "4 ionic bonds",
+      "4 single covalent bonds, each sharing 1 pair between C and H",
+      "2 double bonds",
+      "1 shared pair total"
+    ],
+    "correctIndex": 1,
+    "explanation": "Carbon shares 1 electron with each of 4 hydrogen atoms, giving carbon 8 valence electrons and each H 2 electrons."
+  },
+  {
+    "id": "c4-q060",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the structure of an S8 (sulphur) molecule?",
+    "options": [
+      "Single diatomic pair",
+      "Puckered 8-membered ring",
+      "Cubic lattice",
+      "Linear chain"
+    ],
+    "correctIndex": 1,
+    "explanation": "NCERT illustrates a crown-shaped 8-membered ring for S8 where each sulphur shares electrons with two neighbouring S atoms."
+  },
+  {
+    "id": "c4-q061",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is graphite used as a dry lubricant in high-temperature machines whereas diamond is the hardest known natural substance?",
+    "options": [
+      "Graphite consists of flat hexagonal sheets held by weak forces that slide over one another, while diamond has a rigid 3D tetrahedral network of C–C bonds",
+      "Graphite is ionic while diamond is covalent",
+      "Diamond has free delocalised electrons",
+      "Graphite contains metal atoms"
+    ],
+    "correctIndex": 0,
+    "explanation": "In graphite each carbon bonds to three neighbours in parallel sheets that slip easily; in diamond each bonds tetrahedrally to four others in a rigid 3D lattice."
+  },
+  {
+    "id": "c4-q062",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which two properties together explain the vast number of carbon compounds in nature?",
+    "options": [
+      "Ionic bonding and solubility",
+      "Malleability and sonority",
+      "High density and radioactivity",
+      "Catenation and tetravalency"
+    ],
+    "correctIndex": 3,
+    "explanation": "Carbon's ability to bond with itself (catenation) and form 4 covalent bonds (tetravalency) yields millions of stable structures."
+  },
+  {
+    "id": "c4-q063",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which hydrocarbon has the molecular formula C3H4?",
+    "options": [
+      "Propane",
+      "Propene",
+      "Propyne",
+      "Cyclopropane"
+    ],
+    "correctIndex": 2,
+    "explanation": "C3H4 fits CnH2n-2 (n=3), corresponding to the alkyne propyne (CH3–C≡CH)."
+  },
+  {
+    "id": "c4-q064",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many double bonds are present in ethene (C2H4) and benzene (C6H6) respectively?",
+    "options": [
+      "2 and 3",
+      "1 and 3",
+      "1 and 2",
+      "1 and 1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ethene has one C=C double bond; benzene has three alternating C=C double bonds in a 6-carbon ring."
+  },
+  {
+    "id": "c4-q065",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Identify the functional group present in CH3–CH2–Br.",
+    "options": [
+      "Alcohol",
+      "Halo (bromo)",
+      "Aldehyde",
+      "Ketone"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bromine replacing hydrogen acts as a halo functional group (bromoethane)."
+  },
+  {
+    "id": "c4-q066",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the IUPAC name of HCHO?",
+    "options": [
+      "Methanoic acid",
+      "Methanal",
+      "Methanol",
+      "Ethanal"
+    ],
+    "correctIndex": 1,
+    "explanation": "A 1-carbon aldehyde (H–CHO) is named methanal (commonly formaldehyde)."
+  },
+  {
+    "id": "c4-q067",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair of compounds is NOT part of the same homologous series?",
+    "options": [
+      "CH4 and C2H6",
+      "C2H5OH and CH3OCH3",
+      "C2H2 and C3H4",
+      "C2H4 and C3H6"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ethanol (–OH alcohol) and dimethyl ether (–O– ether) have different functional groups despite having the same formula C2H6O."
+  },
+  {
+    "id": "c4-q068",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following compounds will give a yellow sooty flame and decolourise bromine water?",
+    "options": [
+      "Ethene",
+      "Propane",
+      "Ethane",
+      "Methane"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unsaturated ethene undergoes incomplete combustion (sooty flame) and addition reaction with bromine."
+  },
+  {
+    "id": "c4-q069",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of these hydrocarbons undergo addition reactions? (NCERT Ex 4.6): C2H6, C3H8, C3H6, C2H2, CH4.",
+    "options": [
+      "C3H6 and C2H2",
+      "C3H8 and C2H6",
+      "C2H6 and CH4",
+      "CH4 and C3H8"
+    ],
+    "correctIndex": 0,
+    "explanation": "Only unsaturated hydrocarbons (alkene C3H6 and alkyne C2H2) undergo addition reactions."
+  },
+  {
+    "id": "c4-q070",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What happens to the purple colour of alkaline KMnO4 when added drop by drop to warm ethanol?",
+    "options": [
+      "Initially the purple colour disappears as KMnO4 oxidises ethanol to ethanoic acid, until ethanol is consumed",
+      "It turns darker purple",
+      "A black precipitate forms",
+      "It turns bright green permanently"
+    ],
+    "correctIndex": 0,
+    "explanation": "Purple MnO4- is consumed oxidising ethanol; once all ethanol is converted to ethanoic acid, excess KMnO4 retains its pink/purple tint."
+  },
+  {
+    "id": "c4-q071",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are air holes provided at the bottom of a gas stove or Bunsen burner?",
+    "options": [
+      "To reduce gas flow",
+      "To cool the flame",
+      "To produce carbon soot",
+      "To allow sufficient oxygen intake for complete combustion producing a clean blue flame"
+    ],
+    "correctIndex": 3,
+    "explanation": "Adequate oxygen supply ensures complete combustion without soot deposition or wasted fuel."
+  },
+  {
+    "id": "c4-q072",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which gas is formed when ethanoic acid reacts with sodium hydroxide?",
+    "options": [
+      "Hydrogen",
+      "Carbon dioxide",
+      "No gas is evolved; sodium ethanoate and water are formed",
+      "Methane"
+    ],
+    "correctIndex": 2,
+    "explanation": "CH3COOH + NaOH -> CH3COONa + H2O is a neutralisation reaction yielding salt and water without gas evolution."
+  },
+  {
+    "id": "c4-q073",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Write the chemical reaction when ethanoic acid reacts with sodium hydrogencarbonate.",
+    "options": [
+      "CH3COOH + NaHCO3 -> CH3COONa + H2O + CO2",
+      "CH3COOH + NaHCO3 -> CH4 + Na2CO3",
+      "No reaction occurs",
+      "CH3COOH + NaHCO3 -> CH3COONa + H2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Carboxylic acids react with NaHCO3 to form sodium salt, water, and brisk effervescence of CO2."
+  },
+  {
+    "id": "c4-q074",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "What different products are obtained when ethanol is heated with excess concentrated H2SO4 at 443 K vs warmed with alkaline KMnO4?",
+    "options": [
+      "Both yield methane",
+      "Conc. H2SO4 dehydrates ethanol to ethene (CH2=CH2), whereas alkaline KMnO4 oxidises ethanol to ethanoic acid (CH3COOH)",
+      "Both yield esters",
+      "Conc. H2SO4 produces soap; KMnO4 produces alcohol"
+    ],
+    "correctIndex": 1,
+    "explanation": "Concentrated H2SO4 removes water (dehydration -> ethene), while alkaline KMnO4 supplies oxygen (oxidation -> ethanoic acid)."
+  },
+  {
+    "id": "c4-q075",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "An ester with molecular formula C4H8O2 is hydrolysed with NaOH to yield sodium ethanoate and ethanol. What was the ester?",
+    "options": [
+      "Methyl propanoate",
+      "Ethyl ethanoate",
+      "Ethyl methanoate",
+      "Propyl methanoate"
+    ],
+    "correctIndex": 1,
+    "explanation": "CH3COOC2H5 (ethyl ethanoate) + NaOH -> CH3COONa + C2H5OH."
+  },
+  {
+    "id": "c4-q076",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If you shake two test tubes containing 10 mL water + 2 drops oil + soap (Tube A) and CaCl2 + water + soap (Tube B), which forms more foam and which shows curdy scum?",
+    "options": [
+      "Tube A forms foam; Tube B forms curdy white scum",
+      "Both form equal foam",
+      "Tube B forms foam; Tube A forms scum",
+      "Neither forms foam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Soft water in Tube A lets soap form micelles and lather, while Ca2+ in Tube B precipitates soap as curdy scum."
+  },
+  {
+    "id": "c4-q077",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are people able to tell hard water from soft water using soap?",
+    "options": [
+      "Soap produces rich lather easily in soft water, but requires lots of soap and forms scum in hard water",
+      "Soft water dissolves scum",
+      "Soap turns hard water pink",
+      "Hard water boils faster"
+    ],
+    "correctIndex": 0,
+    "explanation": "NCERT Ex 4.14: Hard water precipitates soap as scum due to Ca2+ and Mg2+ ions, hindering lather."
+  },
+  {
+    "id": "c4-q078",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Synthetic detergents are completely biodegradable just like vegetable-oil soaps.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Branched-chain synthetic detergents can resist microbial breakdown and cause water pollution, unlike biodegradable soaps."
+  },
+  {
+    "id": "c4-q079",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Why are coal and petroleum formed over millions of years from ancient biomass?",
+    "options": [
+      "From atmospheric nitrogen",
+      "From pure diamond deposits",
+      "From trees, ferns, and tiny marine organisms subjected to high pressure and heat under sedimentary rock",
+      "From volcanic lava"
+    ],
+    "correctIndex": 2,
+    "explanation": "Coal formed from buried terrestrial plants and petroleum from marine organisms under intense geological pressure and heat."
+  },
+  {
+    "id": "c4-q080",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the simplest saturated hydrocarbon?",
+    "options": [
+      "Ethane",
+      "Propane",
+      "Methane (CH4)",
+      "Ethene"
+    ],
+    "correctIndex": 2,
+    "explanation": "Methane (CH4), the main component of biogas and CNG, is the simplest alkane."
+  },
+  {
+    "id": "c4-q081",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why can't we have an alkene or alkyne with just 1 carbon atom?",
+    "options": [
+      "Methane already has a double bond",
+      "1-carbon compounds are ionic",
+      "Carbon cannot bond to hydrogen",
+      "A carbon-carbon double or triple bond requires at least two carbon atoms"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unsaturated alkenes (C=C) and alkynes (C≡C) require a minimum of two carbons, starting with ethene (C2H4) and ethyne (C2H2)."
+  },
+  {
+    "id": "c4-q082",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the molecular formula of the fourth member of the alcohol homologous series (butanol)?",
+    "options": [
+      "C5H11OH",
+      "C3H7OH",
+      "C4H9OH",
+      "C4H7OH"
+    ],
+    "correctIndex": 2,
+    "explanation": "Alcohols follow CnH2n+1OH: n=1 CH3OH, n=2 C2H5OH, n=3 C3H7OH, n=4 C4H9OH."
+  },
+  {
+    "id": "c4-q083",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Identify the functional group that NEVER appears at a terminal (end) carbon of a chain.",
+    "options": [
+      "Aldehyde (–CHO)",
+      "Carboxylic acid (–COOH)",
+      "Alcohol (–OH)",
+      "Ketone (>C=O)"
+    ],
+    "correctIndex": 3,
+    "explanation": "A ketone carbonyl carbon must be bonded to two other carbon atoms on both sides, so it always lies internally (smallest ketone is 3-carbon propanone)."
+  },
+  {
+    "id": "c4-q084",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is 'oxy-acetylene' welding flame made of?",
+    "options": [
+      "Ethanol + hydrogen",
+      "Ethane + air",
+      "Methane + nitrogen",
+      "Ethyne (acetylene) + pure oxygen"
+    ],
+    "correctIndex": 3,
+    "explanation": "Burning ethyne with pure oxygen ensures complete combustion yielding a very hot (~3000 °C) flame used for welding."
+  },
+  {
+    "id": "c4-q085",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why should ethyne NOT be burnt in ordinary air for welding?",
+    "options": [
+      "Air reacts with nitrogen to explode",
+      "It freezes in air",
+      "Air has insufficient oxygen proportion, giving incomplete combustion, soot, and lower temperature",
+      "Ethyne dissolves in air"
+    ],
+    "correctIndex": 2,
+    "explanation": "In air, ethyne burns incompletely with a sooty flame without reaching welding temperatures."
+  },
+  {
+    "id": "c4-q086",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Esters are commonly used in making perfumes and flavouring agents because of their pleasant fruity smell.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Volatile esters possess sweet fruity fragrances widely used in perfumery and food flavouring."
+  },
+  {
+    "id": "c4-q087",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "How does an oxidising agent like acidified K2Cr2O7 change colour when warming ethanol into ethanoic acid?",
+    "options": [
+      "Orange to green",
+      "Blue to red",
+      "Purple to yellow",
+      "Colourless to pink"
+    ],
+    "correctIndex": 0,
+    "explanation": "Orange dichromate(VI) ions (Cr2O7^2-) reduce to green chromium(III) ions (Cr3+) while oxidising ethanol."
+  },
+  {
+    "id": "c4-q088",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What happens to red litmus paper dipped in aqueous soap solution? (NCERT Ex 4.15)",
+    "options": [
+      "Turns blue",
+      "Bleaches white",
+      "Remains red",
+      "Turns green"
+    ],
+    "correctIndex": 0,
+    "explanation": "Soap is a salt of a strong base (NaOH) and weak fatty acid, so its solution is alkaline and turns red litmus blue."
+  },
+  {
+    "id": "c4-q089",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "competency",
+    "difficulty": "medium",
+    "question": "Why are carboxylic acids weak acids compared to HCl, even though both react with NaHCO3?",
+    "options": [
+      "Carboxylic acids are insoluble",
+      "Carboxylic acids lack hydrogen",
+      "Carboxylic acids ionise only partially in water, giving fewer H+ ions per mole",
+      "HCl cannot react with NaHCO3"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ethanoic acid dissociates partially in aqueous solution whereas HCl dissociates ~100%."
+  },
+  {
+    "id": "c4-q090",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many shared electron pairs are in a molecule of carbon dioxide (CO2)?",
+    "options": [
+      "2 pairs",
+      "4 pairs (two double bonds O=C=O)",
+      "6 pairs",
+      "3 pairs"
+    ],
+    "correctIndex": 1,
+    "explanation": "Carbon shares two electron pairs with each oxygen atom (O=C=O), totalling 4 shared pairs."
+  },
+  {
+    "id": "c4-q091",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which element besides carbon exhibits strong tetravalency in Group 14 but forms weaker self-chains?",
+    "options": [
+      "Boron",
+      "Sulphur",
+      "Silicon",
+      "Nitrogen"
+    ],
+    "correctIndex": 2,
+    "explanation": "Silicon (atomic no. 14, configuration 2,8,4) also has valency 4, though Si–Si chains are unstable past 7–8 atoms."
+  },
+  {
+    "id": "c4-q092",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "When a kitchen LPG cylinder burns with a yellow flame and blackens pots, what maintenance step fixes it?",
+    "options": [
+      "Clean the blocked burner air holes so air mixes properly with LPG",
+      "Switch to candle wax",
+      "Use a smaller pot",
+      "Pour water on burner"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unclogging the air inlet allows adequate oxygen mixing for clean blue complete combustion."
+  },
+  {
+    "id": "c4-q093",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which suffix is used for naming alcohols in IUPAC nomenclature?",
+    "options": [
+      "-al",
+      "-ol",
+      "-one",
+      "-oic acid"
+    ],
+    "correctIndex": 1,
+    "explanation": "Replacing the terminal '-e' of the parent alkane with '-ol' denotes an alcohol (e.g., ethane -> ethanol)."
+  },
+  {
+    "id": "c4-q094",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which compound has the formula C3H6O and acts as an aldehyde?",
+    "options": [
+      "Propanol",
+      "Propanal",
+      "Propanoic acid",
+      "Propanone"
+    ],
+    "correctIndex": 1,
+    "explanation": "CH3CH2CHO (propanal) has formula C3H6O and contains the –CHO aldehyde group."
+  },
+  {
+    "id": "c4-q095",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "What is the role of concentrated H2SO4 in esterification (CH3COOH + C2H5OH ⇌ CH3COOC2H5 + H2O)?",
+    "options": [
+      "Acts as catalyst and dehydrating agent absorbing formed water to shift equilibrium forward",
+      "Only as a solvent",
+      "Provides sodium ions",
+      "Forms precipitate with ethanol"
+    ],
+    "correctIndex": 0,
+    "explanation": "Concentrated sulphuric acid catalyses the reaction and removes water to drive ester yield higher."
+  },
+  {
+    "id": "c4-q096",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which gas is evolved when ethanoic acid reacts with reactive sodium metal?",
+    "options": [
+      "O2",
+      "H2",
+      "CH4",
+      "CO2"
+    ],
+    "correctIndex": 1,
+    "explanation": "2CH3COOH + 2Na -> 2CH3COONa + H2(g); active metals displace hydrogen from carboxylic acids."
+  },
+  {
+    "id": "c4-q097",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do clothes need rinsing with plenty of clean water after scrubbing with soap?",
+    "options": [
+      "To add hardness ions",
+      "To precipitate soap into scum",
+      "To dissolve fabric dye",
+      "To wash away the suspended micelles containing trapped oil and dirt"
+    ],
+    "correctIndex": 3,
+    "explanation": "Clean water carries away the water-soluble micelle emulsions holding the oily dirt."
+  },
+  {
+    "id": "c4-q098",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Methane has a higher boiling point than sodium chloride because methane is a gas.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Methane has weak intermolecular forces and a very low boiling point (111 K), far below ionic NaCl (1686 K)."
+  },
+  {
+    "id": "c4-q099",
+    "chapterId": 4,
+    "topic": "Versatile Nature & Hydrocarbons",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Draw/count the total number of C–H bonds in a molecule of propyne (C3H4).",
+    "options": [
+      "6",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Propyne has formula C3H4 (CH3–C≡CH), containing 4 C–H single bonds."
+  },
+  {
+    "id": "c4-q100",
+    "chapterId": 4,
+    "topic": "Functional Groups & Homologous Series",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the IUPAC name of CH3–CH2–CH2–Cl?",
+    "options": [
+      "Chlorobutane",
+      "Chloroethane",
+      "Chloromethane",
+      "1-Chloropropane"
+    ],
+    "correctIndex": 3,
+    "explanation": "Three carbon atoms with a chloro substituent at C-1 form chloropropane."
+  },
+  {
+    "id": "c4-q101",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does combustion of fossil fuels containing traces of sulphur and nitrogen cause environmental harm?",
+    "options": [
+      "Oxides of sulphur and nitrogen released dissolve in rain to cause acid rain",
+      "They increase ozone thickness",
+      "They form pure oxygen",
+      "They fertilise soil harmlessly"
+    ],
+    "correctIndex": 0,
+    "explanation": "SO2 and NOx oxidise and dissolve in atmospheric moisture to produce acid rain."
+  },
+  {
+    "id": "c4-q102",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Why does ethanol burn cleanly without smoke even though it is a liquid fuel?",
+    "options": [
+      "It burns at 0 °C",
+      "It contains nitrogen",
+      "It has a low carbon-to-hydrogen ratio and already contains an oxygen atom assisting complete oxidation",
+      "It does not contain carbon"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because ethanol (C2H5OH) is saturated and partially oxidised, it burns cleanly in air to CO2 and H2O."
+  },
+  {
+    "id": "c4-q103",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Which ion pair causes hardness of water and interferes with soap lathering?",
+    "options": [
+      "Cl- and NO3-",
+      "Ca2+ and Mg2+",
+      "H+ and OH-",
+      "Na+ and K+"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dissolved calcium (Ca2+) and magnesium (Mg2+) salts react with soap to form insoluble scum."
+  },
+  {
+    "id": "c4-q104",
+    "chapterId": 4,
+    "topic": "Covalent Bonding & Allotropes",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many valence electrons are shared by a chlorine atom to form a Cl2 molecule?",
+    "options": [
+      "2 electrons from each Cl atom",
+      "7 electrons from each Cl atom",
+      "Zero electrons",
+      "1 electron from each Cl atom"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each Cl (2,8,7) shares 1 electron with another Cl to achieve a stable octet of 8 valence electrons."
+  },
+  {
+    "id": "c4-q105",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE SQP Pattern",
+    "isImportant": true,
+    "question": "A compound X (C2H4O2) reacts with Na metal to form a gas that burns with a pop sound. When X reacts with ethanol in the presence of conc. H2SO4, a fruity-smelling liquid Y is formed. Identify X and Y.",
+    "options": [
+      "X=Ethanol, Y=Ethene",
+      "X=Ethanoic acid, Y=Ethyl ethanoate",
+      "X=Methanoic acid, Y=Methyl ethanoate",
+      "X=Propanone, Y=Propanol"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ethanoic acid (C2H4O2) releases H2 with Na and forms sweet-smelling ethyl ethanoate (ester) with ethanol."
+  }
+]

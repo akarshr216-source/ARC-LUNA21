@@ -1,0 +1,1691 @@
+[
+  {
+    "id": "c2-q001",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What colour change is observed when a drop of sodium hydroxide is placed on phenolphthalein indicator?",
+    "options": [
+      "Turns colourless",
+      "Turns pink",
+      "Turns blue",
+      "Turns red"
+    ],
+    "correctIndex": 1,
+    "explanation": "Phenolphthalein is colourless in acidic and neutral solutions, and turns bright pink in basic solutions like NaOH."
+  },
+  {
+    "id": "c2-q002",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is an olfactory indicator used to detect acids and bases by smell?",
+    "options": [
+      "Vanilla essence",
+      "Methyl orange",
+      "Turmeric",
+      "Litmus"
+    ],
+    "correctIndex": 0,
+    "explanation": "Olfactory indicators such as vanilla essence, clove oil, and chopped onion lose their characteristic smell in basic medium while retaining it in acidic medium."
+  },
+  {
+    "id": "c2-q003",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A curry stain (containing turmeric) on a white shirt turns reddish-brown when scrubbed with soap because:",
+    "options": [
+      "Water neutralises turmeric",
+      "Soap is basic in nature",
+      "Soap is acidic",
+      "Turmeric oxidises in sunlight"
+    ],
+    "correctIndex": 1,
+    "explanation": "Turmeric is a natural acid-base indicator that stays yellow in acid/neutral media and turns reddish-brown in basic soap solution."
+  },
+  {
+    "id": "c2-q004",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Methyl orange turns _____ in acidic solution and _____ in basic solution.",
+    "options": [
+      "Red, yellow",
+      "Pink, colourless",
+      "Blue, red",
+      "Yellow, red"
+    ],
+    "correctIndex": 0,
+    "explanation": "Methyl orange gives a red colour in acidic solutions and a yellow colour in basic solutions."
+  },
+  {
+    "id": "c2-q005",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Litmus solution is a purple dye extracted from which organism?",
+    "options": [
+      "Alga",
+      "Moss",
+      "Lichen",
+      "Fern"
+    ],
+    "correctIndex": 2,
+    "explanation": "Natural litmus dye is extracted from lichen, a symbiotic organism belonging to division Thallophyta."
+  },
+  {
+    "id": "c2-q006",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do glucose and alcohol solutions NOT conduct electricity even though they contain hydrogen atoms?",
+    "options": [
+      "They react with copper electrodes",
+      "They are gases at room temperature",
+      "They have zero boiling point",
+      "They do not dissociate into H+ ions in water"
+    ],
+    "correctIndex": 3,
+    "explanation": "Electrical conductivity in aqueous acids arises from mobile ions (H+/H3O+); glucose and alcohol remain covalent molecules without ionising."
+  },
+  {
+    "id": "c2-q007",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Dry HCl gas passed over dry blue litmus paper causes no colour change because:",
+    "options": [
+      "Cl- ions bleach litmus",
+      "Litmus paper only detects liquids",
+      "HCl gas is basic",
+      "Hydrogen ions cannot separate from HCl in the absence of water"
+    ],
+    "correctIndex": 3,
+    "explanation": "Acids exhibit acidic behaviour only in aqueous medium where HCl dissociates to form hydronium (H3O+) ions."
+  },
+  {
+    "id": "c2-q008",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "On a humid day, HCl gas is first passed through a guard tube containing anhydrous calcium chloride before testing with dry litmus. What is the role of CaCl2?",
+    "options": [
+      "To absorb moisture and dry the HCl gas",
+      "To supply oxygen",
+      "To release hydrogen gas",
+      "To neutralise HCl"
+    ],
+    "correctIndex": 0,
+    "explanation": "Anhydrous CaCl2 acts as a drying agent to remove water vapour from HCl gas so the dry-litmus test stays valid."
+  },
+  {
+    "id": "c2-q009",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "All bases are soluble in water and are therefore called alkalis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Only water-soluble bases (like NaOH, KOH) are called alkalis; many bases such as Cu(OH)2 or Fe(OH)3 are insoluble in water."
+  },
+  {
+    "id": "c2-q010",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Distilled water does not conduct electricity whereas rainwater does.\nReason (R): Distilled water is obtained by boiling water and condensing its vapour.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both A and R are true, but R merely states how distilled water is prepared; rainwater conducts electricity because dissolved atmospheric gases like CO2 form ions (H+ and HCO3-), whereas pure distilled water lacks free ions."
+  },
+  {
+    "id": "c2-q011",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which gas is evolved when dilute sulphuric acid reacts with zinc granules, and how is it tested?",
+    "options": [
+      "H2, burns with a pop sound",
+      "O2, relights glowing splint",
+      "Cl2, bleaches litmus",
+      "CO2, turns lime water milky"
+    ],
+    "correctIndex": 0,
+    "explanation": "Zn + H2SO4 -> ZnSO4 + H2; bringing a burning candle near hydrogen produces a characteristic 'pop' sound."
+  },
+  {
+    "id": "c2-q012",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What products are formed when zinc metal is warmed with sodium hydroxide solution?",
+    "options": [
+      "Sodium hydride and zinc",
+      "Sodium zincate and hydrogen gas",
+      "Zinc oxide and water",
+      "Zinc hydroxide and oxygen"
+    ],
+    "correctIndex": 1,
+    "explanation": "2NaOH(aq) + Zn(s) --heat--> Na2ZnO2(aq) + H2(g), producing sodium zincate and hydrogen gas."
+  },
+  {
+    "id": "c2-q013",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Passing CO2 gas through freshly prepared lime water turns it milky due to the formation of:",
+    "options": [
+      "CaO",
+      "CaCO3",
+      "Ca(HCO3)2",
+      "CaCl2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ca(OH)2(aq) + CO2(g) -> CaCO3(s, white ppt) + H2O(l)."
+  },
+  {
+    "id": "c2-q014",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If excess CO2 continues to bubble through milky lime water, the milkiness disappears because:",
+    "options": [
+      "CaCO3 evaporates",
+      "Ca(OH)2 precipitates",
+      "Soluble calcium hydrogencarbonate Ca(HCO3)2 forms",
+      "CO2 decomposes into carbon"
+    ],
+    "correctIndex": 2,
+    "explanation": "CaCO3(s) + H2O(l) + CO2(g) -> Ca(HCO3)2(aq), which is soluble in water."
+  },
+  {
+    "id": "c2-q015",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When black copper(II) oxide is added slowly to dilute HCl with stirring, the solution becomes blue-green due to formation of:",
+    "options": [
+      "Cu(OH)2",
+      "CuCl2",
+      "Cu2O",
+      "CuSO4"
+    ],
+    "correctIndex": 1,
+    "explanation": "CuO(s) + 2HCl(aq) -> CuCl2(aq) + H2O(l); copper(II) chloride imparts a blue-green colour."
+  },
+  {
+    "id": "c2-q016",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Metallic oxides are generally _____ in nature, whereas non-metallic oxides are _____ in nature.",
+    "options": [
+      "Acidic, basic",
+      "Basic, neutral",
+      "Neutral, acidic",
+      "Basic, acidic"
+    ],
+    "correctIndex": 3,
+    "explanation": "Metallic oxides react with acids to form salt and water (basic), while non-metallic oxides like CO2 react with bases (acidic)."
+  },
+  {
+    "id": "c2-q017",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An eggshell crushed and treated with dilute HCl releases a gas that extinguishes a burning splinter. Which compound is the eggshell mainly made of?",
+    "options": [
+      "Calcium carbonate",
+      "Calcium phosphate",
+      "Calcium sulphate",
+      "Calcium nitrate"
+    ],
+    "correctIndex": 0,
+    "explanation": "Eggshells are rich in CaCO3, which reacts with HCl to liberate CO2 gas."
+  },
+  {
+    "id": "c2-q018",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why should curd and sour foodstuffs NOT be stored in brass or copper vessels?",
+    "options": [
+      "Copper turns curd into cheese",
+      "Acids in curd react with copper/zinc in brass forming toxic salts",
+      "They turn vessels shiny",
+      "Curd evaporates rapidly"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lactic acid and other food acids react with copper and brass to form poisonous soluble metal compounds unfit for consumption."
+  },
+  {
+    "id": "c2-q019",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Reaction of sodium hydroxide with hydrochloric acid produces sodium chloride and water.\nReason (R): Neutralisation reactions are always endothermic and absorb heat from the surroundings.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "A is true (NaOH + HCl -> NaCl + H2O), but R is false because neutralisation reactions between acids and bases are exothermic and evolve heat."
+  },
+  {
+    "id": "c2-q020",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "All metal carbonates react with acids to produce salt, water, and hydrogen gas.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Metal carbonates react with acids to produce salt, water, and carbon dioxide (CO2) gas, not hydrogen."
+  },
+  {
+    "id": "c2-q021",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "A student reacts washing soda (Na2CO3) with vinegar (ethanoic acid) inside a soda-acid fire extinguisher model. Which gas puts out the flame?",
+    "options": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "correctIndex": 2,
+    "explanation": "Na2CO3 + 2CH3COOH -> 2CH3COONa + H2O + CO2; dense CO2 blankets the fire and cuts off oxygen."
+  },
+  {
+    "id": "c2-q022",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "10 mL of a solution of NaOH is found to be completely neutralised by 8 mL of a given HCl solution. How much of the same HCl solution will neutralise 20 mL of the NaOH solution?",
+    "options": [
+      "4 mL",
+      "16 mL",
+      "8 mL",
+      "12 mL"
+    ],
+    "correctIndex": 1,
+    "explanation": "Since NaOH volume doubles from 10 mL to 20 mL, the required volume of the same HCl solution also doubles from 8 mL to 16 mL."
+  },
+  {
+    "id": "c2-q023",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "On the pH scale (0–14), a neutral aqueous solution at 298 K has a pH value of:",
+    "options": [
+      "7",
+      "14",
+      "0",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "At 298 K, pure water and neutral solutions have pH = 7; values < 7 are acidic and > 7 are basic."
+  },
+  {
+    "id": "c2-q024",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Tooth enamel, made of calcium hydroxyapatite, starts corroding when mouth pH drops below:",
+    "options": [
+      "5.5",
+      "6.5",
+      "3.0",
+      "7.0"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bacteria degrade food sugars into acids; when mouth pH falls below 5.5, tooth enamel undergoes decay."
+  },
+  {
+    "id": "c2-q025",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Rainwater is classified as acid rain when its pH is less than:",
+    "options": [
+      "4.0",
+      "5.6",
+      "6.8",
+      "7.0"
+    ],
+    "correctIndex": 1,
+    "explanation": "Normal rain is slightly acidic (~5.6–6) from dissolved CO2; pH below 5.6 indicates acid rain."
+  },
+  {
+    "id": "c2-q026",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which acid is injected into the skin by a honeybee sting or stinging nettle leaves?",
+    "options": [
+      "Citric acid",
+      "Oxalic acid",
+      "Acetic acid",
+      "Methanoic acid"
+    ],
+    "correctIndex": 3,
+    "explanation": "Both bee stings and nettle leaf hairs inject methanoic (formic) acid, causing sharp pain and irritation."
+  },
+  {
+    "id": "c2-q027",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What colour does universal indicator paper show in a neutral solution such as pure distilled water (pH 7)?",
+    "options": [
+      "Yellow",
+      "Green",
+      "Red",
+      "Violet"
+    ],
+    "correctIndex": 1,
+    "explanation": "At pH 7, universal indicator shows a characteristic green colour; acidic solutions turn yellow/orange/red and basic solutions turn blue/violet."
+  },
+  {
+    "id": "c2-q028",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which natural acid is present in tomatoes?",
+    "options": [
+      "Lactic acid",
+      "Tartaric acid",
+      "Oxalic acid",
+      "Methanoic acid"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tomatoes contain oxalic acid (tamarind has tartaric acid, sour milk/curd has lactic acid, vinegar has acetic acid)."
+  },
+  {
+    "id": "c2-q029",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Within what narrow pH range does the human body normally function?",
+    "options": [
+      "4.5 to 5.5",
+      "7.0 to 7.8",
+      "8.5 to 9.5",
+      "2.0 to 3.5"
+    ],
+    "correctIndex": 1,
+    "explanation": "Living organisms tolerate only a narrow pH change; human blood and physiological systems function at pH 7.0–7.8."
+  },
+  {
+    "id": "c2-q030",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When an acid is diluted by adding it slowly to water, the concentration of H3O+ ions per unit volume:",
+    "options": [
+      "Remains unchanged",
+      "Becomes zero",
+      "Increases",
+      "Decreases"
+    ],
+    "correctIndex": 3,
+    "explanation": "Adding water increases total solution volume while total H3O+ moles stay constant, lowering H3O+ concentration per unit volume."
+  },
+  {
+    "id": "c2-q031",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Four solutions A, B, C, D have pH values 4, 1, 11, and 9 respectively. Which solution has the highest hydrogen ion concentration?",
+    "options": [
+      "D (pH 9)",
+      "B (pH 1)",
+      "C (pH 11)",
+      "A (pH 4)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lower pH corresponds to higher H+ concentration; pH 1 is the most strongly acidic."
+  },
+  {
+    "id": "c2-q032",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When solid sodium hydroxide pellets are dissolved in pure distilled water (pH 7), how do the OH- ion concentration and pH of the solution change?",
+    "options": [
+      "pH rises above 7 while OH- drops to zero",
+      "OH- concentration decreases and pH falls below 7",
+      "OH- concentration increases and pH rises above 7",
+      "Both OH- concentration and pH stay at 7"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sodium hydroxide dissociates in water to release OH- ions, increasing hydroxide concentration and shifting pH into the basic range (> 7)."
+  },
+  {
+    "id": "c2-q033",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Which substance is commonly taken as an antacid to relieve indigestion caused by excess stomach HCl?",
+    "options": [
+      "Magnesium hydroxide (Milk of Magnesia)",
+      "Sodium hydroxide",
+      "Calcium chloride",
+      "Potassium nitrate"
+    ],
+    "correctIndex": 0,
+    "explanation": "Magnesium hydroxide Mg(OH)2 is a mild, safe base that neutralises excess gastric HCl without irritating the stomach lining."
+  },
+  {
+    "id": "c2-q034",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Toothpastes used for cleaning teeth are generally basic in nature.\nReason (R): Tooth enamel is made of calcium hydroxyapatite, the hardest substance in the body.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both A and R are true facts from NCERT Ch 2, but R does not explain why toothpaste is basic. Toothpastes are basic to neutralise excess acid produced by mouth bacteria below pH 5.5."
+  },
+  {
+    "id": "c2-q035",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "assertion-reason",
+    "difficulty": "hard",
+    "question": "Assertion (A): While diluting a concentrated acid, water should be added rapidly to acid.\nReason (R): The dissolution of acid in water is highly exothermic.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 3,
+    "explanation": "Assertion is false: acid must always be added slowly to water with constant stirring so the large amount of heat released is absorbed safely by water."
+  },
+  {
+    "id": "c2-q036",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "A strong basic solution with pH = 13 turns universal indicator paper bright red.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Strong bases (pH ~13–14) turn universal indicator paper dark blue or violet; strong acids turn it red."
+  },
+  {
+    "id": "c2-q037",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "A farmer finds the soil in his field has a pH of 4.8. Which substance should he mix into the soil to make it suitable for crops?",
+    "options": [
+      "Quicklime (CaO) or slaked lime (Ca(OH)2)",
+      "Sodium chloride",
+      "Ammonium sulphate",
+      "Vinegar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Acidic soil (pH 4.8) needs to be treated with basic substances such as quicklime, slaked lime, or chalk (CaCO3)."
+  },
+  {
+    "id": "c2-q038",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Two acids A (1 M HCl) and B (1 M CH3COOH) of equal concentration are tested with pH paper. Why does A show pH ~1 while B shows pH ~3?",
+    "options": [
+      "B has higher molecular mass",
+      "Acetic acid is a base",
+      "HCl contains more hydrogen atoms per molecule",
+      "HCl ionises completely to give more H+ ions, whereas acetic acid ionises only partially"
+    ],
+    "correctIndex": 3,
+    "explanation": "Strong acids (HCl) dissociate completely in water; weak acids (CH3COOH) dissociate partially, giving fewer H+ ions."
+  },
+  {
+    "id": "c2-q039",
+    "chapterId": 2,
+    "topic": "Common Salt & Chlor-Alkali Process",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is brine?",
+    "options": [
+      "Molten sodium hydroxide",
+      "Mixture of HCl and HNO3",
+      "Solid calcium chloride",
+      "Aqueous solution of sodium chloride"
+    ],
+    "correctIndex": 3,
+    "explanation": "Brine is a concentrated aqueous solution of sodium chloride (NaCl) in water."
+  },
+  {
+    "id": "c2-q040",
+    "chapterId": 2,
+    "topic": "Common Salt & Chlor-Alkali Process",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is the electrolysis of brine called the chlor-alkali process?",
+    "options": [
+      "Because the products formed are chlorine (chlor) and sodium hydroxide (alkali)",
+      "It uses chlorophyll",
+      "It produces calcium carbonate",
+      "It turns alkaline solution colourless"
+    ],
+    "correctIndex": 0,
+    "explanation": "2NaCl(aq) + 2H2O(l) -> 2NaOH(aq) + Cl2(g) + H2(g); 'chlor' refers to chlorine and 'alkali' to NaOH."
+  },
+  {
+    "id": "c2-q041",
+    "chapterId": 2,
+    "topic": "Common Salt & Chlor-Alkali Process",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the chlor-alkali process, where are Cl2 gas, H2 gas, and NaOH solution formed respectively?",
+    "options": [
+      "Cl2 and NaOH at anode",
+      "Both gases at cathode, NaOH at anode",
+      "Cl2 at cathode, H2 at anode, NaOH near anode",
+      "Cl2 at anode, H2 at cathode, NaOH near cathode"
+    ],
+    "correctIndex": 3,
+    "explanation": "Chloride ions oxidise to Cl2 at the anode (+), while H+ reduces to H2 at the cathode (-) leaving NaOH near the cathode."
+  },
+  {
+    "id": "c2-q042",
+    "chapterId": 2,
+    "topic": "Common Salt & Chlor-Alkali Process",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which product of the chlor-alkali process is used in water treatment, PVC manufacturing, and making disinfectants?",
+    "options": [
+      "Sodium chloride",
+      "Chlorine",
+      "Hydrogen",
+      "Oxygen"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chlorine (Cl2) is used for water purification, swimming pools, PVC, CFCs, and pesticides."
+  },
+  {
+    "id": "c2-q043",
+    "chapterId": 2,
+    "topic": "Common Salt & Chlor-Alkali Process",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which product of the chlor-alkali process is used in margarine hydrogenation and ammonia fertilisers?",
+    "options": [
+      "Chlorine",
+      "Sodium hydroxide",
+      "Hydrochloric acid",
+      "Hydrogen"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hydrogen (H2) is used as a fuel, for making ammonia for fertilisers, and hydrogenating oils to margarine."
+  },
+  {
+    "id": "c2-q044",
+    "chapterId": 2,
+    "topic": "Common Salt & Chlor-Alkali Process",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Sodium hydroxide from the chlor-alkali process is mainly used for:",
+    "options": [
+      "Making glass only",
+      "De-greasing metals, soaps, detergents, and paper making",
+      "Water chlorination",
+      "Fertiliser ammonia synthesis"
+    ],
+    "correctIndex": 1,
+    "explanation": "NaOH is widely used for de-greasing metals, manufacturing soaps and detergents, paper making, and artificial fibres."
+  },
+  {
+    "id": "c2-q045",
+    "chapterId": 2,
+    "topic": "Common Salt & Chlor-Alkali Process",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "In the balanced chlor-alkali equation 2NaCl(aq) + 2H2O(l) -> 2NaOH(aq) + X + Y, if X is released at the anode, identify X and Y.",
+    "options": [
+      "X = O2, Y = H2",
+      "X = H2, Y = Cl2",
+      "X = Cl2, Y = H2",
+      "X = HCl, Y = O2"
+    ],
+    "correctIndex": 2,
+    "explanation": "At the anode (+), Cl2 gas is liberated; at the cathode (-), H2 gas is liberated."
+  },
+  {
+    "id": "c2-q046",
+    "chapterId": 2,
+    "topic": "Common Salt & Chlor-Alkali Process",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Sodium chloride is a neutral salt formed from a strong acid (HCl) and a strong base (NaOH).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Salts of a strong acid and a strong base are neutral with pH = 7."
+  },
+  {
+    "id": "c2-q047",
+    "chapterId": 2,
+    "topic": "Common Salt & Chlor-Alkali Process",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Ammonium chloride (NH4Cl) dissolves in water to give an acidic solution (pH < 7) because it is a salt of:",
+    "options": [
+      "Weak acid and weak base",
+      "Weak acid and strong base",
+      "Strong acid and strong base",
+      "Strong acid (HCl) and weak base (NH4OH)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Salts derived from a strong acid and weak base yield acidic aqueous solutions with pH < 7."
+  },
+  {
+    "id": "c2-q048",
+    "chapterId": 2,
+    "topic": "Common Salt & Chlor-Alkali Process",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the pH nature of aqueous sodium carbonate (Na2CO3) solution?",
+    "options": [
+      "Basic (pH > 7)",
+      "Neutral (pH = 7)",
+      "Strongly acidic (pH ~2)",
+      "Amphoteric"
+    ],
+    "correctIndex": 0,
+    "explanation": "Na2CO3 is formed from a strong base (NaOH) and weak acid (H2CO3), making its aqueous solution basic (pH > 7)."
+  },
+  {
+    "id": "c2-q049",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the chemical formula and chemical name of bleaching powder?",
+    "options": [
+      "CaCl2, calcium chloride",
+      "Ca(OH)2, calcium hydroxide",
+      "NaOCl, sodium hypochlorite",
+      "CaOCl2, calcium oxychloride"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bleaching powder is represented as CaOCl2 (calcium oxychloride), prepared by passing Cl2 over dry slaked lime."
+  },
+  {
+    "id": "c2-q050",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which gas is passed over dry slaked lime [Ca(OH)2] to manufacture bleaching powder?",
+    "options": [
+      "Chlorine",
+      "Oxygen",
+      "Hydrogen",
+      "Carbon dioxide"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ca(OH)2 + Cl2 -> CaOCl2 + H2O."
+  },
+  {
+    "id": "c2-q051",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which salt is used to disinfect drinking water and bleach cotton/linen in the textile industry?",
+    "options": [
+      "Baking soda",
+      "Bleaching powder",
+      "Plaster of Paris",
+      "Washing soda"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bleaching powder acts as a strong oxidising and disinfecting agent for drinking water and textile/paper bleaching."
+  },
+  {
+    "id": "c2-q052",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the chemical formula of baking soda?",
+    "options": [
+      "NaOH",
+      "Na2CO3",
+      "Na2CO3·10H2O",
+      "NaHCO3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Baking soda is sodium hydrogencarbonate (sodium bicarbonate), NaHCO3."
+  },
+  {
+    "id": "c2-q053",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What happens when baking soda (NaHCO3) is heated during cooking?",
+    "options": [
+      "It forms NaOH and H2",
+      "It decomposes into Na and CO",
+      "2NaHCO3 --heat--> Na2CO3 + H2O + CO2",
+      "It turns into NaCl"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thermal decomposition of NaHCO3 releases CO2 gas, which causes cakes and bread to rise and become soft and spongy."
+  },
+  {
+    "id": "c2-q054",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is tartaric acid added to baking soda to make baking powder?",
+    "options": [
+      "To increase melting point",
+      "To neutralise the bitter-tasting Na2CO3 formed on heating",
+      "To prevent water evaporation",
+      "To make the cake salty"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tartaric acid reacts with NaHCO3 on heating/wetting to release CO2 and neutralise sodium carbonate so the cake does not taste bitter."
+  },
+  {
+    "id": "c2-q055",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the chemical formula of washing soda?",
+    "options": [
+      "NaHCO3·10H2O",
+      "Na2CO3·2H2O",
+      "Na2SO4·10H2O",
+      "Na2CO3·10H2O"
+    ],
+    "correctIndex": 3,
+    "explanation": "Washing soda is hydrated sodium carbonate with 10 molecules of water of crystallisation: Na2CO3·10H2O."
+  },
+  {
+    "id": "c2-q056",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which compound is used for removing permanent hardness of water and manufacturing borax and glass?",
+    "options": [
+      "Washing soda",
+      "Bleaching powder",
+      "Baking soda",
+      "Plaster of Paris"
+    ],
+    "correctIndex": 0,
+    "explanation": "Washing soda (Na2CO3·10H2O) precipitates Ca2+ and Mg2+ ions to soften hard water and is used in glass, soap, and paper industries."
+  },
+  {
+    "id": "c2-q057",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How is Plaster of Paris prepared from gypsum?",
+    "options": [
+      "By freezing gypsum",
+      "By heating gypsum to 1000 K",
+      "By heating gypsum (CaSO4·2H2O) at 373 K",
+      "By dissolving gypsum in HCl"
+    ],
+    "correctIndex": 2,
+    "explanation": "Heating gypsum at 373 K (100 °C) causes it to lose three-fourths of its water of crystallisation, forming CaSO4·1/2H2O."
+  },
+  {
+    "id": "c2-q058",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does the formula of Plaster of Paris contain '1/2 H2O' (half a water molecule)?",
+    "options": [
+      "Because two formula units of CaSO4 share one molecule of water",
+      "Because water molecules break in half",
+      "Because 50% is moisture",
+      "Because it is a typographical convention"
+    ],
+    "correctIndex": 0,
+    "explanation": "Two CaSO4 formula units share a single water molecule of crystallisation [(CaSO4)2·H2O], written per unit as CaSO4·1/2H2O."
+  },
+  {
+    "id": "c2-q059",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why must Plaster of Paris be stored in a moisture-proof container?",
+    "options": [
+      "It releases chlorine gas",
+      "It absorbs moisture and sets into a hard mass of gypsum",
+      "It turns blue in humidity",
+      "It evaporates in dry air"
+    ],
+    "correctIndex": 1,
+    "explanation": "CaSO4·1/2H2O + 1.5H2O -> CaSO4·2H2O (gypsum), turning it into a hard, unusable solid mass."
+  },
+  {
+    "id": "c2-q060",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many molecules of water of crystallisation are present in one formula unit of blue copper sulphate crystals?",
+    "options": [
+      "5",
+      "2",
+      "7",
+      "10"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hydrated copper sulphate is CuSO4·5H2O (5 water molecules); FeSO4·7H2O has 7 and Na2CO3·10H2O has 10."
+  },
+  {
+    "id": "c2-q061",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When blue CuSO4·5H2O crystals are heated strongly in a dry boiling tube, what is observed?",
+    "options": [
+      "The crystals turn green",
+      "They melt into a black liquid",
+      "Water droplets condense near the mouth and the salt turns white",
+      "Brown fumes evolve"
+    ],
+    "correctIndex": 2,
+    "explanation": "Water of crystallisation escapes as vapour and condenses on the cooler tube walls, leaving white anhydrous CuSO4."
+  },
+  {
+    "id": "c2-q062",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Copper sulphate crystals appear dry yet contain water of crystallisation.\nReason (R): Water of crystallisation is the fixed number of water molecules chemically bound in one formula unit of a salt.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Water of crystallisation is integrated into the crystal lattice so the salt feels dry while holding fixed water molecules."
+  },
+  {
+    "id": "c2-q063",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Plaster of Paris is used by doctors as a plaster for supporting fractured bones in the right position.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Mixed with water, Plaster of Paris sets quickly into hard gypsum to immobilise fractured bones."
+  },
+  {
+    "id": "c2-q064",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "application",
+    "difficulty": "hard",
+    "question": "A baker forgets to add baking powder and uses plain baking soda (NaHCO3) instead. What undesirable taste will the baked cake have and why?",
+    "options": [
+      "Bitter/soapy taste due to residual Na2CO3 formed on heating",
+      "Sour taste due to HCl",
+      "Sweet taste due to glucose",
+      "Metallic taste due to NaCl"
+    ],
+    "correctIndex": 0,
+    "explanation": "Heating NaHCO3 alone leaves alkaline sodium carbonate (Na2CO3), which tastes bitter unless neutralised by tartaric acid in baking powder."
+  },
+  {
+    "id": "c2-q065",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "A compound X prepared from gypsum at 373 K reacts with water to form Y, a hard solid used in making toys and smooth surfaces. If X is overheated to 500 K, it forms Z which fails to set with water. Identify X, Y, Z.",
+    "options": [
+      "X=Washing soda, Y=Baking soda, Z=Na2CO3",
+      "X=POP, Y=Gypsum, Z=Anhydrous CaSO4",
+      "X=Gypsum, Y=POP, Z=CaO",
+      "X=CaOCl2, Y=Ca(OH)2, Z=CaCl2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Overheating POP above 373 K removes all bound water to yield dead-burnt plaster (anhydrous CaSO4)."
+  },
+  {
+    "id": "c2-q066",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Red cabbage extract is a natural indicator. What colour does it show in acidic vs basic solutions?",
+    "options": [
+      "Red/pink in acid, green/yellow in base",
+      "Blue in acid, red in base",
+      "Black in acid, white in base",
+      "Colourless in acid, pink in base"
+    ],
+    "correctIndex": 0,
+    "explanation": "Red cabbage juice turns bright red in acids and green to yellow in bases."
+  },
+  {
+    "id": "c2-q067",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Petals of Hydrangea, Petunia, and Geranium act as natural indicators. Hydrangea flowers are blue in acidic soil and turn _____ in basic soil.",
+    "options": [
+      "Black",
+      "Pink",
+      "Green",
+      "White"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hydrangea sepals naturally shift from blue in acidic soils to pink in neutral/alkaline soils."
+  },
+  {
+    "id": "c2-q068",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Phenolphthalein can distinguish between a neutral salt solution and an acidic solution.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Phenolphthalein remains colourless in both acidic and neutral solutions, so it cannot differentiate between them."
+  },
+  {
+    "id": "c2-q069",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Does copper metal react with dilute hydrochloric acid to liberate hydrogen gas?",
+    "options": [
+      "Yes, rapidly",
+      "Yes, only at 0 °C",
+      "No, copper is below hydrogen in the reactivity series",
+      "Yes, forming CuCl2 and H2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Copper is less reactive than hydrogen and cannot displace H+ ions from dilute HCl."
+  },
+  {
+    "id": "c2-q070",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why do hydrogen ions exist in water as H3O+ (hydronium ions) rather than bare H+?",
+    "options": [
+      "H+ reacts with oxygen gas",
+      "H+ turns into OH-",
+      "H+ ions cannot exist alone and combine with polar water molecules",
+      "Water decomposes H+"
+    ],
+    "correctIndex": 2,
+    "explanation": "A bare proton (H+) is extremely unstable and immediately coordinates with an H2O molecule to form hydronium (H3O+)."
+  },
+  {
+    "id": "c2-q071",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Which reaction proves that non-metallic oxides are acidic in nature?",
+    "options": [
+      "NaOH + H2O -> Na+ + OH-",
+      "Ca(OH)2 + CO2 -> CaCO3 + H2O",
+      "CaO + H2O -> Ca(OH)2",
+      "Zn + 2HCl -> ZnCl2 + H2"
+    ],
+    "correctIndex": 1,
+    "explanation": "CO2 (a non-metallic oxide) reacts with the base Ca(OH)2 to yield salt (CaCO3) and water, confirming its acidic nature."
+  },
+  {
+    "id": "c2-q072",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which natural acid is found in curd (sour milk)?",
+    "options": [
+      "Citric acid",
+      "Acetic acid",
+      "Oxalic acid",
+      "Lactic acid"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lactobacillus bacteria ferment lactose into lactic acid, giving curd its sour taste."
+  },
+  {
+    "id": "c2-q073",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which acid is present in tamarind?",
+    "options": [
+      "Methanoic acid",
+      "Citric acid",
+      "Tartaric acid",
+      "Lactic acid"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tamarind naturally contains tartaric acid, whereas lemons and oranges contain citric acid."
+  },
+  {
+    "id": "c2-q074",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the approximate pH of gastric juice in the human stomach and pure blood respectively?",
+    "options": [
+      "7.4 and 1.2",
+      "1.2 and 7.4",
+      "5.5 and 10.0",
+      "10.0 and 7.4"
+    ],
+    "correctIndex": 1,
+    "explanation": "NCERT pH chart shows gastric juice around pH 1.2 (strongly acidic) and human blood around pH 7.4 (slightly alkaline)."
+  },
+  {
+    "id": "c2-q075",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which has a higher pH value: lemon juice (pH ~2.2) or milk of magnesia (pH ~10)?",
+    "options": [
+      "Lemon juice",
+      "Both equal 7",
+      "Milk of magnesia",
+      "Cannot be compared"
+    ],
+    "correctIndex": 2,
+    "explanation": "Milk of magnesia is basic with pH ~10, much higher than acidic lemon juice (pH ~2.2)."
+  },
+  {
+    "id": "c2-q076",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Five solutions A, B, C, D, E have pH values 4, 1, 11, 7, and 9 respectively. Arrange them in increasing order of hydrogen ion concentration.",
+    "options": [
+      "1 < 4 < 7 < 9 < 11",
+      "7 < 4 < 1 < 9 < 11",
+      "9 < 11 < 7 < 1 < 4",
+      "11 < 9 < 7 < 4 < 1"
+    ],
+    "correctIndex": 3,
+    "explanation": "As pH decreases, [H+] increases exponentially: C(11) < E(9) < D(7) < A(4) < B(1)."
+  },
+  {
+    "id": "c2-q077",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Equal lengths of magnesium ribbons are placed in test tube X (containing HCl) and test tube Y (containing CH3COOH) of the same molarity. Where does fizzing occur more vigorously and why?",
+    "options": [
+      "Neither reacts with Mg",
+      "In X, because HCl is a strong acid releasing a higher H+ concentration",
+      "Equal fizzing in both",
+      "In Y, because acetic acid has more carbons"
+    ],
+    "correctIndex": 1,
+    "explanation": "HCl is completely ionised, providing a far higher immediate concentration of H+ ions to react rapidly with Mg."
+  },
+  {
+    "id": "c2-q078",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "Fresh milk has a pH of 6. How will its pH change as it turns into curd, and why?",
+    "options": [
+      "Becomes 14",
+      "Stays exactly 6",
+      "Decreases below 6 because lactic acid forms",
+      "Increases above 7 due to ammonia"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lactic acid formed during curdling increases acidity, lowering pH below 6."
+  },
+  {
+    "id": "c2-q079",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "Why does a milkman sometimes add a tiny amount of baking soda to fresh milk in summer?",
+    "options": [
+      "To freeze the milk",
+      "To increase cream content",
+      "To kill yeast",
+      "To make the milk slightly alkaline so it takes longer to sour into curd"
+    ],
+    "correctIndex": 3,
+    "explanation": "Adding a little NaHCO3 shifts pH slightly above 6 (alkaline), taking longer for bacterial lactic acid to lower pH to curdling point."
+  },
+  {
+    "id": "c2-q080",
+    "chapterId": 2,
+    "topic": "Common Salt & Chlor-Alkali Process",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is rock salt and why is it often brownish in colour?",
+    "options": [
+      "A mixture of CaO and sand",
+      "Sodium carbonate crystal",
+      "Large solid crystals mined from dried ancient seas; brown due to mineral impurities",
+      "Pure white NaCl; brown from rust"
+    ],
+    "correctIndex": 2,
+    "explanation": "Deposits of solid rock salt formed when ancient seas dried up; natural mineral impurities give the crystals a brown tint."
+  },
+  {
+    "id": "c2-q081",
+    "chapterId": 2,
+    "topic": "Common Salt & Chlor-Alkali Process",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which two products of the chlor-alkali process react together to manufacture hydrochloric acid?",
+    "options": [
+      "NaOH and H2",
+      "NaCl and H2O",
+      "H2 and Cl2",
+      "NaOH and Cl2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hydrogen (cathode) and chlorine (anode) are combined to synthesise pure hydrochloric acid (HCl)."
+  },
+  {
+    "id": "c2-q082",
+    "chapterId": 2,
+    "topic": "Common Salt & Chlor-Alkali Process",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which combination forms bleach (household sodium hypochlorite) in the chlor-alkali industry?",
+    "options": [
+      "CaCO3 and HCl",
+      "NaCl and H2",
+      "NaOH and Cl2",
+      "H2 and H2O"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chlorine reacts with cold dilute NaOH to produce sodium hypochlorite bleach."
+  },
+  {
+    "id": "c2-q083",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which reactants are used in the Solvay-type reaction to prepare baking soda (NaHCO3) from common salt?",
+    "options": [
+      "NaCl + H2O + CO2 + NH3",
+      "Na2CO3 + HCl",
+      "NaCl + H2SO4 + O2",
+      "NaOH + CH4"
+    ],
+    "correctIndex": 0,
+    "explanation": "NaCl + H2O + CO2 + NH3 -> NH4Cl + NaHCO3 is the industrial preparation of baking soda."
+  },
+  {
+    "id": "c2-q084",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How is washing soda obtained from baking soda?",
+    "options": [
+      "Adding NaOH to baking soda",
+      "Dissolving baking soda in acid",
+      "Reacting baking soda with Cl2",
+      "Heating baking soda to form Na2CO3, followed by recrystallisation from water"
+    ],
+    "correctIndex": 3,
+    "explanation": "2NaHCO3 --heat--> Na2CO3 + H2O + CO2; recrystallising sodium carbonate in water yields Na2CO3·10H2O."
+  },
+  {
+    "id": "c2-q085",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is sodium hydrogencarbonate used in soda-acid fire extinguishers?",
+    "options": [
+      "It absorbs nitrogen",
+      "It releases O2 on acid contact",
+      "It cools fire by melting",
+      "It reacts with acid to liberate rapid CO2 gas that smothers flames"
+    ],
+    "correctIndex": 3,
+    "explanation": "NaHCO3 + H2SO4 produces a rapid jet of CO2 gas and water that cuts off oxygen supply to the fire."
+  },
+  {
+    "id": "c2-q086",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "A white powder used by doctors to support fractured bones is mixed with water to form a hard solid. Write the chemical name of the white powder.",
+    "options": [
+      "Calcium sulphate hemihydrate",
+      "Calcium oxychloride",
+      "Calcium carbonate",
+      "Calcium sulphate dihydrate"
+    ],
+    "correctIndex": 0,
+    "explanation": "Plaster of Paris is chemically calcium sulphate hemihydrate (CaSO4·1/2H2O)."
+  },
+  {
+    "id": "c2-q087",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Adding water to anhydrous white copper sulphate restores its original blue colour.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. CuSO4(white) + 5H2O -> CuSO4·5H2O(blue), demonstrating reversible hydration."
+  },
+  {
+    "id": "c2-q088",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the chemical name of washing soda?",
+    "options": [
+      "Sodium hydroxide",
+      "Sodium bicarbonate",
+      "Sodium carbonate decahydrate",
+      "Calcium carbonate"
+    ],
+    "correctIndex": 2,
+    "explanation": "Na2CO3·10H2O is chemically named sodium carbonate decahydrate."
+  },
+  {
+    "id": "c2-q089",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "competency",
+    "difficulty": "medium",
+    "question": "You have three test tubes containing distilled water, an acid, and a base, and only a strip of red litmus paper. How can you identify all three?",
+    "options": [
+      "Not possible with red litmus alone",
+      "Heat all three tubes",
+      "Test by tasting",
+      "Dip red litmus to find base (turns blue); then dip that blue paper into the other two to find acid (turns red back)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The base turns red litmus blue; using that resulting blue strip, the acid turns it back to red while water causes no change."
+  },
+  {
+    "id": "c2-q090",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A solution reacts with crushed eggshells to give a gas that turns lime water milky. The solution contains:",
+    "options": [
+      "NaCl",
+      "LiCl",
+      "KCl",
+      "HCl"
+    ],
+    "correctIndex": 3,
+    "explanation": "NCERT Ex 2.2: Crushed eggshells (CaCO3) react with hydrochloric acid (HCl) to evolve CO2 gas."
+  },
+  {
+    "id": "c2-q091",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A solution turns red litmus blue; its pH is likely to be:",
+    "options": [
+      "5",
+      "4",
+      "10",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "NCERT Ex 2.1: Turning red litmus blue indicates a base, which has pH > 7 (here 10)."
+  },
+  {
+    "id": "c2-q092",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What does universal indicator do compared to ordinary litmus?",
+    "options": [
+      "It only detects bases",
+      "It detects only strong acids",
+      "It displays a spectrum of colours across pH 0–14 to show both acid/base nature and strength",
+      "It measures temperature"
+    ],
+    "correctIndex": 2,
+    "explanation": "Universal indicator is a mixture of several dyes that shows distinct colours at different H+ concentrations across pH 0–14."
+  },
+  {
+    "id": "c2-q093",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Sodium hydroxide has a higher pH than milk of magnesia because NaOH is a stronger base.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. 1 M NaOH has pH ~14, while mild milk of magnesia has pH ~10."
+  },
+  {
+    "id": "c2-q094",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Which salt belongs to the same family as sodium sulphate (Na2SO4) based on the common anion?",
+    "options": [
+      "Potassium sulphate",
+      "Sodium chloride",
+      "Sodium nitrate",
+      "Calcium chloride"
+    ],
+    "correctIndex": 0,
+    "explanation": "Salts having the same positive or negative radicals belong to a family; K2SO4 shares the sulphate (SO4^2-) radical with Na2SO4."
+  },
+  {
+    "id": "c2-q095",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why are metallic oxides like CuO and MgO called basic oxides?",
+    "options": [
+      "They react with acids to produce salt and water",
+      "They release CO2 with acids",
+      "They conduct electricity as solids",
+      "They turn blue litmus red"
+    ],
+    "correctIndex": 0,
+    "explanation": "Just like bases, metal oxides neutralise acids to yield salt and water (e.g., MgO + 2HCl -> MgCl2 + H2O)."
+  },
+  {
+    "id": "c2-q096",
+    "chapterId": 2,
+    "topic": "Common Salt & Chlor-Alkali Process",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "During historical Salt March (Dandi March), why was sodium chloride considered such a crucial chemical raw material beyond food?",
+    "options": [
+      "It melts iron ore",
+      "It neutralises stomach acid directly",
+      "It serves as raw material for NaOH, baking soda, washing soda, and bleaching powder",
+      "It is used directly as fuel"
+    ],
+    "correctIndex": 2,
+    "explanation": "Common salt is the fundamental feedstock for manufacturing NaOH, NaHCO3, Na2CO3, and CaOCl2."
+  },
+  {
+    "id": "c2-q097",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which ion is responsible for the basic properties of all alkalis in aqueous solution?",
+    "options": [
+      "H+",
+      "Cl-",
+      "OH-",
+      "Na+"
+    ],
+    "correctIndex": 2,
+    "explanation": "All bases generate hydroxide ions (OH-) when dissolved in water."
+  },
+  {
+    "id": "c2-q098",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During tooth decay, what chemical compound makes up the hard outer enamel layer that gets attacked below pH 5.5?",
+    "options": [
+      "Calcium carbonate",
+      "Sodium phosphate",
+      "Calcium hydroxyapatite",
+      "Calcium silicate"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tooth enamel is made of calcium hydroxyapatite, a crystalline form of calcium phosphate, the hardest substance in the body."
+  },
+  {
+    "id": "c2-q099",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE SQP Pattern",
+    "isImportant": true,
+    "question": "Which salt has 2 molecules of water of crystallisation in its natural crystalline form?",
+    "options": [
+      "Green vitriol",
+      "Blue vitriol",
+      "Washing soda",
+      "Gypsum"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gypsum is calcium sulphate dihydrate, CaSO4·2H2O."
+  },
+  {
+    "id": "c2-q100",
+    "chapterId": 2,
+    "topic": "Reaction with Metals, Carbonates & Oxides",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the general equation for the reaction between an acid and a metal hydrogencarbonate?",
+    "options": [
+      "Acid + Metal hydrogencarbonate -> Salt + CO2 + H2O",
+      "Acid + Metal hydrogencarbonate -> Base + O2",
+      "Acid + Metal hydrogencarbonate -> Salt + Cl2",
+      "Acid + Metal hydrogencarbonate -> Salt + H2"
+    ],
+    "correctIndex": 0,
+    "explanation": "All metal carbonates and hydrogencarbonates react with acids to yield salt, carbon dioxide, and water."
+  },
+  {
+    "id": "c2-q101",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "If the pH of a lake drops to 4.5 due to industrial acid rain, what happens to aquatic life and why?",
+    "options": [
+      "Oxygen dissolves twice as much",
+      "Survival of aquatic life becomes difficult because enzymes and cellular systems need near-neutral pH",
+      "Water freezes at 10 °C",
+      "Fish thrive faster"
+    ],
+    "correctIndex": 1,
+    "explanation": "Acid rain lowers river/lake pH outside the narrow biological tolerance range, endangering fish and aquatic organisms."
+  },
+  {
+    "id": "c2-q102",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which mild base in kitchen cupboards can provide instant relief for a honeybee sting?",
+    "options": [
+      "Sugar solution",
+      "Baking soda (NaHCO3)",
+      "Common salt",
+      "Vinegar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Applying mild alkaline baking soda neutralises the methanoic acid injected by the bee sting."
+  },
+  {
+    "id": "c2-q103",
+    "chapterId": 2,
+    "topic": "Indicators & Chemical Properties",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Onion juice loses its pungent smell when treated with sodium hydroxide solution.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Onion is an olfactory indicator whose characteristic odour vanishes in a basic medium."
+  },
+  {
+    "id": "c2-q104",
+    "chapterId": 2,
+    "topic": "Common Salt & Chlor-Alkali Process",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which gas produced during brine electrolysis is lighter and burns with a pop sound?",
+    "options": [
+      "Chlorine",
+      "Nitrogen",
+      "Oxygen",
+      "Hydrogen"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hydrogen gas (H2) liberated at the cathode burns with a characteristic pop sound."
+  },
+  {
+    "id": "c2-q105",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "type": "important",
+    "difficulty": "hard",
+    "isImportant": true,
+    "question": "Bleaching powder smells strongly of chlorine when exposed to air because:",
+    "options": [
+      "Atmospheric CO2 reacts with CaOCl2 to form CaCO3 and release Cl2 gas",
+      "It melts at room temperature",
+      "Sunlight converts Ca to Cl2",
+      "It absorbs nitrogen"
+    ],
+    "correctIndex": 0,
+    "explanation": "CaOCl2 + CO2 -> CaCO3 + Cl2(g); weak carbonic acid formed with moisture slowly liberates chlorine gas."
+  }
+]

@@ -1,0 +1,1692 @@
+[
+  {
+    "id": "c10-q001",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Where is the sharp inverted real image of an object formed inside the human eye?",
+    "options": [
+      "Cornea",
+      "Retina",
+      "Optic nerve",
+      "Iris"
+    ],
+    "correctIndex": 1,
+    "explanation": "The cornea and crystalline lens focus an inverted real image onto the light-sensitive retina at the back of the eye."
+  },
+  {
+    "id": "c10-q002",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which part of the human eye controls the size of the pupil to regulate the amount of light entering the eye?",
+    "options": [
+      "Crystalline lens",
+      "Iris",
+      "Retina",
+      "Blind spot"
+    ],
+    "correctIndex": 1,
+    "explanation": "The dark muscular diaphragm called the iris contracts or expands the pupil in bright vs dim light."
+  },
+  {
+    "id": "c10-q003",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Most of the refraction of light rays entering the eye occurs at:",
+    "options": [
+      "The vitreous humour",
+      "The retina",
+      "The optic nerve",
+      "The outer surface of the cornea"
+    ],
+    "correctIndex": 3,
+    "explanation": "The air-cornea interface has the largest refractive index jump and provides the bulk of optical convergence; the lens provides fine adjustment."
+  },
+  {
+    "id": "c10-q004",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The human eye can focus objects at different distances by adjusting the focal length of the eye lens. This ability is called: (NCERT Ex 10.1)",
+    "options": [
+      "Presbyopia",
+      "Near-sightedness",
+      "Accommodation",
+      "Far-sightedness"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ciliary muscles alter the curvature and thickness of the flexible crystalline lens to adjust its focal length (power of accommodation)."
+  },
+  {
+    "id": "c10-q005",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a young adult with normal vision, what are the least distance of distinct vision (near point) and the far point respectively? (NCERT Ex 10.3)",
+    "options": [
+      "2.5 cm and 25 cm",
+      "2.5 m and infinity",
+      "25 m and infinity",
+      "25 cm and infinity"
+    ],
+    "correctIndex": 3,
+    "explanation": "Normal near point is 25 cm (closest distance for comfortable reading without strain) and far point is infinity."
+  },
+  {
+    "id": "c10-q006",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The change in focal length of an eye lens is caused by the action of the: (NCERT Ex 10.4)",
+    "options": [
+      "Ciliary muscles",
+      "Pupil",
+      "Retina",
+      "Iris"
+    ],
+    "correctIndex": 0,
+    "explanation": "Relaxing ciliary muscles makes the lens thin (longer f for distant vision); contracting them makes it thicker (shorter f for near vision)."
+  },
+  {
+    "id": "c10-q007",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What happens to the image distance inside the eye when we increase the distance of an object from 1 m to 50 m?",
+    "options": [
+      "Pupil closes completely",
+      "Image moves behind skull",
+      "Image distance increases 50x",
+      "Image distance remains constant (fixed eye-lens-to-retina distance); ciliary muscles adjust focal length instead"
+    ],
+    "correctIndex": 3,
+    "explanation": "The distance between the eye lens and retina is fixed, so accommodation changes focal length f to keep v constant."
+  },
+  {
+    "id": "c10-q008",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which photoreceptor cells in the retina respond to light intensity (dim light) and which respond to colour?",
+    "options": [
+      "Iris: light; Pupil: colour",
+      "Optic nerve: colour only",
+      "Rods: light intensity; Cones: colour discrimination",
+      "Cones: dim light; Rods: colour"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rod cells detect brightness/dim light; cone cells detect RGB colour wavelengths."
+  },
+  {
+    "id": "c10-q009",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "What is cataract, and how is it restored in older adults?",
+    "options": [
+      "Crystalline lens becomes milky and cloudy causing partial/complete vision loss; restored via cataract surgery",
+      "Lack of vitamin C",
+      "Elongation of eyeball; cured by convex lens",
+      "Weakening of iris; cured by concave lens"
+    ],
+    "correctIndex": 0,
+    "explanation": "Protein clouding makes the lens opaque; surgical replacement with an artificial intraocular lens restores clear sight."
+  },
+  {
+    "id": "c10-q010",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "When you walk from bright sunlight into a dark cinema hall, it takes a few moments to see seats clearly because the pupil needs time to dilate.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. In bright light the iris narrows the pupil; inside a dark room it gradually widens to let more light in."
+  },
+  {
+    "id": "c10-q011",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A person with myopia (near-sightedness) can see nearby objects clearly but cannot see distant objects distinctly. Where does the image of a distant object form in a myopic eye?",
+    "options": [
+      "In front of the retina",
+      "At the cornea",
+      "On the retina",
+      "Behind the retina"
+    ],
+    "correctIndex": 0,
+    "explanation": "Due to excessive curvature of the lens or elongation of the eyeball, rays from infinity converge before reaching the retina."
+  },
+  {
+    "id": "c10-q012",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which type of corrective lens is used to correct myopia (near-sightedness)?",
+    "options": [
+      "Convex lens",
+      "Concave lens of suitable power",
+      "Bifocal lens",
+      "Cylindrical lens"
+    ],
+    "correctIndex": 1,
+    "explanation": "A concave (diverging) lens diverges incoming parallel rays slightly so the eye lens focuses them accurately onto the retina."
+  },
+  {
+    "id": "c10-q013",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In hypermetropia (far-sightedness), a person sees distant objects clearly but cannot see nearby objects distinctly. Where does the image of a nearby object form?",
+    "options": [
+      "At the blind spot",
+      "In front of the retina",
+      "On the iris",
+      "Behind the retina"
+    ],
+    "correctIndex": 3,
+    "explanation": "Focal length of the eye lens is too long or the eyeball has become too small, focusing near rays behind the retina."
+  },
+  {
+    "id": "c10-q014",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which lens corrects hypermetropia (far-sightedness)?",
+    "options": [
+      "Prism",
+      "Plane glass",
+      "Concave lens",
+      "Convex (converging) lens of suitable power"
+    ],
+    "correctIndex": 3,
+    "explanation": "A convex lens supplies extra convergence so near-object rays focus right onto the retina."
+  },
+  {
+    "id": "c10-q015",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What causes presbyopia in old age, and which lenses correct it when a person suffers from BOTH myopia and hypermetropia?",
+    "options": [
+      "Gradual weakening of ciliary muscles and diminishing flexibility of the eye lens; bifocal lenses (upper concave, lower convex)",
+      "Elongated eyeball; concave lens",
+      "Retinal detachment; prism",
+      "Cloudy cornea; cylindrical lens"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bifocal spectacles place a concave upper segment for distant sight and a convex lower segment for reading."
+  },
+  {
+    "id": "c10-q016",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A student sitting in the last row cannot read the blackboard clearly. What eye defect does the child have and what lens will the doctor prescribe?",
+    "options": [
+      "Myopia; concave lens",
+      "Cataract; plane glass",
+      "Hypermetropia; convex lens",
+      "Presbyopia; bifocal lens"
+    ],
+    "correctIndex": 0,
+    "explanation": "Inability to see distant blackboard writing clearly indicates myopia, corrected with a concave lens."
+  },
+  {
+    "id": "c10-q017",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A person needs a lens of power -5.5 D for correcting distant vision and +1.5 D for near vision. Find the focal lengths of both lenses. (NCERT Ex 10.5)",
+    "options": [
+      "-0.55 m and +0.15 m",
+      "+0.182 m and -0.667 m",
+      "-5.5 m and +1.5 m",
+      "-0.182 m and +0.667 m"
+    ],
+    "correctIndex": 3,
+    "explanation": "f1 = 1/(-5.5) = -0.1818 m (-18.2 cm); f2 = 1/(+1.5) = +0.667 m (+66.7 cm)."
+  },
+  {
+    "id": "c10-q018",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The far point of a myopic person is 80 cm in front of the eye. What is the nature and power of the lens required to correct the problem? (NCERT Ex 10.6)",
+    "options": [
+      "Convex, +1.25 D",
+      "Concave, -1.25 D",
+      "Convex, +0.80 D",
+      "Concave, -0.80 D"
+    ],
+    "correctIndex": 1,
+    "explanation": "Object at u = -∞ must form virtual image at far point v = -80 cm (-0.8 m). 1/f = 1/(-0.8) - 0 = -1.25 D (concave lens)."
+  },
+  {
+    "id": "c10-q019",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "The near point of a hypermetropic eye is 1 m. What is the power of the lens required to correct this defect so the person can read at 25 cm? (NCERT Ex 10.7)",
+    "options": [
+      "+4.0 D (convex)",
+      "-3.0 D (concave)",
+      "+3.0 D (convex)",
+      "+1.0 D (convex)"
+    ],
+    "correctIndex": 2,
+    "explanation": "u = -25 cm = -0.25 m; v = -1 m. P = 1/f = 1/v - 1/u = 1/(-1) - 1/(-0.25) = -1 + 4 = +3.0 D."
+  },
+  {
+    "id": "c10-q020",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "A person suffering from hypermetropia has a near point closer to the eye than the normal 25 cm.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. In hypermetropia (far-sightedness), nearby rays focus behind the retina, so the person's near point shifts farther away than 25 cm."
+  },
+  {
+    "id": "c10-q021",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Myopia is corrected using a concave lens of negative power.\nReason (R): The far point of a normal human eye without any defect is infinity.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both A and R are true, but stating the normal eye far point does not explain how a concave lens corrects myopia (it diverges incoming parallel rays so their virtual image falls at the myopic eye's closer far point)."
+  },
+  {
+    "id": "c10-q022",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the angle between the two inclined lateral faces of a triangular glass prism called?",
+    "options": [
+      "Critical angle",
+      "Angle of deviation",
+      "Angle of the prism (A)",
+      "Angle of incidence"
+    ],
+    "correctIndex": 2,
+    "explanation": "The angle between the two non-parallel refracting rectangular faces is the angle of the prism."
+  },
+  {
+    "id": "c10-q023",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does a ray passing through a triangular glass prism bend towards the base of the prism, unlike a rectangular slab?",
+    "options": [
+      "The two refracting surfaces of a prism are inclined at an angle to each other rather than parallel",
+      "Light stops inside a prism",
+      "Prism glass is denser",
+      "Prism has a mirror inside"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because the entry and exit faces slope toward the base, both refractions bend the ray downward toward the thick base."
+  },
+  {
+    "id": "c10-q024",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Splitting of white light into its seven constituent colours (VIBGYOR) upon passing through a glass prism is called:",
+    "options": [
+      "Scattering",
+      "Dispersion",
+      "Accommodation",
+      "Reflection"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dispersion occurs because glass has slightly different refractive indices (speeds) for different wavelengths of light."
+  },
+  {
+    "id": "c10-q025",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the visible spectrum emerging from a prism, which colour bends (deviates) the LEAST and which bends the MOST?",
+    "options": [
+      "Least: Red; Most: Violet",
+      "All bend equally",
+      "Least: Green; Most: Yellow",
+      "Least: Violet; Most: Red"
+    ],
+    "correctIndex": 0,
+    "explanation": "Red has the longest wavelength and travels fastest in glass (lowest refractive index), deviating least; violet deviates most."
+  },
+  {
+    "id": "c10-q026",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What did Isaac Newton prove by placing a second identical glass prism inverted next to the first dispersing prism?",
+    "options": [
+      "Glass absorbs white light",
+      "Violet turns into red",
+      "Prisms create new colours",
+      "Sunlight itself is made up of seven colours that recombine back into white light"
+    ],
+    "correctIndex": 3,
+    "explanation": "The second inverted prism cancelled the dispersion of the first, recombining VIBGYOR back into a single white beam."
+  },
+  {
+    "id": "c10-q027",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which three optical processes occur inside tiny suspended water droplets to form a natural rainbow in the sky?",
+    "options": [
+      "Refraction, dispersion, and internal reflection",
+      "Accommodation, reflection, polarisation",
+      "Diffraction only",
+      "Scattering, absorption, interference"
+    ],
+    "correctIndex": 0,
+    "explanation": "Water droplets refract and disperse entering sunlight, reflect it internally off the back wall, and refract it again on exit toward the observer."
+  },
+  {
+    "id": "c10-q028",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In which direction in the sky is a rainbow always formed?",
+    "options": [
+      "Only in the north",
+      "Always opposite to the Sun",
+      "Directly facing the Sun",
+      "Directly overhead at noon"
+    ],
+    "correctIndex": 1,
+    "explanation": "With the Sun behind your back, water droplets in front reflect dispersed light back to your eyes."
+  },
+  {
+    "id": "c10-q029",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "What is the angle between the incident ray direction and the final emergent ray direction through a prism called?",
+    "options": [
+      "Angle of deviation (∠D)",
+      "Angle of emergence",
+      "Angle of prism",
+      "Angle of refraction"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angle of deviation ∠D measures total angular deflection caused by the prism."
+  },
+  {
+    "id": "c10-q030",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Inside vacuum, all colours of white light travel at the exact same speed, whereas in glass red travels faster than violet.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Vacuum is non-dispersive (all colours at c = 3×10^8 m/s), while glass slows violet more than red."
+  },
+  {
+    "id": "c10-q031",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Twinkling of stars in the night sky is caused by: (NCERT Ex 10.2)",
+    "options": [
+      "Dispersion of starlight by water droplets",
+      "Internal reflection",
+      "Atmospheric refraction of starlight through turbulent layers of varying refractive index",
+      "Scattering by dust"
+    ],
+    "correctIndex": 2,
+    "explanation": "Changing air temperature and density shift the apparent star position and brightness continuously, causing twinkling."
+  },
+  {
+    "id": "c10-q032",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do stars appear slightly higher in the sky than their actual physical position when viewed near the horizon?",
+    "options": [
+      "Stars move closer at night",
+      "Moonlight pushes starlight",
+      "Starlight entering progressively denser atmospheric layers bends continuously towards the normal, making the apparent image higher",
+      "Earth's gravity pulls light upward"
+    ],
+    "correctIndex": 2,
+    "explanation": "Continuous downward bending toward Earth's normal causes the eye to trace the ray backward to a higher apparent position."
+  },
+  {
+    "id": "c10-q033",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do planets NOT twinkle like stars?",
+    "options": [
+      "Planets do not refract light",
+      "Planets emit their own steady light",
+      "Planets are outside the atmosphere",
+      "Planets are much closer and act as extended collections of many point sources whose individual atmospheric variations average out to zero"
+    ],
+    "correctIndex": 3,
+    "explanation": "Averaging fluctuations over an extended disk eliminates rapid net brightness flicker."
+  },
+  {
+    "id": "c10-q034",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "By how much time does atmospheric refraction make sunrise appear early and sunset appear delayed, lengthening the visible day?",
+    "options": [
+      "1 hour longer",
+      "About 2 minutes earlier sunrise and 2 minutes delayed sunset (~4 minutes longer day)",
+      "30 minutes earlier",
+      "2 seconds early, 2 seconds late"
+    ],
+    "correctIndex": 1,
+    "explanation": "Light from the Sun just below the horizon bends downward into our eyes, making the Sun visible ~2 min early and ~2 min late."
+  },
+  {
+    "id": "c10-q035",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does the Sun's disc appear slightly flattened (oval) at sunrise and sunset?",
+    "options": [
+      "Clouds block the bottom",
+      "The Sun physically squashes",
+      "Atmospheric refraction bends rays from the lower edge of the Sun more strongly than from the upper edge",
+      "Earth spins faster at dusk"
+    ],
+    "correctIndex": 2,
+    "explanation": "Denser air closer to the horizon shifts the bottom edge upward more than the top edge, creating a slightly oval appearance."
+  },
+  {
+    "id": "c10-q036",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "What causes the shimmering or wavering appearance of objects seen just above a hot campfire or radiator?",
+    "options": [
+      "Smoke reflection",
+      "Hot air rising above the fire is optically rarer (lower refractive index) than cooler surrounding air, causing fluctuating refraction",
+      "Combustion sparks",
+      "Sound waves"
+    ],
+    "correctIndex": 1,
+    "explanation": "Turbulent mixing of warm rarer air and cool denser air refracts light irregularly, creating wavering images."
+  },
+  {
+    "id": "c10-q037",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "If Earth had no atmosphere, the duration of daylight between sunrise and sunset would be about 4 minutes longer.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Atmospheric refraction produces a 2-minute advance sunrise and 2-minute delayed sunset (4 minutes extra daylight); without an atmosphere, the day would be about 4 minutes shorter."
+  },
+  {
+    "id": "c10-q038",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Planets twinkle much more rapidly than distant stars when viewed on a clear night.\nReason (R): Stars act as distant point-sized sources of light, whereas planets appear as extended sources much closer to Earth.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 3,
+    "explanation": "A is false (stars twinkle while planets shine steadily without twinkling). R is true and explains why planets do not twinkle."
+  },
+  {
+    "id": "c10-q039",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The phenomenon of scattering of a light beam by fine colloidal particles, making the path of the beam visible, is called:",
+    "options": [
+      "Accommodation",
+      "Tyndall effect",
+      "Refraction",
+      "Dispersion"
+    ],
+    "correctIndex": 1,
+    "explanation": "Smoke, mist, dust, and milk colloids scatter light laterally via the Tyndall effect (seen when sunlight streams into a dusty room or misty forest canopy)."
+  },
+  {
+    "id": "c10-q040",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does the clear daytime sky appear blue from Earth's surface?",
+    "options": [
+      "Fine air molecules and tiny particles scatter shorter-wavelength blue light much more strongly than longer-wavelength red light",
+      "Oceans reflect blue onto the sky",
+      "Nitrogen is blue liquid",
+      "Ozone absorbs red light completely"
+    ],
+    "correctIndex": 0,
+    "explanation": "Blue wavelengths (~450 nm) are closer in scale to gas molecules and scatter far more than red (~650 nm), filling the sky with scattered blue light."
+  },
+  {
+    "id": "c10-q041",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does the sky appear dark/black to astronauts flying high above Earth's atmosphere?",
+    "options": [
+      "There is no atmosphere in space to scatter sunlight toward the astronaut's eyes",
+      "Sunlight does not reach space",
+      "Astronaut visors are black",
+      "Stars block sunlight"
+    ],
+    "correctIndex": 0,
+    "explanation": "Without atmospheric molecules to scatter light, the sky looks pitch black except when looking directly at the Sun or stars."
+  },
+  {
+    "id": "c10-q042",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are 'danger' traffic signals and emergency brake lights painted red?",
+    "options": [
+      "Red is cheapest",
+      "Red light travels faster in vacuum",
+      "Red light has the longest visible wavelength and is scattered the least by fog or smoke, so it remains visible from a long distance",
+      "Red attracts insects"
+    ],
+    "correctIndex": 2,
+    "explanation": "Minimal scattering allows red light to penetrate mist, fog, and smoke without fading."
+  },
+  {
+    "id": "c10-q043",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do clouds generally appear white?",
+    "options": [
+      "Water droplets are white solid ice",
+      "Ozone colours clouds white",
+      "Clouds reflect snow",
+      "Large water droplets and dust particles in clouds are much larger than light wavelengths and scatter all colours almost equally"
+    ],
+    "correctIndex": 3,
+    "explanation": "When scattering particles are large compared to visible wavelengths, all colours scatter nearly equally, recombining into white."
+  },
+  {
+    "id": "c10-q044",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "When white light passes through a triangular glass prism, arrange Red, Green, Indigo, and Orange light in INCREASING order of their angle of deviation:",
+    "options": [
+      "Red < Orange < Green < Indigo",
+      "Orange < Red < Indigo < Green",
+      "Green < Orange < Red < Indigo",
+      "Indigo < Green < Orange < Red"
+    ],
+    "correctIndex": 0,
+    "explanation": "Longer wavelengths travel faster in glass (lower refractive index) and deviate less: Red deviates least, followed by Orange, Green, and Indigo."
+  },
+  {
+    "id": "c10-q045",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "If Earth's atmosphere vanished, sunlight would still look blue across the daytime sky.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Without an atmosphere, no Rayleigh scattering occurs and the daytime sky would appear black."
+  },
+  {
+    "id": "c10-q046",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Danger signals are always made red in colour.\nReason (R): Red light has the shortest wavelength and gets scattered the most by atmospheric dust.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Assertion is true, but Reason is false: red has the LONGEST visible wavelength and scatters the LEAST."
+  },
+  {
+    "id": "c10-q047",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the approximate diameter of the human eyeball?",
+    "options": [
+      "10 cm",
+      "1.0 cm",
+      "2.3 cm",
+      "5.0 cm"
+    ],
+    "correctIndex": 2,
+    "explanation": "The human eyeball is roughly spherical with a diameter of about 2.3 cm."
+  },
+  {
+    "id": "c10-q048",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which nerve transmits electrical signals generated by light-sensitive cells in the retina to the brain?",
+    "options": [
+      "Spinal nerve",
+      "Optic nerve",
+      "Auditory nerve",
+      "Olfactory nerve"
+    ],
+    "correctIndex": 1,
+    "explanation": "Retinal cells generate electrical signals carried via the optic nerve to the visual cortex."
+  },
+  {
+    "id": "c10-q049",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When you look at a nearby book (25 cm away), what happens to the ciliary muscles and eye lens?",
+    "options": [
+      "Cornea flattens",
+      "Muscles contract; lens curvature increases and becomes thicker, decreasing focal length",
+      "Muscles relax; lens gets thinner",
+      "Pupil turns square"
+    ],
+    "correctIndex": 1,
+    "explanation": "Contracting ciliary muscles relaxes tension on suspensory ligaments, letting the elastic lens bulge thicker for shorter focal length."
+  },
+  {
+    "id": "c10-q050",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why can't we see a printed page clearly when held only 5 cm from our eyes?",
+    "options": [
+      "Lens turns opaque",
+      "Light cannot enter at 5 cm",
+      "Retina shrinks",
+      "Ciliary muscles cannot contract beyond a certain limit to decrease focal length below the minimum needed for 25 cm"
+    ],
+    "correctIndex": 3,
+    "explanation": "There is a physiological limit to lens thickening; objects closer than the near point (25 cm) appear blurred and strain the eye."
+  },
+  {
+    "id": "c10-q051",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is a myopic eye's far point less than infinity (say 2 m)?",
+    "options": [
+      "Iris is missing",
+      "Pupil is blocked",
+      "Eyeball is too short",
+      "Excessive converging power of eye lens or elongated eyeball focuses objects beyond 2 m in front of retina"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because the lens converges too strongly or the retina sits too far back, only diverging rays from <= 2 m focus cleanly on the retina."
+  },
+  {
+    "id": "c10-q052",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Why can a normal eye NOT focus clearly on objects underwater without swimming goggles?",
+    "options": [
+      "Water turns eyes blue",
+      "Pupils close completely underwater",
+      "Water has nearly the same refractive index as the cornea (1.33 vs 1.37), eliminating most corneal refraction so rays focus far behind the retina",
+      "Water freezes cornea"
+    ],
+    "correctIndex": 2,
+    "explanation": "Air-cornea refraction vanishes underwater, making the eye severely hypermetropic unless an air pocket (goggles) restores the air-cornea boundary."
+  },
+  {
+    "id": "c10-q053",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which two causes can lead to hypermetropia?",
+    "options": [
+      "Ciliary muscles too strong",
+      "Cloudy vitreous humour",
+      "Too long focal length of eye lens, or eyeball becoming too small",
+      "Too short focal length or elongated eyeball"
+    ],
+    "correctIndex": 2,
+    "explanation": "Either weak convergence (excess focal length) or shortened eyeball places the focal point behind the retina."
+  },
+  {
+    "id": "c10-q054",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does a hollow prism filled with air NOT produce a rainbow spectrum when white light passes through it?",
+    "options": [
+      "Light travels at the same speed for all colours in air inside and outside, causing zero dispersion",
+      "Air reflects light back",
+      "Prism is too big",
+      "Air absorbs violet"
+    ],
+    "correctIndex": 0,
+    "explanation": "With air inside and air outside, no refraction or wavelength-dependent speed change occurs."
+  },
+  {
+    "id": "c10-q055",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the acronym VIBGYOR, arrange colours in INCREASING order of wavelength (shortest to longest):",
+    "options": [
+      "Violet, Indigo, Blue, Green, Yellow, Orange, Red",
+      "Blue, Green, Red, Violet",
+      "Yellow to Indigo",
+      "Red to Violet"
+    ],
+    "correctIndex": 0,
+    "explanation": "Violet has the shortest visible wavelength (~400 nm) and Red has the longest (~700 nm)."
+  },
+  {
+    "id": "c10-q056",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What causes the red band to appear at the TOP of a primary spectrum formed by an upright prism (apex up) on a screen?",
+    "options": [
+      "Glass reflects red upward",
+      "Violet is lighter",
+      "Red bends most",
+      "Red deviates the least (smallest angle of deviation), staying closest to the original beam path above violet"
+    ],
+    "correctIndex": 3,
+    "explanation": "Since the prism bends all rays downward toward its base, the least-bent colour (Red) stays highest on the screen."
+  },
+  {
+    "id": "c10-q057",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Is the true physical position of a star slightly higher or slightly lower than its apparent position observed from Earth?",
+    "options": [
+      "Behind the observer",
+      "Higher than apparent",
+      "Identical",
+      "Slightly lower (closer to horizon) than its apparent position"
+    ],
+    "correctIndex": 3,
+    "explanation": "Atmospheric refraction bends starlight downward, making the star appear slightly higher than where it actually sits."
+  },
+  {
+    "id": "c10-q058",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a dark room, a torch beam is passed first through a beaker of clear sugar solution and then through a beaker of water mixed with a few drops of milk. In which beaker is the path of the light beam clearly visible?",
+    "options": [
+      "In neither beaker",
+      "Only in the sugar solution",
+      "Only in the milk-in-water colloidal mixture due to the Tyndall effect",
+      "In both equally"
+    ],
+    "correctIndex": 2,
+    "explanation": "True solutions have particles too small to scatter visible light, whereas colloidal milk droplets scatter light laterally (Tyndall effect) so the beam path becomes visible."
+  },
+  {
+    "id": "c10-q059",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the crystalline lens of the human eye able to alter its focal length to focus objects at varying distances?",
+    "options": [
+      "It fills with air pressure",
+      "It is composed of a flexible, fibrous jelly-like material whose curvature is adjusted by the ciliary muscles",
+      "It slides backward and forward like a camera lens",
+      "It is made of rigid solid quartz"
+    ],
+    "correctIndex": 1,
+    "explanation": "Relaxation or contraction of the ciliary muscles changes the curvature and thickness of the elastic crystalline lens."
+  },
+  {
+    "id": "c10-q060",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "What is the 'blind spot' on the human retina?",
+    "options": [
+      "Front of cornea",
+      "Junction where the optic nerve leaves the eyeball, having no sensory rod or cone cells",
+      "Edge of pupil",
+      "Centre of iris"
+    ],
+    "correctIndex": 1,
+    "explanation": "No photoreceptors exist at the optic disc, so light falling there produces no visual sensation."
+  },
+  {
+    "id": "c10-q061",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "If an elderly person uses bifocal lenses, which part of the spectacle lens is used when looking up at distant traffic signs and which when reading a newspaper?",
+    "options": [
+      "Both concave",
+      "Upper convex, lower concave",
+      "Upper concave (for distant vision), lower convex (for near reading)",
+      "Both plane"
+    ],
+    "correctIndex": 2,
+    "explanation": "Upper lens corrects myopia (distant); lower reading segment corrects hypermetropia/presbyopia (near)."
+  },
+  {
+    "id": "c10-q062",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A myopic person can see clearly only up to 2 metres. Calculate the power of the corrective lens needed to see distant stars clearly.",
+    "options": [
+      "+0.5 D",
+      "-2.0 D",
+      "-0.5 D",
+      "+2.0 D"
+    ],
+    "correctIndex": 2,
+    "explanation": "u = -∞, v = -2 m -> 1/f = 1/(-2) - 0 = -0.5 D."
+  },
+  {
+    "id": "c10-q063",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "White light passing through a rectangular glass slab produces a wide separated rainbow spectrum on the far wall just like a triangular prism.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Parallel faces of a rectangular slab recombine the slightly dispersed rays back into white light upon emergence."
+  },
+  {
+    "id": "c10-q064",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "At sunrise, why do we see the Sun about 2 minutes before it actually crosses the geometric horizon?",
+    "options": [
+      "Sun rays coming from below the horizon bend downward through Earth's atmosphere into our eyes",
+      "Sun moves faster in morning",
+      "Clouds reflect the Sun",
+      "Moon assists sunrise"
+    ],
+    "correctIndex": 0,
+    "explanation": "Refraction through denser lower atmosphere curves solar rays over the horizon toward the observer."
+  },
+  {
+    "id": "c10-q065",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do astronauts in space see stars shining steadily without twinkling?",
+    "options": [
+      "Stars stop moving",
+      "Stars are closer in space",
+      "There is no turbulent atmosphere in space to refract starlight",
+      "Space helmets stop twinkling"
+    ],
+    "correctIndex": 2,
+    "explanation": "Without an atmosphere, no fluctuating refraction occurs, so stars shine with steady brightness."
+  },
+  {
+    "id": "c10-q066",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which transparent fluid fills the space between the cornea and the eye lens, and which fills the main chamber behind the lens?",
+    "options": [
+      "Lymph in both",
+      "Vitreous humour in front; Aqueous humour behind",
+      "Aqueous humour in front; Vitreous humour behind",
+      "CSF in both"
+    ],
+    "correctIndex": 2,
+    "explanation": "Watery aqueous humour sits in the anterior chamber; jelly-like vitreous humour maintains eyeball shape behind the lens."
+  },
+  {
+    "id": "c10-q067",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Besides spectacles, what modern options exist to correct refractive defects of vision?",
+    "options": [
+      "Eating carrots only",
+      "Only surgery for cataract",
+      "Dark sunglasses",
+      "Contact lenses or surgical interventions (such as laser refractive surgery)"
+    ],
+    "correctIndex": 3,
+    "explanation": "NCERT notes refractive defects can be corrected via spectacles, contact lenses, or surgical procedures."
+  },
+  {
+    "id": "c10-q068",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Why can you sometimes see a faint rainbow in the fine spray of a garden fountain on a sunny morning?",
+    "options": [
+      "Grass reflects green",
+      "Millions of tiny airborne water droplets disperse and internally reflect sunlight just like rain clouds",
+      "Water turns into prism glass",
+      "Soil scatters blue light"
+    ],
+    "correctIndex": 1,
+    "explanation": "Any suspended water mist with the Sun behind the viewer acts like miniature raindrops producing a rainbow."
+  },
+  {
+    "id": "c10-q069",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In which direction does the refractive index of Earth's atmosphere generally change as you move downward from space toward the ground?",
+    "options": [
+      "Decreases steadily",
+      "Increases steadily because lower air layers are cooler and denser",
+      "Stays constant",
+      "Drops to zero at sea level"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gravity compresses lower atmospheric layers, making air denser with higher refractive index near the surface."
+  },
+  {
+    "id": "c10-q070",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which natural phenomenon explains why beams of sunlight become visible as bright shafts when passing through a forest canopy?",
+    "options": [
+      "Accommodation",
+      "Dispersion by leaves",
+      "Total internal reflection",
+      "Tyndall effect caused by mist and fine water droplets in canopy air"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tiny water droplets in forest mist act as colloidal scatterers revealing the sunlight path."
+  },
+  {
+    "id": "c10-q071",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "For a normal eye, the minimum focal length occurs when looking at a book at 25 cm, and maximum focal length occurs when viewing stars at infinity.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Viewing closer objects requires stronger bending (shorter focal length); distant objects require relaxed thinner lens (longer focal length)."
+  },
+  {
+    "id": "c10-q072",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If a child's eyewear prescription reads '+2.0 D', what eye defect do they have?",
+    "options": [
+      "Colour blindness",
+      "Cataract",
+      "Hypermetropia (far-sightedness)",
+      "Myopia"
+    ],
+    "correctIndex": 2,
+    "explanation": "Positive power (+2.0 D) denotes a convex lens prescribed to correct hypermetropia."
+  },
+  {
+    "id": "c10-q073",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is a 'spectrum'?",
+    "options": [
+      "A mirror surface",
+      "A single laser beam",
+      "Darkness behind a screen",
+      "The band of coloured components (VIBGYOR) produced when white light disperses"
+    ],
+    "correctIndex": 3,
+    "explanation": "Newton termed the seven-colour band obtained from white light dispersion a spectrum."
+  },
+  {
+    "id": "c10-q074",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does the colour of scattered light depend on the size of the scattering particles?",
+    "options": [
+      "Very fine particles scatter mainly short (blue) wavelengths; larger particles scatter longer wavelengths; very large particles scatter all colours (white)",
+      "Independent of size",
+      "Fine particles scatter red only",
+      "Large particles absorb light"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rayleigh/Mie scattering shifts from blue (molecular scale) to white (large cloud droplets)."
+  },
+  {
+    "id": "c10-q075",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "A person with a myopic eye cannot see objects distinctly beyond 1.2 m. What is the type and power of the corrective lens required to restore proper distant vision?",
+    "options": [
+      "Concave lens, -1.20 D",
+      "Concave lens, -0.83 D",
+      "Convex lens, +0.83 D",
+      "Convex lens, +1.20 D"
+    ],
+    "correctIndex": 1,
+    "explanation": "For distant object u = -∞ to form virtual image at far point v = -1.2 m: P = 1/f = 1/(-1.2) - 0 = -0.83 D (concave diverging lens)."
+  },
+  {
+    "id": "c10-q076",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the far point of a hypermetropic eye?",
+    "options": [
+      "1 m",
+      "25 cm",
+      "50 cm",
+      "Infinity (same as normal eye)"
+    ],
+    "correctIndex": 3,
+    "explanation": "A purely hypermetropic eye sees distant objects clearly, so its far point remains at infinity; only its near point recedes past 25 cm."
+  },
+  {
+    "id": "c10-q077",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Violet light deviates more than red light when passing through a glass prism.\nReason (R): In glass, violet light travels slower than red light, giving glass a higher refractive index for violet.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Higher refractive index for shorter wavelengths produces greater angular deviation."
+  },
+  {
+    "id": "c10-q078",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which condition causes a star's apparent brightness to fluctuate continuously to our eyes?",
+    "options": [
+      "Air absorbs stars completely",
+      "Physical conditions of Earth's atmosphere are not stationary, altering the amount of starlight entering the pupil moment by moment",
+      "Star burns unevenly",
+      "Moon casts shadows"
+    ],
+    "correctIndex": 1,
+    "explanation": "Changing air density pockets refract slightly more or less starlight into the eye every fraction of a second."
+  },
+  {
+    "id": "c10-q079",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "What happens to the curvature and focal length of the eye lens when the ciliary muscles RELAX completely?",
+    "options": [
+      "Lens becomes thicker and focal length decreases",
+      "Lens turns opaque",
+      "Lens becomes thinner and its focal length increases to focus distant objects cleanly on the retina",
+      "Pupil closes completely"
+    ],
+    "correctIndex": 2,
+    "explanation": "Relaxed ciliary muscles pull the lens thinner via suspensory ligaments, increasing focal length for viewing distant objects."
+  },
+  {
+    "id": "c10-q080",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the role of the black pupil opening at the centre of the iris?",
+    "options": [
+      "Secretes tears",
+      "Converts light into nerve signals",
+      "Acts as an adjustable aperture regulating how much light enters the eye",
+      "Focuses image directly"
+    ],
+    "correctIndex": 2,
+    "explanation": "The pupil appears black because no light is reflected back from inside; its size controls light flux."
+  },
+  {
+    "id": "c10-q081",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "If a person's spectacles have power -2.5 D, where is their uncorrected far point located?",
+    "options": [
+      "1.0 m",
+      "40 cm (0.40 m) in front of the eye",
+      "2.5 m",
+      "25 cm"
+    ],
+    "correctIndex": 1,
+    "explanation": "f = 1/(-2.5) = -0.40 m = -40 cm. For u = -∞, v = f = -40 cm (far point)."
+  },
+  {
+    "id": "c10-q082",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the prism refraction experiment, how are the angle of incidence (i), angle of emergence (e), angle of prism (A), and angle of deviation (D) related?",
+    "options": [
+      "i + e = A + D",
+      "A + e = i + D",
+      "i + A = e + D",
+      "i × e = A × D"
+    ],
+    "correctIndex": 0,
+    "explanation": "Geometric relation for a triangular prism: ∠i + ∠e = ∠A + ∠D."
+  },
+  {
+    "id": "c10-q083",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Flickering of objects seen across hot air rising above a stove is an example of atmospheric refraction on a local scale.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Convection currents create rapidly shifting refractive index gradients."
+  },
+  {
+    "id": "c10-q084",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do smoke-filled rooms show a bright projector beam clearly when a dark clean room does not?",
+    "options": [
+      "Smoke particles scatter the light beam sideways into our eyes (Tyndall effect)",
+      "Smoke reflects mirrors",
+      "Projectors brighten in smoke",
+      "Clean air absorbs light"
+    ],
+    "correctIndex": 0,
+    "explanation": "Particulate smoke scatters light rays orthogonally toward the viewer."
+  },
+  {
+    "id": "c10-q085",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What type of lens is the natural crystalline lens of the human eye?",
+    "options": [
+      "Concave diverging lens",
+      "Fibrous jelly-like convex (converging) lens",
+      "Cylindrical lens",
+      "Flat glass disc"
+    ],
+    "correctIndex": 1,
+    "explanation": "The eye lens is a double convex lens composed of fibrous, jelly-like transparent material."
+  },
+  {
+    "id": "c10-q086",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Can a person with myopia also develop presbyopia as they grow older?",
+    "options": [
+      "No, one prevents the other",
+      "Only if they never wore glasses",
+      "Yes, requiring bifocal lenses (concave upper part for distance + convex lower part for reading)",
+      "Only in one eye"
+    ],
+    "correctIndex": 2,
+    "explanation": "Aging reduces accommodation even in previously myopic individuals, requiring dual correction."
+  },
+  {
+    "id": "c10-q087",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which natural phenomenon demonstrates dispersion of sunlight in the atmosphere right after a rain shower?",
+    "options": [
+      "Rainbow",
+      "Mirage",
+      "Aurora",
+      "Eclipse"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rainbows display solar dispersion across millions of falling water droplets."
+  },
+  {
+    "id": "c10-q088",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "If you watch a star directly overhead (at the zenith) vs near the horizon, which one twinkles MORE strongly and why?",
+    "options": [
+      "Neither twinkles",
+      "Star near the horizon twinkles more because its light passes through a much thicker, denser atmospheric path",
+      "Both twinkle identically",
+      "Overhead star twinkles more"
+    ],
+    "correctIndex": 1,
+    "explanation": "Light grazing the horizon traverses far more air mass and turbulent density layers."
+  },
+  {
+    "id": "c10-q089",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a beam of white torchlight illuminates smoke rising from an incense stick against a dark background, why does the smoke appear bluish?",
+    "options": [
+      "Fine smoke particles scatter shorter-wavelength blue light more strongly than longer wavelengths (Tyndall effect)",
+      "Air turns liquid inside smoke",
+      "Smoke emits blue fluorescence chemically",
+      "Smoke absorbs all red light completely"
+    ],
+    "correctIndex": 0,
+    "explanation": "Very fine suspended smoke particles scatter shorter blue wavelengths preferentially toward our eyes."
+  },
+  {
+    "id": "c10-q090",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How is the image formed on the retina oriented, and how do we perceive objects upright?",
+    "options": [
+      "Erect on retina",
+      "Inverted and real on retina; the brain interprets the optic nerve signals upright",
+      "Upside down in perception too",
+      "Virtual on retina"
+    ],
+    "correctIndex": 1,
+    "explanation": "A convex lens forms a real inverted image on the retina; the visual cortex processes it as upright."
+  },
+  {
+    "id": "c10-q091",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An elderly person has a near point at 50 cm and a far point at 2 m. Which spectacle design restores comfortable vision at both 25 cm and infinity?",
+    "options": [
+      "A single concave lens of power -0.5 D",
+      "Bifocal lenses: concave upper segment (-0.5 D) for distant view and convex lower segment (+2.0 D) for reading at 25 cm",
+      "Cylindrical lenses only",
+      "A single convex lens of power +2.0 D"
+    ],
+    "correctIndex": 1,
+    "explanation": "Distance correction requires P1 = 1/(-2) = -0.5 D (concave top); near reading at 25 cm requires P2 = 1/(-0.5) - 1/(-0.25) = +2.0 D (convex bottom)."
+  },
+  {
+    "id": "c10-q092",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "In Newton's double-prism setup, why must the second identical prism be kept INVERTED relative to the first?",
+    "options": [
+      "To bend the dispersed colours in the opposite direction by equal amounts so they recombine into white light",
+      "To double the deviation",
+      "To make the spectrum wider",
+      "To block red light"
+    ],
+    "correctIndex": 0,
+    "explanation": "Opposing apex orientation cancels dispersion and angular deviation."
+  },
+  {
+    "id": "c10-q093",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement accurately explains why planets appear as steady discs rather than twinkling points?",
+    "options": [
+      "Planets have atmospheres",
+      "Planets emit laser light",
+      "Planets are much closer to Earth, subtending a larger apparent angle made of numerous point sources",
+      "Planets orbit inside Earth's air"
+    ],
+    "correctIndex": 2,
+    "explanation": "Closer proximity makes planets extended sources whose point-wise refractive fluctuations average out."
+  },
+  {
+    "id": "c10-q094",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Blue light has a shorter wavelength than red light (roughly 1.8 times smaller).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. NCERT states red light wavelength is about 1.8 times greater than blue light."
+  },
+  {
+    "id": "c10-q095",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If a hypermetropic person cannot read a book held closer than 75 cm, which corrective lens type brings the near point back to 25 cm?",
+    "options": [
+      "Concave lens",
+      "Plane lens",
+      "Prism",
+      "Convex lens"
+    ],
+    "correctIndex": 3,
+    "explanation": "A convex lens of power +2.67 D forms a virtual image at 75 cm for an object at 25 cm."
+  },
+  {
+    "id": "c10-q096",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement describes the pupil's reaction when entering a dimly lit room?",
+    "options": [
+      "Cornea thickens",
+      "Lens turns red",
+      "Iris relaxes/retracts to widen (dilate) the pupil so more light enters",
+      "Iris expands, shrinking pupil"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dilating the pupil admits maximum available photons in low light."
+  },
+  {
+    "id": "c10-q097",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When white light enters a glass prism at the first air-glass boundary, where does dispersion actually begin?",
+    "options": [
+      "Right at the first air-glass interface as different colours refract at slightly different angles",
+      "Only if heated",
+      "Inside the screen",
+      "Only upon exiting into air"
+    ],
+    "correctIndex": 0,
+    "explanation": "Speed differences start immediately upon entering glass at the first face; the second inclined face separates the rays further."
+  },
+  {
+    "id": "c10-q098",
+    "chapterId": 10,
+    "topic": "Atmospheric Refraction Phenomena",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Suppose Earth's atmosphere were replaced by a completely uniform gas of constant density everywhere from surface to top. Would stars twinkle?",
+    "options": [
+      "Yes, because of gravity",
+      "Yes, even more",
+      "Only red stars would twinkle",
+      "No, twinkling requires continuous turbulent fluctuations in atmospheric density/refractive index"
+    ],
+    "correctIndex": 3,
+    "explanation": "Static uniform medium produces steady refraction without time-varying brightness flicker."
+  },
+  {
+    "id": "c10-q099",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Why is the colour of the sky blue rather than violet, even though violet has an even shorter wavelength than blue?",
+    "options": [
+      "Violet is absorbed by clouds",
+      "Sunlight has lower intensity in violet and human eyes are far more sensitive to blue than violet",
+      "Violet never enters Earth",
+      "Blue travels slower"
+    ],
+    "correctIndex": 1,
+    "explanation": "Solar output peaks higher in blue than violet, and human cone receptors respond more strongly to blue."
+  },
+  {
+    "id": "c10-q100",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which defect of vision is also called 'old-age hypermetropia'?",
+    "options": [
+      "Cataract",
+      "Myopia",
+      "Astigmatism",
+      "Presbyopia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Age-related stiffening of the eye lens and weakening ciliary muscles produces presbyopia."
+  },
+  {
+    "id": "c10-q101",
+    "chapterId": 10,
+    "topic": "Structure of Human Eye & Accommodation",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How does the retina convert focused light images into signals the brain understands?",
+    "options": [
+      "By vibrating eardrum",
+      "By heating blood",
+      "By secreting hormones",
+      "Light-sensitive rod and cone cells activate upon illumination and generate electrical signals sent via optic nerve"
+    ],
+    "correctIndex": 3,
+    "explanation": "Photoreceptors transduce photon energy into neural impulses."
+  },
+  {
+    "id": "c10-q102",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is NOT involved in rainbow formation?",
+    "options": [
+      "Polarisation by air",
+      "Internal reflection",
+      "Refraction",
+      "Dispersion"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rainbows arise from refraction, dispersion, and internal reflection in spherical raindrops."
+  },
+  {
+    "id": "c10-q103",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At what height above Earth are aircraft passengers likely to notice the sky appearing noticeably darker?",
+    "options": [
+      "100 m",
+      "Below ocean",
+      "Sea level",
+      "High altitudes (~10–12 km+) where air is very thin and scattering decreases"
+    ],
+    "correctIndex": 3,
+    "explanation": "As atmospheric density drops at high altitude, scattering diminishes and the sky darkens."
+  },
+  {
+    "id": "c10-q104",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "A person suffering from myopia cannot see nearby objects clearly at 25 cm, though distant objects at infinity are sharp.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Myopia (near-sightedness) allows clear vision of nearby objects, but the far point is closer than infinity so distant objects appear blurred."
+  },
+  {
+    "id": "c10-q105",
+    "chapterId": 10,
+    "topic": "Refraction & Dispersion Through a Prism",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE SQP Pattern",
+    "isImportant": true,
+    "question": "A narrow beam of monochromatic (single-colour) red laser light passes through a glass prism. What will be observed on the screen?",
+    "options": [
+      "Zero deviation",
+      "White light",
+      "A single deviated red spot (refraction and bending toward base, but NO dispersion)",
+      "A full VIBGYOR rainbow"
+    ],
+    "correctIndex": 2,
+    "explanation": "Monochromatic light contains only one wavelength, so it refracts and deviates toward the prism base without splitting into colours."
+  }
+]

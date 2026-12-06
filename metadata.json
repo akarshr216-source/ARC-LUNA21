@@ -1,0 +1,6 @@
+{
+  "name": "NCERT Class 10 Science Study Hub",
+  "description": "Interactive NCERT Class 10 Science quiz, revision, mock test, and performance analytics hub with over 1,350 verified questions across all 13 chapters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

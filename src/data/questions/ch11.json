@@ -1,0 +1,1692 @@
+[
+  {
+    "id": "c11-q001",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the SI unit of electric charge, and roughly how many electrons constitute 1 coulomb of charge?",
+    "options": [
+      "Volt; 6 × 10^23",
+      "Coulomb; 6 × 10^18 electrons",
+      "Ohm; 3 × 10^8",
+      "Ampere; 1.6 × 10^19"
+    ],
+    "correctIndex": 1,
+    "explanation": "n = Q / e = 1 / (1.6 × 10^-19) = 6.25 × 10^18 (approximately 6 × 10^18 electrons)."
+  },
+  {
+    "id": "c11-q002",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A current of 0.5 A is drawn by a filament of an electric bulb for 10 minutes. Find the amount of electric charge that flows through the circuit. (NCERT Solved)",
+    "options": [
+      "5 C",
+      "30 C",
+      "600 C",
+      "300 C"
+    ],
+    "correctIndex": 3,
+    "explanation": "t = 10 min = 600 s; Q = I × t = 0.5 A × 600 s = 300 C."
+  },
+  {
+    "id": "c11-q003",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How are an ammeter and a voltmeter connected in an electric circuit?",
+    "options": [
+      "Both in series",
+      "Ammeter in series; voltmeter in parallel across the component",
+      "Ammeter in parallel; voltmeter in series",
+      "Both in parallel"
+    ],
+    "correctIndex": 1,
+    "explanation": "An ammeter has very low resistance and sits in series to measure current; a voltmeter has very high resistance and sits in parallel to measure potential difference."
+  },
+  {
+    "id": "c11-q004",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How much work is done in moving a charge of 2 C across two points having a potential difference of 12 V? (NCERT Intext)",
+    "options": [
+      "10 J",
+      "14 J",
+      "6 J",
+      "24 J"
+    ],
+    "correctIndex": 3,
+    "explanation": "W = V × Q = 12 V × 2 C = 24 J."
+  },
+  {
+    "id": "c11-q005",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "By convention, what is the direction of electric current in an electric circuit relative to electron flow?",
+    "options": [
+      "Same direction as electron flow",
+      "Perpendicular to wires",
+      "Opposite to the direction of flow of negative electrons",
+      "From negative to positive terminal outside cell"
+    ],
+    "correctIndex": 2,
+    "explanation": "Conventional current flows from positive to negative terminal outside the cell, opposite to negatively charged electrons."
+  },
+  {
+    "id": "c11-q006",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Define 1 volt of electric potential difference.",
+    "options": [
+      "1 watt per second",
+      "1 ampere flowing through 1 ohm",
+      "1 joule of work done in moving 1 coulomb of positive charge from one point to another",
+      "1 coulomb passing in 1 second"
+    ],
+    "correctIndex": 2,
+    "explanation": "1 V = 1 J / 1 C."
+  },
+  {
+    "id": "c11-q007",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which circuit component is represented by a zig-zag symbol with a sliding arrow across or onto it (rheostat)?",
+    "options": [
+      "Fixed resistor",
+      "Galvanometer",
+      "Variable resistance (rheostat)",
+      "Ammeter"
+    ],
+    "correctIndex": 2,
+    "explanation": "A rheostat allows smooth variation of circuit resistance to regulate current without changing source voltage."
+  },
+  {
+    "id": "c11-q008",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "How much energy is given to each coulomb of charge passing through a 6 V battery? (NCERT Intext)",
+    "options": [
+      "12 J",
+      "1 J",
+      "0.16 J",
+      "6 J"
+    ],
+    "correctIndex": 3,
+    "explanation": "W = V × Q = 6 V × 1 C = 6 J."
+  },
+  {
+    "id": "c11-q009",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "1 milliampere (1 mA) equals 10^-3 A and 1 microampere (1 μA) equals 10^-6 A.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Milli denotes 10^-3 and micro denotes 10^-6."
+  },
+  {
+    "id": "c11-q010",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): An ideal voltmeter has zero resistance and is connected in series with the resistor being measured.\nReason (R): A voltmeter must have very high resistance and be connected in parallel so it draws negligible current from the main circuit branch.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 3,
+    "explanation": "A is false (zero resistance in series describes an ideal ammeter, not a voltmeter). R is true."
+  },
+  {
+    "id": "c11-q011",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Ohm's Law, what condition must remain constant for potential difference V across a metallic conductor to be directly proportional to current I?",
+    "options": [
+      "Voltage",
+      "Time",
+      "Temperature (and physical conditions)",
+      "Current"
+    ],
+    "correctIndex": 2,
+    "explanation": "V = IR holds linearly when temperature and mechanical state of the conductor stay constant."
+  },
+  {
+    "id": "c11-q012",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the SI unit of electrical resistivity (ρ)?",
+    "options": [
+      "Ohm-metre (Ω·m)",
+      "Ohm per metre (Ω/m)",
+      "Volt-ampere",
+      "Ohm (Ω)"
+    ],
+    "correctIndex": 0,
+    "explanation": "From R = ρL/A, ρ = RA/L, giving units (Ω × m^2)/m = Ω·m."
+  },
+  {
+    "id": "c11-q013",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the potential difference across two ends of an electrical component decreases to half its former value while its resistance stays constant, what happens to the current through it? (NCERT Intext)",
+    "options": [
+      "Becomes half",
+      "Remains same",
+      "Doubles",
+      "Becomes four times"
+    ],
+    "correctIndex": 0,
+    "explanation": "By I = V/R, current is directly proportional to V at constant R, so current halves."
+  },
+  {
+    "id": "c11-q014",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does the resistance of a uniform metallic wire depend on its length (L) and cross-sectional area (A)?",
+    "options": [
+      "Inversely proportional to L, directly to A",
+      "Independent of L and A",
+      "Directly proportional to both L and A",
+      "Directly proportional to L and inversely proportional to A (R = ρL/A)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Longer wires oppose electron flow more; thicker wires provide wider cross-section reducing resistance."
+  },
+  {
+    "id": "c11-q015",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A wire of given material having length l and area of cross-section A has resistance 4 Ω. What is the resistance of another wire of the same material having length l/2 and area 2A? (NCERT Solved)",
+    "options": [
+      "16 Ω",
+      "2 Ω",
+      "1 Ω",
+      "4 Ω"
+    ],
+    "correctIndex": 2,
+    "explanation": "R2 = ρ(l/2)/(2A) = (1/4)(ρl/A) = (1/4) × 4 Ω = 1 Ω."
+  },
+  {
+    "id": "c11-q016",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A copper wire of resistance 10 Ω is stretched uniformly to DOUBLE its original length (volume unchanged). What is its new resistance?",
+    "options": [
+      "10 Ω",
+      "40 Ω",
+      "5 Ω",
+      "20 Ω"
+    ],
+    "correctIndex": 1,
+    "explanation": "Doubling length at constant volume halves cross-sectional area (L' = 2L, A' = A/2). R' = ρ(2L)/(A/2) = 4R = 40 Ω."
+  },
+  {
+    "id": "c11-q017",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of metals are the two best electrical conductors (lowest resistivity ~1.6 × 10^-8 Ω·m)?",
+    "options": [
+      "Iron and Mercury",
+      "Tungsten and Lead",
+      "Nichrome and Manganin",
+      "Silver and Copper"
+    ],
+    "correctIndex": 3,
+    "explanation": "Silver (1.60×10^-8 Ω·m) and copper (1.62×10^-8 Ω·m) have the lowest resistivities among metals."
+  },
+  {
+    "id": "c11-q018",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Does electrical resistivity (ρ) of a copper wire change if you cut the wire into two halves or double its diameter?",
+    "options": [
+      "No, resistivity is an intrinsic material property depending only on nature of material and temperature",
+      "Yes, it halves",
+      "Yes, it doubles",
+      "Yes, it drops to zero"
+    ],
+    "correctIndex": 0,
+    "explanation": "Resistance changes with geometry (L, A), whereas resistivity ρ depends solely on the material and temperature."
+  },
+  {
+    "id": "c11-q019",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why are coils of electric toasters and electric irons made of an alloy (nichrome) rather than a pure metal? (NCERT Intext)",
+    "options": [
+      "Alloys have higher resistivity than constituent metals and do not oxidise (burn) readily at high temperatures",
+      "Alloys conduct with zero heat",
+      "Alloys melt at 50 °C",
+      "Alloys are cheaper than iron"
+    ],
+    "correctIndex": 0,
+    "explanation": "Higher resistivity yields strong heating (I^2Rt) and oxidation resistance prevents element burnout."
+  },
+  {
+    "id": "c11-q020",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "On a V-I graph with V on the vertical axis and I on the horizontal axis, a flatter line with smaller slope indicates higher resistance.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. When V is on the y-axis and I on the x-axis, slope = V/I = R; therefore a steeper line corresponds to higher resistance."
+  },
+  {
+    "id": "c11-q021",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Two metallic wires A and B of equal length and thickness are tested; wire A has resistivity 1.6×10^-8 Ω·m and wire B has 10×10^-8 Ω·m. Which is better for household transmission cables and which for heating coils?",
+    "options": [
+      "Neither conducts",
+      "Both for heating only",
+      "A for electrical transmission; B for heating elements",
+      "A for heating, B for transmission"
+    ],
+    "correctIndex": 2,
+    "explanation": "Low-resistivity wire A minimises I^2R energy loss in transmission lines; higher-resistivity B generates heat."
+  },
+  {
+    "id": "c11-q022",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When resistors R1, R2, R3 are connected in SERIES, which electrical quantity remains identical through every resistor?",
+    "options": [
+      "Power dissipated",
+      "Electric current I",
+      "Potential difference V",
+      "Resistance"
+    ],
+    "correctIndex": 1,
+    "explanation": "In a series path there is only one route for charge, so current I is identical across all series resistors while voltage divides."
+  },
+  {
+    "id": "c11-q023",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When resistors R1, R2, R3 are connected in PARALLEL across a battery, which quantity is identical across each resistor?",
+    "options": [
+      "Current I",
+      "Equivalent resistance",
+      "Heat produced",
+      "Potential difference V"
+    ],
+    "correctIndex": 3,
+    "explanation": "All parallel branches share the same two end-nodes, so potential difference V is identical across each branch while total current divides."
+  },
+  {
+    "id": "c11-q024",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A piece of wire of resistance R is cut into five equal parts. These parts are then connected in parallel. If the equivalent resistance is R', then the ratio R / R' is: (NCERT Ex 11.1)",
+    "options": [
+      "5",
+      "25",
+      "1/5",
+      "1/25"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each part has resistance R/5. Five (R/5) resistors in parallel give 1/R' = 5/(R/5) = 25/R -> R' = R/25, so R / R' = 25."
+  },
+  {
+    "id": "c11-q025",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Three resistors of 2 Ω, 3 Ω, and 6 Ω are connected in parallel. What is their equivalent resistance?",
+    "options": [
+      "1 Ω",
+      "2 Ω",
+      "0.5 Ω",
+      "11 Ω"
+    ],
+    "correctIndex": 0,
+    "explanation": "1/Rp = 1/2 + 1/3 + 1/6 = (3 + 2 + 1)/6 = 6/6 = 1 -> Rp = 1 Ω."
+  },
+  {
+    "id": "c11-q026",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How can three resistors of 2 Ω, 3 Ω, and 6 Ω be connected to yield a total resistance of 4 Ω? (NCERT Intext)",
+    "options": [
+      "Connect 2 Ω and 3 Ω in parallel, then in series with 6 Ω",
+      "All three in parallel",
+      "All three in series",
+      "Connect 3 Ω and 6 Ω in parallel (giving 2 Ω), then in series with 2 Ω"
+    ],
+    "correctIndex": 3,
+    "explanation": "3 || 6 = (3×6)/(3+6) = 2 Ω; adding 2 Ω in series gives 2 + 2 = 4 Ω."
+  },
+  {
+    "id": "c11-q027",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the maximum and minimum total resistances obtainable by combining four coils of resistances 4 Ω, 8 Ω, 12 Ω, and 24 Ω? (NCERT Intext)",
+    "options": [
+      "Max: 12 Ω; Min: 2 Ω",
+      "Max: 24 Ω; Min: 4 Ω",
+      "Max: 48 Ω (series); Min: 2 Ω (parallel)",
+      "Max: 48 Ω; Min: 1 Ω"
+    ],
+    "correctIndex": 2,
+    "explanation": "Series gives max: 4+8+12+24 = 48 Ω. Parallel gives min: 1/Rp = 1/4+1/8+1/12+1/24 = 12/24 = 1/2 -> Rp = 2 Ω."
+  },
+  {
+    "id": "c11-q028",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many 176 Ω resistors (in parallel) are required to carry 5 A on a 220 V line? (NCERT Ex 11.10)",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "correctIndex": 0,
+    "explanation": "Required R_eq = V/I = 220/5 = 44 Ω. Number of 176 Ω resistors in parallel: n = 176 / 44 = 4."
+  },
+  {
+    "id": "c11-q029",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why are domestic household circuits always wired in parallel rather than in series?",
+    "options": [
+      "Parallel increases total resistance",
+      "Series gives higher voltage to each bulb",
+      "Series saves wire cost",
+      "In parallel, each appliance gets full 220 V, has an independent switch, and if one fails others keep working"
+    ],
+    "correctIndex": 3,
+    "explanation": "In series, appliances share voltage unevenly, all turn off if one fuses, and total resistance adds up."
+  },
+  {
+    "id": "c11-q030",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "The equivalent resistance of a parallel resistor combination is always larger than the largest individual resistor.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. In parallel, 1/Rp = 1/R1 + 1/R2 + ..., so the equivalent resistance is always smaller than the smallest individual resistor."
+  },
+  {
+    "id": "c11-q031",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Connecting two identical resistors in parallel reduces their equivalent resistance to half.\nReason (R): Electric power dissipated in a circuit is expressed by the formula P = VI.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both A and R are true, but P = VI does not explain why parallel resistors halve equivalent resistance (1/Rp = 1/R + 1/R = 2/R, or doubling effective cross-sectional area)."
+  },
+  {
+    "id": "c11-q032",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Joule's Law of Heating, the heat H produced in a resistor R carrying current I for time t is:",
+    "options": [
+      "H = IRt",
+      "H = I R^2 t",
+      "H = V^2 R t",
+      "H = I^2 R t"
+    ],
+    "correctIndex": 3,
+    "explanation": "Joule's law states H is proportional to I^2, R, and t: H = I^2 R t (also VIt or V^2t/R)."
+  },
+  {
+    "id": "c11-q033",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "100 J of heat is produced each second in a 4 Ω resistance. Find the potential difference across the resistor. (NCERT Solved)",
+    "options": [
+      "25 V",
+      "20 V",
+      "400 V",
+      "10 V"
+    ],
+    "correctIndex": 1,
+    "explanation": "H = I^2 R t -> 100 = I^2(4)(1) -> I^2 = 25 -> I = 5 A. Then V = I × R = 5 × 4 = 20 V."
+  },
+  {
+    "id": "c11-q034",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does the cord of an electric heater NOT glow while the heating element glows red-hot? (NCERT Intext)",
+    "options": [
+      "Cord has no current",
+      "Cord has higher voltage",
+      "Both carry the same current, but the nichrome heating element has much higher resistance than the thick copper cord, producing far more heat (I^2Rt)",
+      "Cord is covered in plastic"
+    ],
+    "correctIndex": 2,
+    "explanation": "Since I is same in series, H ∝ R; high-resistance nichrome heats intensely while low-resistance copper cord stays cool."
+  },
+  {
+    "id": "c11-q035",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which metal is used to make electric bulb filaments due to its extremely high melting point (3380 °C)?",
+    "options": [
+      "Tungsten",
+      "Nichrome",
+      "Aluminium",
+      "Copper"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tungsten retains strength and does not melt even when glowing white-hot inside incandescent lamps."
+  },
+  {
+    "id": "c11-q036",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are electric bulbs filled with chemically inactive nitrogen or argon gas?",
+    "options": [
+      "To prevent oxidation of the hot tungsten filament and prolong its life",
+      "To make the bulb brighter blue",
+      "To increase resistance",
+      "To cool the room"
+    ],
+    "correctIndex": 0,
+    "explanation": "Inert gases prevent hot tungsten from reacting with oxygen and slow filament evaporation."
+  },
+  {
+    "id": "c11-q037",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How is an electric fuse connected in a domestic circuit, and what key property must its wire have?",
+    "options": [
+      "In parallel; high melting point",
+      "In neutral wire; zero resistance",
+      "In series on the live wire; appropriate melting point (low) and higher resistance to melt when current exceeds safe rating",
+      "In earth wire"
+    ],
+    "correctIndex": 2,
+    "explanation": "A fuse melts via Joule heating when excess current flows, breaking the live circuit immediately."
+  },
+  {
+    "id": "c11-q038",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "An electric iron consumes energy at a rate of 840 W when heating is at maximum rate on a 220 V line. What is the current and resistance? (NCERT Solved)",
+    "options": [
+      "I = 4.5 A, R = 48 Ω",
+      "I = 2.0 A, R = 110 Ω",
+      "I = 3.82 A, R = 57.6 Ω",
+      "I = 1.9 A, R = 115 Ω"
+    ],
+    "correctIndex": 2,
+    "explanation": "I = P/V = 840/220 = 3.82 A; R = V/I = 220/3.82 = 57.60 Ω."
+  },
+  {
+    "id": "c11-q039",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Two conducting wires of the same material and equal lengths and diameters connected first in series and then in parallel across the same voltage produce heat in the ratio 1 : 4. (NCERT Ex 11.4)",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Series R_s = 2R, parallel R_p = R/2. At constant V, H = V^2 t / R, so H_s / H_p = R_p / R_s = (R/2)/(2R) = 1/4."
+  },
+  {
+    "id": "c11-q040",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "If current through a resistor is increased by 100% (doubled) at constant resistance and time, by what percentage does the heat dissipated increase?",
+    "options": [
+      "300% (becomes 4 times)",
+      "200%",
+      "400%",
+      "100%"
+    ],
+    "correctIndex": 0,
+    "explanation": "H' = (2I)^2 R t = 4 I^2 R t = 4H; increase is (4H - H)/H = 300%."
+  },
+  {
+    "id": "c11-q041",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following terms does NOT represent electrical power in a circuit? (NCERT Ex 11.2)",
+    "options": [
+      "I^2 R",
+      "V^2 / R",
+      "V I",
+      "I R^2"
+    ],
+    "correctIndex": 3,
+    "explanation": "Power formulas are P = VI = I^2R = V^2/R; IR^2 is incorrect."
+  },
+  {
+    "id": "c11-q042",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An electric bulb is rated 220 V and 100 W. When it is operated on 110 V, the power consumed will be: (NCERT Ex 11.3)",
+    "options": [
+      "75 W",
+      "50 W",
+      "25 W",
+      "100 W"
+    ],
+    "correctIndex": 2,
+    "explanation": "Resistance of bulb R = V^2/P = 220^2 / 100 = 484 Ω. At 110 V, P' = 110^2 / 484 = 25 W (quarter power when voltage halves)."
+  },
+  {
+    "id": "c11-q043",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the commercial unit of electrical energy, and how many joules equal 1 unit?",
+    "options": [
+      "Joule-second; 1000 J",
+      "Kilowatt-hour (kWh); 3.6 × 10^6 J",
+      "Kilowatt; 3.6 × 10^5 J",
+      "Watt; 3600 J"
+    ],
+    "correctIndex": 1,
+    "explanation": "1 kWh = 1000 W × 3600 s = 3,600,000 J = 3.6 × 10^6 J."
+  },
+  {
+    "id": "c11-q044",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An electric refrigerator rated 400 W operates 8 hours/day. What is the cost of the energy to operate it for 30 days at Rs 3.00 per kWh? (NCERT Solved)",
+    "options": [
+      "Rs 288",
+      "Rs 144",
+      "Rs 384",
+      "Rs 96"
+    ],
+    "correctIndex": 0,
+    "explanation": "Total energy = 400 W × 8 h × 30 days = 96,000 Wh = 96 kWh. Cost = 96 × 3 = Rs 288."
+  },
+  {
+    "id": "c11-q045",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Compare the power used in the 2 Ω resistor in: (i) a 6 V battery in series with 1 Ω and 2 Ω resistors, and (ii) a 4 V battery in parallel with 12 Ω and 2 Ω resistors. (NCERT Ex 11.14)",
+    "options": [
+      "2 W and 16 W",
+      "4 W and 8 W",
+      "8 W and 8 W (equal power)",
+      "8 W and 4 W"
+    ],
+    "correctIndex": 2,
+    "explanation": "(i) I = 6/(1+2) = 2 A -> P = I^2R = 4×2 = 8 W. (ii) In parallel, V across 2 Ω is 4 V -> P = V^2/R = 16/2 = 8 W."
+  },
+  {
+    "id": "c11-q046",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Two lamps, one rated 100 W at 220 V and the other 60 W at 220 V, are connected in parallel to electric mains supply (220 V). What total current is drawn from the line? (NCERT Ex 11.15)",
+    "options": [
+      "1.20 A",
+      "0.45 A",
+      "0.73 A (approx 8/11 A)",
+      "0.27 A"
+    ],
+    "correctIndex": 2,
+    "explanation": "Total power in parallel = 100 + 60 = 160 W. Total I = P/V = 160/220 = 8/11 ≈ 0.727 A."
+  },
+  {
+    "id": "c11-q047",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Kilowatt-hour (kWh) is a unit of electrical power, whereas watt (W) is a unit of energy.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Watt (J/s) is the SI unit of power, while kilowatt-hour (power × time) is a unit of electrical energy."
+  },
+  {
+    "id": "c11-q048",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): A 100 W bulb has lower filament resistance than a 60 W bulb rated at the same 220 V.\nReason (R): At constant rated voltage V, filament resistance R = V^2 / P is inversely proportional to rated power.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "R_100 = 220^2/100 = 484 Ω, whereas R_60 = 220^2/60 = 806.7 Ω."
+  },
+  {
+    "id": "c11-q049",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "If the 100 W bulb and 60 W bulb (both rated 220 V) are mistakenly connected in SERIES across 220 V, which bulb glows brighter?",
+    "options": [
+      "100 W bulb glows brighter",
+      "Both glow identically",
+      "60 W bulb glows brighter because it has higher resistance and dissipates more I^2R power in series",
+      "Neither glows"
+    ],
+    "correctIndex": 2,
+    "explanation": "In series, same current flows through both; P = I^2R means the higher-resistance 60 W bulb consumes more power and glows brighter!"
+  },
+  {
+    "id": "c11-q050",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which device maintains a potential difference across the ends of a conductor in a circuit?",
+    "options": [
+      "Electric cell or battery",
+      "Ammeter",
+      "Switch",
+      "Rheostat"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chemical action inside a cell/battery generates a potential difference that drives current around a closed circuit."
+  },
+  {
+    "id": "c11-q051",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A copper wire has diameter 0.5 mm and resistivity 1.6 × 10^-8 Ω·m. How does its resistance change if its diameter is doubled? (NCERT Ex 11.6)",
+    "options": [
+      "Doubles",
+      "Increases 4 times",
+      "Halves",
+      "Becomes one-fourth (1/4)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Area A = πd^2/4; doubling diameter quadruples area A, reducing resistance R = ρL/A to 1/4 of original."
+  },
+  {
+    "id": "c11-q052",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An electric lamp of 100 Ω, a toaster of 50 Ω, and a water filter of 500 Ω are connected in parallel to a 220 V source. What is the resistance of an electric iron connected to the same source that takes as much current as all three appliances? (NCERT Intext)",
+    "options": [
+      "220 Ω",
+      "150 Ω",
+      "31.25 Ω",
+      "650 Ω"
+    ],
+    "correctIndex": 2,
+    "explanation": "1/Rp = 1/100 + 1/50 + 1/500 = (5+10+1)/500 = 16/500 -> Rp = 500/16 = 31.25 Ω; I = 220/31.25 = 7.04 A."
+  },
+  {
+    "id": "c11-q053",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A battery of 9 V is connected in series with resistors of 0.2 Ω, 0.3 Ω, 0.4 Ω, 0.5 Ω, and 12 Ω respectively. How much current flows through the 12 Ω resistor? (NCERT Ex 11.9)",
+    "options": [
+      "0.75 A",
+      "0.67 A",
+      "1.34 A",
+      "0.50 A"
+    ],
+    "correctIndex": 1,
+    "explanation": "R_total = 0.2+0.3+0.4+0.5+12 = 13.4 Ω. In series, same current flows through all: I = 9 / 13.4 = 0.67 A."
+  },
+  {
+    "id": "c11-q054",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Show how to connect three resistors, each of resistance 6 Ω, so that the combination has a resistance of (i) 9 Ω and (ii) 4 Ω. (NCERT Ex 11.11)",
+    "options": [
+      "(i) All series; (ii) All parallel",
+      "(i) Two in parallel + one in series; (ii) Two in series + third in parallel",
+      "Not possible",
+      "(i) Two in series + one parallel; (ii) Two parallel + one series"
+    ],
+    "correctIndex": 1,
+    "explanation": "(i) (6||6) + 6 = 3 + 6 = 9 Ω. (ii) (6+6) || 6 = 12 || 6 = (12×6)/18 = 4 Ω."
+  },
+  {
+    "id": "c11-q055",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Compute the heat generated while transferring 96,000 coulomb of charge in one hour through a potential difference of 50 V. (NCERT Intext)",
+    "options": [
+      "9.6 × 10^5 J",
+      "1.92 × 10^3 J",
+      "4.8 × 10^6 J",
+      "4.8 × 10^4 J"
+    ],
+    "correctIndex": 2,
+    "explanation": "H = V × Q = 50 V × 96000 C = 4,800,000 J = 4.8 × 10^6 J."
+  },
+  {
+    "id": "c11-q056",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An electric iron of resistance 20 Ω takes a current of 5 A. Calculate the heat developed in 30 s. (NCERT Intext)",
+    "options": [
+      "15,000 J (15 kJ)",
+      "3000 J",
+      "600 J",
+      "300 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "H = I^2 R t = 5^2 × 20 × 30 = 25 × 600 = 15,000 J."
+  },
+  {
+    "id": "c11-q057",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An electric motor takes 5 A from a 220 V line. Determine the power of the motor and energy consumed in 2 hours. (NCERT Intext)",
+    "options": [
+      "44 W; 88 J",
+      "220 W; 440 kWh",
+      "1100 W; 2200 J",
+      "1100 W; 2.2 kWh (7.92 × 10^6 J)"
+    ],
+    "correctIndex": 3,
+    "explanation": "P = VI = 220 × 5 = 1100 W = 1.1 kW. E = 1.1 kW × 2 h = 2.2 kWh = 7.92 × 10^6 J."
+  },
+  {
+    "id": "c11-q058",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Which uses more energy: a 250 W TV set in 1 hour, or a 1200 W toaster in 10 minutes? (NCERT Ex 11.16)",
+    "options": [
+      "250 W TV set",
+      "Both use equal energy",
+      "1200 W toaster",
+      "Cannot be calculated"
+    ],
+    "correctIndex": 0,
+    "explanation": "TV energy = 250 W × 1 h = 250 Wh (900 kJ). Toaster energy = 1200 W × (10/60) h = 200 Wh (720 kJ). Hence the 250 W TV set uses more energy."
+  },
+  {
+    "id": "c11-q059",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An electric heater of resistance 8 Ω draws 15 A from the service mains for 2 hours. Calculate the rate at which heat is developed in the heater. (NCERT Ex 11.17)",
+    "options": [
+      "900 W",
+      "120 W",
+      "3600 W",
+      "1800 W (1800 J/s)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rate of heat development = Power P = I^2 R = 15^2 × 8 = 225 × 8 = 1800 W (1800 J/s)."
+  },
+  {
+    "id": "c11-q060",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a 12 V battery is connected across an unknown resistor, there is a current of 2.5 mA in the circuit. Find the value of resistance. (NCERT Ex 11.8)",
+    "options": [
+      "30 Ω",
+      "4800 Ω (4.8 kΩ)",
+      "4.8 Ω",
+      "480 Ω"
+    ],
+    "correctIndex": 1,
+    "explanation": "I = 2.5 mA = 2.5 × 10^-3 A. R = V / I = 12 / (2.5 × 10^-3) = 4800 Ω = 4.8 kΩ."
+  },
+  {
+    "id": "c11-q061",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "In an electric circuit diagram, a closed plug key is drawn with a dot inside the parentheses.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Open key lacks the central dot; closed key includes the dot."
+  },
+  {
+    "id": "c11-q062",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which materials are classified as good insulators with resistivity in the range 10^12 to 10^17 Ω·m?",
+    "options": [
+      "Manganin and Constantan",
+      "Iron and Aluminium",
+      "Copper and Silver",
+      "Rubber and Glass"
+    ],
+    "correctIndex": 3,
+    "explanation": "Glass, hard rubber, ebonite, diamond, and dry paper have enormous resistivities (10^10–10^17 Ω·m)."
+  },
+  {
+    "id": "c11-q063",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A hot plate of an electric oven connected to a 220 V line has two resistance coils A and B, each of 24 Ω resistance, which may be used separately, in series, or in parallel. What are the currents in the three cases? (NCERT Ex 11.13)",
+    "options": [
+      "2.4 A, 4.8 A, 9.6 A",
+      "11 A, 22 A, 44 A",
+      "5 A, 10 A, 20 A",
+      "9.17 A, 4.58 A, 18.33 A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Separate: 220/24 = 9.17 A; Series (48 Ω): 220/48 = 4.58 A; Parallel (12 Ω): 220/12 = 18.33 A."
+  },
+  {
+    "id": "c11-q064",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Several electric bulbs designed to be used on a 220 V line are rated 10 W. How many lamps can be connected in parallel with each other across the two wires of a 220 V line if the maximum allowable current is 5 A? (NCERT Ex 11.12)",
+    "options": [
+      "50",
+      "110",
+      "220",
+      "22"
+    ],
+    "correctIndex": 1,
+    "explanation": "Max power = 220 V × 5 A = 1100 W. Number of 10 W bulbs = 1100 / 10 = 110 bulbs."
+  },
+  {
+    "id": "c11-q065",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In an electric fuse rated 1 A, 2 A, 3 A, 5 A, or 10 A, what happens if an appliance draws 8 A through a 5 A fuse?",
+    "options": [
+      "Fuse cools down",
+      "Voltage rises to 440 V",
+      "Bulb shines brighter",
+      "Joule heat melts the 5 A fuse wire immediately, opening the circuit to protect the wiring"
+    ],
+    "correctIndex": 3,
+    "explanation": "Exceeding the rated fuse current melts the low-melting alloy fuse wire (e.g. lead-tin/copper-tin) and disconnects supply."
+  },
+  {
+    "id": "c11-q066",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Define 1 watt of electric power.",
+    "options": [
+      "1 volt × 1 ampere (1 joule of energy consumed per second)",
+      "1 coulomb per second",
+      "1 ohm × 1 ampere",
+      "1 joule per coulomb"
+    ],
+    "correctIndex": 0,
+    "explanation": "1 W = 1 V × 1 A = 1 J/s."
+  },
+  {
+    "id": "c11-q067",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "How does resistance of a pure metallic conductor vary when its temperature increases?",
+    "options": [
+      "Becomes negative",
+      "Increases with rise in temperature",
+      "Decreases sharply",
+      "Stays strictly zero"
+    ],
+    "correctIndex": 1,
+    "explanation": "Higher temperature increases thermal lattice vibrations, causing more frequent electron collisions and higher resistance."
+  },
+  {
+    "id": "c11-q068",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What causes electrons to drift inside a copper wire when connected to a battery?",
+    "options": [
+      "Electric force (potential difference) created by the battery pushing electrons from lower potential to higher potential",
+      "Air pressure",
+      "Gravity",
+      "Magnetic poles of earth"
+    ],
+    "correctIndex": 0,
+    "explanation": "A battery sets up an electric field/potential difference driving free electrons steadily through the metallic lattice."
+  },
+  {
+    "id": "c11-q069",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "In a series circuit of unequal resistors, the largest resistor has the smallest potential difference across it.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Since current I is identical in series and V = IR, the largest resistor drops the LARGEST potential difference."
+  },
+  {
+    "id": "c11-q070",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "An electric kettle (2 kW) is accidentally plugged into a lighting socket protected by a 5 A fuse on a 220 V line. What happens when switched on?",
+    "options": [
+      "Kettle boils normally",
+      "Fuse doubles capacity",
+      "Kettle runs at 100 W",
+      "Kettle draws I = 2000/220 = 9.09 A (> 5 A), blowing the 5 A fuse"
+    ],
+    "correctIndex": 3,
+    "explanation": "Drawing 9.09 A through a 5 A lighting circuit melts the 5 A fuse, preventing fire hazards."
+  },
+  {
+    "id": "c11-q071",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which two factors determine the resistance of an Ohmic conductor at constant temperature?",
+    "options": [
+      "Voltage and current",
+      "Length, cross-sectional area, and material resistivity",
+      "Colour of insulation",
+      "Battery age"
+    ],
+    "correctIndex": 1,
+    "explanation": "R = ρL/A depends on geometry (L, A) and material resistivity ρ; changing V or I does not change R for an Ohmic resistor."
+  },
+  {
+    "id": "c11-q072",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a parallel circuit of two branches R1 = 10 Ω and R2 = 40 Ω across a 12 V battery, which branch carries MORE current?",
+    "options": [
+      "10 Ω branch (1.2 A vs 0.3 A)",
+      "40 Ω branch",
+      "Both carry equal current",
+      "Zero current in both"
+    ],
+    "correctIndex": 0,
+    "explanation": "At constant V, I = V/R is inversely proportional to resistance; smaller resistance draws greater current."
+  },
+  {
+    "id": "c11-q073",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is electricity transmitted across long-distance national grid lines at very HIGH voltage?",
+    "options": [
+      "To make wires glow",
+      "To lower wire melting point",
+      "For a given power P = VI, high voltage reduces current I, dramatically slashing I^2R heat losses in transmission cables",
+      "To eliminate resistance"
+    ],
+    "correctIndex": 2,
+    "explanation": "Since heat loss scales as I^2R, stepping up voltage lowers current and prevents massive thermal wastage."
+  },
+  {
+    "id": "c11-q074",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which instrument detects the presence of small electric current in a circuit?",
+    "options": [
+      "Barometer",
+      "Voltmeter",
+      "Thermometer",
+      "Galvanometer"
+    ],
+    "correctIndex": 3,
+    "explanation": "A galvanometer detects small currents and indicates their direction."
+  },
+  {
+    "id": "c11-q075",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Why is copper and aluminium almost universally used for electrical transmission lines?",
+    "options": [
+      "They have very low electrical resistivity and are ductile and cost-effective",
+      "They have high melting resistance",
+      "They are liquid",
+      "They are magnetic"
+    ],
+    "correctIndex": 0,
+    "explanation": "NCERT Ex 11.18(e): Low resistivity minimises power loss as heat while ductility allows easy wire drawing."
+  },
+  {
+    "id": "c11-q076",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What fraction of electrical power consumed by an ordinary tungsten filament bulb actually turns into visible light?",
+    "options": [
+      "95%",
+      "100%",
+      "Only a small fraction becomes light, while most is dissipated as heat",
+      "0%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Most electric energy in incandescent lamps appears as thermal energy (heat), making LEDs far more efficient."
+  },
+  {
+    "id": "c11-q077",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A 1000 W electric geyser runs for 30 minutes daily for 10 days. How many electrical units (kWh) does it consume?",
+    "options": [
+      "300 units",
+      "10 units",
+      "5 units",
+      "50 units"
+    ],
+    "correctIndex": 2,
+    "explanation": "1 kW × 0.5 h/day × 10 days = 5 kWh = 5 units."
+  },
+  {
+    "id": "c11-q078",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Three 6 Ω resistors are connected to form an equilateral triangle. What is the effective resistance between any two corners?",
+    "options": [
+      "6 Ω",
+      "4 Ω",
+      "18 Ω",
+      "2 Ω"
+    ],
+    "correctIndex": 1,
+    "explanation": "Two sides (6 + 6 = 12 Ω in series) sit in parallel with the third side (6 Ω): Rp = (12×6)/(12+6) = 72/18 = 4 Ω."
+  },
+  {
+    "id": "c11-q079",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Resistivity of an alloy like manganin is generally higher than that of its constituent pure metals.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Alloys scatter electrons more, yielding higher resistivity and low temperature sensitivity."
+  },
+  {
+    "id": "c11-q080",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If 12 × 10^18 electrons pass through a cross-section of a wire in 4 seconds, what is the electric current? (e = 1.6 × 10^-19 C)",
+    "options": [
+      "0.48 A",
+      "4.8 A",
+      "1.92 A",
+      "0.24 A"
+    ],
+    "correctIndex": 0,
+    "explanation": "Q = ne = 12×10^18 × 1.6×10^-19 = 1.92 C; I = Q/t = 1.92 / 4 = 0.48 A."
+  },
+  {
+    "id": "c11-q081",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): In an Ohm's Law experiment, a student should close the key only while taking readings and open it between trials.\nReason (R): Keeping the circuit continuously closed lowers the wire's temperature and decreases its resistance to zero.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "A is true, while R is false because continuous current causes Joule heating that raises wire temperature and increases metallic resistance."
+  },
+  {
+    "id": "c11-q082",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a 20 Ω resistor and a 30 Ω resistor are connected in series across a 10 V battery, what is the potential difference across the 30 Ω resistor?",
+    "options": [
+      "10 V",
+      "6 V",
+      "4 V",
+      "5 V"
+    ],
+    "correctIndex": 1,
+    "explanation": "R_total = 50 Ω -> I = 10/50 = 0.2 A -> V_30 = 0.2 × 30 = 6 V."
+  },
+  {
+    "id": "c11-q083",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which alloy of lead and tin (or copper-plated tin) is commonly used in fuse wires due to its low melting point?",
+    "options": [
+      "Solder / Lead-Tin alloy",
+      "Steel",
+      "Nichrome",
+      "Brass"
+    ],
+    "correctIndex": 0,
+    "explanation": "Low-melting lead-tin alloys melt reliably at rated overcurrents."
+  },
+  {
+    "id": "c11-q084",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "An LED bulb consumes 12 W to give the same brightness as a 60 W incandescent bulb. If used 5 hours daily for 30 days at Rs 5/kWh, how much money does switching to one LED save per month?",
+    "options": [
+      "Rs 45.00",
+      "Rs 36.00",
+      "Rs 7.20",
+      "Rs 9.00"
+    ],
+    "correctIndex": 1,
+    "explanation": "Power saved = 60 - 12 = 48 W = 0.048 kW. Energy saved = 0.048 × 5 × 30 = 7.2 kWh. Savings = 7.2 × 5 = Rs 36.00."
+  },
+  {
+    "id": "c11-q085",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is an electric circuit?",
+    "options": [
+      "A glass rod",
+      "A broken piece of wire",
+      "A single dry cell",
+      "A continuous and closed path of an electric current"
+    ],
+    "correctIndex": 3,
+    "explanation": "Current flows only along an unbroken closed conducting loop."
+  },
+  {
+    "id": "c11-q086",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a 2 m long wire of cross-sectional area 1.0 × 10^-6 m^2 and resistance 0.032 Ω, find the resistivity of the metal.",
+    "options": [
+      "3.2 × 10^-8 Ω·m",
+      "1.6 × 10^-8 Ω·m",
+      "1.6 × 10^-6 Ω·m",
+      "6.4 × 10^-8 Ω·m"
+    ],
+    "correctIndex": 1,
+    "explanation": "ρ = RA/L = (0.032 × 10^-6)/2 = 1.6 × 10^-8 Ω·m (silver/copper range)."
+  },
+  {
+    "id": "c11-q087",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "In a series resistor network, the electric current differs across each resistor while the potential difference stays identical across all of them.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. In a series circuit, the exact same current flows through every resistor, whereas the total potential difference divides across individual resistors."
+  },
+  {
+    "id": "c11-q088",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which effect of electric current is utilised in electric water heaters, toasters, electric kettles, and room heaters?",
+    "options": [
+      "Optical effect",
+      "Magnetic effect",
+      "Chemical effect",
+      "Heating effect (Joule heating)"
+    ],
+    "correctIndex": 3,
+    "explanation": "All resistive heating appliances convert electrical energy into thermal energy via I^2Rt."
+  },
+  {
+    "id": "c11-q089",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many joules of energy does a 60 W lamp consume in 1 minute?",
+    "options": [
+      "3600 J",
+      "600 J",
+      "60 J",
+      "360 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "E = P × t = 60 W × 60 s = 3600 J."
+  },
+  {
+    "id": "c11-q090",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why does an electric torch bulb draw more current when first switched on (cold filament) than a fraction of a second later when glowing white hot?",
+    "options": [
+      "Switch rusts",
+      "Battery voltage drops to zero",
+      "Cold tungsten filament has lower resistance; as it heats up to ~2500 °C, its resistance increases markedly, reducing steady current",
+      "Air cools the bulb"
+    ],
+    "correctIndex": 2,
+    "explanation": "Metallic resistance rises sharply with temperature."
+  },
+  {
+    "id": "c11-q091",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If n identical resistors each of resistance R are connected in parallel, what is their equivalent resistance?",
+    "options": [
+      "R / n",
+      "n^2 R",
+      "R / n^2",
+      "nR"
+    ],
+    "correctIndex": 0,
+    "explanation": "1/Rp = n × (1/R) -> Rp = R/n."
+  },
+  {
+    "id": "c11-q092",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If n identical resistors each of resistance R are connected in series, what is their equivalent resistance?",
+    "options": [
+      "R / n",
+      "nR",
+      "n / R",
+      "R^n"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rs = R + R + ... (n times) = nR."
+  },
+  {
+    "id": "c11-q093",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "An ammeter is always connected in parallel across a resistor to measure potential difference.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. An ammeter measures current and is connected in series; a voltmeter measures potential difference in parallel."
+  },
+  {
+    "id": "c11-q094",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Why is tungsten used exclusively for incandescent filament lamps?",
+    "options": [
+      "Very high melting point (3380 °C) and strong tensile strength when drawn thin",
+      "It is soft like sodium",
+      "It glows without heating",
+      "Lowest resistivity among all metals"
+    ],
+    "correctIndex": 0,
+    "explanation": "High melting point lets tungsten emit white thermal light without melting."
+  },
+  {
+    "id": "c11-q095",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A 220 V, 440 W electric iron draws what current during operation, and what is its resistance?",
+    "options": [
+      "2 A and 110 Ω",
+      "0.5 A and 440 Ω",
+      "2 A and 220 Ω",
+      "4 A and 55 Ω"
+    ],
+    "correctIndex": 0,
+    "explanation": "I = P/V = 440/220 = 2 A; R = V/I = 220/2 = 110 Ω."
+  },
+  {
+    "id": "c11-q096",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "A student measures V = 3.2 V across a resistor when I = 0.8 A flows through it. What current will flow if V is increased to 6.0 V (at constant temperature)?",
+    "options": [
+      "1.2 A",
+      "1.5 A",
+      "2.0 A",
+      "0.4 A"
+    ],
+    "correctIndex": 1,
+    "explanation": "R = 3.2/0.8 = 4 Ω; at 6.0 V, I = 6.0/4 = 1.5 A."
+  },
+  {
+    "id": "c11-q097",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Two resistors of 4 Ω and 12 Ω are connected in parallel across a 6 V cell. Find the total current supplied by the cell.",
+    "options": [
+      "0.375 A",
+      "2.0 A",
+      "1.5 A",
+      "0.5 A"
+    ],
+    "correctIndex": 1,
+    "explanation": "I_4 = 6/4 = 1.5 A; I_12 = 6/12 = 0.5 A; total current I = 1.5 + 0.5 = 2.0 A (or Rp = 3 Ω -> 6/3 = 2 A)."
+  },
+  {
+    "id": "c11-q098",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a circuit, if both resistance R and current I are halved while time t is doubled, how does Joule heat H change?",
+    "options": [
+      "Remains unchanged",
+      "Doubles",
+      "Becomes one-fourth (H/4)",
+      "Halves"
+    ],
+    "correctIndex": 2,
+    "explanation": "H' = (I/2)^2 × (R/2) × (2t) = (I^2/4) × R × t = H/4."
+  },
+  {
+    "id": "c11-q099",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "1 kilowatt equals 1000 joules per second.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. 1 W = 1 J/s, so 1 kW = 1000 W = 1000 J/s."
+  },
+  {
+    "id": "c11-q100",
+    "chapterId": 11,
+    "topic": "Electric Current, Potential & Circuit Diagrams",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the direction of flow of electrons inside a metal wire connected to a dry cell?",
+    "options": [
+      "No electron moves",
+      "Back and forth randomly with zero drift",
+      "From positive terminal to negative terminal",
+      "From negative terminal (higher electron potential) to positive terminal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Negatively charged electrons are repelled by the negative terminal and attracted toward the positive terminal."
+  },
+  {
+    "id": "c11-q101",
+    "chapterId": 11,
+    "topic": "Ohm's Law, Resistance & Resistivity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What does a straight-line V vs I graph passing through the origin prove?",
+    "options": [
+      "Resistor is broken",
+      "V/I ratio is constant, verifying Ohm's Law",
+      "Resistance is zero",
+      "Current is AC"
+    ],
+    "correctIndex": 1,
+    "explanation": "Direct proportionality V ∝ I yields a straight line through (0,0) with constant slope R."
+  },
+  {
+    "id": "c11-q102",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are decorative fairy lights on buildings often troublesome if wired purely in series?",
+    "options": [
+      "They melt transformers",
+      "They use DC only",
+      "If a single bulb fuses/breaks, the entire circuit opens and all bulbs stop glowing, making fault-finding tedious",
+      "They are too bright"
+    ],
+    "correctIndex": 2,
+    "explanation": "A single break in a series loop stops current everywhere in the chain."
+  },
+  {
+    "id": "c11-q103",
+    "chapterId": 11,
+    "topic": "Joule's Law of Heating & Applications",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does an electric toaster convert electrical energy into thermal energy?",
+    "options": [
+      "Chemical combustion",
+      "Electrons colliding frequently with atoms of the high-resistance nichrome alloy transfer kinetic energy as heat",
+      "Magnetic induction",
+      "Nuclear fission"
+    ],
+    "correctIndex": 1,
+    "explanation": "Resistance impedes drifting electrons, transferring energy to lattice ions as thermal vibration."
+  },
+  {
+    "id": "c11-q104",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If an electric appliance is rated 1500 W, 250 V, which fuse rating should be selected for safe operation?",
+    "options": [
+      "1 A",
+      "10 A",
+      "2 A",
+      "5 A"
+    ],
+    "correctIndex": 1,
+    "explanation": "Normal current is 1500/250 = 6 A, so a 5 A fuse would blow immediately; a slightly higher 10 A fuse protects safely."
+  },
+  {
+    "id": "c11-q105",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE SQP Pattern",
+    "isImportant": true,
+    "question": "Find the equivalent resistance between points A and B if two 10 Ω resistors in parallel are connected in series with a 5 Ω resistor.",
+    "options": [
+      "2.5 Ω",
+      "15 Ω",
+      "25 Ω",
+      "10 Ω"
+    ],
+    "correctIndex": 3,
+    "explanation": "10 || 10 = 5 Ω; 5 Ω + 5 Ω in series = 10 Ω."
+  }
+]

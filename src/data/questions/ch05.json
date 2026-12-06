@@ -1,0 +1,1693 @@
+[
+  {
+    "id": "c5-q001",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In autotrophic plants, excess carbohydrates synthesised during photosynthesis are stored in the form of:",
+    "options": [
+      "Cellulose",
+      "Sucrose",
+      "Starch",
+      "Glycogen"
+    ],
+    "correctIndex": 2,
+    "explanation": "Plants store reserve food as starch, whereas animals store excess glucose as glycogen."
+  },
+  {
+    "id": "c5-q002",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which organelle contains chlorophyll and serves as the site of photosynthesis in green leaf cells?",
+    "options": [
+      "Chloroplast",
+      "Golgi apparatus",
+      "Lysosome",
+      "Mitochondrion"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chloroplasts hold chlorophyll pigment inside leaf mesophyll cells to trap solar energy."
+  },
+  {
+    "id": "c5-q003",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is NOT one of the three main events occurring during photosynthesis?",
+    "options": [
+      "Oxidation of glucose into pyruvate",
+      "Splitting of water molecules into hydrogen and oxygen",
+      "Reduction of carbon dioxide to carbohydrates",
+      "Absorption of light energy by chlorophyll"
+    ],
+    "correctIndex": 0,
+    "explanation": "Oxidation of glucose into pyruvate is glycolysis (respiration), not photosynthesis."
+  },
+  {
+    "id": "c5-q004",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How do desert plants carry out photosynthesis while keeping their stomata closed during the hot day to conserve water?",
+    "options": [
+      "They do not need CO2",
+      "They absorb CO2 through roots",
+      "They photosynthesise using moonlight",
+      "They take up CO2 at night and prepare an intermediate which is acted upon by energy absorbed during the day"
+    ],
+    "correctIndex": 3,
+    "explanation": "Desert plants open stomata at night to absorb CO2 into an organic intermediate, converting it to sugar when sunlight returns."
+  },
+  {
+    "id": "c5-q005",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What causes stomatal pores on leaves to open?",
+    "options": [
+      "Starch turns into cellulose",
+      "Chloroplasts burst",
+      "Water flows into guard cells, making them swell and curve outward",
+      "Guard cells shrink when water exits"
+    ],
+    "correctIndex": 2,
+    "explanation": "Swelling of turgid guard cells opens the stomatal pore; water loss shrinks them to close the pore."
+  },
+  {
+    "id": "c5-q006",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the starch test experiment on a variegated leaf (e.g. money plant), why is the leaf boiled in alcohol in a water bath?",
+    "options": [
+      "To remove green chlorophyll so the iodine blue-black colour change is clearly visible",
+      "To soften cell walls only",
+      "To add starch",
+      "To kill bacteria"
+    ],
+    "correctIndex": 0,
+    "explanation": "Boiling in alcohol decolourises the leaf by extracting chlorophyll; a water bath prevents flammable alcohol vapour from catching fire."
+  },
+  {
+    "id": "c5-q007",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the bell-jar experiment testing whether CO2 is essential for photosynthesis, what is the function of potassium hydroxide (KOH) placed inside one bell jar?",
+    "options": [
+      "To supply extra oxygen",
+      "To release nitrogen",
+      "To absorb carbon dioxide inside the jar",
+      "To add moisture"
+    ],
+    "correctIndex": 2,
+    "explanation": "KOH absorbs CO2; the leaf in the KOH jar tests negative for starch with iodine, proving CO2 is necessary for photosynthesis."
+  },
+  {
+    "id": "c5-q008",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which essential element do plants take up from soil specifically to synthesise proteins and nucleic acids?",
+    "options": [
+      "Helium",
+      "Sodium",
+      "Chlorine",
+      "Nitrogen (as nitrates/nitrites)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nitrogen (along with phosphorus, iron, magnesium) is absorbed from soil as inorganic nitrates/nitrites or organic ammonium compounds."
+  },
+  {
+    "id": "c5-q009",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Which organisms exhibit saprotrophic nutrition by breaking down food outside their bodies before absorbing it?",
+    "options": [
+      "Green algae and ferns",
+      "Amoeba and Paramoecium",
+      "Cuscuta and tapeworm",
+      "Bread moulds (Rhizopus), yeast, and mushrooms"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fungi like bread mould, yeast, and mushrooms secrete digestive enzymes onto dead organic matter and absorb the digested nutrients."
+  },
+  {
+    "id": "c5-q010",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Oxygen released by green plants during photosynthesis comes from the splitting of carbon dioxide molecules.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Oxygen released during photosynthesis comes from the photolysis (splitting) of water molecules (H2O), not from carbon dioxide."
+  },
+  {
+    "id": "c5-q011",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): In Paramoecium, food is taken in at a specific spot rather than anywhere on the cell surface.\nReason (R): Paramoecium captures food using temporary finger-like extensions called pseudopodia.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "A is true (Paramoecium has a definite cell shape with an oral groove), while R is false because pseudopodia belong to Amoeba; Paramoecium sweeps food using hair-like cilia."
+  },
+  {
+    "id": "c5-q012",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which enzyme present in human saliva begins breaking down complex starch into simple sugars?",
+    "options": [
+      "Salivary amylase (ptyalin)",
+      "Lipase",
+      "Trypsin",
+      "Pepsin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Salivary amylase hydrolyses starch into maltose (simple sugar) in the buccal cavity."
+  },
+  {
+    "id": "c5-q013",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the rhythmic contraction and relaxation of muscles lining the food pipe (oesophagus) that pushes food forward called?",
+    "options": [
+      "Osmosis",
+      "Transpiration",
+      "Peristaltic movement",
+      "Emulsification"
+    ],
+    "correctIndex": 2,
+    "explanation": "Peristalsis pushes food rhythmically along the entire alimentary canal."
+  },
+  {
+    "id": "c5-q014",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which three substances are secreted by the gastric glands in the wall of the human stomach?",
+    "options": [
+      "Hydrochloric acid, pepsin, mucus",
+      "Bile, trypsin, mucus",
+      "Amylase, lipase, bile",
+      "Insulin, pepsin, HCl"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gastric glands secrete HCl (acidic medium + kills microbes), pepsin (protein digestion), and mucus (protects inner lining from acid)."
+  },
+  {
+    "id": "c5-q015",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What prevents hydrochloric acid from corroding the inner lining of a healthy stomach?",
+    "options": [
+      "Saliva",
+      "Villi",
+      "A protective layer of mucus",
+      "Bile juice"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mucus coats the stomach lining under normal conditions to shield it from acidic pepsin digestion."
+  },
+  {
+    "id": "c5-q016",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Where does complete digestion of carbohydrates, proteins, and fats occur in humans?",
+    "options": [
+      "Large intestine",
+      "Small intestine",
+      "Stomach",
+      "Oesophagus"
+    ],
+    "correctIndex": 1,
+    "explanation": "The small intestine receives bile, pancreatic juice, and intestinal enzymes to complete digestion of all macronutrients."
+  },
+  {
+    "id": "c5-q017",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which two functions are performed by bile juice secreted by the liver?",
+    "options": [
+      "Digests starch and proteins",
+      "Produces insulin and pepsin",
+      "Absorbs water from faeces",
+      "Makes acidic chyme alkaline for pancreatic enzymes and emulsifies large fat globules into small ones"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bile contains no digestive enzymes; its bile salts emulsify fats to increase surface area for lipase and neutralise stomach acid."
+  },
+  {
+    "id": "c5-q018",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pancreatic enzymes digest proteins and emulsified fats respectively?",
+    "options": [
+      "Trypsin and lipase",
+      "Pepsin and maltase",
+      "Lipase and trypsin",
+      "Amylase and pepsin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pancreatic juice contains trypsin (digests proteins in alkaline medium) and lipase (breaks down emulsified fats)."
+  },
+  {
+    "id": "c5-q019",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the final end products of carbohydrate, protein, and fat digestion in the small intestine?",
+    "options": [
+      "Maltose, urea, cholesterol",
+      "Sucrose, nitrates, lipids",
+      "Starch, peptides, glycerol",
+      "Glucose, amino acids, fatty acids and glycerol"
+    ],
+    "correctIndex": 3,
+    "explanation": "Intestinal enzymes convert carbohydrates to glucose, proteins to amino acids, and fats to fatty acids and glycerol."
+  },
+  {
+    "id": "c5-q020",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How are the inner walls of the small intestine adapted for rapid absorption of digested food?",
+    "options": [
+      "They secrete HCl",
+      "They bear numerous finger-like projections called villi richly supplied with blood vessels",
+      "They have thick muscular rings",
+      "They contain alveoli"
+    ],
+    "correctIndex": 1,
+    "explanation": "Villi enormously increase absorptive surface area and carry absorbed nutrients directly into the bloodstream."
+  },
+  {
+    "id": "c5-q021",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why is the small intestine significantly longer in herbivores (like cows) than in carnivores (like tigers)?",
+    "options": [
+      "Herbivores lack a stomach",
+      "Cellulose in grass takes much longer to digest than meat",
+      "Herbivores are always bigger",
+      "Carnivores do not absorb water"
+    ],
+    "correctIndex": 1,
+    "explanation": "Plant cell walls contain tough cellulose requiring a longer intestinal tract for microbial and enzymatic digestion."
+  },
+  {
+    "id": "c5-q022",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Bile juice contains a powerful enzyme called bilease that directly hydrolyses fats into fatty acids.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Bile has no enzymes; it mechanically emulsifies large fat globules so pancreatic lipase can digest them efficiently."
+  },
+  {
+    "id": "c5-q023",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "If a person's gall bladder is surgically removed, digestion of which food component should be moderated in their diet?",
+    "options": [
+      "Drinking water",
+      "Simple sugars",
+      "Dietary vitamins",
+      "High-fat fried foods"
+    ],
+    "correctIndex": 3,
+    "explanation": "The gall bladder stores and concentrates bile for fat emulsification; without it, large fatty meals are harder to digest rapidly."
+  },
+  {
+    "id": "c5-q024",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the first step in cellular respiration where 6-carbon glucose splits into two 3-carbon pyruvate molecules, and where does it occur?",
+    "options": [
+      "In nucleus",
+      "In cytoplasm",
+      "In alveoli",
+      "In mitochondria"
+    ],
+    "correctIndex": 1,
+    "explanation": "Glycolysis (glucose -> pyruvate) occurs in the cytoplasm in all organisms, whether aerobic or anaerobic."
+  },
+  {
+    "id": "c5-q025",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "During anaerobic respiration (fermentation) in yeast, pyruvate is converted into:",
+    "options": [
+      "Ethanol + CO2 + energy",
+      "CO2 + water + 38 ATP",
+      "Methane + O2",
+      "Lactic acid + energy"
+    ],
+    "correctIndex": 0,
+    "explanation": "In the absence of oxygen, yeast converts 3-C pyruvate into 2-C ethanol, CO2, and small amounts of energy."
+  },
+  {
+    "id": "c5-q026",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Sudden muscle cramps during vigorous sprinting occur due to the accumulation of:",
+    "options": [
+      "Ethanol",
+      "Lactic acid",
+      "Acetic acid",
+      "Hydrochloric acid"
+    ],
+    "correctIndex": 1,
+    "explanation": "When oxygen supply in muscle cells falls short, pyruvate converts via a 3-carbon pathway into lactic acid, causing cramps."
+  },
+  {
+    "id": "c5-q027",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pathway releases the maximum amount of ATP energy per molecule of glucose?",
+    "options": [
+      "Aerobic breakdown of pyruvate in mitochondria",
+      "Fermentation in yeast",
+      "Lactic acid pathway in muscles",
+      "Glycolysis alone"
+    ],
+    "correctIndex": 0,
+    "explanation": "Complete aerobic oxidation of pyruvate inside mitochondria yields CO2, H2O, and ~19 times more energy than anaerobic respiration."
+  },
+  {
+    "id": "c5-q028",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which molecule is called the 'energy currency' for cellular processes?",
+    "options": [
+      "DNA",
+      "ATP (Adenosine Triphosphate)",
+      "RNA",
+      "NADH"
+    ],
+    "correctIndex": 1,
+    "explanation": "Energy released during respiration synthesises ATP from ADP and inorganic phosphate; breaking ATP's terminal phosphate bond releases ~30.5 kJ/mol."
+  },
+  {
+    "id": "c5-q029",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are rings of cartilage present in the human trachea (windpipe)?",
+    "options": [
+      "To filter dust particles",
+      "To produce voice",
+      "To absorb oxygen",
+      "To ensure the air passage does not collapse when air pressure drops"
+    ],
+    "correctIndex": 3,
+    "explanation": "C-shaped cartilaginous rings keep the trachea permanently open for unobstructed airflow."
+  },
+  {
+    "id": "c5-q030",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the role of alveoli in human lungs?",
+    "options": [
+      "Pump blood to kidneys",
+      "Digest proteins",
+      "Provide a vast, thin-walled, vascularised surface for gaseous exchange (O2 and CO2)",
+      "Store urine"
+    ],
+    "correctIndex": 2,
+    "explanation": "Millions of balloon-like alveoli create ~80 m^2 of surface area covered in capillaries for rapid O2/CO2 diffusion."
+  },
+  {
+    "id": "c5-q031",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is diffusion alone insufficient to deliver oxygen to all cells in large multicellular animals like humans?",
+    "options": [
+      "Human skin is thick",
+      "Oxygen cannot dissolve in blood",
+      "Diffusion is very slow over distances of metres and would take years for O2 to reach toes from lungs",
+      "Alveoli block diffusion"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because body size is large, respiratory pigments like haemoglobin are needed to transport O2 rapidly through blood."
+  },
+  {
+    "id": "c5-q032",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why do fishes and aquatic animals have a much faster breathing rate than terrestrial animals?",
+    "options": [
+      "The percentage of dissolved oxygen in water is much lower than oxygen in air",
+      "They swim faster",
+      "Fishes lack blood",
+      "Water enters their stomach"
+    ],
+    "correctIndex": 0,
+    "explanation": "Water holds far less dissolved O2 per unit volume than air, forcing aquatic animals to pump water over gills rapidly."
+  },
+  {
+    "id": "c5-q033",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Even after forceful exhalation, lungs always retain a residual volume of air.\nReason (R): Residual volume ensures sufficient time for oxygen absorption and carbon dioxide release.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Residual volume prevents lung collapse and maintains continuous gas exchange between breaths."
+  },
+  {
+    "id": "c5-q034",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Carbon dioxide is transported in human blood predominantly in dissolved form in plasma rather than bound to haemoglobin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. CO2 is much more soluble in water than O2, so it is mostly transported dissolved in blood plasma (and as bicarbonate)."
+  },
+  {
+    "id": "c5-q035",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "During inhalation in humans, what coordinated changes occur in the ribs and diaphragm?",
+    "options": [
+      "Ribs stay still; lungs shrink",
+      "Ribs lift upward/outward; diaphragm contracts and flattens, increasing thoracic volume",
+      "Diaphragm relaxes downward",
+      "Ribs move inward; diaphragm domes upward"
+    ],
+    "correctIndex": 1,
+    "explanation": "Flattening of the diaphragm and lifting of ribs expand chest cavity volume, lowering lung pressure so air rushes in."
+  },
+  {
+    "id": "c5-q036",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which blood component contains haemoglobin and transports oxygen from lungs to body tissues?",
+    "options": [
+      "Platelets",
+      "Plasma proteins",
+      "Red blood corpuscles (RBCs)",
+      "White blood corpuscles"
+    ],
+    "correctIndex": 2,
+    "explanation": "RBCs carry iron-containing haemoglobin, which binds oxygen with high affinity."
+  },
+  {
+    "id": "c5-q037",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which chamber of the human heart receives oxygenated blood directly from the lungs via pulmonary veins?",
+    "options": [
+      "Right ventricle",
+      "Left ventricle",
+      "Left atrium",
+      "Right atrium"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pulmonary veins carry oxygen-rich blood from the lungs into the left atrium."
+  },
+  {
+    "id": "c5-q038",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are the muscular walls of ventricles thicker than those of the atria?",
+    "options": [
+      "Atria store more blood",
+      "Ventricles contain valves",
+      "Ventricles must pump blood under high pressure to the lungs and distant organs, while atria only push blood into ventricles",
+      "Atria do not contract"
+    ],
+    "correctIndex": 2,
+    "explanation": "Left ventricle especially has the thickest muscular wall to pump blood throughout the entire systemic circulation."
+  },
+  {
+    "id": "c5-q039",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the crucial function of valves inside the heart and veins?",
+    "options": [
+      "To oxygenate blood",
+      "To clot blood",
+      "To increase blood pressure",
+      "To ensure blood flows only in one direction and prevent backflow"
+    ],
+    "correctIndex": 3,
+    "explanation": "Heart valves prevent blood from flowing backward when atria or ventricles contract; venous valves prevent pooling in limbs."
+  },
+  {
+    "id": "c5-q040",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do arteries have thick, elastic walls whereas veins have thinner walls?",
+    "options": [
+      "Arteries have valves everywhere",
+      "Blood leaves the heart through arteries under high pressure, whereas pressure in veins is much lower",
+      "Veins transport lymph",
+      "Veins carry oxygenated blood"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thick elastic arterial walls withstand high pulsatile systolic pressure."
+  },
+  {
+    "id": "c5-q041",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is 'double circulation' in mammals and birds?",
+    "options": [
+      "Blood passes through the kidneys twice",
+      "Heart beats two times per minute",
+      "Two hearts pump blood",
+      "Blood passes through the heart twice during each complete cycle through the body (pulmonary + systemic)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Deoxygenated blood goes to lungs and returns oxygenated before being pumped to the body, preventing mixing of oxygenated and deoxygenated blood."
+  },
+  {
+    "id": "c5-q042",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is strict separation of the right and left sides of the heart essential for birds and mammals?",
+    "options": [
+      "They are warm-blooded animals needing high energy continuously to maintain constant body temperature",
+      "They have smaller lungs",
+      "They breathe through skin",
+      "They live in water"
+    ],
+    "correctIndex": 0,
+    "explanation": "Preventing mixing maximises oxygen delivery to tissues for high metabolic heat generation."
+  },
+  {
+    "id": "c5-q043",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many heart chambers do fishes, amphibians/most reptiles, and mammals have respectively?",
+    "options": [
+      "4, 3, and 2",
+      "2, 4, and 4",
+      "1, 2, and 4",
+      "2, 3, and 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fishes have 2-chambered hearts (single circulation); amphibians and most reptiles have 3-chambered hearts; birds and mammals have 4-chambered hearts."
+  },
+  {
+    "id": "c5-q044",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which blood cells help plug leaks at injury sites by forming a blood clot?",
+    "options": [
+      "Alveoli",
+      "Lymphocytes",
+      "RBCs",
+      "Platelets"
+    ],
+    "correctIndex": 3,
+    "explanation": "Platelets circulate in blood and initiate clotting at wounds to prevent excessive blood loss and pressure drop."
+  },
+  {
+    "id": "c5-q045",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is lymph (tissue fluid) and what role does it play besides immunity?",
+    "options": [
+      "Waste urine in nephrons",
+      "Red blood without plasma",
+      "Acidic fluid in stomach",
+      "Colourless fluid escaping from capillaries into intercellular spaces; transports digested/absorbed fat from intestine"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lymph carries absorbed fats from intestinal villi and drains excess extracellular fluid back into blood veins."
+  },
+  {
+    "id": "c5-q046",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Trace the correct sequential path of deoxygenated blood from body organs to the lungs in the human circulatory system:",
+    "options": [
+      "Vena cava -> Right atrium -> Right ventricle -> Pulmonary artery -> Lungs",
+      "Pulmonary vein -> Right atrium -> Right ventricle -> Aorta -> Lungs",
+      "Right ventricle -> Right atrium -> Vena cava -> Lungs",
+      "Left atrium -> Left ventricle -> Aorta -> Lungs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Deoxygenated blood enters the right atrium via the vena cava, passes into the right ventricle, and is pumped through the pulmonary artery to the lungs for oxygenation."
+  },
+  {
+    "id": "c5-q047",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which plant vascular tissue transports water and minerals, and which transports food (sucrose)?",
+    "options": [
+      "Xylem: water & minerals; Phloem: food & amino acids",
+      "Xylem: food; Phloem: water",
+      "Both transport sugars",
+      "Both transport water"
+    ],
+    "correctIndex": 0,
+    "explanation": "Xylem vessels and tracheids conduct water/minerals upward; phloem sieve tubes and companion cells translocate photosynthetic products."
+  },
+  {
+    "id": "c5-q048",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the two mechanisms driving upward water movement in xylem at night vs during a sunny day?",
+    "options": [
+      "Both use ATP directly in xylem",
+      "Night: root pressure; Day: transpiration pull",
+      "Both rely on gravity",
+      "Night: transpiration pull; Day: root pressure"
+    ],
+    "correctIndex": 1,
+    "explanation": "At night with closed stomata, active ion uptake creates root pressure; during the day, evaporation from stomata (transpiration pull) dominates."
+  },
+  {
+    "id": "c5-q049",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "How is translocation of sucrose in phloem accomplished according to NCERT?",
+    "options": [
+      "By active loading using ATP energy, increasing osmotic pressure so water enters and pushes sap to lower-pressure tissues",
+      "By passive transpiration pull alone",
+      "By root pressure only",
+      "By gravity downward only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Energy from ATP loads sucrose into phloem; water enters osmotically from adjacent xylem, generating pressure that drives sap toward sinks (roots, buds, fruits)."
+  },
+  {
+    "id": "c5-q050",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Translocation of food in phloem can occur both upward and downward.\nReason (R): Xylem vessels transport water and dissolved minerals unidirectionally from roots to aerial parts.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both A and R are true statements about plant transport, but R describes xylem water flow and does not explain bidirectional food translocation in phloem."
+  },
+  {
+    "id": "c5-q051",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the basic filtration unit inside each human kidney?",
+    "options": [
+      "Villus",
+      "Alveolus",
+      "Nephron",
+      "Neuron"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each kidney contains roughly a million microscopic filtration tubules called nephrons."
+  },
+  {
+    "id": "c5-q052",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Arrange the parts of the human excretory system in correct order of urine pathway:",
+    "options": [
+      "Urethra -> Urinary bladder -> Ureter -> Kidney",
+      "Kidney -> Urethra -> Bladder -> Ureter",
+      "Bladder -> Kidney -> Ureter -> Urethra",
+      "Kidney -> Ureter -> Urinary bladder -> Urethra"
+    ],
+    "correctIndex": 3,
+    "explanation": "Urine formed in kidneys travels down ureters into the urinary bladder for storage and exits through the urethra."
+  },
+  {
+    "id": "c5-q053",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the cup-shaped structure in a nephron that surrounds the glomerulus to collect initial filtrate?",
+    "options": [
+      "Collecting duct",
+      "Bowman's capsule",
+      "Loop of Henle",
+      "Renal vein"
+    ],
+    "correctIndex": 1,
+    "explanation": "Blood enters the glomerular capillary cluster under pressure, filtering water, salts, glucose, amino acids, and urea into Bowman's capsule."
+  },
+  {
+    "id": "c5-q054",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which useful substances present in the initial glomerular filtrate are selectively reabsorbed along the renal tubule?",
+    "options": [
+      "Only urea",
+      "Glucose, amino acids, salts, and major amount of water",
+      "Carbon dioxide",
+      "Urea and uric acid"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tubular reabsorption reclaims vital nutrients (glucose, amino acids) and regulates water balance based on body hydration."
+  },
+  {
+    "id": "c5-q055",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What determines the amount of water reabsorbed in the nephron?",
+    "options": [
+      "Stomach pH",
+      "Lung capacity",
+      "Heart rate only",
+      "How much excess water is in the body and how much dissolved waste needs to be excreted"
+    ],
+    "correctIndex": 3,
+    "explanation": "When water is abundant, less is reabsorbed (dilute urine); during dehydration, maximum water is reabsorbed (concentrated urine)."
+  },
+  {
+    "id": "c5-q056",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do terrestrial plants store waste products such as resins and gums inside old xylem tissue?",
+    "options": [
+      "To attract pollinating insects to roots",
+      "Old xylem consists of dead non-conducting cells, safely isolating solid waste gums and resins away from active living cells",
+      "To digest proteins inside stems",
+      "To accelerate xylem water transport"
+    ],
+    "correctIndex": 1,
+    "explanation": "Storing resins and gums in dead old xylem tissue removes metabolic byproducts without harming living plant cells."
+  },
+  {
+    "id": "c5-q057",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How much initial filtrate do healthy human kidneys produce daily, and how much actual urine is excreted?",
+    "options": [
+      "2 L filtrate; 180 L urine",
+      "50 L filtrate; 20 L urine",
+      "180 L filtrate; 1–2 L urine",
+      "10 L filtrate; 10 L urine"
+    ],
+    "correctIndex": 2,
+    "explanation": "NCERT notes kidneys produce ~180 litres of initial filtrate daily, but 99% is reabsorbed, leaving only ~1–2 litres of urine."
+  },
+  {
+    "id": "c5-q058",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is NOT a strategy plants use to get rid of excretory wastes?",
+    "options": [
+      "Releasing O2 during photosynthesis and excess water by transpiration",
+      "Filtering blood through nephrons",
+      "Storing wastes in cellular vacuoles or old leaves that fall off",
+      "Storing resins and gums in old xylem"
+    ],
+    "correctIndex": 1,
+    "explanation": "Plants also excrete some wastes into surrounding soil, store resins/gums in old xylem, and shed old leaves—they have no nephrons."
+  },
+  {
+    "id": "c5-q059",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Which nitrogenous waste is primarily excreted in human urine?",
+    "options": [
+      "Urea",
+      "Nitrates",
+      "Uric acid only",
+      "Ammonia"
+    ],
+    "correctIndex": 0,
+    "explanation": "Human kidneys filter nitrogenous waste predominantly as urea from blood."
+  },
+  {
+    "id": "c5-q060",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "The urge to urinate is under nervous control because the urinary bladder is muscular.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Stretch receptors in the muscular bladder wall send signals to the nervous system allowing voluntary control."
+  },
+  {
+    "id": "c5-q061",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which organism shows parasitic nutrition by deriving food from plants or animals without killing them?",
+    "options": [
+      "Amoeba",
+      "Cuscuta (Amar-bel), ticks, lice, and tapeworms",
+      "Mushroom",
+      "Bread mould"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cuscuta lacks chlorophyll and absorbs nutrients directly from host plants; ticks, lice, leeches, and tapeworms are animal parasites."
+  },
+  {
+    "id": "c5-q062",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does Amoeba obtain its nutrition?",
+    "options": [
+      "Surrounds food with temporary finger-like pseudopodia, forms a food vacuole, and digests inside",
+      "Photosynthesis",
+      "Via mouth and oesophagus",
+      "Secretes enzymes outside on rock"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amoeba engulfs food via pseudopodia (holozoic endocytosis), digests inside food vacuoles, and egests undigested residue."
+  },
+  {
+    "id": "c5-q063",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which ring-like muscle regulates the exit of food from the stomach into the small intestine in small amounts?",
+    "options": [
+      "Sphincter muscle",
+      "Biceps",
+      "Cardiac valve",
+      "Diaphragm"
+    ],
+    "correctIndex": 0,
+    "explanation": "The pyloric sphincter controls gradual release of partially digested acidic chyme into the duodenum."
+  },
+  {
+    "id": "c5-q064",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If you chew a piece of plain bread for 2 minutes, why does it begin to taste sweet?",
+    "options": [
+      "Tongue secretes glucose",
+      "HCl enters mouth",
+      "Bread turns into fat",
+      "Salivary amylase converts tasteless starch into sweet maltose sugar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Salivary amylase breaks down starch polysaccharides into sweet-tasting simple sugars."
+  },
+  {
+    "id": "c5-q065",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the role of the large intestine in human digestion?",
+    "options": [
+      "Secretes bile",
+      "Produces trypsin",
+      "Digests cellulose",
+      "Absorbs remaining water from unabsorbed food residue before egestion via anus"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unabsorbed material passes to the large intestine where its wall absorbs water before waste exits through the anal sphincter."
+  },
+  {
+    "id": "c5-q066",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the experiment blowing exhaled air into freshly prepared lime water vs pumping ambient air with a pichkari, why does exhaled air turn lime water milky much faster?",
+    "options": [
+      "Exhaled air is colder",
+      "Exhaled air has more O2",
+      "Exhaled air contains a much higher percentage of CO2 (~4%) than atmospheric air (~0.04%)",
+      "Lime water reacts with nitrogen"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cellular respiration enriches exhaled breath with CO2, rapidly precipitating CaCO3 in lime water."
+  },
+  {
+    "id": "c5-q067",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At night, plants do not photosynthesise, so what is the net gas exchange happening in leaves?",
+    "options": [
+      "No gas exchange at all",
+      "O2 uptake for respiration and CO2 release",
+      "Nitrogen uptake",
+      "CO2 uptake and O2 release"
+    ],
+    "correctIndex": 1,
+    "explanation": "Plants respire continuously day and night; at night without photosynthesis, CO2 release dominates."
+  },
+  {
+    "id": "c5-q068",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which single blood vessel carries oxygenated blood from the left ventricle to the entire body?",
+    "options": [
+      "Pulmonary vein",
+      "Aorta",
+      "Vena cava",
+      "Pulmonary artery"
+    ],
+    "correctIndex": 1,
+    "explanation": "The aorta is the largest artery arising from the left ventricle to distribute oxygenated blood systemically."
+  },
+  {
+    "id": "c5-q069",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which blood vessel carries deoxygenated blood from the right ventricle to the lungs?",
+    "options": [
+      "Renal artery",
+      "Pulmonary artery",
+      "Aorta",
+      "Pulmonary vein"
+    ],
+    "correctIndex": 1,
+    "explanation": "The pulmonary artery is the only artery carrying deoxygenated blood (from heart to lungs)."
+  },
+  {
+    "id": "c5-q070",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What would happen to oxygen supply in the human body if oxygenated and deoxygenated blood were allowed to mix inside the heart?",
+    "options": [
+      "Lungs would stop inhaling air",
+      "Oxygen content in blood reaching body tissues would fall, reducing cellular energy release needed for warm-blooded activity",
+      "Red blood cells would stop carrying carbon dioxide",
+      "Blood pressure would drop to zero"
+    ],
+    "correctIndex": 1,
+    "explanation": "Warm-blooded mammals require a continuous, high oxygen supply to maintain constant body temperature; mixing deoxygenated and oxygenated blood lowers oxygen delivery."
+  },
+  {
+    "id": "c5-q071",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the smallest blood vessels with one-cell-thick walls where material exchange between blood and tissues occurs?",
+    "options": [
+      "Ventricles",
+      "Capillaries",
+      "Veins",
+      "Arteries"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thin single-celled capillary walls allow diffusion of O2, CO2, glucose, and wastes between blood and surrounding cells."
+  },
+  {
+    "id": "c5-q072",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Sieve tubes in phloem are dead hollow pipes, whereas xylem vessels consist entirely of living cells with nuclei.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. It is the reverse: xylem vessels and tracheids are mostly dead lignified tubes, while phloem sieve tubes and companion cells are living cells."
+  },
+  {
+    "id": "c5-q073",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which blood vessel brings waste-laden blood INTO the kidney and which takes purified blood OUT?",
+    "options": [
+      "Renal artery in; Renal vein out",
+      "Aorta in; Ureter out",
+      "Pulmonary artery in; Vena cava out",
+      "Renal vein in; Renal artery out"
+    ],
+    "correctIndex": 0,
+    "explanation": "The renal artery delivers oxygenated blood with urea to the kidneys; the renal vein returns filtered blood to the vena cava."
+  },
+  {
+    "id": "c5-q074",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Why do underwater aquatic plants like Hydrilla obtain CO2 without having typical air stomata?",
+    "options": [
+      "They use atmospheric CO2 above water",
+      "They extract carbon from sand",
+      "They absorb dissolved CO2/bicarbonates directly across their thin epidermis",
+      "They do not need carbon"
+    ],
+    "correctIndex": 2,
+    "explanation": "Submerged aquatic plants exchange dissolved gases directly through their general outer body surface."
+  },
+  {
+    "id": "c5-q075",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Which enzyme is active ONLY in strongly acidic pH (~1.5–2) and breaks proteins into peptones?",
+    "options": [
+      "Salivary amylase",
+      "Trypsin",
+      "Pepsin",
+      "Lipase"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gastric pepsin requires HCl's acidic environment; pancreatic trypsin works in alkaline pH in the small intestine."
+  },
+  {
+    "id": "c5-q076",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In terrestrial animals, why is the respiratory surface always placed deep inside the body (like lungs)?",
+    "options": [
+      "To store food",
+      "To protect the delicate thin moist exchange surface from drying out and physical injury",
+      "To make breathing louder",
+      "To block oxygen"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gas exchange membranes must stay very thin and moist; placing lungs internally prevents dehydration and damage."
+  },
+  {
+    "id": "c5-q077",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Explain why transpiration helps plants besides pulling water upward.",
+    "options": [
+      "It helps regulate leaf temperature (cooling) and transport dissolved minerals",
+      "It increases leaf weight",
+      "It produces glucose directly",
+      "It closes all stomata"
+    ],
+    "correctIndex": 0,
+    "explanation": "Evaporation of water absorbs latent heat to cool leaves on hot days while maintaining the mineral-carrying transpiration stream."
+  },
+  {
+    "id": "c5-q078",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Why is a person's urine more concentrated and lower in volume on a hot summer day with low water intake compared to a cool well-hydrated day?",
+    "options": [
+      "Nephrons selectively reabsorb more water along the renal tubule to conserve body water while still excreting dissolved urea",
+      "Sweating turns urea into glucose",
+      "Bowman's capsule stops filtering blood in summer",
+      "Urinary bladder absorbs urea directly"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tubular reabsorption in nephrons dynamically adjusts water recovery depending on excess water in the body and dissolved waste load."
+  },
+  {
+    "id": "c5-q079",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a cross-section of a leaf, where are chloroplasts most densely concentrated?",
+    "options": [
+      "Palisade mesophyll cells below upper epidermis",
+      "Upper cuticle",
+      "Lower cuticle",
+      "Xylem vessels"
+    ],
+    "correctIndex": 0,
+    "explanation": "Elongated palisade parenchyma cells right beneath the upper epidermis are packed with chloroplasts to capture sunlight."
+  },
+  {
+    "id": "c5-q080",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why must food entering the stomach remain acidic for a short while before becoming alkaline in the small intestine?",
+    "options": [
+      "Trypsin requires HCl",
+      "HCl provides the acidic pH needed to activate gastric pepsin for protein digestion (and kills bacteria), while bile later creates alkalinity for pancreatic enzymes",
+      "Stomach acidity aids digestion of cellulose by amylase",
+      "Bile works only in acidic medium"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pepsin digests proteins only in the acidic gastric medium, whereas pancreatic trypsin and lipase require alkaline pH in the small intestine."
+  },
+  {
+    "id": "c5-q081",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "During vigorous exercise, oxygen debt occurs and lactic acid builds up in muscle fibres.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Rapid ATP demand outpaces oxygen supply, shifting muscles temporarily to lactic acid fermentation."
+  },
+  {
+    "id": "c5-q082",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which plant cells flank sieve tubes in phloem to assist in active translocation?",
+    "options": [
+      "Tracheids",
+      "Guard cells",
+      "Root hairs",
+      "Companion cells"
+    ],
+    "correctIndex": 3,
+    "explanation": "Living sieve tubes work together with adjacent companion cells to load and translocate sugars."
+  },
+  {
+    "id": "c5-q083",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of organs acts as the main excretory organs in humans?",
+    "options": [
+      "A pair of kidneys",
+      "Heart and Spleen",
+      "Lungs and Stomach",
+      "Pancreas and Liver"
+    ],
+    "correctIndex": 0,
+    "explanation": "The two bean-shaped kidneys located in the abdomen filter nitrogenous wastes from blood."
+  },
+  {
+    "id": "c5-q084",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why do stomata close when a plant does not need CO2 for photosynthesis?",
+    "options": [
+      "To stop root growth",
+      "To stop respiration",
+      "To prevent unnecessary loss of water vapour by transpiration",
+      "To increase starch"
+    ],
+    "correctIndex": 2,
+    "explanation": "Closing guard cells limits water loss when photosynthesis pauses (such as at night or under drought stress)."
+  },
+  {
+    "id": "c5-q085",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Bile juice secreted by the liver contains strong digestive enzymes that break down starch into glucose.\nReason (R): Bile turns acidic chyme entering the small intestine alkaline so that pancreatic enzymes can act efficiently.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 3,
+    "explanation": "A is false because bile contains no digestive enzymes (it emulsifies fats using bile salts). R is true."
+  },
+  {
+    "id": "c5-q086",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Where is haemoglobin located in human blood?",
+    "options": [
+      "Dissolved freely in plasma",
+      "Inside platelets",
+      "Inside red blood corpuscles (RBCs)",
+      "Inside white blood cells"
+    ],
+    "correctIndex": 2,
+    "explanation": "Haemoglobin is packed inside red blood cells."
+  },
+  {
+    "id": "c5-q087",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In amphibians and most reptiles (3-chambered heart), why is some mixing of oxygenated and deoxygenated blood tolerated?",
+    "options": [
+      "They have thicker veins",
+      "They have no lungs",
+      "Their body temperature fluctuates with the environment (cold-blooded) so their energy need is lower",
+      "They do not respire"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ectotherms do not expend massive energy maintaining constant internal temperature, so partial mixing is tolerable."
+  },
+  {
+    "id": "c5-q088",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "What is the structural difference between xylem and phloem transport directions?",
+    "options": [
+      "Both are downward only",
+      "Xylem is bidirectional; phloem is unidirectional",
+      "Both are passive",
+      "Xylem is unidirectional (roots to leaves); phloem is bidirectional (source to sink)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Water moves strictly upward in xylem, whereas food moves upward or downward in phloem depending on plant growth needs."
+  },
+  {
+    "id": "c5-q089",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which reagent turns blue-black in the presence of starch during photosynthesis leaf tests?",
+    "options": [
+      "Iodine solution",
+      "Phenolphthalein",
+      "Lime water",
+      "Benedict's solution"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dilute iodine solution reacts with amylose in starch to produce a deep blue-black complex."
+  },
+  {
+    "id": "c5-q090",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which part of the alimentary canal receives secretions from both the liver and the pancreas?",
+    "options": [
+      "Stomach",
+      "Small intestine (duodenum)",
+      "Oesophagus",
+      "Large intestine"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bile duct and pancreatic duct open into the upper small intestine."
+  },
+  {
+    "id": "c5-q091",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Which molecule has the SAME number of carbon atoms as pyruvate?",
+    "options": [
+      "Lactic acid (3C)",
+      "Glucose (6C)",
+      "Carbon dioxide (1C)",
+      "Ethanol (2C)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both pyruvate and lactic acid are 3-carbon molecules (glucose is 6C, ethanol is 2C, CO2 is 1C)."
+  },
+  {
+    "id": "c5-q092",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which side of the human heart handles ONLY oxygenated blood?",
+    "options": [
+      "Right side (right atrium and right ventricle)",
+      "Both atria",
+      "Both ventricles",
+      "Left side (left atrium and left ventricle)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Left atrium receives oxygenated blood from lungs and left ventricle pumps it to the body."
+  },
+  {
+    "id": "c5-q093",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Plant waste products such as oxygen and water vapour are considered useful byproducts or excess released through stomata.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Photosynthesis produces O2 as a waste product, and excess water is excreted via transpiration."
+  },
+  {
+    "id": "c5-q094",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "If you coat both surfaces of a healthy green potted plant's leaves with Vaseline (petroleum jelly), what will happen over a few days?",
+    "options": [
+      "The plant will grow twice as fast",
+      "Roots will produce chlorophyll",
+      "Gas exchange (CO2/O2) and transpiration will be blocked, causing the plant to wilt and die",
+      "Leaves will turn bright blue"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vaseline clogs stomatal pores, halting respiration, photosynthesis gas intake, and cooling transpiration."
+  },
+  {
+    "id": "c5-q095",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the longest part of the human alimentary canal?",
+    "options": [
+      "Stomach",
+      "Large intestine",
+      "Small intestine",
+      "Oesophagus"
+    ],
+    "correctIndex": 2,
+    "explanation": "Despite being narrower in diameter, the tightly coiled small intestine (~6–7 m) is the longest segment."
+  },
+  {
+    "id": "c5-q096",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In yeast dough used for bread-making, why does the dough rise and turn fluffy?",
+    "options": [
+      "Water freezes inside",
+      "Oxygen reacts with flour",
+      "Ethanol evaporates rapidly",
+      "CO2 gas bubbles produced during anaerobic fermentation get trapped in the dough"
+    ],
+    "correctIndex": 3,
+    "explanation": "Yeast respires anaerobically producing CO2 gas pockets that leaven the dough."
+  },
+  {
+    "id": "c5-q097",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Why is the pressure in the pulmonary artery lower than the pressure in the aorta?",
+    "options": [
+      "Right atrium pumps faster",
+      "Lungs absorb pressure",
+      "The right ventricle pumps blood only a short distance to the nearby lungs, whereas the left ventricle pumps to the entire body",
+      "Pulmonary artery has thicker walls"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lungs sit right next to the heart with low vascular resistance, requiring far less pressure than systemic circulation."
+  },
+  {
+    "id": "c5-q098",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which artery carries blood into the glomerulus inside Bowman's capsule?",
+    "options": [
+      "Hepatic vein",
+      "Coronary artery",
+      "Pulmonary artery",
+      "Afferent branch of renal artery"
+    ],
+    "correctIndex": 3,
+    "explanation": "Branches of the renal artery enter Bowman's capsule to form the high-pressure glomerular capillary tuft."
+  },
+  {
+    "id": "c5-q099",
+    "chapterId": 5,
+    "topic": "Autotrophic Nutrition & Photosynthesis",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which organism prepares its own food from simple inorganic CO2 and H2O?",
+    "options": [
+      "Tapeworm",
+      "Mushroom",
+      "Green plant (autotroph)",
+      "Cuscuta"
+    ],
+    "correctIndex": 2,
+    "explanation": "Autotrophs synthesise organic food from inorganic raw materials using light or chemical energy."
+  },
+  {
+    "id": "c5-q100",
+    "chapterId": 5,
+    "topic": "Human Alimentary Canal & Digestion",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which digestive gland is located just below the stomach and secretes amylase, trypsin, and lipase?",
+    "options": [
+      "Thyroid",
+      "Salivary gland",
+      "Liver",
+      "Pancreas"
+    ],
+    "correctIndex": 3,
+    "explanation": "The pancreas secretes pancreatic juice containing starch-, protein-, and fat-digesting enzymes."
+  },
+  {
+    "id": "c5-q101",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "During breathing, what is the muscular dome-shaped partition separating the chest cavity from the abdomen?",
+    "options": [
+      "Diaphragm",
+      "Bronchiole",
+      "Epiglottis",
+      "Trachea"
+    ],
+    "correctIndex": 0,
+    "explanation": "The diaphragm contracts (flattens) during inhalation and relaxes (domes upward) during exhalation."
+  },
+  {
+    "id": "c5-q102",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the muscular wall of the LEFT ventricle significantly thicker than that of the RIGHT ventricle?",
+    "options": [
+      "Left ventricle receives blood from the vena cava",
+      "Right ventricle has no valves",
+      "Left ventricle holds twice as much blood",
+      "Left ventricle must pump oxygenated blood at high pressure to the entire body, whereas right ventricle pumps blood only a short distance to the nearby lungs"
+    ],
+    "correctIndex": 3,
+    "explanation": "Systemic circulation throughout the body offers far greater vascular resistance than pulmonary circulation to the adjacent lungs."
+  },
+  {
+    "id": "c5-q103",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do plants need very slow transport systems compared to animals?",
+    "options": [
+      "Plants have high muscular energy needs",
+      "Plants absorb only air",
+      "Plants do not move and contain a large proportion of dead cells, giving them low energy needs",
+      "Plants have hearts in roots"
+    ],
+    "correctIndex": 2,
+    "explanation": "Stationary plants with many dead supportive cells consume far less energy than active warm-blooded animals."
+  },
+  {
+    "id": "c5-q104",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Vena cava carries oxygenated blood from body organs into the left atrium.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. The vena cava collects deoxygenated blood from body tissues and empties into the right atrium."
+  },
+  {
+    "id": "c5-q105",
+    "chapterId": 5,
+    "topic": "Respiration & Breakdown of Glucose",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE SQP Pattern",
+    "isImportant": true,
+    "question": "How is the exchange of gases maximised between alveoli and blood capillaries?",
+    "options": [
+      "Alveoli have thick muscular walls",
+      "Alveoli have extremely thin one-cell walls, huge surface area, and dense capillary network",
+      "Blood flows slowly through bones",
+      "Alveoli pump air mechanically"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thin moist epithelium + massive surface area + steep concentration gradient maintained by blood flow ensure rapid diffusion."
+  }
+]

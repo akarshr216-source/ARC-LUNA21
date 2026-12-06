@@ -1,0 +1,1686 @@
+[
+  {
+    "id": "c12-q001",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Who accidentally discovered in 1820 that an electric current flowing through a metallic wire deflects a nearby magnetic compass needle?",
+    "options": [
+      "Hans Christian Oersted",
+      "Michael Faraday",
+      "Andre-Marie Ampere",
+      "Georg Simon Ohm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Oersted demonstrated that electricity and magnetism are intimately linked."
+  },
+  {
+    "id": "c12-q002",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the direction of magnetic field lines OUTSIDE a bar magnet and INSIDE a bar magnet respectively?",
+    "options": [
+      "North to South everywhere",
+      "North to South outside; South to North inside (forming closed continuous loops)",
+      "South to North outside; North to South inside",
+      "Radial outward everywhere"
+    ],
+    "correctIndex": 1,
+    "explanation": "Magnetic field lines emerge from the North pole, curve to the South pole externally, and return from South to North internally as closed curves."
+  },
+  {
+    "id": "c12-q003",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why do two magnetic field lines NEVER intersect each other?",
+    "options": [
+      "If they crossed, a compass needle at the point of intersection would point in two directions simultaneously, which is impossible",
+      "They repel electrically",
+      "Magnets are too weak",
+      "Earth's field prevents it"
+    ],
+    "correctIndex": 0,
+    "explanation": "The tangent to a magnetic field line at any point gives the unique direction of the net magnetic field."
+  },
+  {
+    "id": "c12-q004",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What does closer crowding (higher density) of magnetic field lines near the poles of a magnet signify?",
+    "options": [
+      "Stronger magnetic field (greater relative strength)",
+      "Weaker magnetic field",
+      "Reversed polarity",
+      "Zero magnetic force"
+    ],
+    "correctIndex": 0,
+    "explanation": "Relative closeness of field lines visually indicates stronger magnetic field intensity."
+  },
+  {
+    "id": "c12-q005",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Magnetic field is a pure scalar quantity that has magnitude only and no direction.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Magnetic field is a vector quantity having both magnitude and direction (the direction in which a north compass pole points)."
+  },
+  {
+    "id": "c12-q006",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Iron filings sprinkled around a bar magnet arrange themselves along curved lines.\nReason (R): Domestic electric supply in India operates at 220 V AC with a frequency of 50 Hz.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both A and R are true, but domestic AC specifications have no relation to how magnetised iron filings align along the local magnetic field of a bar magnet."
+  },
+  {
+    "id": "c12-q007",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the shape of magnetic field lines around a long straight current-carrying copper wire? (NCERT Ex 12.1)",
+    "options": [
+      "Concentric circles centred on the wire",
+      "Ellipses perpendicular to ground",
+      "Straight lines parallel to wire",
+      "Radial rays"
+    ],
+    "correctIndex": 0,
+    "explanation": "Concentric circular magnetic field lines lie in planes perpendicular to the straight conductor."
+  },
+  {
+    "id": "c12-q008",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does the magnetic field strength at a point near a straight current-carrying wire change when (a) current increases, and (b) distance from the wire increases?",
+    "options": [
+      "Increases with current; increases with distance",
+      "Independent of both",
+      "Increases with current; decreases as distance from the wire increases",
+      "Decreases with current; increases with distance"
+    ],
+    "correctIndex": 2,
+    "explanation": "B is directly proportional to current I and inversely proportional to perpendicular distance r."
+  },
+  {
+    "id": "c12-q009",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The magnetic field inside a long straight solenoid carrying current: (NCERT Ex 12.2)",
+    "options": [
+      "Decreases as we move towards its end",
+      "Increases as we move towards its end",
+      "Is the same at all points (uniform)",
+      "Is zero"
+    ],
+    "correctIndex": 2,
+    "explanation": "Parallel, equidistant straight field lines inside a long solenoid indicate a uniform magnetic field."
+  },
+  {
+    "id": "c12-q010",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If a circular coil has n turns carrying current I, how does the magnetic field at its centre compare to a single circular loop of the same radius and current?",
+    "options": [
+      "n times as large (because field of each turn adds in the same direction)",
+      "Zero",
+      "Unchanged",
+      "1/n times"
+    ],
+    "correctIndex": 0,
+    "explanation": "All n turns carry current in the same sense, so their magnetic fields add constructively at the centre."
+  },
+  {
+    "id": "c12-q011",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does the field pattern outside a current-carrying solenoid resemble a bar magnet?",
+    "options": [
+      "It repels iron",
+      "It points vertical only",
+      "It has no poles",
+      "One end behaves as a magnetic North pole and the other as a South pole, with closed loops outside and uniform lines inside"
+    ],
+    "correctIndex": 3,
+    "explanation": "A current-carrying solenoid acts magnetically identical to a bar magnet whose polarity reverses if current reverses."
+  },
+  {
+    "id": "c12-q012",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "How can the strength of an electromagnet made from a solenoid be increased?",
+    "options": [
+      "Decreasing current and removing iron core",
+      "Increasing current, increasing number of turns per unit length, and inserting a soft iron core",
+      "Using AC only",
+      "Using a wooden core"
+    ],
+    "correctIndex": 1,
+    "explanation": "More turns, higher current, and a high-permeability soft iron core dramatically amplify the magnetic field."
+  },
+  {
+    "id": "c12-q013",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Reversing the direction of electric current in a straight vertical wire reverses the direction of the circular magnetic field lines around it.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. By Right-Hand Thumb Rule, reversing current flips field curl between clockwise and anticlockwise."
+  },
+  {
+    "id": "c12-q014",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Maxwell's Right-Hand Thumb Rule, if your right thumb points in the direction of electric current, what do your curled fingers indicate?",
+    "options": [
+      "Direction of electron mass",
+      "Direction of electric force",
+      "Direction of the magnetic field lines wrapped around the conductor",
+      "Direction of gravity"
+    ],
+    "correctIndex": 2,
+    "explanation": "Right thumb = current direction; fingers wrapping the wire = magnetic field direction."
+  },
+  {
+    "id": "c12-q015",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A current flows in a horizontal power line from East to West. Using the Right-Hand Thumb Rule, what is the direction of the magnetic field at a point directly BELOW the wire? (NCERT Solved)",
+    "options": [
+      "South to North",
+      "North to South",
+      "Upward",
+      "East to West"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pointing the right-hand thumb West (East to West), the fingers curl from South to North above the wire and from North to South directly below the wire (NCERT Example 12.1)."
+  },
+  {
+    "id": "c12-q016",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Look at one circular face of a current-carrying loop. If the current flows CLOCKWISE around that face, which magnetic pole does that face act as?",
+    "options": [
+      "Alternates randomly",
+      "Neutral",
+      "South pole",
+      "North pole"
+    ],
+    "correctIndex": 2,
+    "explanation": "By the clock-face rule, clockwise current corresponds to a South pole, and anticlockwise current corresponds to a North pole."
+  },
+  {
+    "id": "c12-q017",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which core material is placed inside a solenoid to make a strong temporary electromagnet?",
+    "options": [
+      "Soft iron",
+      "Copper",
+      "Hard steel",
+      "Aluminium"
+    ],
+    "correctIndex": 0,
+    "explanation": "Soft iron gains strong magnetism when current flows and loses almost all magnetism once current is switched off."
+  },
+  {
+    "id": "c12-q018",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is steel used to make permanent magnets whereas soft iron is used for electromagnets?",
+    "options": [
+      "Soft iron is heavier",
+      "Steel is liquid",
+      "Steel retains magnetism permanently (high retentivity), while soft iron demagnetises quickly when current stops",
+      "Steel does not conduct electricity"
+    ],
+    "correctIndex": 2,
+    "explanation": "Electromagnets must turn on and off cleanly with current, requiring soft iron."
+  },
+  {
+    "id": "c12-q019",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "How can you determine the North and South poles of a current-carrying solenoid using a bar magnet?",
+    "options": [
+      "Measure voltage only",
+      "Drop the magnet on top",
+      "Weigh the solenoid",
+      "Bring the North pole of the bar magnet near one end of the solenoid; if it repels, that end is North; if it attracts, that end is South"
+    ],
+    "correctIndex": 3,
+    "explanation": "Like poles repel each other decisively (repulsion is the sure test of magnetism)."
+  },
+  {
+    "id": "c12-q020",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Unlike a permanent bar magnet, the magnetic field strength and polarity of an electromagnet can be changed by altering the current.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Increasing current strengthens the electromagnet and reversing current swaps its North and South poles."
+  },
+  {
+    "id": "c12-q021",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Who discovered that a magnet also exerts an equal and opposite force on a current-carrying conductor placed in a magnetic field?",
+    "options": [
+      "Isaac Newton",
+      "Michael Faraday",
+      "Oersted",
+      "Andre-Marie Ampere"
+    ],
+    "correctIndex": 3,
+    "explanation": "French scientist Andre-Marie Ampere suggested that if current deflects a magnet, a magnet must exert an equal and opposite force on the current-carrying conductor."
+  },
+  {
+    "id": "c12-q022",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Fleming's Left-Hand Rule, what do the mutually perpendicular thumb, forefinger, and middle finger represent?",
+    "options": [
+      "Thumb: Field, Forefinger: Current, Middle: Force",
+      "Thumb: Voltage, Forefinger: Resistance, Middle: Current",
+      "Thumb: Force/Motion, Forefinger: Magnetic Field, Middle finger: Current",
+      "Thumb: Current, Forefinger: Force, Middle: Field"
+    ],
+    "correctIndex": 2,
+    "explanation": "FBI mnemonic: Thumb = Force (Motion), Forefinger = Magnetic Field (B), Middle finger = Current (I)."
+  },
+  {
+    "id": "c12-q023",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When is the force experienced by a straight current-carrying conductor in a uniform magnetic field MAXIMUM, and when is it ZERO?",
+    "options": [
+      "Max at 45°; Zero at 90°",
+      "Always constant regardless of angle",
+      "Max when perpendicular (90°) to the field; Zero when parallel (0° or 180°)",
+      "Max when parallel (0°); Zero when perpendicular (90°)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Magnetic force F = BIl sin θ is largest when θ = 90° and zero when current runs parallel/antiparallel to magnetic field lines."
+  },
+  {
+    "id": "c12-q024",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An electron enters a magnetic field at right angles to it, from top to bottom, while the magnetic field points from left to right. What is the direction of force acting on the electron? (NCERT Solved)",
+    "options": [
+      "To the right",
+      "Into the page",
+      "To the left",
+      "Out of the page"
+    ],
+    "correctIndex": 1,
+    "explanation": "Conventional current direction is opposite to electron motion (bottom to top). Pointing the left forefinger from left to right (magnetic field) and middle finger upward (current), the thumb points INTO the page."
+  },
+  {
+    "id": "c12-q025",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A positively charged particle (alpha-particle) projected towards west is deflected towards north by a magnetic field. What is the direction of the magnetic field? (NCERT Ex 12.3)",
+    "options": [
+      "Towards east",
+      "Upward",
+      "Towards south",
+      "Downward"
+    ],
+    "correctIndex": 1,
+    "explanation": "Positive alpha-particle motion gives conventional current towards West, and magnetic force (thumb) points North. By Fleming's Left-Hand Rule, the forefinger (magnetic field) points vertically Upward."
+  },
+  {
+    "id": "c12-q026",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In Activity 12.7, what happens to the direction of displacement of a current-carrying aluminium rod suspended between the poles of a horseshoe magnet if ONLY the magnet poles are interchanged?",
+    "options": [
+      "Current turns into AC",
+      "Direction of displacement reverses to the opposite side",
+      "Rod doubles in length",
+      "Displacement stops completely"
+    ],
+    "correctIndex": 1,
+    "explanation": "Interchanging the North and South poles reverses the magnetic field direction, reversing the magnetic force on the conductor according to Fleming's Left-Hand Rule."
+  },
+  {
+    "id": "c12-q027",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "In Activity 12.7 (aluminium rod AB suspended horizontally between horseshoe magnet poles), how does the displacement of rod AB change if current is reversed AND magnet poles are interchanged simultaneously?",
+    "options": [
+      "Rod melts",
+      "Direction of displacement remains the SAME because two reversals cancel out",
+      "Displacement becomes zero",
+      "Displacement doubles"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reversing current alone flips force; reversing field alone flips force; reversing both together restores the original force direction."
+  },
+  {
+    "id": "c12-q028",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "When a proton moves freely perpendicular to a uniform magnetic field, both its speed and kinetic energy must continually increase. (NCERT Intext)",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Magnetic force acts perpendicular to the proton's velocity, so it changes the proton's velocity direction and momentum, while its speed remains unchanged."
+  },
+  {
+    "id": "c12-q029",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): A stationary charge placed inside a strong uniform magnetic field experiences no magnetic force.\nReason (R): Magnetic force acts only on moving charges (electric currents) that have a component perpendicular to the magnetic field.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Static charges generate no magnetic interaction with an external static magnetic field."
+  },
+  {
+    "id": "c12-q030",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the standard voltage and frequency of alternating current (AC) supplied to homes in India?",
+    "options": [
+      "110 V, 60 Hz",
+      "12 V, 50 Hz",
+      "220 V, 50 Hz",
+      "440 V, 25 Hz"
+    ],
+    "correctIndex": 2,
+    "explanation": "Domestic Indian power supply is 220 V AC at 50 Hz."
+  },
+  {
+    "id": "c12-q031",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If AC supply in India has frequency 50 Hz, how many times does the current reverse its direction in 1 second?",
+    "options": [
+      "200 times",
+      "50 times",
+      "25 times",
+      "100 times (every 1/100 s)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each cycle contains two reversals (positive half and negative half), so 50 cycles/s = 100 reversals per second."
+  },
+  {
+    "id": "c12-q032",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the standard insulation colours of the Live, Neutral, and Earth wires in domestic Indian wiring?",
+    "options": [
+      "All white",
+      "Live: Black; Neutral: Green; Earth: Red",
+      "Live: Red; Neutral: Black; Earth: Green",
+      "Live: Green; Neutral: Red; Earth: Black"
+    ],
+    "correctIndex": 2,
+    "explanation": "Live (positive potential 220 V) is red, Neutral (0 V) is black, and Earth (safety grounding) is green."
+  },
+  {
+    "id": "c12-q033",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the potential difference between the live wire and the neutral wire in Indian households?",
+    "options": [
+      "110 V",
+      "220 V",
+      "440 V",
+      "0 V"
+    ],
+    "correctIndex": 1,
+    "explanation": "Live is at ~220 V and neutral is near 0 V, providing 220 V potential difference."
+  },
+  {
+    "id": "c12-q034",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the primary safety purpose of the green Earth wire connected to metallic bodies of appliances like electric presses and refrigerators?",
+    "options": [
+      "To provide a low-resistance conducting path to earth so any leakage current keeps the metal body at earth potential and prevents severe shock",
+      "To light the LED indicator",
+      "To increase voltage",
+      "To save electricity"
+    ],
+    "correctIndex": 0,
+    "explanation": "If live wire accidentally touches the metal casing, huge current rushes to earth and trips the fuse/MCB instead of shocking the user."
+  },
+  {
+    "id": "c12-q035",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "At the time of a short circuit, what happens to the electric current in the circuit? (NCERT Ex 12.5)",
+    "options": [
+      "Reduces substantially",
+      "Does not change",
+      "Vary continuously",
+      "Increases heavily (abruptly)"
+    ],
+    "correctIndex": 3,
+    "explanation": "When live and neutral touch directly due to damaged insulation, resistance drops near zero, causing current to surge dangerously."
+  },
+  {
+    "id": "c12-q036",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which two separate power circuits are commonly provided in homes: one for bulbs/fans and one for geysers/air-coolers?",
+    "options": [
+      "5 A (lighting) and 15 A (high-power appliances)",
+      "15 A and 50 A",
+      "1 A and 2 A",
+      "10 A and 100 A"
+    ],
+    "correctIndex": 0,
+    "explanation": "Light circuits use 5 A rating; heavy-load circuits (geysers, AC, irons) use thicker wires rated 15 A."
+  },
+  {
+    "id": "c12-q037",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is 'overloading' in a domestic circuit, and what can cause it?",
+    "options": [
+      "Drawing total current exceeding the safe rating of wires—caused by plugging too many appliances into a single socket, accidental voltage hike, or short-circuit",
+      "Using DC batteries",
+      "Turning off the main switch",
+      "Using LED bulbs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Excessive current heats wires by I^2Rt, risking insulation melting and electrical fire."
+  },
+  {
+    "id": "c12-q038",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "An electric oven of 2 kW power rating is operated in a domestic electric circuit (220 V) that has a current rating of 5 A. What result do you expect? (NCERT Intext)",
+    "options": [
+      "Oven runs cooler",
+      "Voltage doubles",
+      "Oven works smoothly",
+      "Oven draws 9.09 A (> 5 A), causing overloading and melting the fuse / tripping MCB"
+    ],
+    "correctIndex": 3,
+    "explanation": "I = 2000/220 = 9.09 A exceeds the 5 A circuit limit, blowing the fuse."
+  },
+  {
+    "id": "c12-q039",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Direct current (DC) is preferred over alternating current (AC) for long-distance power transmission because DC suffers zero resistive energy loss.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Alternating current (AC) can be stepped up and transmitted over long distances with much less energy loss than conventional DC."
+  },
+  {
+    "id": "c12-q040",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Safety fuses are always connected in the live wire rather than the neutral wire.\nReason (R): In Indian domestic wiring, the live wire has green insulation and stays at zero electric potential.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "A is true, but R is false because the live wire has red insulation at 220 V potential (green is the earth wire)."
+  },
+  {
+    "id": "c12-q041",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does a magnetic compass needle get deflected when brought near a bar magnet?",
+    "options": [
+      "Air blows it",
+      "Glass casing attracts it",
+      "Gravity pushes it",
+      "The compass needle is itself a small bar magnet whose poles experience torque from the external magnet's field"
+    ],
+    "correctIndex": 3,
+    "explanation": "Opposite poles attract and like poles repel, aligning the needle along the net magnetic field."
+  },
+  {
+    "id": "c12-q042",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the SI unit of magnetic field strength?",
+    "options": [
+      "Coulomb",
+      "Weber",
+      "Ohm",
+      "Tesla (T)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Named after Nikola Tesla, the SI unit of magnetic field is Tesla (T)."
+  },
+  {
+    "id": "c12-q043",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At the centre of a current-carrying circular loop, what do the magnetic field lines look like?",
+    "options": [
+      "Zero field",
+      "Spiral outward",
+      "Tight circles",
+      "Almost straight parallel lines perpendicular to the plane of the loop"
+    ],
+    "correctIndex": 3,
+    "explanation": "Circular arcs around opposite sides of the wire grow larger toward the centre until they appear as straight parallel lines right at the centre."
+  },
+  {
+    "id": "c12-q044",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is a 'solenoid'?",
+    "options": [
+      "A battery cell",
+      "A coil of many circular turns of insulated copper wire wrapped closely in the shape of a cylinder",
+      "A flat iron disc",
+      "A single straight rod"
+    ],
+    "correctIndex": 1,
+    "explanation": "Insulated wire wound into a tight cylindrical helix forms a solenoid."
+  },
+  {
+    "id": "c12-q045",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A current flows vertically UPWARD in a straight wire. Looking down from above the wire, what is the direction of the circular magnetic field lines?",
+    "options": [
+      "Radial inward",
+      "Clockwise",
+      "Anticlockwise",
+      "Parallel to wire"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pointing right thumb UP, your fingers curl anticlockwise when viewed from above."
+  },
+  {
+    "id": "c12-q046",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "You view the front end of a current-carrying solenoid and observe current circulating ANTICLOCKWISE. Which magnetic pole is at this front end, and what happens if a North pole of a bar magnet approaches it?",
+    "options": [
+      "South pole; repels",
+      "South pole; attracts",
+      "North pole; repels",
+      "North pole; attracts"
+    ],
+    "correctIndex": 2,
+    "explanation": "Anticlockwise current = North pole; bringing another North pole near it causes magnetic repulsion."
+  },
+  {
+    "id": "c12-q047",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are magnetic field lines inside a long straight current-carrying solenoid drawn as parallel equidistant straight lines?",
+    "options": [
+      "Because current alternates inside DC solenoids",
+      "Because the magnetic field inside a long solenoid is uniform (same strength and direction at every interior point)",
+      "Because copper wire blocks field lines",
+      "Because magnetic field is zero inside"
+    ],
+    "correctIndex": 1,
+    "explanation": "Parallel equidistant field lines indicate a uniform magnetic field across the interior of the solenoid."
+  },
+  {
+    "id": "c12-q048",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Name two sources that supply Direct Current (DC) and two sources that supply Alternating Current (AC).",
+    "options": [
+      "DC: Power grid; AC: Torch cell",
+      "Both give DC",
+      "Both give AC",
+      "DC: Dry cell, car battery; AC: Domestic mains supply, thermal power stations"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cells and batteries produce unidirectional DC, whereas power stations supply alternating AC to our domestic mains."
+  },
+  {
+    "id": "c12-q049",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does an MCB (Miniature Circuit Breaker) protect a domestic circuit compared to a traditional fuse?",
+    "options": [
+      "It turns AC into DC",
+      "It automatically trips/switches off a mechanical lever during overcurrent and can be reset manually without replacing a wire",
+      "It lowers voltage to 10 V",
+      "It melts copper wires"
+    ],
+    "correctIndex": 1,
+    "explanation": "MCBs offer fast, reusable magnetic/thermal overcurrent protection."
+  },
+  {
+    "id": "c12-q050",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Why are domestic appliances connected in parallel across the Live and Neutral wires after the distribution box?",
+    "options": [
+      "So every appliance receives full 220 V supply and operates independently via its own switch on the live wire",
+      "To share 220 V equally as 110 V each",
+      "To prevent earthing",
+      "To increase circuit resistance"
+    ],
+    "correctIndex": 0,
+    "explanation": "Parallel mains wiring keeps potential difference uniform at 220 V across all outlets."
+  },
+  {
+    "id": "c12-q051",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Inside a bar magnet, magnetic field lines point from:",
+    "options": [
+      "Do not exist inside",
+      "Middle to edges",
+      "North pole to South pole",
+      "South pole to North pole"
+    ],
+    "correctIndex": 3,
+    "explanation": "Field lines are continuous closed loops, running S -> N inside the magnet body."
+  },
+  {
+    "id": "c12-q052",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If you double the distance from a long straight current-carrying wire, how does the deflection of a compass needle change?",
+    "options": [
+      "Doubles",
+      "Flips 180°",
+      "Decreases because the magnetic field weakens with distance",
+      "Becomes 4 times stronger"
+    ],
+    "correctIndex": 2,
+    "explanation": "Field circles expand and weaken inversely with distance r from the wire."
+  },
+  {
+    "id": "c12-q053",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Reversing the direction of electric current in an electromagnet has no effect on the positions of its North and South poles.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Reversing current in an electromagnet reverses the magnetic field direction, swapping its North and South poles."
+  },
+  {
+    "id": "c12-q054",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If a current-carrying wire is placed PARALLEL to magnetic field lines inside a solenoid, what force acts on it?",
+    "options": [
+      "Maximum upward force",
+      "Zero force",
+      "Force along the wire",
+      "Oscillating force"
+    ],
+    "correctIndex": 1,
+    "explanation": "Since θ = 0°, sin 0° = 0, so no transverse magnetic force acts on the wire."
+  },
+  {
+    "id": "c12-q055",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the main difference between Direct Current (DC) and Alternating Current (AC)?",
+    "options": [
+      "DC flows constantly in one direction, whereas AC periodically reverses its direction",
+      "AC cannot heat resistors",
+      "DC works only in transformers",
+      "DC has higher voltage always"
+    ],
+    "correctIndex": 0,
+    "explanation": "Direct current stays unidirectional; alternating current reverses polarity cyclically."
+  },
+  {
+    "id": "c12-q056",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "A freely suspended bar magnet always aligns itself approximately along the geographic North–South direction.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Earth's geomagnetic field aligns the magnet's North-seeking pole toward geographic North."
+  },
+  {
+    "id": "c12-q057",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which factor does NOT affect the magnetic field strength at the centre of a circular coil?",
+    "options": [
+      "Current flowing through the coil",
+      "Insulation colour of the copper wire",
+      "Radius of the coil",
+      "Number of turns in the coil"
+    ],
+    "correctIndex": 1,
+    "explanation": "B ∝ nI / r; wire coating colour has no effect on magnetic field."
+  },
+  {
+    "id": "c12-q058",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Which rule gives the direction of magnetic field around a straight current-carrying wire?",
+    "options": [
+      "Ohm's Law",
+      "Fleming's Left-Hand Rule",
+      "Maxwell's Right-Hand Thumb Rule",
+      "Snell's Law"
+    ],
+    "correctIndex": 2,
+    "explanation": "Right-Hand Thumb Rule determines circular field direction around straight conductors."
+  },
+  {
+    "id": "c12-q059",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "A horizontal wire carries current North to South inside a vertical downward magnetic field. Using Fleming's Left-Hand Rule, which way is the wire pushed?",
+    "options": [
+      "East",
+      "North",
+      "Upward",
+      "West"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pointing the forefinger vertically downward (magnetic field) and the middle finger South (current), the left thumb points towards East."
+  },
+  {
+    "id": "c12-q060",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Where is the main electricity meter and main fuse placed in a domestic wiring layout?",
+    "options": [
+      "On the incoming supply cable right before the distribution box (with live fuse)",
+      "After all wall sockets",
+      "On the earth wire",
+      "Inside the refrigerator"
+    ],
+    "correctIndex": 0,
+    "explanation": "Power enters through the main fuse -> electricity meter -> distribution box containing individual circuit fuses/MCBs."
+  },
+  {
+    "id": "c12-q061",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the shape of magnetic field lines inside a uniform magnetic field?",
+    "options": [
+      "Diverging curved lines",
+      "Equally spaced parallel straight lines pointing in the same direction",
+      "Intersecting circles",
+      "Spiral lines"
+    ],
+    "correctIndex": 1,
+    "explanation": "Equal spacing and parallel alignment signify identical magnitude and direction everywhere."
+  },
+  {
+    "id": "c12-q062",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "How can you show experimentally that a current-carrying solenoid acts like a bar magnet?",
+    "options": [
+      "Heat it",
+      "Pass water through it",
+      "Suspend it freely with current on; it aligns along North–South and shows attraction/repulsion with a bar magnet",
+      "Measure its mass"
+    ],
+    "correctIndex": 2,
+    "explanation": "A freely suspended current-carrying solenoid sets itself along the Earth's North–South axis just like a bar magnet."
+  },
+  {
+    "id": "c12-q063",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In an electric bell or scrapyard crane, why are electromagnets preferred over permanent magnets?",
+    "options": [
+      "Electromagnets work without electricity",
+      "They never heat up",
+      "They are made of plastic",
+      "Their magnetism can be switched on/off instantly and tuned to lift heavy steel loads then release them"
+    ],
+    "correctIndex": 3,
+    "explanation": "Switchable high magnetic strength lets cranes pick up and drop tons of iron scrap cleanly."
+  },
+  {
+    "id": "c12-q064",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "If a beam of positively charged protons moves horizontally from South to North in a magnetic field directed vertically downward, toward which direction are the protons deflected?",
+    "options": [
+      "Upward",
+      "South",
+      "East",
+      "West"
+    ],
+    "correctIndex": 3,
+    "explanation": "Positive proton motion equals conventional current toward North. Pointing the left forefinger vertically downward (magnetic field) and middle finger North (current), the thumb points towards West."
+  },
+  {
+    "id": "c12-q065",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Touching a faulty appliance whose metallic casing is NOT earthed can cause a severe electric shock if live insulation fails.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Without an earth wire, current takes the path through the human body to ground."
+  },
+  {
+    "id": "c12-q066",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which region around a magnet where its magnetic force can be detected by a compass needle is called?",
+    "options": [
+      "Refractive zone",
+      "Gravitational zone",
+      "Electric potential",
+      "Magnetic field"
+    ],
+    "correctIndex": 3,
+    "explanation": "The space surrounding a magnet in which magnetic force is exerted is its magnetic field."
+  },
+  {
+    "id": "c12-q067",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why must the wire used to wind a solenoid be INSULATED copper wire?",
+    "options": [
+      "To reduce resistance",
+      "To prevent current from short-circuiting directly sideways across adjacent turns instead of circling around every turn",
+      "To stop magnetic fields",
+      "To make it colourful"
+    ],
+    "correctIndex": 1,
+    "explanation": "Enamel/plastic insulation forces current to loop around every helical turn, building cumulative magnetic flux."
+  },
+  {
+    "id": "c12-q068",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If current in a straight horizontal wire flows from West to East, what is the direction of the magnetic field directly ABOVE the wire?",
+    "options": [
+      "East to West",
+      "North to South",
+      "Downward",
+      "South to North"
+    ],
+    "correctIndex": 1,
+    "explanation": "Using the Right-Hand Thumb Rule, hold the wire in your right hand with the thumb pointing East (direction of current); directly above the wire, your fingers curl toward the South (from North to South)."
+  },
+  {
+    "id": "c12-q069",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does increasing the current through a rod suspended in a horseshoe magnet affect its mechanical displacement?",
+    "options": [
+      "Direction reverses",
+      "Displacement decreases",
+      "Rod stops moving",
+      "Displacement increases because magnetic force F is proportional to current I"
+    ],
+    "correctIndex": 3,
+    "explanation": "Greater current increases force F = BIl, swinging the rod farther."
+  },
+  {
+    "id": "c12-q070",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What causes sparking and potential fire when live and neutral wires come into direct contact?",
+    "options": [
+      "Short-circuiting drops resistance abruptly, producing massive current and intense I^2Rt heat",
+      "Frequency drops to 0 Hz",
+      "Voltage drops to 1 V",
+      "Over-earthing"
+    ],
+    "correctIndex": 0,
+    "explanation": "Massive short-circuit current generates sudden intense heat and sparks."
+  },
+  {
+    "id": "c12-q071",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Magnetic field lines start at the North pole and terminate permanently at the South pole without continuing inside the magnet.\nReason (R): Inside a bar magnet, magnetic field lines run from its South pole back to its North pole, forming closed continuous loops.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 3,
+    "explanation": "A is false (field lines never terminate permanently at poles; they always form closed continuous curves). R is true."
+  },
+  {
+    "id": "c12-q072",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What happens to the concentric circular magnetic field lines as you move radially outward from a straight current-carrying wire?",
+    "options": [
+      "They turn into squares",
+      "They get closer together",
+      "They reverse direction",
+      "They spread farther apart, indicating weaker magnetic field"
+    ],
+    "correctIndex": 3,
+    "explanation": "Wider spacing between field circles reflects decreasing magnetic field strength with distance."
+  },
+  {
+    "id": "c12-q073",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Decreasing the number of turns per centimetre in a current-carrying solenoid increases the magnetic field strength inside it.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Magnetic field inside a solenoid is directly proportional to both current and turns per unit length, so fewer turns per centimetre reduces field strength."
+  },
+  {
+    "id": "c12-q074",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "In Fleming's Left-Hand Rule, if the middle finger points vertically upward and the forefinger points toward North, which direction does the thumb point?",
+    "options": [
+      "South",
+      "East",
+      "Downward",
+      "West"
+    ],
+    "correctIndex": 3,
+    "explanation": "With the forefinger pointing North (field) and middle finger pointing vertically upward (current), the left thumb points towards West."
+  },
+  {
+    "id": "c12-q075",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Why should you NEVER connect a microwave, toaster, electric iron, and heater simultaneously into a single 5 A extension socket?",
+    "options": [
+      "Combined current far exceeds the 5 A wire rating, causing overloading and fire hazard",
+      "Earth wire melts",
+      "It lowers electricity bill",
+      "Appliances run faster"
+    ],
+    "correctIndex": 0,
+    "explanation": "Drawing high combined current through thin wiring overheats insulation dangerously."
+  },
+  {
+    "id": "c12-q076",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pole of a compass needle points toward geographic North when kept away from other magnets?",
+    "options": [
+      "Sideways East",
+      "Both poles",
+      "North pole (North-seeking pole)",
+      "South pole"
+    ],
+    "correctIndex": 2,
+    "explanation": "The North-seeking pole points toward geographic North."
+  },
+  {
+    "id": "c12-q077",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does inserting a soft iron rod inside a current-carrying solenoid affect iron nails placed near its end?",
+    "options": [
+      "Iron rod melts",
+      "Far more nails cling strongly because soft iron concentrates magnetic flux and becomes a powerful electromagnet",
+      "Solenoid stops conducting",
+      "Nails fall off"
+    ],
+    "correctIndex": 1,
+    "explanation": "Soft iron magnetises strongly along the solenoid field, amplifying pull."
+  },
+  {
+    "id": "c12-q078",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which rule is also known as Maxwell's Corkscrew Rule?",
+    "options": [
+      "Fleming's Left-Hand Rule",
+      "Snell's Rule",
+      "Right-Hand Thumb Rule",
+      "Ohm's Rule"
+    ],
+    "correctIndex": 2,
+    "explanation": "Advancing a right-handed corkscrew along current turns in the direction of the magnetic field."
+  },
+  {
+    "id": "c12-q079",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Does a neutron moving at high speed perpendicular to a strong magnetic field experience any magnetic force?",
+    "options": [
+      "Yes, upward",
+      "Yes, downward",
+      "Only in vacuum",
+      "No, because a neutron carries zero electric charge (no electric current)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Magnetic fields exert forces only on moving electric charges; neutral neutrons experience zero magnetic deflection."
+  },
+  {
+    "id": "c12-q080",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How is the earth wire actually grounded in residential buildings?",
+    "options": [
+      "Connected to neutral wire inside kettle",
+      "Connected to a thick metal plate buried deep in moist earth near the house",
+      "Left hanging in air",
+      "Connected to wooden roof"
+    ],
+    "correctIndex": 1,
+    "explanation": "A buried copper/metal earthing plate ensures a permanent 0 V reference path."
+  },
+  {
+    "id": "c12-q081",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "If you cut a bar magnet into two equal halves, you obtain one isolated North pole piece and one isolated South pole piece.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Each half immediately becomes a complete dipole magnet with both North and South poles."
+  },
+  {
+    "id": "c12-q082",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which magnetic field is stronger at the centre: a single-turn circular loop of radius 5 cm carrying 2 A, or a 10-turn coil of radius 5 cm carrying 2 A?",
+    "options": [
+      "Single turn",
+      "Zero in both",
+      "10-turn coil (10 times stronger)",
+      "Both equal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Field adds across all 10 turns."
+  },
+  {
+    "id": "c12-q083",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "A student wraps insulated copper wire around a large iron nail and connects it to a 6 V battery. How can she reverse the poles of her nail electromagnet without rewinding the wire?",
+    "options": [
+      "Swap (reverse) the positive and negative battery connections",
+      "Paint the wire",
+      "Dip the nail in water",
+      "Use a bigger nail"
+    ],
+    "correctIndex": 0,
+    "explanation": "Reversing battery polarity reverses current direction, flipping North and South ends."
+  },
+  {
+    "id": "c12-q084",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If a beam of positively charged alpha-particles travels horizontally from South to North inside a magnetic field directed vertically upward, in which direction is the beam deflected?",
+    "options": [
+      "Downward",
+      "West",
+      "East",
+      "South"
+    ],
+    "correctIndex": 2,
+    "explanation": "Positive particle motion = current North (+j); Field = Up (+k). By Fleming's Left-Hand Rule, Forefinger up (+k) and Middle finger North (+j) point the Thumb towards East (+i)."
+  },
+  {
+    "id": "c12-q085",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "What is the role of an electric fuse in domestic circuits, and why can a thick copper wire NOT replace a fuse wire?",
+    "options": [
+      "Copper has high melting point and low resistance, so it will NOT melt during an overcurrent and will let appliances catch fire",
+      "Copper turns green",
+      "Copper has higher resistance",
+      "Copper is magnetic"
+    ],
+    "correctIndex": 0,
+    "explanation": "A fuse must melt reliably above rated current; thick copper defeats the safety cut-off."
+  },
+  {
+    "id": "c12-q086",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a magnetic compass is moved from the centre of a bar magnet toward one of its poles, its deflection/alignment force:",
+    "options": [
+      "Disappears",
+      "Weakens",
+      "Increases strongly near the poles",
+      "Flips sideways"
+    ],
+    "correctIndex": 2,
+    "explanation": "Magnetic field intensity peaks right at the poles of a magnet."
+  },
+  {
+    "id": "c12-q087",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Where is the magnetic field around a current-carrying circular wire loop strongest?",
+    "options": [
+      "Far outside the loop",
+      "Nowhere",
+      "Only at 10 m away",
+      "Inside the loop, particularly close to the wire and along the central axis"
+    ],
+    "correctIndex": 3,
+    "explanation": "All segments of the loop contribute fields pointing in the same direction inside the loop."
+  },
+  {
+    "id": "c12-q088",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "If a vertical wire carries current downward, where does the magnetic field point at a location directly EAST of the wire?",
+    "options": [
+      "Upward",
+      "North",
+      "East",
+      "South"
+    ],
+    "correctIndex": 3,
+    "explanation": "By the Right-Hand Thumb Rule, pointing your right thumb downward makes your fingers curl clockwise when viewed from above, pointing South at the East side of the wire."
+  },
+  {
+    "id": "c12-q089",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "In Fleming's Left-Hand Rule, the three fingers are held mutually perpendicular (90° to each other).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Force, Field, and Current are mutually orthogonal in the standard motor effect geometry."
+  },
+  {
+    "id": "c12-q090",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does a switch control an electric bulb safely in a domestic circuit?",
+    "options": [
+      "Always placed on the neutral wire",
+      "Always placed on the live wire so turning it OFF disconnects the bulb from the 220 V live supply",
+      "Placed on the earth wire",
+      "Connected in parallel"
+    ],
+    "correctIndex": 1,
+    "explanation": "Switching off the live wire ensures the bulb holder is at 0 V when changing a bulb."
+  },
+  {
+    "id": "c12-q091",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which materials are strongly attracted by a magnet (ferromagnetic)?",
+    "options": [
+      "Iron, Nickel, and Cobalt",
+      "Copper, Plastic, Glass",
+      "Wood, Aluminium, Gold",
+      "Silver, Zinc, Sulphur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Iron, nickel, cobalt, and their alloys experience strong magnetic attraction."
+  },
+  {
+    "id": "c12-q092",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What happens when a bar magnet's North pole is brought near the end of a solenoid whose current flows clockwise when viewed from that end?",
+    "options": [
+      "Solenoid spins indefinitely",
+      "Attraction, because clockwise current makes that end act as a South pole",
+      "No force",
+      "Repulsion"
+    ],
+    "correctIndex": 1,
+    "explanation": "Clockwise end acts as South pole, attracting the approaching North pole."
+  },
+  {
+    "id": "c12-q093",
+    "chapterId": 12,
+    "topic": "Right-Hand Thumb Rule & Electromagnets",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What does Oersted's compass experiment prove?",
+    "options": [
+      "Copper is a permanent magnet",
+      "Light bends near magnets",
+      "Magnets conduct electricity",
+      "An electric current flowing through a conductor creates a magnetic field around it"
+    ],
+    "correctIndex": 3,
+    "explanation": "Moving electric charges generate magnetic fields."
+  },
+  {
+    "id": "c12-q094",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does using a stronger horseshoe magnet in Activity 12.7 push the current-carrying aluminium rod farther?",
+    "options": [
+      "Current reverses",
+      "Rod becomes lighter",
+      "Magnetic force F is directly proportional to magnetic field strength B",
+      "Air pressure drops"
+    ],
+    "correctIndex": 2,
+    "explanation": "Stronger magnetic field B exerts greater force on the same current."
+  },
+  {
+    "id": "c12-q095",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which fault occurs if a bare live wire accidentally touches the metal casing of a washing machine?",
+    "options": [
+      "Overloading from bulbs",
+      "DC conversion",
+      "Earthing fault—leakage current flows safely through the green earth wire to ground and blows the fuse",
+      "Short circuit between live and neutral"
+    ],
+    "correctIndex": 2,
+    "explanation": "Proper earthing channels casing fault current safely to earth instead of through a user."
+  },
+  {
+    "id": "c12-q096",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "In a uniform magnetic field, the field strength and direction are identical at every point inside that region.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Inside a long solenoid, parallel equidistant lines indicate a uniform magnetic field."
+  },
+  {
+    "id": "c12-q097",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "List two key differences between a bar magnet and a current-carrying solenoid.",
+    "options": [
+      "Bar magnet has fixed strength and poles; solenoid's strength and polarity can be varied/switched off via current",
+      "Bar magnet needs electricity",
+      "Bar magnet is temporary; solenoid is permanent",
+      "Solenoid has no poles"
+    ],
+    "correctIndex": 0,
+    "explanation": "Solenoids offer controllable strength and switchable polarity, unlike fixed permanent bar magnets."
+  },
+  {
+    "id": "c12-q098",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If an electron beam travels vertically downward inside a magnetic field directed from West to East, which way is the electron beam deflected?",
+    "options": [
+      "Downward",
+      "North",
+      "West",
+      "South"
+    ],
+    "correctIndex": 1,
+    "explanation": "Downward electrons produce upward conventional current. By Fleming's Left-Hand Rule, pointing the forefinger East (magnetic field) and middle finger upward (current) directs the thumb towards North."
+  },
+  {
+    "id": "c12-q099",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the period (time for one complete cycle) of India's 50 Hz AC mains supply?",
+    "options": [
+      "50 s",
+      "0.5 s",
+      "0.01 s",
+      "0.02 s (20 milliseconds)"
+    ],
+    "correctIndex": 3,
+    "explanation": "T = 1 / f = 1 / 50 = 0.02 s (reversing every half-cycle = 0.01 s)."
+  },
+  {
+    "id": "c12-q100",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which end of a compass needle is usually painted red to help navigation?",
+    "options": [
+      "Middle pivot",
+      "Glass cover",
+      "North-seeking pole",
+      "South pole"
+    ],
+    "correctIndex": 2,
+    "explanation": "Compass needles mark the North-seeking pole distinctively (often red) for orientation."
+  },
+  {
+    "id": "c12-q101",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which way should current flow in a solenoid if you want its right-hand end (when viewed head-on) to become a South pole?",
+    "options": [
+      "Clockwise when viewed from that right-hand end",
+      "Zero current",
+      "Alternating only",
+      "Anticlockwise"
+    ],
+    "correctIndex": 0,
+    "explanation": "Clockwise circular current creates a South magnetic pole face."
+  },
+  {
+    "id": "c12-q102",
+    "chapterId": 12,
+    "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "In Fleming's Left-Hand Rule, the forefinger always points in the direction of electric current.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Forefinger = Magnetic Field; Middle finger = Current; Thumb = Force/Motion."
+  },
+  {
+    "id": "c12-q103",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "Why do 3-pin power plugs for heavy appliances like geysers have a thicker, longer top pin?",
+    "options": [
+      "To supply extra voltage",
+      "The longer top Earth pin connects to ground BEFORE the live/neutral pins make contact, protecting the user immediately",
+      "To hold heavier cables",
+      "For decoration"
+    ],
+    "correctIndex": 1,
+    "explanation": "Longer earth pin ensures safety grounding precedes energising; thicker pin prevents accidental insertion into live/neutral holes."
+  },
+  {
+    "id": "c12-q104",
+    "chapterId": 12,
+    "topic": "Magnetic Field & Field Lines",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If magnetic field lines are drawn around two unlike poles (North facing South) placed close together, how do the lines run in the gap between them?",
+    "options": [
+      "Run almost straight across from the North pole directly into the facing South pole",
+      "Curve away from each other",
+      "Cancel to zero everywhere",
+      "Form squares"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unlike poles attract, with dense field lines bridging from North to South."
+  },
+  {
+    "id": "c12-q105",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE SQP Pattern",
+    "isImportant": true,
+    "question": "Identify two distinct causes of overloading in household circuits and name two protective devices used against them.",
+    "options": [
+      "Causes: too many high-power appliances on one socket & accidental supply voltage surge; Devices: Fuse & MCB",
+      "Causes: DC battery; Devices: Rheostat",
+      "Causes: low voltage & LED bulbs; Devices: Voltmeter & Ammeter",
+      "Causes: earthing & plastic switches; Devices: Compass & Solenoid"
+    ],
+    "correctIndex": 0,
+    "explanation": "Connecting excessive loads or insulation breakdown causes overcurrent, safely interrupted by correctly rated fuses or MCBs."
+  }
+]

@@ -1,0 +1,626 @@
+[
+  {
+    "id": "osw-c01-1",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "category": "Case-Based",
+    "marks": 4,
+    "difficulty": "hard",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE SQP Pattern",
+    "casePassage": "A student takes 2 g of pale green ferrous sulphate crystals in a dry boiling tube and heats it over a Bunsen flame. She notices the crystals first lose water to become dirty white and then turn reddish-brown while a pungent gas smelling like burning sulphur escapes.",
+    "question": "Write the balanced chemical equation for the thermal decomposition of anhydrous ferrous sulphate and identify the two gases evolved.",
+    "options": [
+      "FeSO4(s) -> Fe2O3(s) + H2S(g); gas is H2S",
+      "2FeSO4(s) -> Fe2O3(s) + SO2(g) + SO3(g); gases are SO2 and SO3",
+      "2FeSO4(s) -> 2Fe(s) + 2SO2(g) + 2O2(g); gases are SO2 and O2",
+      "FeSO4(s) -> FeO(s) + SO3(g); gas is SO3 only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hydrated FeSO4·7H2O loses water first, then decomposes thermally into reddish-brown ferric oxide (Fe2O3) and acidic gases SO2 and SO3.",
+    "markingSchemePoints": [
+      "1 mark: Identify loss of 7H2O turning pale green crystals dirty white first.",
+      "1.5 marks: Balanced equation 2FeSO4(s) --Heat--> Fe2O3(s) + SO2(g) + SO3(g).",
+      "1.5 marks: Name reddish-brown solid (Fe2O3) and both pungent gases (SO2 and SO3)."
+    ]
+  },
+  {
+    "id": "osw-c01-2",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "category": "Important 3-Mark",
+    "marks": 3,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE Board Pattern",
+    "question": "In the reaction MnO2 + 4HCl -> MnCl2 + 2H2O + Cl2: (a) Name the substance oxidised, (b) Name the substance reduced, (c) Identify the oxidising agent and reducing agent.",
+    "options": [
+      "Oxidised: MnO2; Reduced: HCl; Oxidising agent: HCl; Reducing agent: MnO2",
+      "Oxidised: HCl; Reduced: MnO2; Oxidising agent: MnO2; Reducing agent: HCl",
+      "Oxidised: Cl2; Reduced: H2O; Oxidising agent: MnCl2; Reducing agent: H2O",
+      "Oxidised: H2O; Reduced: MnCl2; Oxidising agent: Cl2; Reducing agent: MnO2"
+    ],
+    "correctIndex": 1,
+    "explanation": "HCl loses hydrogen to form Cl2 (oxidised -> acts as reducing agent). MnO2 loses oxygen to form MnCl2 (reduced -> acts as oxidising agent).",
+    "markingSchemePoints": [
+      "1 mark: Substance oxidised = HCl (loss of hydrogen to Cl2).",
+      "1 mark: Substance reduced = MnO2 (loss of oxygen to MnCl2).",
+      "1 mark: Oxidising agent = MnO2; Reducing agent = HCl."
+    ]
+  },
+  {
+    "id": "osw-c02-1",
+    "chapterId": 2,
+    "topic": "pH Scale & Everyday Importance",
+    "category": "Source-Based",
+    "marks": 4,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE SQP Pattern",
+    "casePassage": "Soil testing across four farm plots showed pH values: Plot P = 4.5, Plot Q = 7.0, Plot R = 8.9, Plot S = 5.2. Most cereal crops grow best when soil pH is close to neutral (6.5–7.2).",
+    "question": "Which plots require treatment with quicklime/slaked lime, and which plot might benefit from adding organic compost (manure that releases mild organic acids)?",
+    "options": [
+      "Only Plot Q needs lime",
+      "Plots P and S need quicklime (acidic); Plot R needs organic compost (alkaline)",
+      "Plot R needs quicklime; Plots P and S need organic compost",
+      "All plots need hydrochloric acid"
+    ],
+    "correctIndex": 1,
+    "explanation": "Acidic soils (P = 4.5, S = 5.2) are neutralised with basic CaO/Ca(OH)2/CaCO3; overly alkaline soil (R = 8.9) is lowered toward neutral using acidic organic compost.",
+    "markingSchemePoints": [
+      "1.5 marks: Identify Plots P (4.5) and S (5.2) as acidic needing basic lime/chalk.",
+      "1.5 marks: Identify Plot R (8.9) as basic needing acidic organic matter/manure.",
+      "1 mark: Explain Plot Q (7.0) is already optimal."
+    ]
+  },
+  {
+    "id": "osw-c02-2",
+    "chapterId": 2,
+    "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+    "category": "Important 5-Mark",
+    "marks": 5,
+    "difficulty": "hard",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE Board Pattern",
+    "question": "A compound 'X' of sodium is used in antacids and baking powder. On heating, 'X' yields 'Y' which on recrystallisation gives 'Z', a salt used to remove permanent hardness of water. Identify X, Y, Z and write all balanced equations.",
+    "options": [
+      "X = CaOCl2, Y = CaCO3, Z = CaSO4·2H2O",
+      "X = NaCl, Y = NaOH, Z = Na2CO3",
+      "X = NaHCO3, Y = Na2CO3, Z = Na2CO3·10H2O",
+      "X = Na2CO3, Y = NaHCO3, Z = NaOH"
+    ],
+    "correctIndex": 2,
+    "explanation": "2NaHCO3(X) --heat--> Na2CO3(Y) + H2O + CO2; Na2CO3 + 10H2O -> Na2CO3·10H2O (Z, washing soda).",
+    "markingSchemePoints": [
+      "1.5 marks: Identify X = NaHCO3 (baking soda), Y = Na2CO3 (soda ash), Z = Na2CO3·10H2O (washing soda).",
+      "2 marks: Write both balanced equations (thermal decomposition + hydration).",
+      "1.5 marks: State uses (antacid/baking; glass/soap/water softening)."
+    ]
+  },
+  {
+    "id": "osw-c03-1",
+    "chapterId": 3,
+    "topic": "Metallurgy, Extraction & Corrosion Prevention",
+    "category": "HOTS",
+    "marks": 3,
+    "difficulty": "hard",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE HOTS",
+    "question": "An ore on treatment with dilute HCl produces brisk effervescence of a colourless odourless gas that turns lime water milky. What steps are required to obtain the free metal from this concentrated ore if the metal is Zinc?",
+    "options": [
+      "Roasting in excess air followed by electrolysis of molten chloride",
+      "Calcination (ZnCO3 -> ZnO + CO2) followed by carbon reduction (ZnO + C -> Zn + CO) and electrolytic refining",
+      "Direct heating alone without carbon",
+      "Dissolving in aqua regia"
+    ],
+    "correctIndex": 1,
+    "explanation": "Effervescence with HCl turning lime water milky confirms a carbonate ore (calamine, ZnCO3), requiring calcination then carbon reduction.",
+    "markingSchemePoints": [
+      "1 mark: Deduce carbonate ore (ZnCO3) from CO2 evolution.",
+      "1 mark: Calcination equation ZnCO3 --limited air, heat--> ZnO + CO2.",
+      "1 mark: Reduction equation ZnO + C --heat--> Zn + CO."
+    ]
+  },
+  {
+    "id": "osw-c03-2",
+    "chapterId": 3,
+    "topic": "Chemical Properties & Amphoteric Oxides",
+    "category": "Important 2-Mark",
+    "marks": 2,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE Board Pattern",
+    "question": "Write balanced equations showing the amphoteric behaviour of aluminium oxide (Al2O3) with an acid and a base.",
+    "options": [
+      "Al2O3 + 6HCl -> 2AlCl3 + 3H2O and Al2O3 + 2NaOH -> 2NaAlO2 + H2O",
+      "Al2O3 + 2H2O -> 2Al(OH)3",
+      "2Al + 3O2 -> Al2O3",
+      "Al2O3 + HCl -> AlCl + H2 and Al2O3 + NaOH -> NaAl + O2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Al2O3 reacts with HCl to form aluminium chloride + water and with NaOH to form sodium aluminate + water.",
+    "markingSchemePoints": [
+      "1 mark: Al2O3 + 6HCl -> 2AlCl3 + 3H2O.",
+      "1 mark: Al2O3 + 2NaOH -> 2NaAlO2 + H2O."
+    ]
+  },
+  {
+    "id": "osw-c04-1",
+    "chapterId": 4,
+    "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+    "category": "Important 5-Mark",
+    "marks": 5,
+    "difficulty": "hard",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE Board Pattern",
+    "question": "An organic acid 'A' (C2H4O2) reacts with absolute alcohol 'B' (C2H6O) in the presence of concentrated H2SO4 to form a sweet-smelling compound 'C'. When 'C' is heated with NaOH, it gives back 'B' and a salt 'D'. Identify A, B, C, D and name both reactions.",
+    "options": [
+      "A=Ethanoic acid, B=Ethanol, C=Ethyl ethanoate, D=Sodium ethanoate; Esterification and Saponification",
+      "A=Ethanol, B=Ethanoic acid, C=Ethene, D=Sodium ethoxide; Dehydration",
+      "A=Methanoic acid, B=Methanol, C=Methyl methanoate, D=Sodium formate; Oxidation and Reduction",
+      "A=Propanoic acid, B=Ethanol, C=Propyl ethanoate, D=Sodium chloride; Neutralisation"
+    ],
+    "correctIndex": 0,
+    "explanation": "CH3COOH(A) + C2H5OH(B) --conc. H2SO4--> CH3COOC2H5(C) + H2O (Esterification); CH3COOC2H5 + NaOH -> C2H5OH(B) + CH3COONa(D) (Saponification).",
+    "markingSchemePoints": [
+      "2 marks: Correctly identify A, B, C, D.",
+      "2 marks: Balanced equations for esterification and saponification.",
+      "1 mark: Name both reactions accurately."
+    ]
+  },
+  {
+    "id": "osw-c04-2",
+    "chapterId": 4,
+    "topic": "Soaps, Detergents & Micelle Action",
+    "category": "Case-Based",
+    "marks": 4,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE SQP Pattern",
+    "casePassage": "Riya washes clothes at her grandmother's village using well water and finds that soap forms white curdy flakes on fabric instead of rich foam. When she switches to a synthetic detergent, clothes clean easily with ample lather.",
+    "question": "Why did soap fail in the well water while detergent succeeded? Explain chemically.",
+    "options": [
+      "Well water is hard (contains Ca2+/Mg2+) forming insoluble scum with soap; detergents are sulphonate/ammonium salts that stay soluble",
+      "Detergents contain hydrochloric acid that melts cloth",
+      "Well water is too hot for soap",
+      "Soap only works in distilled cold ice"
+    ],
+    "correctIndex": 0,
+    "explanation": "Calcium and magnesium ions precipitate long-chain carboxylate soaps as insoluble scum, whereas detergent ions remain soluble.",
+    "markingSchemePoints": [
+      "1.5 marks: Identify well water as hard water containing Ca2+ and Mg2+ ions.",
+      "1.5 marks: Soap reacts with Ca2+/Mg2+ to form insoluble white scum.",
+      "1 mark: Detergents (sulphonate/ammonium salts) do not form insoluble precipitates in hard water."
+    ]
+  },
+  {
+    "id": "osw-c05-1",
+    "chapterId": 5,
+    "topic": "Transportation in Humans & Plants",
+    "category": "Case-Based",
+    "marks": 4,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE SQP Pattern",
+    "casePassage": "During a biology laboratory study of a mammalian heart model, students observe that the left ventricle has a noticeably thicker muscular wall than the right ventricle, and that a muscular septum completely separates the left and right chambers.",
+    "question": "Why is the left ventricular wall thicker than the right ventricular wall, and why is complete separation of oxygenated and deoxygenated blood vital for humans?",
+    "options": [
+      "Left ventricle receives blood from the vena cava directly; single circulation suffices for mammals",
+      "Right ventricle pumps blood to the brain at higher pressure; mixing blood lowers metabolic rate",
+      "Left ventricle pumps oxygenated blood at high pressure to the entire body (vs nearby lungs from right ventricle); strict separation maximises O2 delivery for constant body temperature in warm-blooded mammals",
+      "Left ventricle stores lymph while right ventricle digests fats; partial mixing cools body tissues"
+    ],
+    "correctIndex": 2,
+    "explanation": "Systemic circulation through the aorta reaches distant organs under high pressure, requiring a thick muscular left ventricle, while complete double circulation prevents O2/CO2 mixing to sustain high energy demands in warm-blooded birds and mammals.",
+    "markingSchemePoints": [
+      "1.5 marks: Left ventricle pumps blood throughout the systemic circulation at high pressure, whereas right ventricle pumps only to adjacent lungs.",
+      "1.5 marks: Complete septum prevents mixing of oxygenated and deoxygenated blood.",
+      "1 mark: Warm-blooded mammals and birds require continuously high oxygen supply to maintain constant body temperature."
+    ]
+  },
+  {
+    "id": "osw-c05-2",
+    "chapterId": 5,
+    "topic": "Excretion in Humans & Plants",
+    "category": "Important 3-Mark",
+    "marks": 3,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE Board Pattern",
+    "question": "Trace the three key steps of urine formation in a nephron and list two substances selectively reabsorbed.",
+    "options": [
+      "Glomerular filtration (Bowman's capsule) -> Tubular selective reabsorption (glucose, amino acids, salts, water) -> Urine collection into ureter",
+      "Digestion -> Peristalsis -> Transpiration",
+      "Alveolar diffusion -> Bile emulsification -> Sweat excretion",
+      "Filtration in bladder -> Reabsorption in urethra"
+    ],
+    "correctIndex": 0,
+    "explanation": "Blood filters under pressure at glomerulus into Bowman's capsule; useful glucose, amino acids, salts, and regulated water are reabsorbed along the tubule.",
+    "markingSchemePoints": [
+      "1 mark: Glomerular filtration at Bowman's capsule.",
+      "1 mark: Selective reabsorption of glucose, amino acids, salts, and water.",
+      "1 mark: Collection into collecting duct -> ureter -> bladder."
+    ]
+  },
+  {
+    "id": "osw-c06-1",
+    "chapterId": 6,
+    "topic": "Human Endocrine Glands & Hormones",
+    "category": "Source-Based",
+    "marks": 4,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE SQP Pattern",
+    "casePassage": "During a medical camp in a Himalayan valley, doctors found several villagers with visibly swollen necks and fatigue, while in an urban clinic another patient showed persistently high blood sugar levels.",
+    "question": "Identify the two conditions, the deficient hormones, and the respective endocrine glands involved.",
+    "options": [
+      "Swollen neck: Goitre (thyroxine deficiency, thyroid gland, lacks iodine); High sugar: Diabetes (insulin deficiency, pancreas)",
+      "Both caused by growth hormone excess",
+      "Swollen neck: Diabetes (pancreas); High sugar: Adrenaline surge",
+      "Swollen neck: Dwarfism (pituitary); High sugar: Goitre (adrenal)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Iodine-deficient mountain diets impair thyroxine synthesis causing goitre; insufficient pancreatic insulin causes diabetes mellitus.",
+    "markingSchemePoints": [
+      "2 marks: Goitre -> Thyroxine deficiency from Thyroid (due to lack of dietary iodine).",
+      "2 marks: Diabetes -> Insulin deficiency from Pancreas."
+    ]
+  },
+  {
+    "id": "osw-c06-2",
+    "chapterId": 6,
+    "topic": "Neurons, Synapse & Reflex Arc",
+    "category": "Important 2-Mark",
+    "marks": 2,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE Board Pattern",
+    "question": "Explain why reflex arcs evolved as spinal cord pathways rather than relying on conscious brain thinking.",
+    "options": [
+      "Spinal cord produces adrenaline directly",
+      "Thinking in the brain requires complex neural processing that is slower, whereas spinal reflex arcs give instant protective withdrawal from danger",
+      "The brain is disconnected from skin receptors",
+      "Muscles only work at night"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rapid spinal routing prevents burns or mechanical damage while still forwarding awareness to the brain.",
+    "markingSchemePoints": [
+      "1 mark: Conscious thinking involves complex multi-neuron networks and takes longer.",
+      "1 mark: Spinal reflex arcs give instant automatic protection before injury worsens."
+    ]
+  },
+  {
+    "id": "osw-c07-1",
+    "chapterId": 7,
+    "topic": "Sexual Reproduction in Flowering Plants",
+    "category": "Important 3-Mark",
+    "marks": 3,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE Board Pattern",
+    "question": "Trace post-pollination events in a flowering plant from pollen landing on the stigma up to seed and fruit formation.",
+    "options": [
+      "Spores blow off and form zygote on leaves",
+      "Petals turn into seeds directly without pollen tube",
+      "Anther grows into fruit while stigma becomes root",
+      "Pollen germinates -> pollen tube grows down style to ovule -> male gamete fuses with egg (zygote) -> zygote forms embryo, ovule becomes seed, ovary becomes fruit"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pollen tube carries male germ cell to the embryo sac inside the ovule; fertilisation initiates embryo, seed, and fruit development.",
+    "markingSchemePoints": [
+      "1 mark: Germination of pollen tube through style toward ovule.",
+      "1 mark: Fertilisation (fusion of male & female germ cells) forming zygote -> embryo.",
+      "1 mark: Ovule -> seed; Ovary -> fruit."
+    ]
+  },
+  {
+    "id": "osw-c07-2",
+    "chapterId": 7,
+    "topic": "Reproductive Health & Contraception",
+    "category": "Important 2-Mark",
+    "marks": 2,
+    "difficulty": "easy",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE Board Pattern",
+    "question": "Compare surgical contraceptive methods in males and females and explain why they do not stop hormone production.",
+    "options": [
+      "Both are temporary oral pills",
+      "Vasectomy blocks vas deferens; Tubectomy blocks fallopian tubes; testes and ovaries stay intact so hormones continue normally",
+      "Both remove testes and ovaries permanently",
+      "Vasectomy blocks urethra; Tubectomy removes uterus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Surgical ligation only blocks gamete transport ducts, leaving endocrine functions of gonads untouched.",
+    "markingSchemePoints": [
+      "1 mark: Name vasectomy (blocking vas deferens) and tubectomy (blocking oviducts).",
+      "1 mark: Explain endocrine glands (testes/ovaries) remain functional."
+    ]
+  },
+  {
+    "id": "osw-c08-1",
+    "chapterId": 8,
+    "topic": "Dihybrid Cross & Independent Assortment",
+    "category": "Important 5-Mark",
+    "marks": 5,
+    "difficulty": "hard",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE Board Pattern",
+    "question": "Cross pure-breeding Round Yellow (RRYY) pea plants with Wrinkled Green (rryy) pea plants. State F1 phenotype/genotype, F2 phenotypic ratio, and what the recombinant phenotypes prove.",
+    "options": [
+      "F1: all Wrinkled Green; F2 ratio: 1:2:1; proves linkage",
+      "F1: all Round Green; F2 ratio: 9:7",
+      "F1: 50% Round, 50% Wrinkled; F2 ratio: 3:1; proves blending",
+      "F1: all Round Yellow (RrYy); F2 ratio: 9:3:3:1; recombinants (Round Green & Wrinkled Yellow) prove independent assortment of traits"
+    ],
+    "correctIndex": 3,
+    "explanation": "9 Round Yellow : 3 Round Green : 3 Wrinkled Yellow : 1 Wrinkled Green proves seed shape and seed colour assort independently.",
+    "markingSchemePoints": [
+      "1 mark: Parental gametes RY and ry; F1 = RrYy (Round Yellow).",
+      "2 marks: Four F1 gametes (RY, Ry, rY, ry) and F2 phenotypic ratio 9:3:3:1.",
+      "2 marks: Identify Round Green & Wrinkled Yellow recombinants proving Law of Independent Assortment."
+    ]
+  },
+  {
+    "id": "osw-c08-2",
+    "chapterId": 8,
+    "topic": "Sex Determination in Humans & Organisms",
+    "category": "HOTS",
+    "marks": 3,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE HOTS",
+    "question": "Explain with a genetic cross why the father's gamete—and never the mother's—determines the sex of a human child.",
+    "options": [
+      "Sex is set by ambient weather",
+      "Mother produces X and Y eggs equally",
+      "Father contributes 46 chromosomes",
+      "Mother (XX) produces only X-bearing ova; Father (XY) produces 50% X-sperm (giving XX girl) and 50% Y-sperm (giving XY boy)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Every child gets X from mother; X or Y from father decides XX vs XY with equal 50% probability.",
+    "markingSchemePoints": [
+      "1 mark: State female XX and male XY chromosomes.",
+      "1 mark: Show gametes (X) vs (X, Y).",
+      "1 mark: Show 50% XX (girl) and 50% XY (boy) outcomes."
+    ]
+  },
+  {
+    "id": "osw-c09-1",
+    "chapterId": 9,
+    "topic": "Lens Formula, Magnification & Power of a Lens",
+    "category": "Important 5-Mark",
+    "marks": 5,
+    "difficulty": "hard",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE Board Pattern",
+    "question": "An object 4 cm high is placed 30 cm in front of a convex lens of focal length 20 cm. Find (a) position of image, (b) magnification, (c) height & nature of image, and (d) power of the lens.",
+    "options": [
+      "v = -60 cm, m = +2, h' = +8 cm (virtual), P = +5 D",
+      "v = +12 cm, m = -0.4, h' = -1.6 cm, P = -5 D",
+      "v = +30 cm, m = -1, h' = -4 cm, P = +2 D",
+      "v = +60 cm, m = -2, h' = -8 cm (real, inverted, enlarged), P = +5 D"
+    ],
+    "correctIndex": 3,
+    "explanation": "1/v = 1/20 + 1/(-30) = 1/60 -> v = +60 cm; m = v/u = 60/(-30) = -2; h' = -8 cm; P = 100/20 = +5 D.",
+    "markingSchemePoints": [
+      "2 marks: Correct sign convention (u=-30, f=+20) and v = +60 cm.",
+      "2 marks: m = -2, h' = -8 cm, real and inverted.",
+      "1 mark: Power P = 1/0.20 m = +5.0 D."
+    ]
+  },
+  {
+    "id": "osw-c09-2",
+    "chapterId": 9,
+    "topic": "Refraction, Snell's Law & Refractive Index",
+    "category": "Case-Based",
+    "marks": 4,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE SQP Pattern",
+    "casePassage": "Light passes from air into three transparent liquids X (n=1.33), Y (n=1.47), and Z (n=1.65) at the same angle of incidence 45°.",
+    "question": "In which liquid is the angle of refraction smallest (maximum bending toward normal), and in which liquid does light travel fastest?",
+    "options": [
+      "Fastest speed in Y",
+      "Equal angles and speeds in all three",
+      "Smallest angle in X; fastest speed in Z",
+      "Smallest angle of refraction (max bending) in Z (n=1.65); fastest speed in X (n=1.33)"
+    ],
+    "correctIndex": 3,
+    "explanation": "By Snell's law sin r = sin i / n: highest n (1.65) gives smallest r; lowest n (1.33) gives highest speed v = c/n.",
+    "markingSchemePoints": [
+      "2 marks: Identify Z (n=1.65) for smallest angle r and greatest bending toward normal.",
+      "2 marks: Identify X (n=1.33) for maximum light speed via v = c/n."
+    ]
+  },
+  {
+    "id": "osw-c10-1",
+    "chapterId": 10,
+    "topic": "Defects of Vision & Corrections",
+    "category": "HOTS",
+    "marks": 3,
+    "difficulty": "hard",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE HOTS",
+    "question": "A person cannot clearly read text held closer than 50 cm and also cannot see street signs beyond 2.5 m clearly. Name the defect, specify the spectacle lens design, and compute the powers of both segments.",
+    "options": [
+      "Presbyopia (both myopia & hypermetropia); bifocal lens: upper concave -0.4 D (distance), lower convex +2.0 D (near reading at 25 cm)",
+      "Hypermetropia only; -0.4 D convex",
+      "Myopia only; +2.0 D concave",
+      "Cataract only; plain glass 0 D"
+    ],
+    "correctIndex": 0,
+    "explanation": "Distance: v=-2.5 m, u=-∞ -> P = -1/2.5 = -0.4 D. Near: u=-0.25 m, v=-0.50 m -> P = 1/(-0.5) - 1/(-0.25) = -2 + 4 = +2.0 D.",
+    "markingSchemePoints": [
+      "1 mark: Identify presbyopia / dual defect needing bifocals.",
+      "1 mark: Calculate upper distance concave power = -0.4 D.",
+      "1 mark: Calculate lower reading convex power = +2.0 D."
+    ]
+  },
+  {
+    "id": "osw-c10-2",
+    "chapterId": 10,
+    "topic": "Scattering of Light & Tyndall Effect",
+    "category": "Important 2-Mark",
+    "marks": 2,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE Board Pattern",
+    "question": "Explain why the sky appears dark to astronauts in space while appearing blue from Earth's surface.",
+    "options": [
+      "Astronaut helmets block blue light",
+      "Space reflects black paint from stars",
+      "Oceans reflect blue only up to 5 km",
+      "Space lacks atmospheric particles to scatter sunlight, whereas Earth's fine air molecules scatter short blue wavelengths strongly"
+    ],
+    "correctIndex": 3,
+    "explanation": "No atmosphere in space = zero Rayleigh scattering = dark sky.",
+    "markingSchemePoints": [
+      "1 mark: Atmospheric molecules scatter shorter blue light strongly on Earth.",
+      "1 mark: No atmosphere in space means no scattering, so sky appears dark."
+    ]
+  },
+  {
+    "id": "osw-c11-1",
+    "chapterId": 11,
+    "topic": "Series & Parallel Combinations of Resistors",
+    "category": "Important 5-Mark",
+    "marks": 5,
+    "difficulty": "hard",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE Board Pattern",
+    "question": "A 4 Ω resistor is connected in series with a parallel combination of 6 Ω and 12 Ω resistors across a 16 V battery. Find: (a) equivalent resistance, (b) total current, (c) voltage across the 4 Ω resistor, and (d) current through the 6 Ω resistor.",
+    "options": [
+      "(a) 6 Ω, (b) 2.67 A, (c) 10 V, (d) 2 A",
+      "(a) 22 Ω, (b) 0.73 A, (c) 2.9 V, (d) 0.5 A",
+      "(a) 8 Ω, (b) 2 A, (c) 8 V, (d) 1.33 A",
+      "(a) 8 Ω, (b) 2 A, (c) 4 V, (d) 0.67 A"
+    ],
+    "correctIndex": 2,
+    "explanation": "6||12 = 4 Ω; R_eq = 4 + 4 = 8 Ω. I_total = 16/8 = 2 A. V_4 = 2×4 = 8 V. Remaining V across parallel = 8 V -> I_6 = 8/6 = 1.33 A.",
+    "markingSchemePoints": [
+      "1.5 marks: Rp = 4 Ω, R_eq = 8 Ω.",
+      "1 mark: I = 16/8 = 2 A.",
+      "1 mark: V across 4 Ω = 8 V.",
+      "1.5 marks: V across parallel = 8 V, I_6 = 8/6 = 1.33 A."
+    ]
+  },
+  {
+    "id": "osw-c11-2",
+    "chapterId": 11,
+    "topic": "Electric Power & Commercial Energy (kWh)",
+    "category": "Case-Based",
+    "marks": 4,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE SQP Pattern",
+    "casePassage": "A household runs two 40 W fans for 10 hours/day, four 10 W LED bulbs for 5 hours/day, and one 1500 W iron for 0.5 hours/day during the month of April (30 days).",
+    "question": "Calculate the total electricity bill for April if energy costs Rs 6 per kWh unit.",
+    "options": [
+      "Total energy = 17.5 kWh; Bill = Rs 105",
+      "Total energy = 30 kWh; Bill = Rs 180",
+      "Total energy = 52.5 kWh; Bill = Rs 315",
+      "Total energy = 105 kWh; Bill = Rs 630"
+    ],
+    "correctIndex": 2,
+    "explanation": "Daily Wh: Fans (2×40×10=800) + LEDs (4×10×5=200) + Iron (1500×0.5=750) = 1750 Wh = 1.75 kWh/day. For 30 days: 52.5 kWh × Rs 6 = Rs 315.",
+    "markingSchemePoints": [
+      "2 marks: Compute daily Wh for each appliance (800 + 200 + 750 = 1750 Wh = 1.75 kWh).",
+      "1 mark: Monthly consumption = 1.75 × 30 = 52.5 kWh.",
+      "1 mark: Total bill = 52.5 × 6 = Rs 315."
+    ]
+  },
+  {
+    "id": "osw-c12-1",
+    "chapterId": 12,
+    "topic": "AC/DC & Domestic Electric Circuits",
+    "category": "Important 3-Mark",
+    "marks": 3,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE Board Pattern",
+    "question": "State three distinct safety measures incorporated in modern domestic electric circuits and explain what hazard each prevents.",
+    "options": [
+      "1) 110 V DC supply, 2) Neutral fuse, 3) Wooden earthing",
+      "1) Series wiring, 2) Copper fuse, 3) Uninsulated wires",
+      "1) Live-wire Fuse/MCB prevents fire from short-circuit/overloading; 2) Green Earth wire prevents shock on metal bodies; 3) Parallel independent switching & insulated red/black/green wiring prevents accidental contact",
+      "1) Single socket for all heaters, 2) No switch, 3) Steel filament"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fuse/MCB breaks excessive current; earthing grounds leakage from metallic housings; live switches isolate appliances.",
+    "markingSchemePoints": [
+      "1 mark: Fuse/MCB (short circuit & overloading protection).",
+      "1 mark: Earth wire (electric shock prevention on metallic casings).",
+      "1 mark: Parallel circuit / live-wire switches / colour-coded insulation."
+    ]
+  },
+  {
+    "id": "osw-c12-2",
+    "chapterId": 12,
+    "topic": "Current-Carrying Conductor, Loop & Solenoid",
+    "category": "Sample Paper",
+    "marks": 3,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE SQP Pattern",
+    "question": "How does a current-carrying solenoid behave like a bar magnet? Describe two ways to increase its magnetic field strength.",
+    "options": [
+      "Has only North pole; strengthen by cooling in ice",
+      "Forms N & S poles at ends with uniform internal field; strengthen by increasing current and adding more coil turns / inserting soft iron core",
+      "Conducts only DC without poles; strengthen by shortening wire",
+      "Repels all iron; strengthen with plastic core"
+    ],
+    "correctIndex": 1,
+    "explanation": "Parallel internal lines and external dipolar loops mirror a bar magnet; more turns, higher current, and soft iron boost flux.",
+    "markingSchemePoints": [
+      "1 mark: Describe dipolar N/S behaviour and uniform internal field.",
+      "2 marks: Two strengthening methods (increase I, increase turns per unit length, insert soft iron core)."
+    ]
+  },
+  {
+    "id": "osw-c13-1",
+    "chapterId": 13,
+    "topic": "10% Energy Law & Unidirectional Flow",
+    "category": "Case-Based",
+    "marks": 4,
+    "difficulty": "medium",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE SQP Pattern",
+    "casePassage": "In a forest food web: Green plants -> Grasshoppers -> Frogs -> Snakes -> Eagles. Researchers measure 40,000 J of chemical energy stored in Green plants and detect trace pesticide residues sprayed on nearby fields.",
+    "question": "Calculate the energy available to Snakes, and name the organism that will suffer the highest pesticide concentration.",
+    "options": [
+      "Energy to Snakes = 400 J; Highest pesticide concentration in Plants",
+      "Energy to Snakes = 4000 J; Equal pesticide in all",
+      "Energy to Snakes = 40 J; Highest pesticide concentration in Eagles",
+      "Energy to Snakes = 4 J; Highest pesticide concentration in Frogs"
+    ],
+    "correctIndex": 2,
+    "explanation": "Plants 40,000 J -> Grasshoppers 4,000 J -> Frogs 400 J -> Snakes 40 J -> Eagles 4 J. Biomagnification peaks at top carnivore (Eagles).",
+    "markingSchemePoints": [
+      "2 marks: Stepwise 10% energy calculation reaching 40 J at Snakes.",
+      "2 marks: Identify Eagles for highest toxin via biological magnification."
+    ]
+  },
+  {
+    "id": "osw-c13-2",
+    "chapterId": 13,
+    "topic": "Ozone Layer Depletion & Waste Management",
+    "category": "Important 2-Mark",
+    "marks": 2,
+    "difficulty": "easy",
+    "sourceOrigin": "Oswaal-Style Original",
+    "yearTag": "CBSE Board Pattern",
+    "question": "Write the chemical equations for ozone formation in the stratosphere and explain why CFC release threatens life on Earth.",
+    "options": [
+      "O2 --UV--> O + O; O + O2 -> O3; CFCs destroy O3, admitting harmful UV-B rays that cause skin cancer and cataracts",
+      "H2O -> O3; CFCs make acid rain",
+      "O2 + N2 -> O3; CFCs increase oxygen",
+      "CO2 + O -> O3; CFCs freeze oceans"
+    ],
+    "correctIndex": 0,
+    "explanation": "UV-driven oxygen splitting forms O3; chlorine from CFCs breaks down ozone faster than it forms.",
+    "markingSchemePoints": [
+      "1 mark: Two-step UV equation forming O3.",
+      "1 mark: CFC depletion increases UV penetration -> skin cancer/cataracts/crop damage."
+    ]
+  }
+]

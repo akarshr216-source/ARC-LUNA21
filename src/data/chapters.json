@@ -1,0 +1,874 @@
+[
+  {
+    "id": 1,
+    "slug": "chemical-reactions-and-equations",
+    "title": "Chemical Reactions and Equations",
+    "subject": "chemistry",
+    "ncertUnit": "Unit I: Chemical Substances - Nature and Behaviour (25 Marks)",
+    "overview": "Covers chemical changes, balancing chemical equations using the law of conservation of mass, types of chemical reactions (combination, decomposition, displacement, double displacement, redox), and everyday oxidation effects like corrosion and rancidity.",
+    "topics": [
+      "Balancing Chemical Equations",
+      "Combination & Decomposition Reactions",
+      "Displacement & Double Displacement",
+      "Oxidation, Reduction & Redox",
+      "Corrosion & Rancidity"
+    ],
+    "concepts": [
+      {
+        "topic": "Balancing Chemical Equations",
+        "summary": "According to the Law of Conservation of Mass, total mass and number of atoms of each element must remain equal on reactant and product sides. Physical states are denoted as (s), (l), (g), and (aq).",
+        "keyEquationsOrTerms": [
+          "3Fe(s) + 4H2O(g) -> Fe3O4(s) + 4H2(g)",
+          "2Mg(s) + O2(g) -> 2MgO(s) (dazzling white flame)"
+        ]
+      },
+      {
+        "topic": "Combination & Decomposition Reactions",
+        "summary": "Combination forms one product from two or more reactants (usually exothermic). Decomposition breaks one compound down using heat (thermal), electricity (electrolytic), or sunlight (photolytic).",
+        "keyEquationsOrTerms": [
+          "CaO(s) + H2O(l) -> Ca(OH)2(aq) + Heat",
+          "2FeSO4(s) -> Fe2O3(s) + SO2(g) + SO3(g)",
+          "2Pb(NO3)2(s) -> 2PbO(s) + 4NO2(g) + O2(g)",
+          "2AgCl(s) --sunlight--> 2Ag(s) + Cl2(g)"
+        ]
+      },
+      {
+        "topic": "Displacement & Double Displacement",
+        "summary": "A more reactive element displaces a less reactive element from its salt solution. Double displacement involves exchange of ions between two reactants, often yielding an insoluble precipitate.",
+        "keyEquationsOrTerms": [
+          "Fe(s) + CuSO4(aq) -> FeSO4(aq) + Cu(s)",
+          "Na2SO4(aq) + BaCl2(aq) -> BaSO4(s) + 2NaCl(aq)",
+          "Pb(NO3)2(aq) + 2KI(aq) -> PbI2(s) + 2KNO3(aq)"
+        ]
+      },
+      {
+        "topic": "Oxidation, Reduction & Redox",
+        "summary": "Oxidation is gain of oxygen or loss of hydrogen; reduction is loss of oxygen or gain of hydrogen. Both occur simultaneously in a redox reaction. The substance reduced acts as the oxidising agent.",
+        "keyEquationsOrTerms": [
+          "CuO + H2 --heat--> Cu + H2O",
+          "MnO2 + 4HCl -> MnCl2 + 2H2O + Cl2"
+        ]
+      },
+      {
+        "topic": "Corrosion & Rancidity",
+        "summary": "Corrosion is gradual deterioration of metals by moisture, air, or acids (e.g., rusting of iron, green coating on copper, black tarnish on silver). Rancidity is aerial oxidation of fats and oils causing foul smell/taste.",
+        "keyEquationsOrTerms": [
+          "Rust: Fe2O3.xH2O",
+          "Copper carbonate: CuCO3.Cu(OH)2 (green)",
+          "Antioxidants & Nitrogen flushing"
+        ]
+      }
+    ],
+    "flashcards": [
+      { "id": "fc-1-1", "topic": "Balancing Chemical Equations", "front": "Why is magnesium ribbon cleaned with sandpaper before burning in air?", "back": "To remove the protective layer of basic magnesium carbonate / magnesium oxide formed on its surface." },
+      { "id": "fc-1-2", "topic": "Combination & Decomposition Reactions", "front": "What happens to ferrous sulphate crystals (FeSO4.7H2O) on strong heating?", "back": "Green crystals first lose water to turn white, then decompose into reddish-brown Fe2O3 and pungent SO2 + SO3 gases." },
+      { "id": "fc-1-3", "topic": "Combination & Decomposition Reactions", "front": "Why is respiration considered an exothermic reaction?", "back": "Glucose combines with oxygen in cells to release energy (ATP) along with CO2 and water." },
+      { "id": "fc-1-4", "topic": "Combination & Decomposition Reactions", "front": "What is the volume ratio of H2 to O2 collected during electrolysis of water?", "back": "2 : 1 (Hydrogen at cathode is double the volume of Oxygen at anode)." },
+      { "id": "fc-1-5", "topic": "Displacement & Double Displacement", "front": "What precipitate forms when lead nitrate reacts with potassium iodide?", "back": "A yellow precipitate of lead(II) iodide (PbI2)." },
+      { "id": "fc-1-6", "topic": "Oxidation, Reduction & Redox", "front": "In ZnO + C -> Zn + CO, identify the oxidising and reducing agents.", "back": "ZnO is the oxidising agent (gets reduced to Zn); C is the reducing agent (gets oxidised to CO)." },
+      { "id": "fc-1-7", "topic": "Corrosion & Rancidity", "front": "What is the black coating formed on silver articles exposed to air?", "back": "Silver sulphide (Ag2S) formed by reaction with atmospheric H2S." },
+      { "id": "fc-1-8", "topic": "Corrosion & Rancidity", "front": "Why do chip manufacturers flush packets with nitrogen gas?", "back": "Nitrogen is unreactive and prevents oxidation (rancidity) of fats and oils." }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "acids-bases-and-salts",
+    "title": "Acids, Bases and Salts",
+    "subject": "chemistry",
+    "ncertUnit": "Unit I: Chemical Substances - Nature and Behaviour (25 Marks)",
+    "overview": "Explores chemical properties of acids and bases, natural/synthetic/olfactory indicators, strength on the pH scale in daily life, and preparation and uses of industrial salts from common salt.",
+    "topics": [
+      "Indicators & Chemical Properties",
+      "Reaction with Metals, Carbonates & Oxides",
+      "pH Scale & Everyday Importance",
+      "Common Salt & Chlor-Alkali Process",
+      "Bleaching Powder, Baking Soda, Washing Soda & POP"
+    ],
+    "concepts": [
+      {
+        "topic": "Indicators & Chemical Properties",
+        "summary": "Acids produce H+(aq) / H3O+ ions only in aqueous solutions and turn blue litmus red; bases produce OH-(aq) ions and turn red litmus blue. Olfactory indicators change odour in acidic/basic media.",
+        "keyEquationsOrTerms": [
+          "Phenolphthalein: Colourless (acid), Pink (base)",
+          "Methyl orange: Red (acid), Yellow (base)",
+          "Olfactory: Onion, Vanilla essence, Clove oil"
+        ]
+      },
+      {
+        "topic": "Reaction with Metals, Carbonates & Oxides",
+        "summary": "Acids react with active metals to liberate H2 gas and with metal carbonates/hydrogencarbonates to liberate CO2. Metallic oxides are basic, while non-metallic oxides are acidic.",
+        "keyEquationsOrTerms": [
+          "Zn + 2NaOH -> Na2ZnO2 + H2",
+          "Ca(OH)2 + CO2 -> CaCO3(white ppt) + H2O",
+          "CaCO3 + H2O + CO2 -> Ca(HCO3)2 (soluble)"
+        ]
+      },
+      {
+        "topic": "pH Scale & Everyday Importance",
+        "summary": "pH measures hydrogen ion concentration from 0 (strongly acidic) to 14 (strongly basic), with 7 neutral. Biological systems and tooth enamel are highly sensitive to pH shifts.",
+        "keyEquationsOrTerms": [
+          "Acid rain: pH < 5.6",
+          "Tooth decay: mouth pH < 5.5",
+          "Nettle & ant sting: Methanoic acid (HCOOH)"
+        ]
+      },
+      {
+        "topic": "Common Salt & Chlor-Alkali Process",
+        "summary": "Electrolysis of aqueous NaCl (brine) produces sodium hydroxide, chlorine at the anode, and hydrogen at the cathode.",
+        "keyEquationsOrTerms": [
+          "2NaCl(aq) + 2H2O(l) -> 2NaOH(aq) + Cl2(g) + H2(g)"
+        ]
+      },
+      {
+        "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP",
+        "summary": "Important salts derived from NaCl include CaOCl2, NaHCO3, Na2CO3.10H2O, and Plaster of Paris (CaSO4.1/2H2O) with water of crystallisation.",
+        "keyEquationsOrTerms": [
+          "Bleaching powder: Ca(OH)2 + Cl2 -> CaOCl2 + H2O",
+          "Plaster of Paris: CaSO4.2H2O --373K--> CaSO4.1/2H2O + 1.5H2O"
+        ]
+      }
+    ],
+    "flashcards": [
+      { "id": "fc-2-1", "topic": "Indicators & Chemical Properties", "front": "Why does dry HCl gas not change the colour of dry blue litmus paper?", "back": "Hydrogen ions (H+) are produced only in the presence of water; dry HCl does not dissociate." },
+      { "id": "fc-2-2", "topic": "Reaction with Metals, Carbonates & Oxides", "front": "Why should curd and sour substances not be kept in brass or copper vessels?", "back": "Acids in curd react with copper and zinc in brass to form toxic metal salts." },
+      { "id": "fc-2-3", "topic": "pH Scale & Everyday Importance", "front": "Why must acid always be added slowly to water during dilution?", "back": "Dilution of concentrated acid is highly exothermic; adding water to acid can cause splashing and acid burns." },
+      { "id": "fc-2-4", "topic": "pH Scale & Everyday Importance", "front": "Which mild base is used in antacids and why?", "back": "Magnesium hydroxide (milk of magnesia) or NaHCO3; it neutralises excess stomach HCl without harming tissues." },
+      { "id": "fc-2-5", "topic": "Common Salt & Chlor-Alkali Process", "front": "Name the gases released at anode and cathode in the chlor-alkali process.", "back": "Chlorine (Cl2) at the anode and Hydrogen (H2) at the cathode." },
+      { "id": "fc-2-6", "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP", "front": "What is the difference between baking soda and baking powder?", "back": "Baking soda is NaHCO3; baking powder is a mixture of NaHCO3 and a mild edible acid like tartaric acid." },
+      { "id": "fc-2-7", "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP", "front": "What happens when gypsum is heated above 373 K?", "back": "It loses all water of crystallisation to form anhydrous CaSO4 (dead burnt plaster), which does not set." },
+      { "id": "fc-2-8", "topic": "Bleaching Powder, Baking Soda, Washing Soda & POP", "front": "What is the colour of hydrated copper sulphate vs anhydrous copper sulphate?", "back": "Hydrated CuSO4.5H2O is blue; anhydrous CuSO4 is white." }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "metals-and-non-metals",
+    "title": "Metals and Non-Metals",
+    "subject": "chemistry",
+    "ncertUnit": "Unit I: Chemical Substances - Nature and Behaviour (25 Marks)",
+    "overview": "Examines physical and chemical properties of metals and non-metals, amphoteric oxides, the reactivity series, ionic bonding, metallurgical extraction steps (roasting, calcination, electrolytic refining), and corrosion prevention.",
+    "topics": [
+      "Physical Properties & Exceptions",
+      "Chemical Properties & Amphoteric Oxides",
+      "Reactivity Series & Aqua Regia",
+      "Ionic Compounds & Properties",
+      "Metallurgy, Extraction & Corrosion Prevention"
+    ],
+    "concepts": [
+      {
+        "topic": "Physical Properties & Exceptions",
+        "summary": "Metals are generally hard, lustrous, malleable, ductile, sonorous, and good conductors. Notable exceptions exist for mercury, alkali metals, gallium/caesium, iodine, bromine, and graphite.",
+        "keyEquationsOrTerms": [
+          "Liquid metal: Hg; Liquid non-metal: Br2",
+          "Conducting non-metal: Graphite; Lustrous non-metal: Iodine"
+        ]
+      },
+      {
+        "topic": "Chemical Properties & Amphoteric Oxides",
+        "summary": "Metal oxides that react with both acids and bases to form salt and water are amphoteric. Metals react differently with cold water, hot water, and steam.",
+        "keyEquationsOrTerms": [
+          "Amphoteric oxides: Al2O3, ZnO",
+          "Al2O3 + 2NaOH -> 2NaAlO2 + H2O"
+        ]
+      },
+      {
+        "topic": "Reactivity Series & Aqua Regia",
+        "summary": "Order of reactivity: K > Na > Ca > Mg > Al > Zn > Fe > Pb > [H] > Cu > Hg > Ag > Au. Only Mg and Mn yield H2 with very dilute HNO3.",
+        "keyEquationsOrTerms": [
+          "Aqua regia = 3 parts conc. HCl : 1 part conc. HNO3"
+        ]
+      },
+      {
+        "topic": "Ionic Compounds & Properties",
+        "summary": "Formed by electron transfer from metal to non-metal. Strong electrostatic forces give high melting/boiling points, water solubility, and conductivity only in molten or aqueous states.",
+        "keyEquationsOrTerms": [
+          "Cation (metal) + Anion (non-metal)",
+          "Brittle crystalline solids"
+        ]
+      },
+      {
+        "topic": "Metallurgy, Extraction & Corrosion Prevention",
+        "summary": "Low-reactivity metals are reduced by heating; medium-reactivity sulphides undergo roasting and carbonates undergo calcination; high-reactivity metals require electrolytic reduction of molten chlorides.",
+        "keyEquationsOrTerms": [
+          "Thermite: Fe2O3 + 2Al -> 2Fe + Al2O3 + Heat",
+          "Galvanisation: Zinc coating on steel/iron",
+          "Solder = Pb + Sn; Brass = Cu + Zn; Bronze = Cu + Sn"
+        ]
+      }
+    ],
+    "flashcards": [
+      { "id": "fc-3-1", "topic": "Physical Properties & Exceptions", "front": "Which two metals have melting points so low they melt on your palm?", "back": "Gallium (Ga) and Caesium (Cs)." },
+      { "id": "fc-3-2", "topic": "Chemical Properties & Amphoteric Oxides", "front": "Why do metals generally not evolve hydrogen gas with nitric acid (HNO3)?", "back": "HNO3 is a strong oxidising agent; it oxidises produced H2 to water and reduces itself to nitrogen oxides." },
+      { "id": "fc-3-3", "topic": "Chemical Properties & Amphoteric Oxides", "front": "Why does calcium float when dropped in cold water?", "back": "Hydrogen gas bubbles formed stick to the surface of calcium, making it buoyant." },
+      { "id": "fc-3-4", "topic": "Reactivity Series & Aqua Regia", "front": "What is aqua regia and what can it dissolve?", "back": "A 3:1 mixture of concentrated HCl and concentrated HNO3 capable of dissolving noble metals like gold and platinum." },
+      { "id": "fc-3-5", "topic": "Ionic Compounds & Properties", "front": "Why do ionic compounds conduct electricity when molten but not as solids?", "back": "In solids, ions are rigidly held in a lattice; in molten/aqueous state, ions are free to move." },
+      { "id": "fc-3-6", "topic": "Metallurgy, Extraction & Corrosion Prevention", "front": "Distinguish between roasting and calcination.", "back": "Roasting heats sulphide ores strongly in excess air; calcination heats carbonate ores strongly in limited air." },
+      { "id": "fc-3-7", "topic": "Metallurgy, Extraction & Corrosion Prevention", "front": "Where do pure metal and anode mud accumulate during electrolytic refining of copper?", "back": "Pure copper deposits on the cathode; insoluble impurities settle below the anode as anode mud." },
+      { "id": "fc-3-8", "topic": "Metallurgy, Extraction & Corrosion Prevention", "front": "Name the constituents of stainless steel and solder.", "back": "Stainless steel: Fe + Ni + Cr; Solder: Pb + Sn (low melting point)." }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "carbon-and-its-compounds",
+    "title": "Carbon and Its Compounds",
+    "subject": "chemistry",
+    "ncertUnit": "Unit I: Chemical Substances - Nature and Behaviour (25 Marks)",
+    "overview": "Studies covalent bonding in carbon, versatility (catenation and tetravalency), allotropes, saturated and unsaturated hydrocarbons, functional groups, homologous series, key organic reactions, and soaps vs. detergents.",
+    "topics": [
+      "Covalent Bonding & Allotropes",
+      "Versatile Nature & Hydrocarbons",
+      "Functional Groups & Homologous Series",
+      "Chemical Properties & Ethanol/Ethanoic Acid",
+      "Soaps, Detergents & Micelle Action"
+    ],
+    "concepts": [
+      {
+        "topic": "Covalent Bonding & Allotropes",
+        "summary": "Carbon (atomic no. 6) shares 4 valence electrons to achieve noble gas configuration instead of forming C4+ or C4- ions. Diamond, graphite, and buckminsterfullerene (C-60) are crystalline allotropes.",
+        "keyEquationsOrTerms": [
+          "Covalent bonds: weak intermolecular forces, poor conductors",
+          "Graphite: 3 covalent bonds per C + 1 free electron (conducts)"
+        ]
+      },
+      {
+        "topic": "Versatile Nature & Hydrocarbons",
+        "summary": "Catenation (self-linking) and tetravalency give rise to straight, branched, and cyclic chains. Alkanes (CnH2n+2), alkenes (CnH2n), and alkynes (CnH2n-2) form core hydrocarbons.",
+        "keyEquationsOrTerms": [
+          "Structural isomers: same molecular formula, different structures",
+          "Cyclohexane: C6H12; Benzene: C6H6"
+        ]
+      },
+      {
+        "topic": "Functional Groups & Homologous Series",
+        "summary": "Successive members of a homologous series differ by a -CH2- unit (14 u). Functional groups determine chemical reactivity regardless of carbon chain length.",
+        "keyEquationsOrTerms": [
+          "-OH (ol), -CHO (al), >C=O (one), -COOH (oic acid)"
+        ]
+      },
+      {
+        "topic": "Chemical Properties & Ethanol/Ethanoic Acid",
+        "summary": "Covers combustion, oxidation with alkaline KMnO4/acidified K2Cr2O7, catalytic addition (hydrogenation), substitution in sunlight, dehydration of ethanol, esterification, and saponification.",
+        "keyEquationsOrTerms": [
+          "CH3CH2OH --conc. H2SO4, 443K--> CH2=CH2 + H2O",
+          "CH3COOH + C2H5OH --H+--> CH3COOC2H5 + H2O"
+        ]
+      },
+      {
+        "topic": "Soaps, Detergents & Micelle Action",
+        "summary": "Soap molecules have an ionic hydrophilic head and a long hydrocarbon hydrophobic tail that cluster around oil droplets as micelles. Detergents work effectively even in hard water.",
+        "keyEquationsOrTerms": [
+          "Hard water Ca2+/Mg2+ + Soap -> insoluble scum",
+          "Detergents: ammonium or sulphonate salts"
+        ]
+      }
+    ],
+    "flashcards": [
+      { "id": "fc-4-1", "topic": "Covalent Bonding & Allotropes", "front": "Why does carbon neither form C4+ nor C4- ions?", "back": "Gaining 4 electrons makes the 6-proton nucleus unstable; losing 4 electrons requires prohibitive ionisation energy." },
+      { "id": "fc-4-2", "topic": "Versatile Nature & Hydrocarbons", "front": "How many structural isomers can pentane (C5H12) form?", "back": "Three: n-pentane, isopentane (2-methylbutane), and neopentane (2,2-dimethylpropane)." },
+      { "id": "fc-4-3", "topic": "Functional Groups & Homologous Series", "front": "What is the molecular mass difference between adjacent homologues?", "back": "14 u (corresponding to one -CH2- group)." },
+      { "id": "fc-4-4", "topic": "Chemical Properties & Ethanol/Ethanoic Acid", "front": "Which catalyst is used to hydrogenate vegetable oils into saturated fats?", "back": "Nickel (Ni) or Palladium (Pd)." },
+      { "id": "fc-4-5", "topic": "Chemical Properties & Ethanol/Ethanoic Acid", "front": "What happens when ethanol is heated with excess conc. H2SO4 at 443 K?", "back": "It undergoes dehydration to form ethene (CH2=CH2) and water." },
+      { "id": "fc-4-6", "topic": "Chemical Properties & Ethanol/Ethanoic Acid", "front": "Why is pure ethanoic acid called glacial acetic acid?", "back": "Its melting point is 290 K, so it freezes into ice-like crystals in cold winter climates." },
+      { "id": "fc-4-7", "topic": "Soaps, Detergents & Micelle Action", "front": "In a soap micelle, which end faces inward towards the oil droplet?", "back": "The hydrophobic hydrocarbon tail faces inward; the ionic hydrophilic head faces water." },
+      { "id": "fc-4-8", "topic": "Soaps, Detergents & Micelle Action", "front": "Why do soaps fail to lather well in hard water while detergents succeed?", "back": "Calcium and magnesium ions in hard water precipitate soap as scum, whereas detergent salts remain soluble." }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "life-processes",
+    "title": "Life Processes",
+    "subject": "biology",
+    "ncertUnit": "Unit II: World of Living (25 Marks)",
+    "overview": "Covers essential maintenance processes in living organisms: autotrophic and heterotrophic nutrition, human digestion, aerobic and anaerobic respiration, circulation in humans and plants (xylem/phloem), and excretion.",
+    "topics": [
+      "Autotrophic Nutrition & Photosynthesis",
+      "Human Alimentary Canal & Digestion",
+      "Respiration & Breakdown of Glucose",
+      "Transportation in Humans & Plants",
+      "Excretion in Humans & Plants"
+    ],
+    "concepts": [
+      {
+        "topic": "Autotrophic Nutrition & Photosynthesis",
+        "summary": "Plants convert CO2 and H2O into carbohydrates using chlorophyll and sunlight. Stomatal opening/closing is regulated by turgor changes in guard cells.",
+        "keyEquationsOrTerms": [
+          "6CO2 + 12H2O --chlorophyll/sunlight--> C6H12O6 + 6O2 + 6H2O",
+          "Desert plants: take CO2 at night as intermediate"
+        ]
+      },
+      {
+        "topic": "Human Alimentary Canal & Digestion",
+        "summary": "Sequential enzymatic breakdown across mouth (salivary amylase), stomach (HCl, pepsin, mucus), small intestine (bile, trypsin, lipase, intestinal juice), and absorption via villi.",
+        "keyEquationsOrTerms": [
+          "Bile: emulsifies fats & creates alkaline medium",
+          "Villi: increase surface area for nutrient absorption"
+        ]
+      },
+      {
+        "topic": "Respiration & Breakdown of Glucose",
+        "summary": "Glycolysis converts 6-C glucose into 3-C pyruvate in cytoplasm; subsequent fate depends on oxygen availability (yeast ethanol, muscle lactic acid, mitochondria CO2 + H2O + 38 ATP).",
+        "keyEquationsOrTerms": [
+          "Aerobic: Pyruvate --O2 in mitochondria--> CO2 + H2O + Energy",
+          "Muscle cramps: Pyruvate --lack of O2--> Lactic acid"
+        ]
+      },
+      {
+        "topic": "Transportation in Humans & Plants",
+        "summary": "Human heart performs double circulation (pulmonary + systemic). Plants transport water via xylem (root pressure + transpiration pull) and sucrose via phloem (active translocation).",
+        "keyEquationsOrTerms": [
+          "Left atrium/ventricle: oxygenated; Right: deoxygenated",
+          "Platelets: blood clotting at injury; Lymph: tissue fluid & digested fat transport"
+        ]
+      },
+      {
+        "topic": "Excretion in Humans & Plants",
+        "summary": "Nephrons filter blood at Bowman's capsule, selectively reabsorbing glucose, amino acids, salts, and water. Plants excrete O2, excess water, resins, gums, and store wastes in vacuoles or old leaves.",
+        "keyEquationsOrTerms": [
+          "Functional unit of kidney: Nephron",
+          "Glomerular filtration -> Tubular reabsorption"
+        ]
+      }
+    ],
+    "flashcards": [
+      { "id": "fc-5-1", "topic": "Autotrophic Nutrition & Photosynthesis", "front": "List the three main events of photosynthesis.", "back": "1) Absorption of light by chlorophyll, 2) Conversion of light to chemical energy & photolysis of water, 3) Reduction of CO2 to carbohydrates." },
+      { "id": "fc-5-2", "topic": "Human Alimentary Canal & Digestion", "front": "What is the role of HCl in the human stomach?", "back": "It creates an acidic medium required for pepsin activation and kills ingested bacteria." },
+      { "id": "fc-5-3", "topic": "Human Alimentary Canal & Digestion", "front": "Why is the small intestine longer in herbivores than in carnivores?", "back": "Herbivores eat cellulose-rich plant matter which requires longer time and surface area to digest." },
+      { "id": "fc-5-4", "topic": "Respiration & Breakdown of Glucose", "front": "Why do aquatic organisms breathe much faster than terrestrial organisms?", "back": "The amount of dissolved oxygen in water is fairly low compared to atmospheric oxygen." },
+      { "id": "fc-5-5", "topic": "Transportation in Humans & Plants", "front": "Why are ventricular walls thicker than atrial walls?", "back": "Ventricles have to pump blood under high pressure to the lungs and the entire body, whereas atria pump only into adjacent ventricles." },
+      { "id": "fc-5-6", "topic": "Transportation in Humans & Plants", "front": "What is the main driving force for water ascent in tall trees during the day?", "back": "Transpiration pull created by evaporation of water from leaf stomata." },
+      { "id": "fc-5-7", "topic": "Excretion in Humans & Plants", "front": "Which substances are selectively reabsorbed in the renal tubule of a nephron?", "back": "Glucose, amino acids, essential salts, and a major amount of water." },
+      { "id": "fc-5-8", "topic": "Excretion in Humans & Plants", "front": "How is translocation in phloem different from transport in xylem?", "back": "Phloem translocation is bidirectional and requires ATP energy; xylem transport is unidirectional and driven passively by physical forces." }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "control-and-coordination",
+    "title": "Control and Coordination",
+    "subject": "biology",
+    "ncertUnit": "Unit II: World of Living (25 Marks)",
+    "overview": "Explains neural impulse transmission across synapses, reflex arcs, structure and functions of the human brain, plant tropic and nastic movements, phytohormones, and the human endocrine system.",
+    "topics": [
+      "Neurons, Synapse & Reflex Arc",
+      "Human Brain Structure & Function",
+      "Coordination & Tropic Movements in Plants",
+      "Plant Hormones (Phytohormones)",
+      "Human Endocrine Glands & Hormones"
+    ],
+    "concepts": [
+      {
+        "topic": "Neurons, Synapse & Reflex Arc",
+        "summary": "Dendrites receive stimuli as electrical impulses that travel along the axon and convert into chemical neurotransmitters at the synapse. Reflex arcs bypass conscious brain processing via the spinal cord.",
+        "keyEquationsOrTerms": [
+          "Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector"
+        ]
+      },
+      {
+        "topic": "Human Brain Structure & Function",
+        "summary": "Forebrain (cerebrum) handles thinking, memory, and voluntary actions; Midbrain & Hindbrain (pons, medulla, cerebellum) control involuntary vitals, posture, and balance.",
+        "keyEquationsOrTerms": [
+          "Cerebellum: posture, balance, precision",
+          "Medulla: blood pressure, salivation, vomiting"
+        ]
+      },
+      {
+        "topic": "Coordination & Tropic Movements in Plants",
+        "summary": "Plants show growth-independent movements (Mimosa pudica via turgor change) and directional tropic growth movements toward or away from stimuli.",
+        "keyEquationsOrTerms": [
+          "Phototropism, Geotropism, Hydrotropism, Chemotropism, Thigmotropism"
+        ]
+      },
+      {
+        "topic": "Plant Hormones (Phytohormones)",
+        "summary": "Growth promoters include Auxin (cell elongation), Gibberellin (stem growth), and Cytokinin (cell division). Abscisic acid inhibits growth and induces wilting.",
+        "keyEquationsOrTerms": [
+          "Growth inhibitor: Abscisic acid (ABA)",
+          "Shaded side auxin accumulation -> bending toward light"
+        ]
+      },
+      {
+        "topic": "Human Endocrine Glands & Hormones",
+        "summary": "Ductless glands secrete hormones into blood regulated by feedback mechanisms (e.g., insulin/glucagon, thyroxine requiring iodine, adrenaline for fight-or-flight).",
+        "keyEquationsOrTerms": [
+          "Thyroid -> Thyroxine (iodine needed; deficiency -> goitre)",
+          "Pancreas -> Insulin; Adrenal -> Adrenaline; Pituitary -> Growth hormone"
+        ]
+      }
+    ],
+    "flashcards": [
+      { "id": "fc-6-1", "topic": "Neurons, Synapse & Reflex Arc", "front": "What happens at the synapse between two neurons?", "back": "Electrical impulses trigger the release of chemical neurotransmitters that cross the gap and generate an electrical impulse in the next dendrite." },
+      { "id": "fc-6-2", "topic": "Human Brain Structure & Function", "front": "Which part of the brain helps ride a bicycle in a straight line?", "back": "The cerebellum (part of the hindbrain), which coordinates posture and balance." },
+      { "id": "fc-6-3", "topic": "Human Brain Structure & Function", "front": "Which part of the hindbrain regulates involuntary actions like blood pressure and vomiting?", "back": "Medulla oblongata." },
+      { "id": "fc-6-4", "topic": "Coordination & Tropic Movements in Plants", "front": "Give an example of chemotropism in plants.", "back": "Growth of the pollen tube towards the ovule in response to chemical signals." },
+      { "id": "fc-6-5", "topic": "Plant Hormones (Phytohormones)", "front": "How does auxin cause phototropic bending of a shoot towards light?", "back": "Auxin diffuses to the shaded side of the shoot, stimulating faster cell elongation there so the shoot bends toward light." },
+      { "id": "fc-6-6", "topic": "Plant Hormones (Phytohormones)", "front": "Which plant hormone promotes cell division and is abundant in fruits and seeds?", "back": "Cytokinin." },
+      { "id": "fc-6-7", "topic": "Human Endocrine Glands & Hormones", "front": "Why is iodised salt recommended in the diet?", "back": "Iodine is essential for the thyroid gland to synthesise thyroxine; deficiency causes goitre." },
+      { "id": "fc-6-8", "topic": "Human Endocrine Glands & Hormones", "front": "How is insulin secretion regulated in the human body?", "back": "By a feedback mechanism: high blood sugar stimulates pancreatic cells to secrete more insulin; falling levels reduce secretion." }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "how-do-organisms-reproduce",
+    "title": "How Do Organisms Reproduce?",
+    "subject": "biology",
+    "ncertUnit": "Unit II: World of Living (25 Marks)",
+    "overview": "Covers DNA copying and importance of variation, modes of asexual reproduction, sexual reproduction in flowering plants, human male and female reproductive systems, fertilisation, menstruation, and reproductive health.",
+    "topics": [
+      "DNA Copying & Significance of Variation",
+      "Modes of Asexual Reproduction",
+      "Sexual Reproduction in Flowering Plants",
+      "Human Reproductive Systems & Fertilisation",
+      "Reproductive Health & Contraception"
+    ],
+    "concepts": [
+      {
+        "topic": "DNA Copying & Significance of Variation",
+        "summary": "Reproduction creates DNA copies via biochemical reactions that are inherently slightly imperfect, generating variations essential for species survival in changing niches.",
+        "keyEquationsOrTerms": [
+          "DNA replication in nucleus",
+          "Variation aids species survival in changing environments"
+        ]
+      },
+      {
+        "topic": "Modes of Asexual Reproduction",
+        "summary": "Single-parent reproduction without gamete fusion: fission (binary/multiple), fragmentation, regeneration, budding, vegetative propagation, and spore formation.",
+        "keyEquationsOrTerms": [
+          "Leishmania: longitudinal binary fission",
+          "Plasmodium: multiple fission; Planaria: regeneration",
+          "Rhizopus: sporangia spores; Bryophyllum: leaf notch buds"
+        ]
+      },
+      {
+        "topic": "Sexual Reproduction in Flowering Plants",
+        "summary": "Flowers bear stamens (androecium) and pistil/carpel (gynoecium). Pollination transfers pollen to stigma; double fertilisation leads to zygote -> embryo, ovule -> seed, ovary -> fruit.",
+        "keyEquationsOrTerms": [
+          "Self-pollination vs Cross-pollination",
+          "Plumule (future shoot) & Radicle (future root)"
+        ]
+      },
+      {
+        "topic": "Human Reproductive Systems & Fertilisation",
+        "summary": "Testes lie in scrotum (lower temp for spermatogenesis) and secrete testosterone. Ovaries release eggs into fallopian tubes where fertilisation occurs; embryo implants in uterus via placenta.",
+        "keyEquationsOrTerms": [
+          "Site of fertilisation: Oviduct (Fallopian tube)",
+          "Placenta: villi-rich disc for nutrient/waste exchange"
+        ]
+      },
+      {
+        "topic": "Reproductive Health & Contraception",
+        "summary": "Covers STDs (bacterial: gonorrhoea, syphilis; viral: warts, HIV-AIDS) and contraceptive categories: mechanical barriers, hormonal pills, IUCDs (Copper-T), and surgical methods.",
+        "keyEquationsOrTerms": [
+          "Vasectomy (males) & Tubectomy (females)",
+          "Condoms also prevent transmission of STDs"
+        ]
+      }
+    ],
+    "flashcards": [
+      { "id": "fc-7-1", "topic": "DNA Copying & Significance of Variation", "front": "Why is variation beneficial to the species but not necessarily for the individual?", "back": "An environmental change could wipe out a uniform population, whereas individuals with suitable variations survive to sustain the species." },
+      { "id": "fc-7-2", "topic": "Modes of Asexual Reproduction", "front": "How is binary fission in Leishmania different from Amoeba?", "back": "Amoeba splits in any plane; Leishmania has a whip-like flagellum so binary fission occurs along a definite longitudinal plane." },
+      { "id": "fc-7-3", "topic": "Modes of Asexual Reproduction", "front": "Give two advantages of vegetative propagation.", "back": "Plants bear flowers/fruits earlier than seed-grown ones, and seedless plants like banana/rose can be propagated." },
+      { "id": "fc-7-4", "topic": "Sexual Reproduction in Flowering Plants", "front": "What do the ovule and ovary develop into after fertilisation?", "back": "The ovule becomes the seed (with tough coat), and the ovary ripens into the fruit." },
+      { "id": "fc-7-5", "topic": "Human Reproductive Systems & Fertilisation", "front": "Why are human testes located outside the abdominal cavity in the scrotum?", "back": "Sperm formation requires a temperature 2-3 deg C lower than normal body temperature." },
+      { "id": "fc-7-6", "topic": "Human Reproductive Systems & Fertilisation", "front": "What is the role of seminal vesicles and the prostate gland?", "back": "Their secretions add fluid medium for easier sperm transport and provide nutrition." },
+      { "id": "fc-7-7", "topic": "Human Reproductive Systems & Fertilisation", "front": "What happens in the uterus when the released egg is not fertilised?", "back": "The thick spongy uterine lining breaks down and exits through the vagina as blood and mucus (menstruation)." },
+      { "id": "fc-7-8", "topic": "Reproductive Health & Contraception", "front": "Which contraceptive method protects against both pregnancy and sexually transmitted diseases?", "back": "Barrier methods such as condoms." }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "heredity",
+    "title": "Heredity",
+    "subject": "biology",
+    "ncertUnit": "Unit II: World of Living (25 Marks)",
+    "overview": "Introduces accumulation of variations during reproduction, Mendel's monohybrid and dihybrid crosses with pea plants, laws of dominance, segregation, and independent assortment, and sex determination in humans.",
+    "topics": [
+      "Accumulation of Variation & Inherited Traits",
+      "Mendel's Monohybrid Cross & Laws",
+      "Dihybrid Cross & Independent Assortment",
+      "How Traits Get Expressed (Genes & Proteins)",
+      "Sex Determination in Humans & Organisms"
+    ],
+    "concepts": [
+      {
+        "topic": "Accumulation of Variation & Inherited Traits",
+        "summary": "Sexual reproduction produces greater variation than asexual reproduction through genetic recombination. Each parent contributes equal genetic material (DNA) to the zygote, passing on inherited traits across generations.",
+        "keyEquationsOrTerms": [
+          "Gene: DNA segment coding for a protein/trait",
+          "Alleles: contrasting forms of a gene (T, t)"
+        ]
+      },
+      {
+        "topic": "Mendel's Monohybrid Cross & Laws",
+        "summary": "Crossing pure tall (TT) and pure dwarf (tt) Pisum sativum produces all tall F1 (Tt). Selfing F1 gives F2 phenotypic ratio 3:1 and genotypic ratio 1:2:1.",
+        "keyEquationsOrTerms": [
+          "F1: 100% Tall (Tt)",
+          "F2 Phenotype: 3 Tall : 1 Dwarf",
+          "F2 Genotype: 1 TT : 2 Tt : 1 tt"
+        ]
+      },
+      {
+        "topic": "Dihybrid Cross & Independent Assortment",
+        "summary": "Crossing Round Yellow (RRYY) and Wrinkled Green (rryy) seeds gives Round Yellow (RrYy) in F1 and a 9:3:3:1 phenotypic ratio in F2, proving traits assort independently.",
+        "keyEquationsOrTerms": [
+          "F2 Dihybrid Ratio: 9 : 3 : 3 : 1",
+          "New recombinant phenotypes: Round Green & Wrinkled Yellow"
+        ]
+      },
+      {
+        "topic": "How Traits Get Expressed (Genes & Proteins)",
+        "summary": "Cellular DNA provides information for synthesising enzymes/proteins that regulate biochemical pathways (e.g., plant growth hormone efficiency controls tallness).",
+        "keyEquationsOrTerms": [
+          "DNA -> mRNA -> Enzyme -> Hormone -> Trait"
+        ]
+      },
+      {
+        "topic": "Sex Determination in Humans & Organisms",
+        "summary": "Humans have 22 pairs of autosomes and 1 pair of sex chromosomes (XX female, XY male). The sperm (X or Y) determines the biological sex of the child (50% probability).",
+        "keyEquationsOrTerms": [
+          "Human chromosomes: 46 (23 pairs)",
+          "Environmental cues determine sex in some reptiles/snails"
+        ]
+      }
+    ],
+    "flashcards": [
+      { "id": "fc-8-1", "topic": "Mendel's Monohybrid Cross & Laws", "front": "Why did Mendel choose garden pea (Pisum sativum) for his experiments?", "back": "Pea plants have clear contrasting traits, short life cycle, naturally self-pollinate, and are easy to cross-pollinate." },
+      { "id": "fc-8-2", "topic": "Mendel's Monohybrid Cross & Laws", "front": "State the F2 phenotypic and genotypic ratios of a monohybrid cross.", "back": "Phenotypic ratio = 3 : 1; Genotypic ratio = 1 : 2 : 1." },
+      { "id": "fc-8-3", "topic": "Dihybrid Cross & Independent Assortment", "front": "In a dihybrid cross of 160 F2 pea plants, how many are expected to be wrinkled yellow?", "back": "3/16 of 160 = 30 plants (from the 9:3:3:1 ratio)." },
+      { "id": "fc-8-4", "topic": "How Traits Get Expressed (Genes & Proteins)", "front": "How do genes control characteristics like plant height?", "back": "A gene codes for a specific enzyme that produces a plant growth hormone; efficient enzyme makes more hormone, producing tallness." },
+      { "id": "fc-8-5", "topic": "Sex Determination in Humans & Organisms", "front": "Why are all human children equally likely to be boys or girls?", "back": "Mother always contributes an X chromosome; father contributes either X (50%) or Y (50%) via sperm." },
+      { "id": "fc-8-6", "topic": "Sex Determination in Humans & Organisms", "front": "Name an animal where sex is not genetically determined.", "back": "Turtles / crocodiles (temperature-dependent) or snails (individuals can change sex)." },
+      { "id": "fc-8-7", "topic": "Accumulation of Variation & Inherited Traits", "front": "What is the chromosomal difference between gametes and somatic cells in humans?", "back": "Gametes are haploid (23 chromosomes); somatic cells are diploid (46 chromosomes)." },
+      { "id": "fc-8-8", "topic": "Dihybrid Cross & Independent Assortment", "front": "What do the recombinant phenotypes in Mendel's F2 dihybrid cross prove?", "back": "Seed shape and seed colour are inherited independently of each other (Law of Independent Assortment)." }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "light-reflection-and-refraction",
+    "title": "Light – Reflection and Refraction",
+    "subject": "physics",
+    "ncertUnit": "Unit III: Natural Phenomena (12 Marks)",
+    "overview": "Covers spherical mirrors (concave and convex), ray diagrams, New Cartesian Sign Convention, mirror formula and magnification (numerical applications; derivations not required), refraction through glass slabs, Snell's law, refractive index, spherical lenses, and power of a lens.",
+    "topics": [
+      "Reflection & Spherical Mirrors (Concave/Convex)",
+      "Mirror Formula, Sign Convention & Magnification",
+      "Refraction, Snell's Law & Refractive Index",
+      "Spherical Lenses & Ray Diagrams",
+      "Lens Formula, Magnification & Power of a Lens"
+    ],
+    "concepts": [
+      {
+        "topic": "Reflection & Spherical Mirrors (Concave/Convex)",
+        "summary": "Laws of reflection hold for all surfaces. R = 2f for small apertures. Concave mirrors form real/inverted images (except when object is between P and F); convex mirrors always form virtual, erect, diminished images.",
+        "keyEquationsOrTerms": [
+          "R = 2f",
+          "Concave uses: headlights, shaving mirrors, solar furnaces",
+          "Convex use: rear-view mirror (wider field of view)"
+        ]
+      },
+      {
+        "topic": "Mirror Formula, Sign Convention & Magnification",
+        "summary": "Object distance u is always negative; f is negative for concave and positive for convex mirrors. Negative m denotes real/inverted image; positive m denotes virtual/erect image.",
+        "keyEquationsOrTerms": [
+          "1/v + 1/u = 1/f",
+          "m = h'/h = -v/u"
+        ]
+      },
+      {
+        "topic": "Refraction, Snell's Law & Refractive Index",
+        "summary": "Bending of light due to change in speed across media. Light bends toward normal entering denser medium. Absolute refractive index n = c/v (always >= 1 for material media).",
+        "keyEquationsOrTerms": [
+          "sin i / sin r = constant = n21",
+          "n = c / v (diamond n = 2.42)"
+        ]
+      },
+      {
+        "topic": "Spherical Lenses & Ray Diagrams",
+        "summary": "Convex (converging) lens has positive focal length and forms real/inverted images except within focus; concave (diverging) lens has negative focal length and always forms virtual, erect, diminished images.",
+        "keyEquationsOrTerms": [
+          "Optical centre O: ray passes undeviated",
+          "Convex at 2F1 -> real, inverted, same size at 2F2"
+        ]
+      },
+      {
+        "topic": "Lens Formula, Magnification & Power of a Lens",
+        "summary": "Power P is the reciprocal of focal length in metres (unit: dioptre, D). Powers of lenses in contact add algebraically.",
+        "keyEquationsOrTerms": [
+          "1/v - 1/u = 1/f",
+          "m = h'/h = v/u",
+          "P = 1/f(m) = 100/f(cm); P_net = P1 + P2"
+        ]
+      }
+    ],
+    "flashcards": [
+      { "id": "fc-9-1", "topic": "Reflection & Spherical Mirrors (Concave/Convex)", "front": "Why is a convex mirror preferred as a rear-view mirror in vehicles?", "back": "It always forms an erect (though diminished) image and provides a much wider field of view because it curves outward." },
+      { "id": "fc-9-2", "topic": "Mirror Formula, Sign Convention & Magnification", "front": "What does a magnification of m = -1 mean for a spherical mirror?", "back": "The image is real, inverted, and of the exact same size as the object (object is at C)." },
+      { "id": "fc-9-3", "topic": "Refraction, Snell's Law & Refractive Index", "front": "What does 'refractive index of diamond is 2.42' mean?", "back": "The speed of light in vacuum is 2.42 times faster than the speed of light in diamond." },
+      { "id": "fc-9-4", "topic": "Refraction, Snell's Law & Refractive Index", "front": "Why does an emergent ray from a rectangular glass slab stay parallel to the incident ray?", "back": "Bending at the air-glass interface is equal and opposite to bending at the parallel glass-air interface." },
+      { "id": "fc-9-5", "topic": "Spherical Lenses & Ray Diagrams", "front": "Where should an object be placed in front of a convex lens to get a real, inverted image of the same size?", "back": "At 2F1 (twice the focal length on the left)." },
+      { "id": "fc-9-6", "topic": "Lens Formula, Magnification & Power of a Lens", "front": "Find the focal length of a lens of power -2.0 D and identify its type.", "back": "f = 1 / (-2.0) = -0.5 m (-50 cm); negative focal length means it is a concave (diverging) lens." },
+      { "id": "fc-9-7", "topic": "Lens Formula, Magnification & Power of a Lens", "front": "How does lens magnification differ in sign from mirror magnification?", "back": "For lenses m = +v/u; for mirrors m = -v/u." },
+      { "id": "fc-9-8", "topic": "Reflection & Spherical Mirrors (Concave/Convex)", "front": "If a mirror always produces a virtual, erect, same-sized image, what kind of mirror is it?", "back": "A plane mirror (m = +1)." }
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "the-human-eye-and-the-colourful-world",
+    "title": "The Human Eye and the Colourful World",
+    "subject": "physics",
+    "ncertUnit": "Unit III: Natural Phenomena (12 Marks)",
+    "overview": "Explains human eye lens functioning and power of accommodation, defects of vision (myopia, hypermetropia, presbyopia) and their corrections, prism refraction and dispersion, atmospheric refraction (twinkling of stars, advanced sunrise and delayed sunset), and Tyndall scattering (excluding colour of the Sun at sunrise and sunset).",
+    "topics": [
+      "Structure of Human Eye & Accommodation",
+      "Defects of Vision & Corrections",
+      "Refraction & Dispersion Through a Prism",
+      "Atmospheric Refraction Phenomena",
+      "Scattering of Light & Tyndall Effect"
+    ],
+    "concepts": [
+      {
+        "topic": "Structure of Human Eye & Accommodation",
+        "summary": "Cornea does most refraction; iris controls pupil size; ciliary muscles adjust eye lens curvature (accommodation). Normal near point = 25 cm; far point = infinity.",
+        "keyEquationsOrTerms": [
+          "Retina: rods (light intensity) & cones (colour)",
+          "Near point = 25 cm; Far point = infinity"
+        ]
+      },
+      {
+        "topic": "Defects of Vision & Corrections",
+        "summary": "Myopia (near-sightedness: image before retina, corrected by concave lens); Hypermetropia (far-sightedness: image behind retina, corrected by convex lens); Presbyopia (aging ciliary muscles, bifocal lens).",
+        "keyEquationsOrTerms": [
+          "Myopia: Concave lens (negative power)",
+          "Hypermetropia: Convex lens (positive power)"
+        ]
+      },
+      {
+        "topic": "Refraction & Dispersion Through a Prism",
+        "summary": "Angle of deviation D depends on angle of prism, refractive index, and wavelength. White light splits into VIBGYOR; violet bends most, red bends least. Rainbows form by refraction, dispersion, and internal reflection.",
+        "keyEquationsOrTerms": [
+          "Angle of prism + Angle of deviation = i + e",
+          "Recombination of spectrum: Newton's inverted prism"
+        ]
+      },
+      {
+        "topic": "Atmospheric Refraction Phenomena",
+        "summary": "Continuous bending of light through atmospheric density gradients causes twinkling of stars, advanced sunrise (~2 min), delayed sunset (~2 min), and apparent flattened oval Sun.",
+        "keyEquationsOrTerms": [
+          "Planets don't twinkle: extended sources average out fluctuations"
+        ]
+      },
+      {
+        "topic": "Scattering of Light & Tyndall Effect",
+        "summary": "Fine particles scatter shorter blue wavelengths strongly; very large particles scatter all wavelengths equally (white clouds). Red danger signals scatter least in fog.",
+        "keyEquationsOrTerms": [
+          "Sky colour: Blue on Earth; Dark/Black to astronauts in space"
+        ]
+      }
+    ],
+    "flashcards": [
+      { "id": "fc-10-1", "topic": "Structure of Human Eye & Accommodation", "front": "What happens to the focal length of the eye lens when ciliary muscles relax?", "back": "The lens becomes thinner, increasing its focal length to focus distant objects." },
+      { "id": "fc-10-2", "topic": "Defects of Vision & Corrections", "front": "Give two causes of myopia and the lens used to correct it.", "back": "Excessive curvature of the eye lens or elongation of the eyeball; corrected using a concave lens of suitable power." },
+      { "id": "fc-10-3", "topic": "Defects of Vision & Corrections", "front": "What is presbyopia and how is it corrected?", "back": "Loss of accommodation power with ageing due to weakening ciliary muscles and stiff lens; corrected using bifocal lenses." },
+      { "id": "fc-10-4", "topic": "Refraction & Dispersion Through a Prism", "front": "Which colour deviates the least and which the most through a glass prism?", "back": "Red deviates the least (longest wavelength, highest speed in glass); Violet deviates the most." },
+      { "id": "fc-10-5", "topic": "Refraction & Dispersion Through a Prism", "front": "Name the three optical phenomena responsible for rainbow formation.", "back": "Refraction, dispersion, and internal reflection in tiny suspended water droplets." },
+      { "id": "fc-10-6", "topic": "Atmospheric Refraction Phenomena", "front": "Why do stars twinkle while planets do not?", "back": "Stars are point-sized sources whose light fluctuates via atmospheric refraction; planets are extended collections of many point sources whose fluctuations average to zero." },
+      { "id": "fc-10-7", "topic": "Atmospheric Refraction Phenomena", "front": "By how much does atmospheric refraction lengthen the visible day?", "back": "About 4 minutes total (~2 minutes earlier sunrise and ~2 minutes delayed sunset)." },
+      { "id": "fc-10-8", "topic": "Scattering of Light & Tyndall Effect", "front": "Why does the sky appear dark to an astronaut in space?", "back": "There is no atmosphere in space to scatter sunlight." }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "electricity",
+    "title": "Electricity",
+    "subject": "physics",
+    "ncertUnit": "Unit IV: Effects of Current (13 Marks)",
+    "overview": "Covers electric charge and current, electric potential difference, circuit diagrams, Ohm's law, factors affecting resistance and resistivity, series and parallel resistor networks, Joule's law of heating, and electric power.",
+    "topics": [
+      "Electric Current, Potential & Circuit Diagrams",
+      "Ohm's Law, Resistance & Resistivity",
+      "Series & Parallel Combinations of Resistors",
+      "Joule's Law of Heating & Applications",
+      "Electric Power & Commercial Energy (kWh)"
+    ],
+    "concepts": [
+      {
+        "topic": "Electric Current, Potential & Circuit Diagrams",
+        "summary": "Charge Q = ne (e = 1.6 x 10^-19 C). Current I = Q/t (ampere, ammeter in series). Potential difference V = W/Q (volt, voltmeter in parallel).",
+        "keyEquationsOrTerms": [
+          "I = Q / t",
+          "V = W / Q",
+          "1 C contains 6 x 10^18 electrons"
+        ]
+      },
+      {
+        "topic": "Ohm's Law, Resistance & Resistivity",
+        "summary": "At constant temperature, V is proportional to I (V = IR). Resistance depends on length, cross-sectional area, material, and temperature; resistivity depends only on material and temperature.",
+        "keyEquationsOrTerms": [
+          "V = I * R",
+          "R = rho * L / A (rho in ohm-metre)"
+        ]
+      },
+      {
+        "topic": "Series & Parallel Combinations of Resistors",
+        "summary": "In series, current is identical and resistances add (Rs = R1 + R2 + ...). In parallel, voltage is identical and reciprocal resistances add (1/Rp = 1/R1 + 1/R2 + ...).",
+        "keyEquationsOrTerms": [
+          "Rs = R1 + R2 + R3",
+          "1/Rp = 1/R1 + 1/R2 + 1/R3"
+        ]
+      },
+      {
+        "topic": "Joule's Law of Heating & Applications",
+        "summary": "Heat produced in a resistor is directly proportional to I^2, R, and t. Applied in electric irons, tungsten bulb filaments (3380 deg C melting point), and low-melting fuse wires.",
+        "keyEquationsOrTerms": [
+          "H = I^2 * R * t = V * I * t",
+          "Alloys (nichrome) used in heaters: high resistivity & don't oxidise easily"
+        ]
+      },
+      {
+        "topic": "Electric Power & Commercial Energy (kWh)",
+        "summary": "Rate of electrical energy consumption P = VI = I^2R = V^2/R (watt). Commercial unit is kilowatt-hour (1 unit).",
+        "keyEquationsOrTerms": [
+          "P = V * I = I^2 * R = V^2 / R",
+          "1 kWh = 3.6 x 10^6 J"
+        ]
+      }
+    ],
+    "flashcards": [
+      { "id": "fc-11-1", "topic": "Electric Current, Potential & Circuit Diagrams", "front": "How are an ammeter and a voltmeter connected in a circuit, and why?", "back": "Ammeter in series (low resistance to pass all current); voltmeter in parallel (high resistance so negligible current bypasses the load)." },
+      { "id": "fc-11-2", "topic": "Ohm's Law, Resistance & Resistivity", "front": "If a wire is stretched to double its length, what happens to its resistance and resistivity?", "back": "Resistance increases 4 times (L doubles, A halves); resistivity remains unchanged as material is the same." },
+      { "id": "fc-11-3", "topic": "Series & Parallel Combinations of Resistors", "front": "Why are domestic electrical appliances connected in parallel rather than series?", "back": "Each gets full 220 V supply, works independently with its own switch, and total circuit resistance decreases." },
+      { "id": "fc-11-4", "topic": "Joule's Law of Heating & Applications", "front": "Why are heating elements made of alloys like nichrome instead of pure metals?", "back": "Alloys have higher resistivity than constituent metals and do not oxidise (burn) readily at high temperatures." },
+      { "id": "fc-11-5", "topic": "Joule's Law of Heating & Applications", "front": "Why are electric bulbs filled with chemically inactive nitrogen or argon gas?", "back": "To prolong the life of the hot tungsten filament by preventing oxidation." },
+      { "id": "fc-11-6", "topic": "Electric Power & Commercial Energy (kWh)", "front": "Convert 1 kilowatt-hour (1 unit) into Joules.", "back": "1 kWh = 1000 W x 3600 s = 3.6 x 10^6 J." },
+      { "id": "fc-11-7", "topic": "Ohm's Law, Resistance & Resistivity", "front": "On a V-I graph (V on y-axis, I on x-axis), what does the slope represent?", "back": "The electrical resistance R = V / I." },
+      { "id": "fc-11-8", "topic": "Joule's Law of Heating & Applications", "front": "What properties must an electric fuse wire possess?", "back": "High resistance / suitable resistivity and low melting point, connected in series on the live wire." }
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "magnetic-effects-of-electric-current",
+    "title": "Magnetic Effects of Electric Current",
+    "subject": "physics",
+    "ncertUnit": "Unit IV: Effects of Current (13 Marks)",
+    "overview": "Explores magnetic fields and field lines, Oersted's discovery, field due to straight conductor, circular loop, and solenoid, right-hand thumb rule, force on a current-carrying conductor, Fleming's left-hand rule, AC vs DC, and domestic circuits.",
+    "topics": [
+      "Magnetic Field & Field Lines",
+      "Current-Carrying Conductor, Loop & Solenoid",
+      "Right-Hand Thumb Rule & Electromagnets",
+      "Force on Conductor & Fleming's Left-Hand Rule",
+      "AC/DC & Domestic Electric Circuits"
+    ],
+    "concepts": [
+      {
+        "topic": "Magnetic Field & Field Lines",
+        "summary": "Magnetic field is a vector quantity. Closed continuous curves running North to South outside a magnet and South to North inside; density indicates field strength; field lines never intersect.",
+        "keyEquationsOrTerms": [
+          "Never intersect: two directions at one point impossible",
+          "Crowded lines near poles = stronger field"
+        ]
+      },
+      {
+        "topic": "Current-Carrying Conductor, Loop & Solenoid",
+        "summary": "Concentric circular field lines around a straight wire grow stronger with current and weaker with distance. A solenoid acts like a bar magnet with a uniform internal field.",
+        "keyEquationsOrTerms": [
+          "Uniform parallel field lines inside a solenoid",
+          "Soft iron core inside solenoid forms an electromagnet"
+        ]
+      },
+      {
+        "topic": "Right-Hand Thumb Rule & Electromagnets",
+        "summary": "Maxwell's Right-Hand Thumb Rule relates current direction (thumb) to magnetic field curl (fingers). Clock-face rule gives North (anticlockwise) and South (clockwise) poles of a loop.",
+        "keyEquationsOrTerms": [
+          "Clockwise current -> South pole; Anticlockwise -> North pole"
+        ]
+      },
+      {
+        "topic": "Force on Conductor & Fleming's Left-Hand Rule",
+        "summary": "A current-carrying conductor in a magnetic field experiences a force maximum when perpendicular to the field and zero when parallel.",
+        "keyEquationsOrTerms": [
+          "Fleming's LHR: Thumb = Force/Motion, Forefinger = Field, Middle finger = Current"
+        ]
+      },
+      {
+        "topic": "AC/DC & Domestic Electric Circuits",
+        "summary": "India uses 220 V, 50 Hz AC (reverses direction every 1/100 s). Domestic wiring has live (red), neutral (black), and earth (green) wires, plus fuses/MCBs against short circuit and overloading.",
+        "keyEquationsOrTerms": [
+          "Indian AC frequency: 50 Hz (100 reversals per second)",
+          "Earth wire: low-resistance path preventing electric shock"
+        ]
+      }
+    ],
+    "flashcards": [
+      { "id": "fc-12-1", "topic": "Magnetic Field & Field Lines", "front": "Why do two magnetic field lines never intersect each other?", "back": "If they intersected, a compass needle at that point would point in two directions simultaneously, which is impossible." },
+      { "id": "fc-12-2", "topic": "Current-Carrying Conductor, Loop & Solenoid", "front": "What does the pattern of magnetic field lines inside a current-carrying solenoid indicate?", "back": "Parallel equidistant straight lines indicate the magnetic field inside is uniform at all points." },
+      { "id": "fc-12-3", "topic": "Right-Hand Thumb Rule & Electromagnets", "front": "Why is soft iron used as the core of an electromagnet instead of steel?", "back": "Soft iron magnetises strongly when current flows and loses magnetism quickly when switched off (low retentivity)." },
+      { "id": "fc-12-4", "topic": "Force on Conductor & Fleming's Left-Hand Rule", "front": "In Fleming's Left-Hand Rule, what do the thumb, forefinger, and middle finger represent?", "back": "Thumb = Force (Motion); Forefinger = Magnetic Field; Middle finger = Current." },
+      { "id": "fc-12-5", "topic": "Force on Conductor & Fleming's Left-Hand Rule", "front": "When is the force experienced by a current-carrying conductor in a magnetic field maximum and zero?", "back": "Maximum when perpendicular (90 deg) to the field; zero when parallel or anti-parallel (0 deg or 180 deg)." },
+      { "id": "fc-12-6", "topic": "AC/DC & Domestic Electric Circuits", "front": "What is the frequency of household AC supply in India and how often does it reverse direction?", "back": "50 Hz; it reverses direction 100 times per second (every 0.01 s)." },
+      { "id": "fc-12-7", "topic": "AC/DC & Domestic Electric Circuits", "front": "What is the function of the green earth wire in domestic circuits?", "back": "Connects metallic appliance bodies to earth, providing a low-resistance path so leakage current does not shock the user." },
+      { "id": "fc-12-8", "topic": "AC/DC & Domestic Electric Circuits", "front": "Distinguish between short circuiting and overloading.", "back": "Short circuit occurs when live and neutral wires touch directly; overloading occurs when too many high-power appliances draw current beyond safe limits." }
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "our-environment",
+    "title": "Our Environment",
+    "subject": "biology",
+    "ncertUnit": "Unit V: Natural Resources (5 Marks)",
+    "overview": "Examines ecosystem components (biotic and abiotic), food chains and food webs, unidirectional energy flow and the 10% law, biological magnification, stratospheric ozone formation and depletion by CFCs, and waste management.",
+    "topics": [
+      "Ecosystem Components (Biotic & Abiotic)",
+      "Food Chains, Food Webs & Trophic Levels",
+      "10% Energy Law & Unidirectional Flow",
+      "Biological Magnification",
+      "Ozone Layer Depletion & Waste Management"
+    ],
+    "concepts": [
+      {
+        "topic": "Ecosystem Components (Biotic & Abiotic)",
+        "summary": "An ecosystem integrates living organisms (producers, consumers, decomposers) with physical factors (soil, water, light, temperature). Decomposers recycle essential nutrients.",
+        "keyEquationsOrTerms": [
+          "Natural ecosystems: forest, pond, lake",
+          "Artificial ecosystems: aquarium, crop field, garden"
+        ]
+      },
+      {
+        "topic": "Food Chains, Food Webs & Trophic Levels",
+        "summary": "Feeding steps form trophic levels (T1 producers, T2 herbivores, T3 small carnivores, T4 top carnivores). Interconnected food chains form stable food webs.",
+        "keyEquationsOrTerms": [
+          "Producers capture ~1% of incident solar energy"
+        ]
+      },
+      {
+        "topic": "10% Energy Law & Unidirectional Flow",
+        "summary": "Energy flows unidirectionally and decreases steeply at each step; only ~10% of available energy transfers to the next trophic level, limiting food chains to 3-4 steps.",
+        "keyEquationsOrTerms": [
+          "1000 J -> 100 J -> 10 J -> 1 J",
+          "Energy cannot revert back to previous trophic levels"
+        ]
+      },
+      {
+        "topic": "Biological Magnification",
+        "summary": "Non-biodegradable toxic chemicals (e.g., DDT, pesticides) enter food chains via water/soil and accumulate progressively at higher trophic levels, peaking in humans/top predators.",
+        "keyEquationsOrTerms": [
+          "Maximum concentration at top trophic level"
+        ]
+      },
+      {
+        "topic": "Ozone Layer Depletion & Waste Management",
+        "summary": "UV rays split O2 into free O atoms that combine with O2 to form O3 (ozone), shielding Earth from UV-induced skin cancer. CFCs destroy ozone; UNEP froze CFCs in 1987.",
+        "keyEquationsOrTerms": [
+          "O2 --UV--> O + O; O + O2 -> O3",
+          "Biodegradable vs Non-biodegradable waste"
+        ]
+      }
+    ],
+    "flashcards": [
+      { "id": "fc-13-1", "topic": "Ecosystem Components (Biotic & Abiotic)", "front": "Why does an aquarium need periodic cleaning while a natural pond does not?", "back": "An aquarium is an incomplete artificial ecosystem lacking sufficient decomposers and natural nutrient cycling." },
+      { "id": "fc-13-2", "topic": "Food Chains, Food Webs & Trophic Levels", "front": "What percentage of solar energy falling on green leaves is converted into food energy?", "back": "Approximately 1% of incident solar energy." },
+      { "id": "fc-13-3", "topic": "10% Energy Law & Unidirectional Flow", "front": "Why do food chains rarely consist of more than 3 or 4 trophic levels?", "back": "Because ~90% of energy is lost as heat and life processes at each transfer (10% law), leaving negligible usable energy beyond 4 steps." },
+      { "id": "fc-13-4", "topic": "10% Energy Law & Unidirectional Flow", "front": "If 5,000 J of energy is available to producers, how much reaches the tertiary consumer?", "back": "Producers 5000 J -> Primary 500 J -> Secondary 50 J -> Tertiary consumer 5 J." },
+      { "id": "fc-13-5", "topic": "Biological Magnification", "front": "Why can washing fruits and vegetables not completely remove pesticide residues?", "back": "Pesticides absorbed into plant tissues enter the food chain and accumulate inside cells via biological magnification." },
+      { "id": "fc-13-6", "topic": "Ozone Layer Depletion & Waste Management", "front": "How is ozone formed in the stratosphere?", "back": "High-energy UV radiation splits O2 molecules into free oxygen atoms (O), which combine with intact O2 to form O3." },
+      { "id": "fc-13-7", "topic": "Ozone Layer Depletion & Waste Management", "front": "What was the 1987 UNEP agreement regarding ozone depletion?", "back": "United Nations Environment Programme succeeded in forging an agreement to freeze CFC production at 1986 levels (Montreal Protocol)." },
+      { "id": "fc-13-8", "topic": "Ozone Layer Depletion & Waste Management", "front": "Why are enzymes specific in breaking down biodegradable vs non-biodegradable substances?", "back": "Decomposer enzymes act specifically on natural organic bonds and cannot digest synthetic polymers like plastics." }
+    ]
+  }
+]

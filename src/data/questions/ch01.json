@@ -1,0 +1,1692 @@
+[
+  {
+    "id": "c1-q001",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which law requires that a chemical equation must be balanced on both sides?",
+    "options": [
+      "Law of multiple proportions",
+      "Law of conservation of mass",
+      "Law of constant proportions",
+      "Avogadro's law"
+    ],
+    "correctIndex": 1,
+    "explanation": "Matter can neither be created nor destroyed in a chemical reaction, so the total mass and atom count of each element must stay equal on both sides."
+  },
+  {
+    "id": "c1-q002",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the balanced equation a Fe + b H2O -> Fe3O4 + c H2, what are the values of a, b, and c?",
+    "options": [
+      "3, 4, 4",
+      "4, 3, 4",
+      "3, 2, 2",
+      "2, 3, 3"
+    ],
+    "correctIndex": 0,
+    "explanation": "Balancing iron gives 3 Fe, balancing oxygen in Fe3O4 gives 4 H2O, and balancing hydrogen gives 4 H2."
+  },
+  {
+    "id": "c1-q003",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why should a magnesium ribbon be rubbed with sandpaper before burning in air?",
+    "options": [
+      "To convert magnesium into an alloy",
+      "To remove the protective oxide/carbonate coating",
+      "To make it shiny for photography",
+      "To decrease its ignition temperature"
+    ],
+    "correctIndex": 1,
+    "explanation": "Magnesium reacts with atmospheric oxygen and CO2 to form a stable coating of magnesium oxide/carbonate that slows ignition until cleaned."
+  },
+  {
+    "id": "c1-q004",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What physical state symbol represents a substance dissolved in water?",
+    "options": [
+      "(s)",
+      "(g)",
+      "(l)",
+      "(aq)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The symbol (aq) stands for aqueous, indicating the reactant or product is present as a solution in water."
+  },
+  {
+    "id": "c1-q005",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the reaction CO(g) + 2H2(g) --340 atm--> CH3OH(l), what does '340 atm' written above the arrow indicate?",
+    "options": [
+      "Number of moles produced",
+      "Reaction pressure condition",
+      "Mass of carbon monoxide",
+      "Concentration of methanol"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reaction conditions such as temperature, pressure, or catalyst are written above or below the arrow; 340 atm is the required pressure."
+  },
+  {
+    "id": "c1-q006",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which coefficients balance the equation: x Pb(NO3)2 -> y PbO + z NO2 + w O2?",
+    "options": [
+      "2, 2, 4, 1",
+      "2, 1, 4, 2",
+      "1, 2, 2, 1",
+      "1, 1, 2, 1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Two moles of lead(II) nitrate decompose into 2 PbO, 4 NO2, and 1 O2, balancing 2 Pb, 4 N, and 12 O atoms on both sides."
+  },
+  {
+    "id": "c1-q007",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When magnesium burns in oxygen, what is the colour of the flame and the product formed?",
+    "options": [
+      "Blue flame, Mg(OH)2",
+      "Green flame, MgCO3",
+      "Yellow flame, Mg3N2",
+      "Dazzling white flame, white powder MgO"
+    ],
+    "correctIndex": 3,
+    "explanation": "Magnesium burns with a dazzling white flame forming magnesium oxide (MgO) as a white powder."
+  },
+  {
+    "id": "c1-q008",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Identify the balanced chemical equation for photosynthesis as given in NCERT.",
+    "options": [
+      "6CO2 + 6H2O -> C6H12O6 + 3O2",
+      "6CO2 + 6H2O -> C6H12O6 + 6O2",
+      "CO2 + 2H2O -> CH2O + O2",
+      "6CO2 + 12H2O -> C6H12O6 + 6O2 + 6H2O"
+    ],
+    "correctIndex": 3,
+    "explanation": "NCERT writes photosynthesis with 12 molecules of water on the reactant side and 6 water molecules formed on the product side alongside glucose and 6 O2."
+  },
+  {
+    "id": "c1-q009",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "A skeletal chemical equation is one in which the number of atoms of each element is already equal on both sides.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. A skeletal chemical equation is unbalanced; the mass and number of atoms on the two sides are not equal."
+  },
+  {
+    "id": "c1-q010",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "In a chemical equation, a downward arrow (↓) next to a product indicates the formation of an insoluble precipitate.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. An upward arrow (↑) denotes gas evolution, whereas a downward arrow (↓) denotes a precipitate settling out of solution."
+  },
+  {
+    "id": "c1-q011",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which observation is NOT a reliable indicator that a chemical reaction has taken place?",
+    "options": [
+      "Change in temperature",
+      "Change in state",
+      "Evolution of gas",
+      "Dissolving sugar uniformly in water"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dissolving sugar in water is a physical change; no new substance is formed, unlike gas evolution, colour change, or temperature change."
+  },
+  {
+    "id": "c1-q012",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "When sodium carbonate reacts with dilute hydrochloric acid, the balanced coefficients for Na2CO3, HCl, NaCl, H2O, and CO2 are:",
+    "options": [
+      "2, 2, 2, 1, 1",
+      "1, 1, 1, 1, 1",
+      "1, 2, 2, 1, 1",
+      "1, 2, 1, 2, 1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Na2CO3 + 2HCl -> 2NaCl + H2O + CO2 balances 2 Na, 1 C, 3 O, 2 H, and 2 Cl atoms."
+  },
+  {
+    "id": "c1-q013",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What type of reaction occurs when quick lime (CaO) is added to water?",
+    "options": [
+      "Exothermic combination",
+      "Photolytic decomposition",
+      "Double displacement",
+      "Endothermic decomposition"
+    ],
+    "correctIndex": 0,
+    "explanation": "CaO + H2O -> Ca(OH)2 + Heat combines two reactants into slaked lime while releasing substantial heat."
+  },
+  {
+    "id": "c1-q014",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which compound gives a shiny finish to walls 2–3 days after whitewashing with slaked lime?",
+    "options": [
+      "Calcium chloride",
+      "Calcium oxide",
+      "Calcium sulphate",
+      "Calcium carbonate"
+    ],
+    "correctIndex": 3,
+    "explanation": "Slaked lime Ca(OH)2 reacts slowly with atmospheric CO2 to form a thin, shiny layer of calcium carbonate (CaCO3)."
+  },
+  {
+    "id": "c1-q015",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the colour of ferrous sulphate crystals (FeSO4·7H2O) before heating?",
+    "options": [
+      "Yellow",
+      "Pale green",
+      "Bright blue",
+      "Reddish-brown"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hydrated ferrous sulphate crystals are pale green; on heating they lose water to turn dirty white and then decompose to reddish-brown Fe2O3."
+  },
+  {
+    "id": "c1-q016",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which gases are evolved during the thermal decomposition of ferrous sulphate?",
+    "options": [
+      "H2S and SO2",
+      "SO2 and SO3",
+      "CO2 and SO3",
+      "NO2 and O2"
+    ],
+    "correctIndex": 1,
+    "explanation": "2FeSO4(s) --heat--> Fe2O3(s) + SO2(g) + SO3(g), producing the characteristic smell of burning sulphur."
+  },
+  {
+    "id": "c1-q017",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Heating lead nitrate powder in a boiling tube produces brown fumes of which gas?",
+    "options": [
+      "Dinitrogen oxide (N2O)",
+      "Nitrogen dioxide (NO2)",
+      "Ammonia (NH3)",
+      "Nitrogen monoxide (NO)"
+    ],
+    "correctIndex": 1,
+    "explanation": "2Pb(NO3)2 -> 2PbO + 4NO2 + O2; nitrogen dioxide is a reddish-brown pungent gas."
+  },
+  {
+    "id": "c1-q018",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does white silver chloride turn grey when placed in sunlight?",
+    "options": [
+      "It absorbs moisture from air",
+      "It reacts with nitrogen",
+      "It decomposes into metallic silver and chlorine gas",
+      "It oxidises to silver oxide"
+    ],
+    "correctIndex": 2,
+    "explanation": "Photolytic decomposition: 2AgCl(s) --sunlight--> 2Ag(s) + Cl2(g); grey metallic silver is left behind."
+  },
+  {
+    "id": "c1-q019",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which silver compound is widely used in black-and-white photography because of its sensitivity to light?",
+    "options": [
+      "Silver sulphate",
+      "Silver nitrate",
+      "Silver bromide",
+      "Silver carbonate"
+    ],
+    "correctIndex": 2,
+    "explanation": "Silver bromide (AgBr) undergoes photolytic decomposition in sunlight to form Ag and Br2, forming photographic images."
+  },
+  {
+    "id": "c1-q020",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During electrolysis of acidulated water, why is a few drops of dilute H2SO4 added to water?",
+    "options": [
+      "To make water a better electrical conductor",
+      "To prevent hydrogen from escaping",
+      "To increase water density",
+      "To colour the water"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pure water is a poor conductor of electricity; adding dilute sulphuric acid supplies ions to conduct current efficiently."
+  },
+  {
+    "id": "c1-q021",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the electrolysis of water, which gas is collected at the cathode and in what volume ratio relative to the anode gas?",
+    "options": [
+      "Hydrogen, 2:1",
+      "Oxygen, 2:1",
+      "Oxygen, 1:1",
+      "Hydrogen, 1:2"
+    ],
+    "correctIndex": 0,
+    "explanation": "2H2O -> 2H2 (cathode) + O2 (anode), so the volume of hydrogen at the cathode is twice that of oxygen at the anode."
+  },
+  {
+    "id": "c1-q022",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following reactions is endothermic?",
+    "options": [
+      "Decomposition of calcium carbonate",
+      "Burning of natural gas",
+      "Respiration in cells",
+      "Formation of compost from vegetable matter"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thermal decomposition of limestone (CaCO3 -> CaO + CO2) requires continuous absorption of heat energy."
+  },
+  {
+    "id": "c1-q023",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When Ba(OH)2 is mixed with NH4Cl in a test tube and stirred, touching the bottom feels cold. This proves the reaction is:",
+    "options": [
+      "Photolytic decomposition",
+      "Endothermic reaction",
+      "Redox precipitation",
+      "Exothermic combination"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ba(OH)2 + 2NH4Cl -> BaCl2 + 2NH3 + 2H2O absorbs thermal energy from the surroundings, making the test tube feel cold."
+  },
+  {
+    "id": "c1-q024",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "A student heats 2 g of lead nitrate in a dry test tube. Which two products account for the yellow residue and brown fumes observed?",
+    "options": [
+      "White PbO and brown Br2",
+      "Yellow PbO2 and brown N2",
+      "Yellow PbO and brown NO2",
+      "Yellow Pb and brown NO"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lead(II) oxide (PbO) remains as a yellow solid residue and nitrogen dioxide (NO2) escapes as brown fumes along with colourless O2."
+  },
+  {
+    "id": "c1-q025",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Assertion (A): Decomposition of vegetable matter into compost is an exothermic reaction.\nReason (R): Microorganisms break down complex organic matter releasing heat energy.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Composting involves microbial oxidation/breakdown of organic waste that releases heat, making it an exothermic process."
+  },
+  {
+    "id": "c1-q026",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Silver chloride is stored in dark coloured bottles.\nReason (R): Silver chloride reacts rapidly with oxygen in bright light.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "AgCl is stored in dark bottles to block sunlight, which would cause photolytic decomposition into Ag and Cl2—not reaction with oxygen."
+  },
+  {
+    "id": "c1-q027",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "All combination reactions are necessarily endothermic in nature.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. Most combination reactions (such as CaO + H2O or burning of coal) release heat and are exothermic."
+  },
+  {
+    "id": "c1-q028",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "A builder adds water to white lumps of quicklime in a drum, and the mixture begins to hiss and boil. Which chemical is formed?",
+    "options": [
+      "CaCl2",
+      "Ca(OH)2",
+      "CaCO3",
+      "CaSO4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Quicklime (CaO) combines vigorously with water in an exothermic reaction to produce slaked lime, Ca(OH)2."
+  },
+  {
+    "id": "c1-q029",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "During a lab test, a student passes a glowing splinter near the mouth of a boiling tube in which KClO3 is heated, and the splinter bursts into flame. Which gas was produced?",
+    "options": [
+      "Carbon dioxide",
+      "Hydrogen",
+      "Nitrogen dioxide",
+      "Oxygen"
+    ],
+    "correctIndex": 3,
+    "explanation": "Oxygen supports combustion and relights a glowing splinter; thermal decomposition of KClO3 releases O2."
+  },
+  {
+    "id": "c1-q030",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Which reaction is used commercially in the manufacture of cement by heating limestone?",
+    "options": [
+      "CaSO4·2H2O -> CaSO4·1/2H2O",
+      "CaO + H2O -> Ca(OH)2",
+      "CaCO3 --heat--> CaO + CO2",
+      "Ca(OH)2 + CO2 -> CaCO3 + H2O"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thermal decomposition of limestone (CaCO3) yields quicklime (CaO), an essential raw material in cement manufacturing."
+  },
+  {
+    "id": "c1-q031",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When an iron nail is dipped in blue copper sulphate solution for 20 minutes, the solution turns:",
+    "options": [
+      "Pale green",
+      "Colourless",
+      "Deep yellow",
+      "Pink"
+    ],
+    "correctIndex": 0,
+    "explanation": "Iron displaces copper from CuSO4 to form pale green ferrous sulphate (FeSO4) and deposits brownish copper on the nail."
+  },
+  {
+    "id": "c1-q032",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What happens when copper turnings are placed in zinc sulphate solution?",
+    "options": [
+      "No reaction occurs",
+      "Zinc is deposited on copper",
+      "Solution turns blue",
+      "Hydrogen gas evolves"
+    ],
+    "correctIndex": 0,
+    "explanation": "Copper is less reactive than zinc in the reactivity series, so it cannot displace zinc from ZnSO4."
+  },
+  {
+    "id": "c1-q033",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Mixing aqueous sodium sulphate (Na2SO4) with barium chloride (BaCl2) forms a white precipitate of:",
+    "options": [
+      "Barium sulphite",
+      "Sodium oxide",
+      "Barium sulphate",
+      "Sodium chloride"
+    ],
+    "correctIndex": 2,
+    "explanation": "Exchange of SO4^2- and Cl- ions produces insoluble white BaSO4 precipitate and aqueous NaCl."
+  },
+  {
+    "id": "c1-q034",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which reaction produces a yellow precipitate when two colourless aqueous solutions are mixed?",
+    "options": [
+      "NaOH + HCl",
+      "Pb(NO3)2 + 2KI",
+      "AgNO3 + NaCl",
+      "BaCl2 + Na2SO4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lead(II) nitrate reacts with potassium iodide in a double displacement reaction to form bright yellow PbI2 precipitate."
+  },
+  {
+    "id": "c1-q035",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the reaction Pb(s) + CuCl2(aq) -> PbCl2(aq) + Cu(s), what conclusion is valid?",
+    "options": [
+      "Both metals have equal reactivity",
+      "It is a double displacement reaction",
+      "Lead is more reactive than copper",
+      "Copper is more reactive than lead"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lead displaces copper from copper(II) chloride, showing lead is higher than copper in the reactivity series."
+  },
+  {
+    "id": "c1-q036",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is both a double displacement and a neutralisation reaction?",
+    "options": [
+      "BaCl2 + Na2SO4 -> BaSO4 + 2NaCl",
+      "NaOH(aq) + HCl(aq) -> NaCl(aq) + H2O(l)",
+      "Fe + CuSO4 -> FeSO4 + Cu",
+      "2AgCl -> 2Ag + Cl2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Na+ and H+ exchange partners with OH- and Cl- to form salt and water—both double displacement and neutralisation."
+  },
+  {
+    "id": "c1-q037",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Silver nitrate solution cannot be stored in a copper vessel because:",
+    "options": [
+      "Copper displaces silver from AgNO3 solution",
+      "Silver evaporates rapidly",
+      "Nitric acid forms instantly",
+      "Copper is less reactive than silver"
+    ],
+    "correctIndex": 0,
+    "explanation": "Copper is above silver in the reactivity series, so Cu + 2AgNO3 -> Cu(NO3)2 + 2Ag corrodes the copper vessel."
+  },
+  {
+    "id": "c1-q038",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Identify the precipitate and its colour in: AgNO3(aq) + NaCl(aq) -> AgCl(s) + NaNO3(aq).",
+    "options": [
+      "AgCl, yellow precipitate",
+      "NaNO3, colourless precipitate",
+      "NaNO3, white precipitate",
+      "AgCl, white precipitate"
+    ],
+    "correctIndex": 3,
+    "explanation": "Silver chloride (AgCl) is insoluble in water and separates as a curdy white precipitate."
+  },
+  {
+    "id": "c1-q039",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Iron nails become brownish when immersed in blue copper sulphate solution.\nReason (R): Copper sulphate is an ionic salt that dissolves in water to form a blue aqueous solution.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both statements are true: copper deposits as a reddish-brown coating on iron, and CuSO4 forms a blue aqueous solution. However, the brown coating is explained by iron displacing copper (Fe + CuSO4 -> FeSO4 + Cu), not merely because CuSO4 dissolves in water."
+  },
+  {
+    "id": "c1-q040",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "assertion-reason",
+    "difficulty": "hard",
+    "question": "Assertion (A): Every double displacement reaction is a precipitation reaction.\nReason (R): Double displacement reactions involve mutual exchange of ions between two reactants.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 3,
+    "explanation": "Double displacement involves ion exchange, but not all form precipitates (e.g. NaOH + HCl -> NaCl + H2O has no precipitate)."
+  },
+  {
+    "id": "c1-q041",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "A reaction in which an insoluble solid separates from an aqueous solution is called a combination reaction.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. A reaction in which an insoluble solid (precipitate) separates from solution is called a precipitation reaction (a type of double displacement reaction)."
+  },
+  {
+    "id": "c1-q042",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "A farmer needs to store freshly prepared ferrous sulphate solution. Which container is safe to use without chemical reaction?",
+    "options": [
+      "Magnesium vessel",
+      "Aluminium pot",
+      "Copper vessel",
+      "Zinc bucket"
+    ],
+    "correctIndex": 2,
+    "explanation": "Copper is less reactive than iron, so it will not displace Fe from FeSO4; Zn, Mg, and Al are more reactive than Fe."
+  },
+  {
+    "id": "c1-q043",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Four metals P, Q, R, S are tested with salt solutions: P displaces Q; Q displaces R; S displaces P. Arrange them in decreasing order of reactivity.",
+    "options": [
+      "S > P > Q > R",
+      "S > Q > P > R",
+      "R > Q > P > S",
+      "P > S > Q > R"
+    ],
+    "correctIndex": 0,
+    "explanation": "Since S displaces P, P displaces Q, and Q displaces R, the reactivity order from highest to lowest is S > P > Q > R."
+  },
+  {
+    "id": "c1-q044",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of solutions will NOT form a precipitate when mixed together?",
+    "options": [
+      "Pb(NO3)2 and KI",
+      "AgNO3 and KBr",
+      "NaOH and HCl",
+      "BaCl2 and Na2SO4"
+    ],
+    "correctIndex": 2,
+    "explanation": "NaOH + HCl yields soluble NaCl and water; all other pairs yield insoluble BaSO4, PbI2, or AgBr precipitates."
+  },
+  {
+    "id": "c1-q045",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "In the reaction Zn(s) + H2SO4(aq) -> ZnSO4(aq) + H2(g), which type of reaction is illustrated?",
+    "options": [
+      "Double displacement",
+      "Decomposition",
+      "Combination",
+      "Single displacement"
+    ],
+    "correctIndex": 3,
+    "explanation": "Zinc displaces hydrogen from sulphuric acid, making it a single displacement reaction."
+  },
+  {
+    "id": "c1-q046",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When copper powder is heated in a china dish over a burner, its surface becomes coated with a black substance. What is this black substance?",
+    "options": [
+      "Copper sulphide",
+      "Copper(I) oxide (Cu2O)",
+      "Copper(II) oxide (CuO)",
+      "Copper carbonate"
+    ],
+    "correctIndex": 2,
+    "explanation": "2Cu + O2 --heat--> 2CuO; copper is oxidised to black copper(II) oxide."
+  },
+  {
+    "id": "c1-q047",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Passing hydrogen gas over heated black copper(II) oxide turns the surface brown again because:",
+    "options": [
+      "Carbon deposits on copper",
+      "CuO is reduced back to copper metal",
+      "H2 is oxidised to Cu",
+      "CuO decomposes spontaneously"
+    ],
+    "correctIndex": 1,
+    "explanation": "CuO + H2 --heat--> Cu + H2O; CuO loses oxygen (reduced to Cu) while H2 gains oxygen (oxidised to H2O)."
+  },
+  {
+    "id": "c1-q048",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the reaction MnO2 + 4HCl -> MnCl2 + 2H2O + Cl2, which substance is oxidised?",
+    "options": [
+      "MnO2",
+      "MnCl2",
+      "H2O",
+      "HCl"
+    ],
+    "correctIndex": 3,
+    "explanation": "HCl loses hydrogen to form Cl2, so HCl is oxidised to chlorine gas while MnO2 is reduced to MnCl2."
+  },
+  {
+    "id": "c1-q049",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the reaction MnO2 + 4HCl -> MnCl2 + 2H2O + Cl2, identify the oxidising agent.",
+    "options": [
+      "HCl",
+      "Cl2",
+      "MnO2",
+      "H2O"
+    ],
+    "correctIndex": 2,
+    "explanation": "MnO2 supplies oxygen/gets reduced to MnCl2 while oxidising HCl to Cl2, so MnO2 is the oxidising agent."
+  },
+  {
+    "id": "c1-q050",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In ZnO + C -> Zn + CO, which statement is correct?",
+    "options": [
+      "ZnO is oxidised to Zn",
+      "ZnO is the reducing agent",
+      "C is reduced to CO",
+      "C is the reducing agent"
+    ],
+    "correctIndex": 3,
+    "explanation": "Carbon gains oxygen to form CO (oxidised) and removes oxygen from ZnO, acting as the reducing agent."
+  },
+  {
+    "id": "c1-q051",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Oxidation can be defined as:",
+    "options": [
+      "Gain of oxygen or loss of hydrogen",
+      "Gain of hydrogen or loss of oxygen",
+      "Gain of electrons",
+      "Loss of oxygen only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Classically, oxidation is gain of oxygen or loss of hydrogen (or loss of electrons)."
+  },
+  {
+    "id": "c1-q052",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the reaction Fe2O3 + 2Al -> 2Fe + Al2O3, which substance is reduced and which is the reducing agent?",
+    "options": [
+      "Fe reduced; Al2O3 reducing agent",
+      "Al reduced; Fe2O3 reducing agent",
+      "Al2O3 reduced; Fe reducing agent",
+      "Fe2O3 reduced; Al reducing agent"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fe2O3 loses oxygen to become Fe (reduced), while Al gains oxygen to become Al2O3 (oxidised, thus the reducing agent)."
+  },
+  {
+    "id": "c1-q053",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following is NOT a redox reaction?",
+    "options": [
+      "H2S + Cl2 -> 2HCl + S",
+      "2Mg + O2 -> 2MgO",
+      "BaCl2 + Na2SO4 -> BaSO4 + 2NaCl",
+      "CuO + H2 -> Cu + H2O"
+    ],
+    "correctIndex": 2,
+    "explanation": "BaCl2 + Na2SO4 is a double displacement precipitation reaction with no change in oxidation states or transfer of oxygen/hydrogen."
+  },
+  {
+    "id": "c1-q054",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "In the reaction H2S + I2 -> 2HI + S, identify the oxidising agent.",
+    "options": [
+      "I2",
+      "H2S",
+      "S",
+      "HI"
+    ],
+    "correctIndex": 0,
+    "explanation": "I2 gains hydrogen to form HI (reduced) and removes hydrogen from H2S (oxidising H2S to S); hence I2 is the oxidising agent."
+  },
+  {
+    "id": "c1-q055",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): When copper powder is heated in air, its surface turns black due to oxidation.\nReason (R): Copper lies below hydrogen in the reactivity series of metals.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both statements are true, but copper turning black on heating is because copper gains oxygen to form black copper(II) oxide (2Cu + O2 -> 2CuO), not because of its position below hydrogen."
+  },
+  {
+    "id": "c1-q056",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "assertion-reason",
+    "difficulty": "hard",
+    "question": "Assertion (A): A substance that gets reduced in a chemical reaction acts as a reducing agent.\nReason (R): Reduction involves loss of oxygen or gain of hydrogen.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 3,
+    "explanation": "A substance that gets reduced oxidises the other reactant, so it acts as an oxidising agent (not reducing agent). Reason R is true."
+  },
+  {
+    "id": "c1-q057",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Oxidation and reduction always occur simultaneously in a redox reaction.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Whenever one reactant is oxidised, another reactant must simultaneously be reduced."
+  },
+  {
+    "id": "c1-q058",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "When steam is passed over red-hot iron, 3Fe + 4H2O -> Fe3O4 + 4H2 occurs. Which species acts as the oxidising agent?",
+    "options": [
+      "Fe",
+      "H2",
+      "H2O",
+      "Fe3O4"
+    ],
+    "correctIndex": 2,
+    "explanation": "H2O supplies oxygen to iron and is itself reduced to H2, making steam (H2O) the oxidising agent."
+  },
+  {
+    "id": "c1-q059",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "Why does combustion of magnesium ribbon qualify as a redox reaction even though no hydrogen is involved?",
+    "options": [
+      "Mg loses oxygen",
+      "Heat is absorbed",
+      "Light is emitted",
+      "Mg gains oxygen (oxidised) while O2 is reduced"
+    ],
+    "correctIndex": 3,
+    "explanation": "Magnesium is oxidised to MgO and oxygen gas is reduced to oxide ions in MgO, fulfilling redox criteria."
+  },
+  {
+    "id": "c1-q060",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "In the reaction 4Na + O2 -> 2Na2O, which species is oxidised and which is reduced?",
+    "options": [
+      "Both Na and O2 oxidised",
+      "O2 oxidised, Na reduced",
+      "Na2O reduced",
+      "Na oxidised, O2 reduced"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sodium gains oxygen (oxidised to Na2O) while oxygen gas is reduced to oxide."
+  },
+  {
+    "id": "c1-q061",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the chemical nature of the green coating formed on moist copper vessels?",
+    "options": [
+      "Copper sulphide",
+      "Copper sulphate",
+      "Basic copper carbonate",
+      "Copper(II) oxide"
+    ],
+    "correctIndex": 2,
+    "explanation": "Moist CO2 and O2 slowly form a green layer of basic copper carbonate, CuCO3·Cu(OH)2, on copper."
+  },
+  {
+    "id": "c1-q062",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why do silver ornaments turn black after prolonged exposure to air?",
+    "options": [
+      "Formation of silver sulphide with atmospheric H2S",
+      "Formation of silver oxide",
+      "Formation of silver nitrate",
+      "Reaction with nitrogen gas"
+    ],
+    "correctIndex": 0,
+    "explanation": "Silver reacts with trace hydrogen sulphide (H2S) in air to form a black coating of Ag2S."
+  },
+  {
+    "id": "c1-q063",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Rancidity of oily food items is primarily caused by:",
+    "options": [
+      "Reduction of carbohydrates",
+      "Aerial oxidation of fats and oils",
+      "Sublimation of spices",
+      "Hydrolysis of proteins"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fats and oils react with atmospheric oxygen, producing foul-smelling and bad-tasting oxidation products."
+  },
+  {
+    "id": "c1-q064",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which gas is flushed into bags of potato chips to prevent them from becoming rancid?",
+    "options": [
+      "Chlorine",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Oxygen"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nitrogen is chemically inert at room temperature and displaces oxygen from the packet, halting oxidation."
+  },
+  {
+    "id": "c1-q065",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which two conditions are BOTH strictly necessary for rusting of iron?",
+    "options": [
+      "Carbon dioxide and oil",
+      "Oxygen and water (moisture)",
+      "Nitrogen and sunlight",
+      "Acid and vacuum"
+    ],
+    "correctIndex": 1,
+    "explanation": "Iron rusts into hydrated ferric oxide (Fe2O3·xH2O) only when exposed simultaneously to oxygen and moisture."
+  },
+  {
+    "id": "c1-q066",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How do antioxidants like BHA and BHT prevent rancidity in packaged foods?",
+    "options": [
+      "By absorbing moisture",
+      "By lowering food temperature",
+      "By slowing down oxidation of fats and oils",
+      "By adding nitrogen atoms"
+    ],
+    "correctIndex": 2,
+    "explanation": "Antioxidants are reducing substances added to fatty foods to inhibit aerial oxidation."
+  },
+  {
+    "id": "c1-q067",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Keeping fried snacks in airtight containers helps prevent rancidity because it:",
+    "options": [
+      "Slows down oxidation by limiting air exposure",
+      "Removes fats from snacks",
+      "Increases bacterial growth",
+      "Increases oxygen contact"
+    ],
+    "correctIndex": 0,
+    "explanation": "Limiting oxygen supply inside airtight containers dramatically slows down the oxidation of fats and oils."
+  },
+  {
+    "id": "c1-q068",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "pyq",
+    "difficulty": "easy",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Which everyday phenomenon causes damage to car bodies, bridges, iron railings, and ships?",
+    "options": [
+      "Rancidity",
+      "Corrosion",
+      "Sublimation",
+      "Neutralisation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Corrosion (specifically rusting of iron and steel) weakens metallic structures and costs huge sums in replacement."
+  },
+  {
+    "id": "c1-q069",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "assertion-reason",
+    "difficulty": "medium",
+    "question": "Assertion (A): Potato chip bags are flushed with nitrogen gas before sealing.\nReason (R): Nitrogen reacts with fats in chips to make them crispier.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nitrogen is flushed to exclude oxygen and prevent rancidity; it does not react with fats to increase crispiness."
+  },
+  {
+    "id": "c1-q070",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Keeping cooked oily food in a refrigerator slows down the rate of rancidity.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Lowering temperature reduces the rate of oxidation reactions responsible for rancidity."
+  },
+  {
+    "id": "c1-q071",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "Why are iron window grilles painted before monsoon season?",
+    "options": [
+      "To block contact of iron with atmospheric oxygen and moisture",
+      "To speed up oxidation",
+      "To make iron softer",
+      "To attract water droplets"
+    ],
+    "correctIndex": 0,
+    "explanation": "A coat of paint creates a physical barrier preventing air and moisture from reaching the iron surface."
+  },
+  {
+    "id": "c1-q072",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "Consider the unbalanced equation: Al + CuCl2 -> AlCl3 + Cu. What is the sum of all stoichiometric coefficients in the smallest whole-number balanced equation?",
+    "options": [
+      "9",
+      "10",
+      "7",
+      "12"
+    ],
+    "correctIndex": 1,
+    "explanation": "2Al + 3CuCl2 -> 2AlCl3 + 3Cu; the sum of coefficients is 2 + 3 + 2 + 3 = 10."
+  },
+  {
+    "id": "c1-q073",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When dilute hydrochloric acid is added to zinc granules in a conical flask, what two observations occur?",
+    "options": [
+      "Brown fumes and blue colour",
+      "White precipitate and freezing",
+      "Bubbles of H2 gas and flask warms up",
+      "Yellow precipitate and flask cools"
+    ],
+    "correctIndex": 2,
+    "explanation": "Zn + 2HCl -> ZnCl2 + H2 is an exothermic displacement reaction releasing hydrogen bubbles and heat."
+  },
+  {
+    "id": "c1-q074",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Balance: a NH3 + b O2 -> c NO + d H2O. The correct values of a, b, c, d are:",
+    "options": [
+      "4, 3, 4, 6",
+      "2, 3, 2, 3",
+      "4, 5, 4, 6",
+      "2, 5, 2, 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "4NH3 + 5O2 -> 4NO + 6H2O balances 4 N, 12 H, and 10 O atoms on both sides."
+  },
+  {
+    "id": "c1-q075",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the chemical formula of marble, limestone, and chalk?",
+    "options": [
+      "CaCO3",
+      "CaO",
+      "Ca(OH)2",
+      "CaSO4"
+    ],
+    "correctIndex": 0,
+    "explanation": "Marble, limestone, and chalk are all naturally occurring forms of calcium carbonate (CaCO3)."
+  },
+  {
+    "id": "c1-q076",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which type of energy drives the decomposition of silver bromide in sunlight?",
+    "options": [
+      "Thermal energy",
+      "Light (photolytic) energy",
+      "Mechanical energy",
+      "Electrical energy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Photolytic decomposition uses light energy to break down AgBr into silver and bromine."
+  },
+  {
+    "id": "c1-q077",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Burning of natural gas (methane) is represented by CH4(g) + 2O2(g) -> CO2(g) + 2H2O(g) + Heat. This is classified as:",
+    "options": [
+      "Endothermic combination",
+      "Thermal decomposition",
+      "Double displacement",
+      "Exothermic oxidation/combustion"
+    ],
+    "correctIndex": 3,
+    "explanation": "Methane is oxidised by oxygen to CO2 and water vapour while releasing large amounts of heat."
+  },
+  {
+    "id": "c1-q078",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "In the reaction 2CaO + 2H2O -> 2Ca(OH)2, the product is commonly known as quicklime.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. CaO is quicklime, whereas Ca(OH)2 is slaked lime."
+  },
+  {
+    "id": "c1-q079",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Why are decomposition reactions considered the opposite of combination reactions?",
+    "options": [
+      "Because they always absorb light",
+      "Because a single compound splits into two or more simpler substances instead of two or more reactants combining into one",
+      "Because they require water",
+      "Because they never involve gases"
+    ],
+    "correctIndex": 1,
+    "explanation": "Combination merges multiple reactants into one product, while decomposition breaks one reactant into multiple simpler products."
+  },
+  {
+    "id": "c1-q080",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair will undergo a single displacement reaction?",
+    "options": [
+      "Cu + ZnSO4",
+      "Cu + FeSO4",
+      "Zn + FeSO4",
+      "Ag + CuSO4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Zinc is higher than iron in the reactivity series, so Zn displaces Fe from FeSO4."
+  },
+  {
+    "id": "c1-q081",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does the blue colour of CuSO4 fade gradually when zinc granules are added to it?",
+    "options": [
+      "Cu2+ ions are replaced by colourless Zn2+ ions forming ZnSO4",
+      "Water evaporates",
+      "Copper dissolves further",
+      "Sulphuric acid decomposes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Zn + CuSO4(blue) -> ZnSO4(colourless) + Cu(brown); removal of Cu2+ ions discharges the blue colour."
+  },
+  {
+    "id": "c1-q082",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Double displacement reactions typically occur rapidly between ionic compounds in aqueous solution.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. In aqueous solution, ions are free to collide and exchange partners almost instantaneously."
+  },
+  {
+    "id": "c1-q083",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "application",
+    "difficulty": "hard",
+    "question": "A student mixes colourless BaCl2 and Na2SO4 solutions and filters out the white residue. Which compound remains dissolved in the clear filtrate?",
+    "options": [
+      "BaSO4",
+      "BaO",
+      "Na2O",
+      "NaCl"
+    ],
+    "correctIndex": 3,
+    "explanation": "BaSO4 is retained as the white precipitate on filter paper, while soluble NaCl passes into the filtrate."
+  },
+  {
+    "id": "c1-q084",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the statements about the reaction 2PbO(s) + C(s) -> 2Pb(s) + CO2(g) are INCORRECT? (NCERT Ex 1.1)\n(a) Lead is getting reduced.\n(b) Carbon dioxide is getting oxidised.\n(c) Carbon is getting oxidised.\n(d) Lead oxide is getting reduced.",
+    "options": [
+      "(a) and (b)",
+      "(a), (b) and (c)",
+      "(c) and (d)",
+      "(a) and (c)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lead oxide (PbO)—not lead—is reduced to Pb, and carbon—not carbon dioxide—is oxidised to CO2. Therefore statements (a) and (b) are incorrect while (c) and (d) are correct."
+  },
+  {
+    "id": "c1-q085",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When SO2 gas is passed through H2S gas in the presence of moisture, yellow sulphur precipitates: SO2 + 2H2S -> 3S + 2H2O. Here H2S acts as:",
+    "options": [
+      "Reducing agent",
+      "Catalyst",
+      "Precipitating salt",
+      "Oxidising agent"
+    ],
+    "correctIndex": 0,
+    "explanation": "H2S loses hydrogen (oxidised to S) and reduces SO2 to elemental sulphur, so H2S is the reducing agent."
+  },
+  {
+    "id": "c1-q086",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "An oxidising agent itself undergoes oxidation during a chemical reaction.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "False. An oxidising agent supplies oxygen or removes hydrogen/electrons from another substance, so it itself undergoes reduction."
+  },
+  {
+    "id": "c1-q087",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "In the reaction CuSO4 + Zn -> ZnSO4 + Cu, identify the substance that loses electrons (gets oxidised).",
+    "options": [
+      "SO4^2-",
+      "Cu",
+      "Cu2+",
+      "Zn"
+    ],
+    "correctIndex": 3,
+    "explanation": "Zinc atoms lose 2 electrons each to become Zn2+ ions in ZnSO4, meaning Zn is oxidised."
+  },
+  {
+    "id": "c1-q088",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the chemical formula of rust formed on iron surfaces?",
+    "options": [
+      "Fe2O3·xH2O",
+      "FeO",
+      "Fe3O4",
+      "Fe(OH)2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rust is hydrated iron(III) oxide, represented as Fe2O3·xH2O."
+  },
+  {
+    "id": "c1-q089",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which metal resists corrosion by forming a thin, tough, non-porous protective oxide layer on itself?",
+    "options": [
+      "Sodium",
+      "Aluminium",
+      "Potassium",
+      "Iron"
+    ],
+    "correctIndex": 1,
+    "explanation": "Aluminium forms a dense, adherent Al2O3 film that protects the underlying metal from further atmospheric attack."
+  },
+  {
+    "id": "c1-q090",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "competency",
+    "difficulty": "medium",
+    "question": "A student leaves four identical iron nails in four sealed test tubes: (A) dry air + CaCl2, (B) boiled water + oil layer, (C) tap water + air, (D) salt water + air. In which tube will rusting be fastest?",
+    "options": [
+      "Tube C",
+      "Tube D",
+      "Tube A",
+      "Tube B"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tube D provides oxygen, moisture, and dissolved electrolytes (salt), accelerating electrochemical rusting."
+  },
+  {
+    "id": "c1-q091",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which equation correctly represents the burning of natural gas?",
+    "options": [
+      "2CH4 + O2 -> 2CO + 4H2",
+      "CH4 + O2 -> C + 2H2O",
+      "CH4 + 3O2 -> CO2 + 3H2O",
+      "CH4 + 2O2 -> CO2 + 2H2O"
+    ],
+    "correctIndex": 3,
+    "explanation": "Complete combustion of methane yields carbon dioxide and water: CH4(g) + 2O2(g) -> CO2(g) + 2H2O(g)."
+  },
+  {
+    "id": "c1-q092",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "application",
+    "difficulty": "hard",
+    "question": "For complete combustion of 1 mole of propane (C3H8), how many moles of O2 are required?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "C3H8 + 5O2 -> 3CO2 + 4H2O; balancing 6 + 4 = 10 oxygen atoms requires 5 moles of O2."
+  },
+  {
+    "id": "c1-q093",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "A white salt X on heating decomposes into a yellow residue Y (which turns darker brown when hot) and a brown gas Z along with oxygen. Identify X, Y, Z.",
+    "options": [
+      "X=FeSO4, Y=Fe2O3, Z=SO2",
+      "X=AgCl, Y=Ag, Z=Cl2",
+      "X=CaCO3, Y=CaO, Z=CO2",
+      "X=Pb(NO3)2, Y=PbO, Z=NO2"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lead nitrate (white) decomposes on heating into yellow lead monoxide (PbO), brown NO2 gas, and O2."
+  },
+  {
+    "id": "c1-q094",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which gas is evolved at the anode when acidified water undergoes electrolysis?",
+    "options": [
+      "Chlorine",
+      "Sulphur dioxide",
+      "Oxygen",
+      "Hydrogen"
+    ],
+    "correctIndex": 2,
+    "explanation": "Oxygen gas bubbles collect at the positive electrode (anode), while hydrogen collects at the negative electrode (cathode)."
+  },
+  {
+    "id": "c1-q095",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a piece of potassium is dropped in cold water, the reaction is 2K + 2H2O -> 2KOH + H2. This reaction is:",
+    "options": [
+      "Photolytic decomposition",
+      "Double displacement",
+      "Endothermic displacement",
+      "Vigorous exothermic displacement"
+    ],
+    "correctIndex": 3,
+    "explanation": "Potassium displaces hydrogen from water and releases enough heat to immediately ignite the evolved hydrogen gas."
+  },
+  {
+    "id": "c1-q096",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In cellular respiration, glucose C6H12O6 reacts with oxygen to form CO2 and H2O. Here glucose undergoes:",
+    "options": [
+      "Reduction",
+      "Neutralisation",
+      "Precipitation",
+      "Oxidation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Glucose loses hydrogen / gains oxygen ratio to form CO2, so glucose is oxidised during cellular respiration."
+  },
+  {
+    "id": "c1-q097",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Storing vegetable oil in dark, airtight containers helps delay rancidity.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "True. Limiting exposure to both light and oxygen slows down lipid oxidation."
+  },
+  {
+    "id": "c1-q098",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "important",
+    "difficulty": "medium",
+    "isImportant": true,
+    "question": "Which symbol is written above the reaction arrow to indicate heating?",
+    "options": [
+      "aq",
+      "Δ (Delta)",
+      "ppt",
+      "hv"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Greek letter Delta (Δ) or the word 'Heat' above the arrow indicates thermal energy input."
+  },
+  {
+    "id": "c1-q099",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "pyq",
+    "difficulty": "medium",
+    "isPYQ": true,
+    "yearTag": "CBSE Board Pattern",
+    "isImportant": true,
+    "question": "Which of the following processes releases heat and is exothermic?",
+    "options": [
+      "Dilution of concentrated sulphuric acid",
+      "Melting of ice",
+      "Heating of calcium carbonate",
+      "Electrolysis of water"
+    ],
+    "correctIndex": 0,
+    "explanation": "Diluting concentrated H2SO4 in water releases significant hydration heat, making it strongly exothermic."
+  },
+  {
+    "id": "c1-q100",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What colour change occurs when iron reacts with copper sulphate solution?",
+    "options": [
+      "Green to blue",
+      "Blue to red",
+      "Blue to pale green",
+      "Colourless to yellow"
+    ],
+    "correctIndex": 2,
+    "explanation": "Blue CuSO4 solution fades into pale green FeSO4 solution as iron displaces copper."
+  },
+  {
+    "id": "c1-q101",
+    "chapterId": 1,
+    "topic": "Oxidation, Reduction & Redox",
+    "type": "competency",
+    "difficulty": "hard",
+    "question": "In the reaction Fe3O4 + 4H2 -> 3Fe + 4H2O, which statement correctly identifies the oxidised and reduced substances?",
+    "options": [
+      "Fe is oxidised; H2O is reduced",
+      "Fe3O4 is oxidised; H2 is reduced",
+      "Fe3O4 is reduced; H2 is oxidised",
+      "H2O is oxidised; Fe is reduced"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fe3O4 loses oxygen to form Fe (reduced), while H2 gains oxygen to form H2O (oxidised)."
+  },
+  {
+    "id": "c1-q102",
+    "chapterId": 1,
+    "topic": "Corrosion & Rancidity",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which coating prevents rusting of iron buckets and water pipes by sacrificial protection?",
+    "options": [
+      "Paper",
+      "Sodium",
+      "Zinc (galvanisation)",
+      "Mercury"
+    ],
+    "correctIndex": 2,
+    "explanation": "Galvanisation coats iron with zinc; even if scratched, more-reactive zinc corrodes first to protect iron."
+  },
+  {
+    "id": "c1-q103",
+    "chapterId": 1,
+    "topic": "Balancing Chemical Equations",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In 2H2(g) + O2(g) -> 2H2O(l), how many total atoms are present on the product side?",
+    "options": [
+      "8",
+      "4",
+      "3",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "Two water molecules (2 H2O) contain 4 hydrogen atoms and 2 oxygen atoms = 6 atoms total, matching 4 H + 2 O on the reactant side."
+  },
+  {
+    "id": "c1-q104",
+    "chapterId": 1,
+    "topic": "Combination & Decomposition Reactions",
+    "type": "application",
+    "difficulty": "medium",
+    "question": "A photography film coated with AgBr is accidentally exposed to bright daylight before developing. What happens to the film?",
+    "options": [
+      "It turns dark grey due to metallic silver formation",
+      "It turns completely white",
+      "Nothing happens",
+      "It dissolves in air"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sunlight causes photolytic decomposition of AgBr into finely divided dark-grey metallic silver and bromine."
+  },
+  {
+    "id": "c1-q105",
+    "chapterId": 1,
+    "topic": "Displacement & Double Displacement",
+    "type": "pyq",
+    "difficulty": "hard",
+    "isPYQ": true,
+    "yearTag": "CBSE SQP Pattern",
+    "isImportant": true,
+    "question": "When potassium iodide solution is added to lead(II) nitrate solution in a test tube, what type of reaction occurs and what is observed?",
+    "options": [
+      "Decomposition; brown fumes",
+      "Redox; green solution",
+      "Combination; white gas",
+      "Double displacement; yellow precipitate of PbI2"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pb(NO3)2(aq) + 2KI(aq) -> PbI2(s, yellow) + 2KNO3(aq) is a classic double displacement precipitation reaction."
+  }
+]
