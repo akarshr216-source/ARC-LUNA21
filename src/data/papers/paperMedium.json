@@ -1,0 +1,2446 @@
+{
+  "id": "paper-medium",
+  "level": "medium",
+  "title": "CBSE Class 10 Science — Medium Level Sample Paper",
+  "subtitle": "Standard CBSE Board Examination Pattern & Competency Assessment (2026–27 Syllabus)",
+  "paperCode": "086/M-02",
+  "subjectName": "Science (Subject Code 086)",
+  "className": "Class X",
+  "examType": "CBSE Board Style — Standard Board Level",
+  "maxMarks": 80,
+  "durationMinutes": 180,
+  "generalInstructions": [
+    "This question paper consists of 39 questions in 3 sections. Section A is Biology (30 Marks), Section B is Chemistry (25 Marks) and Section C is Physics (25 Marks).",
+    "All questions are compulsory. Internal choices are provided in selected questions. Attempt only one of the alternatives in such questions.",
+    "Section A (Q.1 to Q.16): Q.1–Q.9 carry 1 mark each, Q.10–Q.12 carry 2 marks each, Q.13–Q.14 carry 3 marks each, Q.15 is a 4-mark case-based question, and Q.16 carries 5 marks.",
+    "Section B (Q.17 to Q.29): Q.17–Q.24 carry 1 mark each, Q.25 carries 2 marks, Q.26–Q.27 carry 3 marks each, Q.28 is a 4-mark case-based question, and Q.29 carries 5 marks.",
+    "Section C (Q.30 to Q.39): Q.30–Q.32 carry 1 mark each, Q.33–Q.34 carry 2 marks each, Q.35–Q.37 carry 3 marks each, Q.38 is a 4-mark case-based question, and Q.39 carries 5 marks."
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Section A — Biology",
+      "subjectLabel": "Biology (World of Living & Our Environment)",
+      "questionRange": "Q.1 to Q.16",
+      "totalMarks": 30
+    },
+    {
+      "id": "B",
+      "title": "Section B — Chemistry",
+      "subjectLabel": "Chemistry (Chemical Substances — Nature and Behaviour)",
+      "questionRange": "Q.17 to Q.29",
+      "totalMarks": 25
+    },
+    {
+      "id": "C",
+      "title": "Section C — Physics",
+      "subjectLabel": "Physics (Natural Phenomena & Effects of Current)",
+      "questionRange": "Q.30 to Q.39",
+      "totalMarks": 25
+    }
+  ],
+  "questions": [
+    {
+      "id": "med-q01",
+      "questionNumber": 1,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Human Digestive System",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Understanding / Enzyme Action",
+      "prompt": "Pancreatic juice released into the small intestine contains trypsin and lipase. Which option correctly states their substrates and medium requirement?",
+      "options": [
+        "Trypsin digests proteins and lipase digests emulsified fats in an alkaline medium",
+        "Trypsin digests starch and lipase digests proteins in an acidic medium",
+        "Trypsin digests emulsified fats and lipase digests cellulose in neutral medium",
+        "Both trypsin and lipase act only on carbohydrates inside the stomach"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Trypsin digests proteins and lipase digests emulsified fats in an alkaline medium",
+        "detailedExplanation": "Bile juice makes the acidic food coming from the stomach alkaline and emulsifies large fat globules. Pancreatic trypsin then digests proteins and lipase breaks down emulsified fats.",
+        "ncertConcept": "Class 10 Science Ch 5: Nutrition in Human Beings — Small Intestine",
+        "markingScheme": [
+          {
+            "id": "med-q01-m1",
+            "step": "Correct enzyme-substrate and alkaline pH match",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q02",
+      "questionNumber": 2,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Circulatory System and Heart",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Diagram Interpretation",
+      "prompt": "In the schematic human heart shown below, why does chamber S (Left Ventricle) possess a much thicker muscular wall than chamber Q (Left Atrium)?",
+      "diagramId": "human-heart",
+      "diagramCaption": "Schematic four-chambered human heart",
+      "options": [
+        "Chamber S receives deoxygenated blood from the vena cava",
+        "Chamber S has to pump oxygenated blood under high pressure to all organs of the body",
+        "Chamber Q pumps blood directly to the kidneys without valves",
+        "Chamber S stores reserve blood during strenuous exercise"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Chamber S has to pump oxygenated blood under high pressure to all organs of the body",
+        "detailedExplanation": "Ventricles have thicker muscular walls than atria because they pump blood out to organs, and the left ventricle generates the highest pressure to drive oxygenated blood through the aorta to the entire body.",
+        "ncertConcept": "Class 10 Science Ch 5: Transportation in Human Beings — Our Pump: The Heart",
+        "markingScheme": [
+          {
+            "id": "med-q02-m1",
+            "step": "Identifies high-pressure pumping to entire body",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q03",
+      "questionNumber": 3,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Tropic Movements and Plant Hormones",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Mechanism / Application",
+      "prompt": "When a potted plant placed near a window bends towards incoming sunlight, what causes the stem to curve toward the light?",
+      "options": [
+        "Auxin accumulates on the illuminated side and slows cell division there",
+        "Gibberellins destroy chlorophyll on the shaded side",
+        "Auxin diffuses toward the shady side of the shoot, stimulating faster cell elongation there",
+        "Roots release abscisic acid that pulls the stem sideways"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Auxin diffuses toward the shady side of the shoot, stimulating faster cell elongation there",
+        "detailedExplanation": "When light strikes one side of a growing shoot, auxin migrates toward the shaded side, causing cells on the shady side to elongate more than cells on the lit side, bending the stem toward light (positive phototropism).",
+        "ncertConcept": "Class 10 Science Ch 6: Tropic Movements & Auxin Action",
+        "markingScheme": [
+          {
+            "id": "med-q03-m1",
+            "step": "Correct auxin redistribution and cell elongation explanation",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q04",
+      "questionNumber": 4,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "Human Reproductive System",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Structure-Function Correlation",
+      "prompt": "Which statement accurately describes the structure and physiological function of the placenta during human pregnancy?",
+      "options": [
+        "It is a muscular valve in the oviduct that prevents multiple pregnancies",
+        "It is a gland in the male tract that nourishes developing sperms",
+        "It is an impermeable membrane that blocks glucose from reaching the embryo",
+        "It is a disc-like tissue embedded in the uterine wall with villi for nutrient, oxygen and waste exchange"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "It is a disc-like tissue embedded in the uterine wall with villi for nutrient, oxygen and waste exchange",
+        "detailedExplanation": "The placenta has villi on the embryo's side and blood spaces on the mother's side, providing a large surface area for glucose and oxygen to pass from mother to embryo and waste substances to pass back into the mother's blood.",
+        "ncertConcept": "Class 10 Science Ch 7: Human Reproduction — Placenta",
+        "markingScheme": [
+          {
+            "id": "med-q04-m1",
+            "step": "Correct description of placenta structure and exchange role",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q05",
+      "questionNumber": 5,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 8,
+      "topic": "Dihybrid Cross and Independent Assortment",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Competency / Quantitative Genetics",
+      "prompt": "In Mendel's dihybrid cross (RrYy × RrYy), where Round (R) and Yellow (Y) are dominant over wrinkled (r) and green (y), if 160 F2 seeds are collected, approximately how many seeds are expected to be wrinkled-yellow?",
+      "options": [
+        "30",
+        "90",
+        "10",
+        "40"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "30",
+        "detailedExplanation": "In a dihybrid F2 cross, the phenotypic ratio is 9 (Round-Yellow) : 3 (Round-Green) : 3 (Wrinkled-Yellow) : 1 (Wrinkled-Green). Fraction of wrinkled-yellow = 3/16. Thus (3/16) × 160 = 30 seeds.",
+        "ncertConcept": "Class 10 Science Ch 8: Independent Inheritance of Two Separate Traits",
+        "formulaAndCalculation": "(3 / 16) × 160 = 30 seeds.",
+        "markingScheme": [
+          {
+            "id": "med-q05-m1",
+            "step": "Correct count 30 from 3:16 ratio",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q06",
+      "questionNumber": 6,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 13,
+      "topic": "Biological Magnification",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Application / Ecology",
+      "prompt": "A lake receives trace amounts of non-biodegradable DDT runoff from nearby farms. In the aquatic food chain Phytoplankton → Zooplankton → Small Fish → Fish-eating Bird, which organism will accumulate the highest concentration of DDT?",
+      "options": [
+        "Phytoplankton",
+        "Fish-eating Bird",
+        "Zooplankton",
+        "Small Fish"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Fish-eating Bird",
+        "detailedExplanation": "Non-biodegradable chemicals like DDT cannot be broken down or excreted easily, so their concentration increases progressively at each successive trophic level (biological magnification), peaking in the top carnivore (fish-eating bird).",
+        "ncertConcept": "Class 10 Science Ch 13: Biological Magnification",
+        "markingScheme": [
+          {
+            "id": "med-q06-m1",
+            "step": "Identifies top trophic level (Fish-eating Bird)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q07",
+      "questionNumber": 7,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 13,
+      "topic": "Ozone Layer Depletion",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Environmental Chemistry / CBSE Policy",
+      "prompt": "Which group of synthetic chemicals was primarily responsible for the sharp decline of stratospheric ozone in the 1980s, prompting UNEP's 1987 global production freeze?",
+      "options": [
+        "Sulphur dioxide and carbon monoxide",
+        "Nitrogen gas and water vapour",
+        "Chlorofluorocarbons (CFCs)",
+        "Calcium carbonate aerosols"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Chlorofluorocarbons (CFCs)",
+        "detailedExplanation": "CFCs used in refrigerators and fire extinguishers rise into the stratosphere and break down ozone molecules. In 1987, UNEP forged an agreement to freeze CFC production at 1986 levels.",
+        "ncertConcept": "Class 10 Science Ch 13: Ozone Layer and How It is Getting Depleted",
+        "markingScheme": [
+          {
+            "id": "med-q07-m1",
+            "step": "Identifies Chlorofluorocarbons (CFCs)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q08",
+      "questionNumber": 8,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Animal Hormones",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason",
+      "prompt": "Assertion (A): During a frightening situation, adrenaline secreted into the bloodstream prepares the body to either fight or run away.\nReason (R): Adrenaline speeds up heartbeat and breathing rate while diverting blood away from the digestive system and skin toward skeletal muscles.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Both A and R are true, and R is the correct explanation of A.",
+        "detailedExplanation": "Adrenaline targets the heart (faster beating for more oxygen supply), diaphragm/rib muscles (faster breathing), and blood arterioles (reduces flow to gut/skin, boosts flow to skeletal muscles) to support fight-or-flight action.",
+        "ncertConcept": "Class 10 Science Ch 6: Hormones in Animals — Adrenaline",
+        "markingScheme": [
+          {
+            "id": "med-q08-m1",
+            "step": "Correct A&R option selected",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q09",
+      "questionNumber": 9,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "Asexual Reproduction Modes",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason",
+      "prompt": "Assertion (A): Plants raised by vegetative propagation like rose stem cuttings or banana suckers are genetically similar to the parent plant.\nReason (R): Plants propagated vegetatively take much longer to bear flowers and fruits than those raised from seeds.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "A is true, but R is false.",
+        "detailedExplanation": "Assertion (A) is true because vegetative propagation is asexual and preserves parent traits. Reason (R) is false because plants raised by vegetative propagation actually bear flowers and fruits earlier than seed-grown plants.",
+        "ncertConcept": "Class 10 Science Ch 7: Vegetative Propagation Advantages",
+        "markingScheme": [
+          {
+            "id": "med-q09-m1",
+            "step": "Correct A&R option selected (A true, R false)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q10",
+      "questionNumber": 10,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Human Digestive & Respiratory Systems",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Reasoning",
+      "prompt": "State the specific biological role of each of the following in the human body:\n(a) Hydrochloric acid (HCl) secreted inside the stomach.\n(b) Rings of cartilage surrounding the trachea (windpipe).",
+      "solution": {
+        "correctAnswer": "(a) HCl creates an acidic medium that activates pepsin enzyme for protein digestion and kills harmful microbes entering with food. (b) Cartilage rings ensure that the air-passage does not collapse even when air pressure drops during breathing.",
+        "detailedExplanation": "Gastric glands release HCl, pepsin and mucus. Without an acidic pH, pepsin cannot cleave proteins. In the respiratory tract, incomplete C-shaped cartilage rings keep the trachea open at all times.",
+        "ncertConcept": "Class 10 Science Ch 5: Digestion & Respiration in Humans",
+        "markingScheme": [
+          {
+            "id": "med-q10-m1",
+            "step": "(a) Creates acidic medium for pepsin action & kills germs/bacteria",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "acidic",
+                "pepsin"
+              ],
+              [
+                "bacteria",
+                "germs",
+                "microbes",
+                "protein"
+              ]
+            ]
+          },
+          {
+            "id": "med-q10-m2",
+            "step": "(b) Prevents air-passage / trachea from collapsing",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "collapse",
+                "collapsing"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q11",
+      "questionNumber": 11,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "Human Reproductive System",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Structure & Function",
+      "prompt": "(a) Why are testes located outside the abdominal cavity inside the scrotum in human males?\n(b) Mention one role played by secretions of the prostate gland and seminal vesicles.",
+      "orAlternative": {
+        "prompt": "Distinguish between unisexual and bisexual flowers with one example of each.",
+        "solution": {
+          "correctAnswer": "Unisexual flowers contain either stamens OR pistil (e.g., papaya, watermelon), whereas bisexual flowers contain both stamens AND pistil (e.g., Hibiscus, mustard).",
+          "detailedExplanation": "Flower sexuality determines whether self-pollination is possible within a single flower or cross-pollination is strictly needed.",
+          "ncertConcept": "Class 10 Science Ch 7: Sexual Reproduction in Flowering Plants",
+          "markingScheme": [
+            {
+              "id": "med-q11-or-m1",
+              "step": "Unisexual definition (either stamen or pistil) + example (papaya / watermelon)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "stamen",
+                  "pistil",
+                  "either"
+                ],
+                [
+                  "papaya",
+                  "watermelon"
+                ]
+              ]
+            },
+            {
+              "id": "med-q11-or-m2",
+              "step": "Bisexual definition (both stamens and pistil) + example (Hibiscus / mustard)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "both"
+                ],
+                [
+                  "hibiscus",
+                  "mustard",
+                  "pea"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "(a) Sperm formation requires a lower temperature (about 2–2.5 °C below normal body temperature). (b) Secretions make sperm transport fluid/easier and provide nutrition to the sperms.",
+        "detailedExplanation": "The scrotum keeps the testes cooler than core internal abdominal temperature for viable spermatogenesis. Accessory gland fluid provides motility medium and fructose nutrition.",
+        "ncertConcept": "Class 10 Science Ch 7: Male Reproductive System",
+        "markingScheme": [
+          {
+            "id": "med-q11-m1",
+            "step": "(a) Lower temperature than normal body temperature needed for sperm formation",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "lower temperature",
+                "less temperature"
+              ],
+              [
+                "sperm"
+              ]
+            ]
+          },
+          {
+            "id": "med-q11-m2",
+            "step": "(b) Fluid medium for easier transport & nutrition for sperms",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "transport",
+                "fluid",
+                "swim"
+              ],
+              [
+                "nutrition",
+                "nourish"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q12",
+      "questionNumber": 12,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Coordination in Plants and Animals",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Comparison / Mechanism",
+      "prompt": "Compare how animal muscle cells change shape during movement versus how leaves of the sensitive plant (Mimosa pudica) fold immediately on being touched.",
+      "solution": {
+        "correctAnswer": "Animal muscle cells move by changing their shape through special contractile proteins that rearrange in response to nervous electrical impulses. Mimosa pudica has no specialised muscle proteins or nervous tissue; its cells change shape rapidly by altering the amount of water inside them (swelling or shrinking / turgor change).",
+        "detailedExplanation": "NCERT Ch 6 explicitly contrasts protein rearrangement driven by electrical impulses in animals against electrochemical water-movement shape changes in sensitive plants.",
+        "ncertConcept": "Class 10 Science Ch 6: Immediate Response to Stimulus & Muscle Movement",
+        "markingScheme": [
+          {
+            "id": "med-q12-m1",
+            "step": "Animal muscle cells: special proteins change arrangement/shape upon nerve electrical impulse",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "protein"
+              ],
+              [
+                "impulse",
+                "nerv"
+              ]
+            ]
+          },
+          {
+            "id": "med-q12-m2",
+            "step": "Mimosa cells: change shape by changing amount of water (swelling/shrinking)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "water"
+              ],
+              [
+                "swell",
+                "shrink",
+                "turgor"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q13",
+      "questionNumber": 13,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 8,
+      "topic": "Mendel's Laws of Inheritance",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Cross Analysis & Conceptual Reasoning",
+      "prompt": "A pure-breeding pea plant with violet flowers (VV) is crossed with a pure-breeding pea plant with white flowers (vv).\n(a) Show the F1 progeny and the F2 genotypes obtained upon selfing F1.\n(b) What percentage of F2 plants will bear white flowers?\n(c) Why are traits acquired during an organism's lifetime (like reduced body weight due to starvation) not inherited by the next generation?",
+      "solution": {
+        "correctAnswer": "(a) F1: All Vv (Violet). F2 genotypes: VV, Vv, Vv, vv (ratio 1:2:1). (b) White flowers (vv) = 1/4 = 25%. (c) Acquired somatic traits do not alter the DNA of germ cells (gametes), so they cannot be transmitted to offspring.",
+        "detailedExplanation": "Only changes occurring in the DNA of reproductive germ cells are passed on to the next generation; non-reproductive somatic tissue modifications are not inherited.",
+        "ncertConcept": "Class 10 Science Ch 8: Heredity — Rules of Inheritance",
+        "markingScheme": [
+          {
+            "id": "med-q13-m1",
+            "step": "(a) F1 = Vv (Violet) and F2 genotypes VV : 2Vv : vv",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "vv"
+              ],
+              [
+                "violet"
+              ]
+            ]
+          },
+          {
+            "id": "med-q13-m2",
+            "step": "(b) White flowers percentage = 25% (1/4)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "25%",
+                "25 %",
+                "1/4"
+              ]
+            ]
+          },
+          {
+            "id": "med-q13-m3",
+            "step": "(c) Acquired traits do not change DNA of germ/reproductive cells",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "dna"
+              ],
+              [
+                "germ",
+                "reproductive",
+                "gamete"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q14",
+      "questionNumber": 14,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 13,
+      "topic": "Ozone Layer & Waste Management",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Process Equations & Environmental Action",
+      "prompt": "(a) Explain with chemical equations how ozone (O3) is formed in the upper atmosphere from molecular oxygen.\n(b) State the primary biological hazard caused by ozone layer depletion on humans.\n(c) Suggest two practical habits to reduce non-biodegradable plastic waste in daily life.",
+      "solution": {
+        "correctAnswer": "(a) High-energy UV radiations split some molecular oxygen (O2) into free oxygen atoms (O); these free atoms then combine with O2 to form ozone: O2 --(UV)--> O + O; O + O2 -> O3. (b) Increased UV radiation causes skin cancer, cataract and immune damage in humans. (c) Use reusable cloth/jute bags instead of single-use plastic bags; segregate dry recyclable plastics from kitchen wet waste.",
+        "detailedExplanation": "Though O3 at ground level is toxic, stratospheric ozone shields Earth from harmful UV rays.",
+        "ncertConcept": "Class 10 Science Ch 13: Ozone Formation & Managing Garbage We Produce",
+        "chemicalEquations": [
+          "O2 --(UV)--> O + O",
+          "O + O2 -> O3 (Ozone)"
+        ],
+        "markingScheme": [
+          {
+            "id": "med-q14-m1",
+            "step": "(a) Both steps/equations: O2 -> O + O (UV) and O + O2 -> O3",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "uv"
+              ],
+              [
+                "o3"
+              ]
+            ]
+          },
+          {
+            "id": "med-q14-m2",
+            "step": "(b) Skin cancer (or cataract / DNA damage) due to excess UV rays",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "skin cancer",
+                "cataract",
+                "uv"
+              ]
+            ]
+          },
+          {
+            "id": "med-q14-m3",
+            "step": "(c) Two valid waste-reduction measures (cloth/jute bags, recycling/segregation)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "cloth",
+                "jute",
+                "reusable",
+                "recycle",
+                "segregat"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q15",
+      "questionNumber": 15,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Circulatory System and Heart",
+      "kind": "case-based",
+      "marks": 4,
+      "competencyTag": "Case-Based — Comparative Physiology",
+      "prompt": "Case Study (Circulatory System and Heart): Read the passage below and answer the questions that follow:",
+      "casePassage": "Vertebrates differ in heart structure according to their energy needs. Fishes possess a two-chambered heart where blood passes through the heart only once during one complete cycle of the body. Amphibians and many reptiles have a three-chambered heart and tolerate some mixing of oxygenated and deoxygenated blood. In contrast, birds and mammals possess a four-chambered heart with a complete muscular septum.",
+      "subParts": [
+        {
+          "label": "a",
+          "prompt": "Where does blood go directly after being pumped out of a fish's two-chambered heart for oxygenation?",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "To the gills (where it is oxygenated and then sent directly to the rest of the body).",
+            "detailedExplanation": "In single circulation of fishes, the heart pumps deoxygenated blood to the gills, and from the gills oxygenated blood flows straight to body tissues without returning to the heart.",
+            "ncertConcept": "Class 10 Science Ch 5: Single Circulation in Fishes",
+            "markingScheme": [
+              {
+                "id": "med-q15a-m1",
+                "step": "To the gills for oxygenation",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "gills"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "b",
+          "prompt": "Name the blood vessel that brings deoxygenated blood from the right ventricle of the human heart to the lungs.",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "Pulmonary artery.",
+            "detailedExplanation": "The pulmonary artery carries deoxygenated blood from the right ventricle to the lungs; the pulmonary vein returns oxygenated blood to the left atrium.",
+            "ncertConcept": "Class 10 Science Ch 5: Double Circulation",
+            "markingScheme": [
+              {
+                "id": "med-q15b-m1",
+                "step": "Pulmonary artery named correctly",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "pulmonary artery"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "c",
+          "prompt": "Why is complete separation of oxygenated and deoxygenated blood essential in birds and mammals, whereas amphibians can tolerate some mixing?",
+          "marks": 2,
+          "solution": {
+            "correctAnswer": "Birds and mammals have high energy needs because they constantly expend energy to maintain a steady body temperature (warm-blooded), requiring a highly efficient oxygen supply. Amphibians and many reptiles do not regulate body temperature internally (body temperature varies with the environment) and thus have lower energy demands.",
+            "detailedExplanation": "Complete septal division prevents oxygenated and deoxygenated blood from diluting each other, maximising cellular ATP production for thermoregulation.",
+            "ncertConcept": "Class 10 Science Ch 5: Heart Chamber Structure & Energy Efficiency",
+            "markingScheme": [
+              {
+                "id": "med-q15c-m1",
+                "step": "High energy need in birds/mammals to maintain constant body temperature",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "high energy",
+                    "more energy"
+                  ],
+                  [
+                    "body temperature",
+                    "constant temperature"
+                  ]
+                ]
+              },
+              {
+                "id": "med-q15c-m2",
+                "step": "Amphibians/reptiles depend on environment temperature so tolerate mixing with lower energy need",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "environment",
+                    "cold-blooded",
+                    "lower energy",
+                    "do not"
+                  ]
+                ]
+              }
+            ]
+          },
+          "orAlternative": {
+            "prompt": "Trace the path of oxygenated blood during systemic circulation in humans starting from the lungs until it returns as deoxygenated blood to the right atrium.",
+            "marks": 2,
+            "solution": {
+              "correctAnswer": "Lungs → Pulmonary vein → Left atrium → Left ventricle → Aorta → Body tissues/capillaries (O2 delivered, CO2 picked up) → Vena cava → Right atrium.",
+              "detailedExplanation": "This represents one complete systemic loop combined with pulmonary circulation to make double circulation.",
+              "ncertConcept": "Class 10 Science Ch 5: Double Circulation Pathway",
+              "markingScheme": [
+                {
+                  "id": "med-q15c-or-m1",
+                  "step": "Lungs -> Pulmonary vein -> Left atrium -> Left ventricle -> Aorta",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "pulmonary vein"
+                    ],
+                    [
+                      "left atrium"
+                    ],
+                    [
+                      "left ventricle"
+                    ],
+                    [
+                      "aorta"
+                    ]
+                  ]
+                },
+                {
+                  "id": "med-q15c-or-m2",
+                  "step": "Body tissues/organs -> Vena cava -> Right atrium",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "vena cava"
+                    ],
+                    [
+                      "right atrium"
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "med-q16",
+      "questionNumber": 16,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "Flowering Plants & Reproductive Health",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Long Answer — Reproduction & Contraception",
+      "prompt": "(a) Distinguish between self-pollination and cross-pollination.\n(b) What happens to the following floral parts after fertilisation in a flowering plant?\n  (i) Zygote  (ii) Ovule  (iii) Ovary\n(c) List any three distinct categories of contraceptive methods (barrier, hormonal/chemical, surgical) with one example each, and name one STD caused by a virus.",
+      "orAlternative": {
+        "prompt": "(a) State the functions of the three main regions along which an electrical impulse travels in a neuron: Dendrite, Cell body, and Axon/Nerve ending.\n(b) Explain what happens at the synapse between two neurons when an impulse reaches the axon ending.\n(c) Name two parts of the human hindbrain and state one function of each.",
+        "solution": {
+          "correctAnswer": "(a) Dendrite receives external/chemical information and initiates electrical impulse; Cell body processes and conducts impulse; Axon conducts electrical impulse away to nerve endings. (b) At the nerve ending, the electrical impulse triggers release of chemical neurotransmitters across the synaptic gap, which bind to receptors on the next neuron's dendrite to start a fresh electrical impulse. (c) Cerebellum controls posture, balance and precision of voluntary actions; Medulla controls involuntary actions like blood pressure, salivation and vomiting.",
+          "detailedExplanation": "Transmission along a neuron is electrical, whereas transmission across a synapse is chemical, ensuring one-way flow of signals.",
+          "ncertConcept": "Class 10 Science Ch 6: Nervous Tissue & Human Brain",
+          "markingScheme": [
+            {
+              "id": "med-q16-or-m1",
+              "step": "(a) Dendrite (receives stimulus/impulse) & Cell body/Axon (transmits electrical impulse)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "dendrite"
+                ],
+                [
+                  "axon"
+                ]
+              ]
+            },
+            {
+              "id": "med-q16-or-m2",
+              "step": "(b) Electrical signal releases chemicals (neurotransmitters) at axon end",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "chemical",
+                  "neurotransmitter"
+                ],
+                [
+                  "synapse",
+                  "gap"
+                ]
+              ]
+            },
+            {
+              "id": "med-q16-or-m3",
+              "step": "(b) Chemicals cross gap and generate new electrical impulse in next dendrite",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "next",
+                  "dendrite"
+                ],
+                [
+                  "electrical impulse"
+                ]
+              ]
+            },
+            {
+              "id": "med-q16-or-m4",
+              "step": "(c) Cerebellum: precision of voluntary actions & posture/balance",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "cerebellum"
+                ],
+                [
+                  "balance",
+                  "posture",
+                  "voluntary"
+                ]
+              ]
+            },
+            {
+              "id": "med-q16-or-m5",
+              "step": "(c) Medulla (or Pons): involuntary actions (BP, salivation, vomiting / breathing regulation)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "medulla",
+                  "pons"
+                ],
+                [
+                  "involuntary",
+                  "salivation",
+                  "vomiting",
+                  "breathing"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "(a) Self-pollination transfers pollen from anther to stigma of the same flower (or another flower on the same plant); cross-pollination transfers pollen to the stigma of a flower on another plant of the same species. (b) (i) Zygote divides into embryo; (ii) Ovule develops tough coat and becomes seed; (iii) Ovary grows rapidly and ripens into fruit. (c) Barrier: Condom (or cervical cap); Chemical/Hormonal: Oral contraceptive pills (or Copper-T IUCD); Surgical: Vasectomy / Tubectomy. Viral STD: HIV-AIDS (or warts).",
+        "detailedExplanation": "Pollination brings male and female gametes together for double fertilisation. After fertilisation, petals/sepals drop off while ovule becomes seed and ovary becomes fruit. Contraceptive choices also include condoms which uniquely protect against STDs like HIV-AIDS.",
+        "ncertConcept": "Class 10 Science Ch 7: Pollination, Post-Fertilisation & Contraception",
+        "markingScheme": [
+          {
+            "id": "med-q16-m1",
+            "step": "(a) Accurate distinction between self-pollination and cross-pollination",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "same flower",
+                "same plant"
+              ],
+              [
+                "different plant",
+                "another plant"
+              ]
+            ]
+          },
+          {
+            "id": "med-q16-m2",
+            "step": "(b) Zygote -> Embryo (1/2M), Ovule -> Seed (1/2M), Ovary -> Fruit (1M)",
+            "marks": 2,
+            "matchGroups": [
+              [
+                "embryo"
+              ],
+              [
+                "seed"
+              ],
+              [
+                "fruit"
+              ]
+            ]
+          },
+          {
+            "id": "med-q16-m3",
+            "step": "(c) Three contraceptive categories with 1 example each (condom / oral pills / vasectomy or tubectomy)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "condom"
+              ],
+              [
+                "pill",
+                "copper-t",
+                "iucd"
+              ],
+              [
+                "vasectomy",
+                "tubectomy"
+              ]
+            ]
+          },
+          {
+            "id": "med-q16-m4",
+            "step": "(c) Viral STD named: HIV-AIDS (or genital warts)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "hiv",
+                "aids",
+                "warts"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q17",
+      "questionNumber": 17,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Oxidation and Reduction (Redox)",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Redox Analysis",
+      "prompt": "In the reaction MnO2 + 4HCl -> MnCl2 + 2H2O + Cl2, identify the substance oxidised and the oxidising agent respectively.",
+      "options": [
+        "MnO2 is oxidised; HCl is the oxidising agent",
+        "Cl2 is oxidised; MnCl2 is the oxidising agent",
+        "H2O is oxidised; Cl2 is the oxidising agent",
+        "HCl is oxidised to Cl2; MnO2 is the oxidising agent"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "HCl is oxidised to Cl2; MnO2 is the oxidising agent",
+        "detailedExplanation": "HCl loses hydrogen to become Cl2 (so HCl is oxidised and acts as the reducing agent). MnO2 loses oxygen to become MnCl2 (so MnO2 is reduced and acts as the oxidising agent).",
+        "ncertConcept": "Class 10 Science Ch 1: Oxidation and Reduction (NCERT Textbook Example)",
+        "chemicalEquations": [
+          "MnO2 + 4HCl -> MnCl2 + 2H2O + Cl2"
+        ],
+        "markingScheme": [
+          {
+            "id": "med-q17-m1",
+            "step": "Identifies HCl oxidised and MnO2 as oxidising agent",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q18",
+      "questionNumber": 18,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Types of Chemical Reactions",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "NCERT Activity 1.2 / Observation",
+      "prompt": "When aqueous potassium iodide (KI) is added to a clear aqueous solution of lead(II) nitrate [Pb(NO3)2], what is immediately observed?",
+      "options": [
+        "A bright yellow precipitate of lead(II) iodide (PbI2) is formed",
+        "A colourless odourless hydrogen gas evolves briskly",
+        "The solution turns deep blue with no solid formed",
+        "A white precipitate of potassium nitrate settles down"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "A bright yellow precipitate of lead(II) iodide (PbI2) is formed",
+        "detailedExplanation": "Pb(NO3)2(aq) + 2KI(aq) -> PbI2(s)↓ + 2KNO3(aq). Exchange of ions produces insoluble yellow lead(II) iodide precipitate (double displacement / precipitation reaction).",
+        "ncertConcept": "Class 10 Science Ch 1: Double Displacement Reaction (Activity 1.2)",
+        "chemicalEquations": [
+          "Pb(NO3)2(aq) + 2KI(aq) -> PbI2(s) + 2KNO3(aq)"
+        ],
+        "markingScheme": [
+          {
+            "id": "med-q18-m1",
+            "step": "Identifies yellow precipitate of PbI2",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q19",
+      "questionNumber": 19,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Acids, Bases and Indicators",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Experimental Competency (Activity 2.9)",
+      "prompt": "A student passes dry HCl gas prepared from solid NaCl and concentrated H2SO4 over a dry blue litmus paper strip, and then over a moist blue litmus strip. What does the student observe?",
+      "options": [
+        "Dry litmus turns red immediately; moist litmus stays blue",
+        "Dry litmus shows no colour change; moist blue litmus turns red",
+        "Both dry and moist blue litmus strips turn green",
+        "Neither strip changes colour because HCl is a gas"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Dry litmus shows no colour change; moist blue litmus turns red",
+        "detailedExplanation": "Hydrogen ions (H+ / H3O+) are generated by HCl only in the presence of water. Dry HCl gas lacks free H+ ions and therefore does not show acidic behaviour on dry litmus.",
+        "ncertConcept": "Class 10 Science Ch 2: What Happens to an Acid in Water Solution? (Activity 2.9)",
+        "markingScheme": [
+          {
+            "id": "med-q19-m1",
+            "step": "Correctly distinguishes dry vs moist litmus observation",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q20",
+      "questionNumber": 20,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Salts and Chlor-Alkali Process",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Diagram / Industrial Process",
+      "prompt": "In the Chlor-Alkali brine electrolysis cell shown below, which product collected at the anode (Gas X) is used to manufacture bleaching powder and PVC?",
+      "diagramId": "chloralkali-cell",
+      "diagramCaption": "Electrolysis of aqueous sodium chloride (brine)",
+      "options": [
+        "Hydrogen gas (H2)",
+        "Sodium hydroxide (NaOH)",
+        "Chlorine gas (Cl2)",
+        "Carbon dioxide gas (CO2)"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Chlorine gas (Cl2)",
+        "detailedExplanation": "2NaCl(aq) + 2H2O(l) -> 2NaOH(aq) + Cl2(g) + H2(g). Chlorine gas is evolved at the positive anode and is used for water treatment, PVC, and bleaching powder.",
+        "ncertConcept": "Class 10 Science Ch 2: Chlor-Alkali Process",
+        "chemicalEquations": [
+          "2NaCl(aq) + 2H2O(l) --(Electricity)--> 2NaOH(aq) + Cl2(g) + H2(g)"
+        ],
+        "markingScheme": [
+          {
+            "id": "med-q20-m1",
+            "step": "Identifies Chlorine gas (Cl2) at anode",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q21",
+      "questionNumber": 21,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Reactivity Series and Metal Reactions",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Experimental Deduction",
+      "prompt": "Four metals P, Q, R and S are tested with salt solutions: P displaces Q from QSO4; R displaces P from PSO4; Q displaces S from SNO3. What is the correct decreasing order of reactivity?",
+      "options": [
+        "S > Q > P > R",
+        "P > R > S > Q",
+        "Q > P > R > S",
+        "R > P > Q > S"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "R > P > Q > S",
+        "detailedExplanation": "A more reactive metal displaces a less reactive one from its salt solution. From the observations: R > P, P > Q, and Q > S -> R > P > Q > S.",
+        "ncertConcept": "Class 10 Science Ch 3: Reactivity Series & Displacement",
+        "markingScheme": [
+          {
+            "id": "med-q21-m1",
+            "step": "Correct order R > P > Q > S",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q22",
+      "questionNumber": 22,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Extraction of Metals and Corrosion",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Industrial Application",
+      "prompt": "In the thermite reaction Fe2O3(s) + 2Al(s) -> 2Fe(l) + Al2O3(s) + Heat, used to join cracked railway tracks, why is the iron obtained in the molten state?",
+      "options": [
+        "The displacement reaction is highly exothermic, generating heat above the melting point of iron",
+        "Aluminium has a lower boiling point than water",
+        "Iron(III) oxide is already liquid at room temperature",
+        "External cooling pipes liquefy the iron oxide first"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "The displacement reaction is highly exothermic, generating heat above the melting point of iron",
+        "detailedExplanation": "Aluminium acts as a strong reducing agent; the heat evolved during this exothermic displacement melts the produced iron so it flows into and welds the rail gap.",
+        "ncertConcept": "Class 10 Science Ch 3: Thermit Process",
+        "chemicalEquations": [
+          "Fe2O3(s) + 2Al(s) -> 2Fe(l) + Al2O3(s) + Heat"
+        ],
+        "markingScheme": [
+          {
+            "id": "med-q22-m1",
+            "step": "Identifies highly exothermic nature melting produced iron",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q23",
+      "questionNumber": 23,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Functional Groups and Nomenclature",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "IUPAC Nomenclature",
+      "prompt": "What is the correct IUPAC name of the organic compound having the condensed structural formula CH3–CH2–CO–CH3?",
+      "options": [
+        "Butanal",
+        "Butanone",
+        "Propanone",
+        "Butanoic acid"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Butanone",
+        "detailedExplanation": "The carbon chain has 4 carbon atoms (root 'but-') and an internal ketone functional group (-CO-) at C-2, giving the suffix '-one' -> Butanone (butan-2-one).",
+        "ncertConcept": "Class 10 Science Ch 4: Nomenclature of Carbon Compounds",
+        "markingScheme": [
+          {
+            "id": "med-q23-m1",
+            "step": "Correct IUPAC name Butanone",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q24",
+      "questionNumber": 24,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Physical and Chemical Properties of Metals",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason",
+      "prompt": "Assertion (A): Aluminium oxide (Al2O3) is classified as an amphoteric oxide.\nReason (R): Ionic compounds such as magnesium chloride generally have high melting and boiling points.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Both A and R are true, but R is not the correct explanation of A.",
+        "detailedExplanation": "Both statements are scientifically accurate facts from NCERT Ch 3, but the high melting point of ionic compounds does not explain why Al2O3 is amphoteric (Al2O3 is amphoteric because it reacts with both acids like HCl and bases like NaOH to form salt and water).",
+        "ncertConcept": "Class 10 Science Ch 3: Amphoteric Oxides & Properties of Ionic Compounds",
+        "markingScheme": [
+          {
+            "id": "med-q24-m1",
+            "step": "Correct A&R option selected (Both true, R not explanation)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q25",
+      "questionNumber": 25,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Oxidation and Reduction (Redox)",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Chemical Reaction Analysis",
+      "prompt": "When reddish-brown copper powder is heated strongly in a china dish, its surface turns black. If hydrogen gas is then passed over this heated black substance, the brown coating reappears.\nWrite balanced chemical equations for both steps and identify the black substance formed.",
+      "solution": {
+        "correctAnswer": "Black substance: Copper(II) oxide (CuO). Step 1 (Oxidation): 2Cu(s) + O2(g) --(Heat)--> 2CuO(s). Step 2 (Reduction / Redox): CuO(s) + H2(g) --(Heat)--> Cu(s) + H2O(g).",
+        "detailedExplanation": "Copper oxidises in air to black CuO. Passing H2 reduces CuO back to copper metal while H2 gets oxidised to steam.",
+        "ncertConcept": "Class 10 Science Ch 1: Oxidation and Reduction (Activity 1.11)",
+        "chemicalEquations": [
+          "2Cu(s) + O2(g) --(Heat)--> 2CuO(s)",
+          "CuO(s) + H2(g) --(Heat)--> Cu(s) + H2O(g)"
+        ],
+        "markingScheme": [
+          {
+            "id": "med-q25-m1",
+            "step": "Black substance identified as CuO + balanced equation 2Cu + O2 -> 2CuO",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "cuo",
+                "copper oxide",
+                "copper(ii) oxide"
+              ]
+            ]
+          },
+          {
+            "id": "med-q25-m2",
+            "step": "Second balanced equation CuO + H2 -> Cu + H2O",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "h2"
+              ],
+              [
+                "h2o"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q26",
+      "questionNumber": 26,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Salts and Chlor-Alkali Process",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Applied Chemistry & Reasoning",
+      "prompt": "A white compound 'X' (NaHCO3) is mixed with a mild edible acid such as tartaric acid to prepare baking powder used in making soft, spongy cakes.\n(a) Write the balanced equation for the thermal decomposition of 'X' during baking.\n(b) Why is tartaric acid added to 'X' instead of using 'X' alone in baking?\n(c) Write the balanced equation when 'X' acts as an antacid against excess stomach HCl.",
+      "orAlternative": {
+        "prompt": "(a) Describe an activity with observation to show that an aqueous solution of hydrochloric acid conducts electricity whereas an aqueous solution of glucose (C6H12O6) does not.\n(b) Explain the reason behind this difference even though both compounds contain hydrogen atoms.",
+        "solution": {
+          "correctAnswer": "(a) Connect a 6 V battery, bulb and switch to two iron nails fixed on a cork inside a beaker. Pour dilute HCl — the bulb glows brightly. Pour glucose solution — the bulb does not glow. (b) HCl dissociates in water to release mobile H+ (H3O+) and Cl- ions that carry electric current, whereas glucose dissolves as neutral molecules without forming free ions.",
+          "detailedExplanation": "Electrical conduction in aqueous solutions requires mobile ions, not merely hydrogen atoms covalently bonded in a molecule.",
+          "ncertConcept": "Class 10 Science Ch 2: Activity 2.8 — What do all acids have in common?",
+          "markingScheme": [
+            {
+              "id": "med-q26-or-m1",
+              "step": "(a) Circuit setup with battery/bulb/electrodes in beaker",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "bulb"
+                ],
+                [
+                  "battery",
+                  "electrodes",
+                  "circuit"
+                ]
+              ]
+            },
+            {
+              "id": "med-q26-or-m2",
+              "step": "(a) Bulb glows in HCl but does not glow in glucose solution",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "glow"
+                ],
+                [
+                  "not glow",
+                  "doesn't glow",
+                  "does not"
+                ]
+              ]
+            },
+            {
+              "id": "med-q26-or-m3",
+              "step": "(b) HCl dissociates into free H+/Cl- ions while glucose does not ionise",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "ions",
+                  "h+"
+                ],
+                [
+                  "not ionise",
+                  "no ions",
+                  "does not dissociate"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "(a) 2NaHCO3(s) --(Heat)--> Na2CO3(s) + H2O(l) + CO2(g). (b) When NaHCO3 is heated alone, bitter-tasting alkaline sodium carbonate (Na2CO3) remains; tartaric acid reacts with NaHCO3/Na2CO3 to neutralise the bitter base and release extra CO2 that makes the cake fluffy. (c) NaHCO3 + HCl -> NaCl + H2O + CO2.",
+        "detailedExplanation": "CO2 bubbles trapped in dough expand during baking, making bread/cake soft, while tartaric acid prevents metallic/bitter taste of sodium carbonate.",
+        "ncertConcept": "Class 10 Science Ch 2: Baking Soda vs Baking Powder",
+        "chemicalEquations": [
+          "2NaHCO3 --(Heat)--> Na2CO3 + H2O + CO2",
+          "NaHCO3 + H+ (from tartaric acid) -> CO2 + H2O + Sodium salt of acid",
+          "NaHCO3 + HCl -> NaCl + H2O + CO2"
+        ],
+        "markingScheme": [
+          {
+            "id": "med-q26-m1",
+            "step": "(a) Balanced thermal decomposition: 2NaHCO3 -> Na2CO3 + H2O + CO2",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "na2co3"
+              ],
+              [
+                "co2"
+              ]
+            ]
+          },
+          {
+            "id": "med-q26-m2",
+            "step": "(b) Neutralises bitter sodium carbonate & produces CO2 for sponginess",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "bitter",
+                "na2co3",
+                "neutralis"
+              ],
+              [
+                "co2",
+                "soft",
+                "spongy"
+              ]
+            ]
+          },
+          {
+            "id": "med-q26-m3",
+            "step": "(c) Antacid reaction: NaHCO3 + HCl -> NaCl + H2O + CO2",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "nacl"
+              ],
+              [
+                "co2"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q27",
+      "questionNumber": 27,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Extraction of Metals and Corrosion",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Process Explanation",
+      "prompt": "In the electrolytic refining of impure copper:\n(a) Name the material used as (i) Anode, (ii) Cathode, and (iii) Electrolyte.\n(b) Write the changes that occur at the anode and cathode when electric current is passed.\n(c) What is 'anode mud' and why do precious metals settle there instead of depositing on the cathode?",
+      "solution": {
+        "correctAnswer": "(a) Anode: thick block of impure copper; Cathode: thin strip of pure copper; Electrolyte: acidified copper(II) sulphate (CuSO4) solution. (b) Pure copper from the anode dissolves as Cu2+ ions into the electrolyte, and an equivalent amount of Cu2+ ions from the electrolyte gets deposited as pure copper on the cathode. (c) Insoluble less-reactive impurities (such as silver and gold) fall below the anode as anode mud because they do not oxidise/dissolve into the electrolyte.",
+        "detailedExplanation": "Soluble impurities dissolve into solution while insoluble noble impurities drop cleanly to the tank bottom beneath the anode.",
+        "ncertConcept": "Class 10 Science Ch 3: Electrolytic Refining of Metals",
+        "markingScheme": [
+          {
+            "id": "med-q27-m1",
+            "step": "(a) Impure Cu anode, pure Cu cathode, acidified CuSO4 solution",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "impure copper"
+              ],
+              [
+                "pure copper"
+              ],
+              [
+                "cuso4",
+                "copper sulphate"
+              ]
+            ]
+          },
+          {
+            "id": "med-q27-m2",
+            "step": "(b) Cu dissolves from anode as Cu2+ and deposits as pure Cu at cathode",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "dissolves",
+                "cu2+"
+              ],
+              [
+                "deposits",
+                "cathode"
+              ]
+            ]
+          },
+          {
+            "id": "med-q27-m3",
+            "step": "(c) Insoluble noble impurities (Au/Ag) settle under anode because they do not dissolve",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "insoluble",
+                "impurities",
+                "gold",
+                "silver"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q28",
+      "questionNumber": 28,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Soaps, Detergents and Micelles",
+      "kind": "case-based",
+      "marks": 4,
+      "competencyTag": "Case-Based — Cleansing Action & Hardness",
+      "prompt": "Case Study (Soaps, Detergents and Micelles): Read the passage below and answer the questions that follow:",
+      "casePassage": "Meera washed two identical oil-stained cotton shirts using equal quantities of water from two sources: rainwater (soft water) and borewell water (hard water containing dissolved Ca2+ and Mg2+ salts). With soap solution, rainwater formed rich lather and cleaned the shirt well, whereas borewell water formed very little foam along with a curdy white precipitate. When she switched to a synthetic detergent in borewell water, abundant lather formed.",
+      "subParts": [
+        {
+          "label": "a",
+          "prompt": "Identify the two ends of a soap molecule (e.g., sodium stearate) with respect to their affinity towards water and oil.",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "An ionic hydrophilic (water-loving) head and a long hydrocarbon hydrophobic (water-repelling / oil-loving) tail.",
+            "detailedExplanation": "Soap molecules are sodium or potassium salts of long-chain carboxylic acids having dual affinity: polar -COO-Na+ head attracts water, while the non-polar alkyl chain dissolves in oil/grease.",
+            "ncertConcept": "Class 10 Science Ch 4: Soaps and Detergents — Structure",
+            "markingScheme": [
+              {
+                "id": "med-q28a-m1",
+                "step": "Ionic hydrophilic (water-loving) end & hydrocarbon hydrophobic (oil-loving) end",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "hydrophilic",
+                    "ionic"
+                  ],
+                  [
+                    "hydrophobic",
+                    "hydrocarbon"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "b",
+          "prompt": "Why does soap solution appear cloudy when dissolved in water?",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "Because soap molecules aggregate into spherical clusters called micelles, which are large enough to scatter light.",
+            "detailedExplanation": "Hydrophobic tails cluster inward away from water to form colloidal micelles that scatter visible light.",
+            "ncertConcept": "Class 10 Science Ch 4: Micelle Formation",
+            "markingScheme": [
+              {
+                "id": "med-q28b-m1",
+                "step": "Micelle clusters scatter light",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "micelle"
+                  ],
+                  [
+                    "scatter"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "c",
+          "prompt": "Explain why soap forms a curdy white scum in borewell water whereas synthetic detergents clean effectively even in hard water.",
+          "marks": 2,
+          "solution": {
+            "correctAnswer": "Soap reacts with Ca2+ and Mg2+ ions present in hard water to form insoluble calcium/magnesium salts called scum, wasting soap. Detergents are sodium salts of sulphonic acids or ammonium salts whose charged ends do not form insoluble precipitates with Ca2+ and Mg2+ ions.",
+            "detailedExplanation": "Because detergent ions remain soluble in the presence of calcium and magnesium ions, they stay free to form micelles and lather in hard water.",
+            "ncertConcept": "Class 10 Science Ch 4: Hard Water Scum vs Detergents",
+            "markingScheme": [
+              {
+                "id": "med-q28c-m1",
+                "step": "Soap reacts with Ca2+/Mg2+ ions to form insoluble scum",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "ca2+",
+                    "mg2+",
+                    "calcium",
+                    "magnesium"
+                  ],
+                  [
+                    "insoluble",
+                    "scum"
+                  ]
+                ]
+              },
+              {
+                "id": "med-q28c-m2",
+                "step": "Detergent charged ends (sulphonate/ammonium) do not form insoluble precipitate in hard water",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "detergent"
+                  ],
+                  [
+                    "not form",
+                    "soluble",
+                    "no precipitate"
+                  ]
+                ]
+              }
+            ]
+          },
+          "orAlternative": {
+            "prompt": "Explain step by step how a micelle removes an oily dirt spot from cloth during rinsing.",
+            "marks": 2,
+            "solution": {
+              "correctAnswer": "Hydrophobic hydrocarbon tails dissolve inside the central oil droplet while hydrophilic ionic heads point outward into water, forming an emulsion. Agitation/rinsing pulls the micelle-trapped oil away into the water, and micelles stay suspended without coalescing because their similarly charged outer heads repel each other.",
+              "detailedExplanation": "Both oil trapping in the core and electrostatic repulsion between outer ionic surfaces keep dirt suspended for washing away.",
+              "ncertConcept": "Class 10 Science Ch 4: Cleansing Action of Soaps",
+              "markingScheme": [
+                {
+                  "id": "med-q28c-or-m1",
+                  "step": "Hydrophobic tails embed inside oil droplet while ionic heads face water outside",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "tail",
+                      "hydrophobic"
+                    ],
+                    [
+                      "head",
+                      "ionic",
+                      "hydrophilic"
+                    ]
+                  ]
+                },
+                {
+                  "id": "med-q28c-or-m2",
+                  "step": "Forms emulsion / outer charge repulsion keeps oil suspended to rinse away",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "emulsion",
+                      "repel",
+                      "rinse",
+                      "wash"
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "med-q29",
+      "questionNumber": 29,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Chemical Properties of Carbon Compounds",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Long Answer — Organic Reaction Chain",
+      "prompt": "An organic compound 'A' of molecular formula C2H6O is a constituent of cough syrups. When 'A' is heated with excess concentrated H2SO4 at 443 K, it forms an unsaturated hydrocarbon 'B'. Compound 'B' on reacting with one mole of hydrogen gas in the presence of a nickel catalyst forms a saturated hydrocarbon 'C'.\n(a) Identify compounds 'A', 'B' and 'C'.\n(b) Write balanced chemical equations for the conversion of (i) A to B and (ii) B to C.\n(c) Write the balanced combustion reaction of compound 'C'.\n(d) State one commercial application of the reaction B -> C.",
+      "orAlternative": {
+        "prompt": "(a) Five aqueous solutions A, B, C, D and E tested with universal indicator showed pH values of 4, 1, 11, 7 and 9 respectively. Identify which solution is: (i) Neutral, (ii) Strongly alkaline, (iii) Strongly acidic, (iv) Weakly acidic, (v) Weakly alkaline.\n(b) Arrange these five solutions in increasing order of hydrogen-ion [H+] concentration.\n(c) What colour change occurs when blue copper sulphate crystals (CuSO4·5H2O) are heated strongly in a boiling tube, and how is the original blue colour restored?",
+        "solution": {
+          "correctAnswer": "(a) (i) D (pH 7), (ii) C (pH 11), (iii) B (pH 1), (iv) A (pH 4), (v) E (pH 9). (b) Increasing [H+]: C (pH 11) < E (pH 9) < D (pH 7) < A (pH 4) < B (pH 1). (c) Heating removes the 5 molecules of water of crystallisation, turning blue crystals into white anhydrous CuSO4 powder (water droplets condense on tube walls). Adding a few drops of water restores the blue colour.",
+          "detailedExplanation": "Higher pH corresponds to lower [H+] concentration. Hydrated copper sulphate loses its 5H2O on heating to turn white and rehydrates reversibly on adding water.",
+          "ncertConcept": "Class 10 Science Ch 2: pH Strength & Water of Crystallisation",
+          "chemicalEquations": [
+            "CuSO4·5H2O (Blue) <--(Add H2O / Heat)--> CuSO4 (White) + 5H2O"
+          ],
+          "markingScheme": [
+            {
+              "id": "med-q29-or-m1",
+              "step": "(a) Correct classification of D=neutral, C=strongly alkaline, B=strongly acidic, A=weakly acidic, E=weakly alkaline",
+              "marks": 2,
+              "matchGroups": [
+                [
+                  "d"
+                ],
+                [
+                  "c"
+                ],
+                [
+                  "b"
+                ],
+                [
+                  "a"
+                ],
+                [
+                  "e"
+                ]
+              ]
+            },
+            {
+              "id": "med-q29-or-m2",
+              "step": "(b) Increasing [H+] order: C < E < D < A < B (or 11 < 9 < 7 < 4 < 1)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "11",
+                  "c"
+                ],
+                [
+                  "1",
+                  "b"
+                ]
+              ]
+            },
+            {
+              "id": "med-q29-or-m3",
+              "step": "(c) Blue crystals turn white anhydrous CuSO4 on heating due to loss of water of crystallisation",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "white"
+                ],
+                [
+                  "water of crystallisation",
+                  "5h2o"
+                ]
+              ]
+            },
+            {
+              "id": "med-q29-or-m4",
+              "step": "(c) Adding water restores blue colour",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "add",
+                  "adding water",
+                  "moisten"
+                ],
+                [
+                  "blue"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "(a) A = Ethanol (CH3CH2OH), B = Ethene (CH2=CH2 / C2H4), C = Ethane (CH3–CH3 / C2H6). (b) (i) CH3CH2OH --(Conc. H2SO4, 443 K)--> CH2=CH2 + H2O; (ii) CH2=CH2 + H2 --(Ni catalyst)--> CH3–CH3. (c) 2C2H6 + 7O2 -> 4CO2 + 6H2O + Heat & Light. (d) Hydrogenation of liquid vegetable oils (unsaturated) into solid vegetable ghee (vanaspati).",
+        "detailedExplanation": "Concentrated sulphuric acid acts as a dehydrating agent removing water from ethanol at 443 K to yield ethene. Nickel catalyses addition of hydrogen across the C=C double bond.",
+        "ncertConcept": "Class 10 Science Ch 4: Dehydration of Ethanol, Addition (Hydrogenation) & Combustion",
+        "chemicalEquations": [
+          "CH3CH2OH --(Hot conc. H2SO4, 443 K)--> CH2=CH2 + H2O",
+          "CH2=CH2 + H2 --(Ni)--> CH3–CH3",
+          "2C2H6 + 7O2 -> 4CO2 + 6H2O"
+        ],
+        "markingScheme": [
+          {
+            "id": "med-q29-m1",
+            "step": "(a) Identify A = Ethanol, B = Ethene, C = Ethane",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "ethanol"
+              ],
+              [
+                "ethene"
+              ],
+              [
+                "ethane"
+              ]
+            ]
+          },
+          {
+            "id": "med-q29-m2",
+            "step": "(b)(i) Dehydration equation of ethanol with conc. H2SO4 -> ethene + H2O",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "h2so4"
+              ],
+              [
+                "c2h4",
+                "ch2=ch2"
+              ]
+            ]
+          },
+          {
+            "id": "med-q29-m3",
+            "step": "(b)(ii) Addition (hydrogenation) equation of ethene + H2 (Ni) -> ethane",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "ni",
+                "nickel"
+              ],
+              [
+                "c2h6",
+                "ch3-ch3"
+              ]
+            ]
+          },
+          {
+            "id": "med-q29-m4",
+            "step": "(c) Balanced combustion equation: 2C2H6 + 7O2 -> 4CO2 + 6H2O",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "4co2",
+                "co2"
+              ],
+              [
+                "6h2o",
+                "h2o"
+              ]
+            ]
+          },
+          {
+            "id": "med-q29-m5",
+            "step": "(d) Commercial application: hydrogenation of vegetable oils into saturated fats/ghee",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "vegetable oil",
+                "ghee",
+                "hydrogenation"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q30",
+      "questionNumber": 30,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Refraction and Refractive Index",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Refractive Index Numerical",
+      "prompt": "Light enters from air into crown glass of refractive index 1.50. Taking the speed of light in vacuum/air as 3.0 × 10^8 m/s, what is the speed of light inside crown glass?",
+      "options": [
+        "4.5 × 10^8 m/s",
+        "1.5 × 10^8 m/s",
+        "2.0 × 10^8 m/s",
+        "2.5 × 10^8 m/s"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "2.0 × 10^8 m/s",
+        "detailedExplanation": "Using n = c / v, speed in glass v = c / n = (3.0 × 10^8) / 1.50 = 2.0 × 10^8 m/s.",
+        "ncertConcept": "Class 10 Science Ch 9: Absolute Refractive Index",
+        "formulaAndCalculation": "v = c / n = (3.0 × 10^8 m/s) / 1.50 = 2.0 × 10^8 m/s.",
+        "markingScheme": [
+          {
+            "id": "med-q30-m1",
+            "step": "Correct speed 2.0 × 10^8 m/s",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q31",
+      "questionNumber": 31,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Heating Effect of Electric Current & Power",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Commercial Energy Unit",
+      "prompt": "How many joules of electrical energy are equal to 1 commercial unit (1 kilowatt-hour, 1 kWh)?",
+      "options": [
+        "3.6 × 10^5 J",
+        "3.6 × 10^3 J",
+        "1.0 × 10^6 J",
+        "3.6 × 10^6 J"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "3.6 × 10^6 J",
+        "detailedExplanation": "1 kWh = 1000 W × 3600 s = 3,600,000 J = 3.6 × 10^6 J.",
+        "ncertConcept": "Class 10 Science Ch 11: Commercial Unit of Electric Energy",
+        "formulaAndCalculation": "1 kWh = 1000 J/s × 3600 s = 3.6 × 10^6 J.",
+        "markingScheme": [
+          {
+            "id": "med-q31-m1",
+            "step": "Correct conversion 3.6 × 10^6 J",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q32",
+      "questionNumber": 32,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Domestic Electric Circuits",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason",
+      "prompt": "Assertion (A): A safety fuse should always be connected in parallel across the neutral wire in a domestic circuit.\nReason (R): When current exceeds the safe limit, Joule heating melts the fuse wire connected in series with the live wire, disconnecting the high-voltage supply.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "A is false, but R is true.",
+        "detailedExplanation": "Assertion (A) is false because a fuse must be connected in series with the live wire (never parallel or on neutral). Reason (R) accurately explains how a series live-wire fuse protects appliances and users.",
+        "ncertConcept": "Class 10 Science Ch 12: Domestic Electric Circuits & Fuse",
+        "markingScheme": [
+          {
+            "id": "med-q32-m1",
+            "step": "Correct A&R option selected (A false, R true)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q33",
+      "questionNumber": 33,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Lens Formula and Magnification",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Application Numerical",
+      "prompt": "A convex lens forms a real and inverted image of a needle at a distance of 40 cm from it. Where is the needle placed in front of the convex lens if the image is equal to the size of the object? Find the optical power of the lens.",
+      "solution": {
+        "correctAnswer": "Object distance u = -40 cm (40 cm in front of the lens); focal length f = +20 cm (+0.20 m); Power P = +5.0 D.",
+        "detailedExplanation": "For an equal-sized real inverted image (m = -1) in a convex lens, the object lies at 2F1 and the image at 2F2, so |u| = v = 40 cm (u = -40 cm). Since 2f = 40 cm, f = +20 cm = +0.2 m, hence P = 1 / 0.2 = +5 D.",
+        "ncertConcept": "Class 10 Science Ch 9: Convex Lens at 2F & Optical Power (NCERT Exercise pattern)",
+        "formulaAndCalculation": "m = v/u = -1 -> u = -40 cm; 1/f = 1/40 - 1/(-40) = 2/40 = 1/20 -> f = +0.2 m -> P = +5 D.",
+        "markingScheme": [
+          {
+            "id": "med-q33-m1",
+            "step": "Needle position u = -40 cm (40 cm in front of lens) & f = +20 cm",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "40 cm"
+              ],
+              [
+                "20 cm",
+                "0.2"
+              ]
+            ]
+          },
+          {
+            "id": "med-q33-m2",
+            "step": "Power P = 1 / 0.2 m = +5 D",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "+5",
+                "5 d",
+                "5d"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q34",
+      "questionNumber": 34,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 10,
+      "topic": "Atmospheric Refraction",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Conceptual Reasoning",
+      "prompt": "Why do distant stars appear to twinkle on a clear night whereas nearby planets do not twinkle?",
+      "orAlternative": {
+        "prompt": "What is meant by the power of accommodation of the human eye? State the near point and far point distances for a young adult with normal vision.",
+        "solution": {
+          "correctAnswer": "Power of accommodation is the ability of the eye lens (via ciliary muscles) to adjust its focal length to see both nearby and distant objects clearly. Near point = 25 cm; Far point = Infinity.",
+          "detailedExplanation": "Relaxing ciliary muscles increases focal length for distant viewing; contracting them makes the lens thicker (shorter focal length) for reading at 25 cm.",
+          "ncertConcept": "Class 10 Science Ch 10: Power of Accommodation",
+          "markingScheme": [
+            {
+              "id": "med-q34-or-m1",
+              "step": "Definition: ability of eye lens to adjust focal length",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "focal length"
+                ],
+                [
+                  "adjust",
+                  "change",
+                  "ability"
+                ]
+              ]
+            },
+            {
+              "id": "med-q34-or-m2",
+              "step": "Near point = 25 cm (1/2M) and Far point = Infinity (1/2M)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "25 cm"
+                ],
+                [
+                  "infinity"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "Stars are very distant and behave as point-sized sources of light; continuous fluctuations in atmospheric refractive index cause the apparent brightness and position of a star to flicker rapidly. Planets are much closer and behave as extended sources (collections of many point-sized sources), so random variations from individual points average out to zero, giving steady light.",
+        "detailedExplanation": "Atmospheric turbulence bends light from a single point source randomly, whereas an extended planetary disc averages out upward and downward brightness fluctuations.",
+        "ncertConcept": "Class 10 Science Ch 10: Atmospheric Refraction — Twinkling of Stars",
+        "markingScheme": [
+          {
+            "id": "med-q34-m1",
+            "step": "Stars act as distant point sources undergoing atmospheric refractive fluctuations",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "point"
+              ],
+              [
+                "atmospheric refraction",
+                "refraction"
+              ]
+            ]
+          },
+          {
+            "id": "med-q34-m2",
+            "step": "Planets act as closer extended sources whose fluctuations average out to zero",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "extended"
+              ],
+              [
+                "average out",
+                "cancel"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q35",
+      "questionNumber": 35,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Mirror Formula and Magnification",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Applied Numerical (NCERT Ex 9.1)",
+      "prompt": "A convex mirror used as a rear-view mirror on an automobile has a radius of curvature of 3.00 m. If a bus is located at 5.00 m from this mirror, find the position, nature and magnification of the image.",
+      "solution": {
+        "correctAnswer": "Image position v = +1.15 m (behind the mirror); Nature: virtual and erect; Magnification m = +0.23 (diminished).",
+        "detailedExplanation": "For a convex mirror, R = +3.00 m -> f = R/2 = +1.50 m, and u = -5.00 m. Using 1/v = 1/f - 1/u = 1/1.50 - 1/(-5.00) = 1/1.50 + 1/5.00 = (5.00 + 1.50)/7.50 = 6.50/7.50 -> v = 7.50/6.50 = +1.15 m. Magnification m = -v/u = -1.15/(-5.00) = +0.23.",
+        "ncertConcept": "Class 10 Science Ch 9: Convex Mirror Numerical (NCERT Solved Ex 9.1)",
+        "formulaAndCalculation": "f = +1.5 m, u = -5 m; 1/v = 1/1.5 + 1/5 = 13/15 -> v = +15/13 = +1.15 m; m = -v/u = +0.23.",
+        "markingScheme": [
+          {
+            "id": "med-q35-m1",
+            "step": "Correct sign convention: f = +1.5 m, u = -5.0 m & mirror formula",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "1.5"
+              ],
+              [
+                "-5"
+              ]
+            ]
+          },
+          {
+            "id": "med-q35-m2",
+            "step": "Image position v = +1.15 m (15/13 m) behind mirror",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "1.15",
+                "15/13"
+              ]
+            ]
+          },
+          {
+            "id": "med-q35-m3",
+            "step": "Magnification m = +0.23 & nature virtual, erect, diminished",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "0.23"
+              ],
+              [
+                "virtual",
+                "erect"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q36",
+      "questionNumber": 36,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Resistors in Series and Parallel",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Circuit Analysis & Current Distribution",
+      "prompt": "In the parallel-branch circuit shown below connected to a 12 V battery, the upper branch has 4 Ω and 8 Ω resistors in series, while the lower branch has two 6 Ω resistors in series. Calculate:\n(a) The equivalent resistance of each branch separately.\n(b) The effective total resistance of the entire network.\n(c) Total current read by the ammeter and current flowing through the upper branch.",
+      "diagramId": "resistor-network-med",
+      "diagramCaption": "Two parallel series-branches across a 12 V supply",
+      "solution": {
+        "correctAnswer": "(a) Upper branch = 12 Ω; Lower branch = 12 Ω. (b) Total resistance R_total = 6 Ω. (c) Total ammeter current I = 2 A; current in upper branch = 1 A.",
+        "detailedExplanation": "R_upper = 4 + 8 = 12 Ω; R_lower = 6 + 6 = 12 Ω. In parallel, 1/R_total = 1/12 + 1/12 = 2/12 = 1/6 -> R_total = 6 Ω. Total current I = V / R_total = 12 / 6 = 2 A. Current in upper branch I_1 = 12 V / 12 Ω = 1 A.",
+        "ncertConcept": "Class 10 Science Ch 11: Series & Parallel Circuit Calculations",
+        "formulaAndCalculation": "R1 = 4+8 = 12 Ω; R2 = 6+6 = 12 Ω; R_eq = 6 Ω; I = 12/6 = 2 A; I_upper = 12/12 = 1 A.",
+        "diagramId": "resistor-network-med",
+        "markingScheme": [
+          {
+            "id": "med-q36-m1",
+            "step": "(a) Both branch resistances computed as 12 Ω each",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "12"
+              ]
+            ]
+          },
+          {
+            "id": "med-q36-m2",
+            "step": "(b) Parallel equivalent resistance R_total = 6 Ω",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "6"
+              ]
+            ]
+          },
+          {
+            "id": "med-q36-m3",
+            "step": "(c) Total current I = 2 A (1/2M) & upper branch current = 1 A (1/2M)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "2 a",
+                "2a"
+              ],
+              [
+                "1 a",
+                "1a"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q37",
+      "questionNumber": 37,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Force on Current-Carrying Conductor & Fleming's Left-Hand Rule",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Rule & Direction Application",
+      "prompt": "(a) State Fleming's Left-Hand Rule.\n(b) A straight horizontal wire carries an electric current from West to East in a region where a uniform magnetic field is directed vertically downward. Determine the direction of the magnetic force acting on the wire.\n(c) How does the magnitude of this force change if the wire is turned parallel to the magnetic field?",
+      "solution": {
+        "correctAnswer": "(a) Stretch the thumb, forefinger and middle finger of your left hand mutually perpendicular to one another. If the forefinger points in the direction of magnetic field and the middle finger in the direction of current, then the thumb points in the direction of force (motion) acting on the conductor. (b) Towards North. (c) Force becomes zero when the conductor is parallel to the magnetic field.",
+        "detailedExplanation": "Pointing the left forefinger vertically downward (B) and middle finger towards East (I) causes the thumb to point horizontally towards North. Force is maximum at 90° and zero when parallel (0° or 180°).",
+        "ncertConcept": "Class 10 Science Ch 12: Force on a Current-Carrying Conductor",
+        "markingScheme": [
+          {
+            "id": "med-q37-m1",
+            "step": "(a) Accurate statement of Fleming's Left-Hand Rule (mutually perpendicular fingers mapping B, I, Force)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "forefinger",
+                "field"
+              ],
+              [
+                "middle",
+                "current"
+              ],
+              [
+                "thumb",
+                "force"
+              ]
+            ]
+          },
+          {
+            "id": "med-q37-m2",
+            "step": "(b) Correct direction of force: North",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "north"
+              ]
+            ]
+          },
+          {
+            "id": "med-q37-m3",
+            "step": "(c) Force becomes zero when wire is parallel to field",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "zero"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "med-q38",
+      "questionNumber": 38,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 10,
+      "topic": "Defects of Vision and Their Correction",
+      "kind": "case-based",
+      "marks": 4,
+      "competencyTag": "Case-Based — Vision Correction & Lens Power",
+      "prompt": "Case Study (Defects of Vision and Their Correction): Read the passage below and answer the questions that follow:",
+      "diagramId": "myopia-ray",
+      "diagramCaption": "Parallel rays from a distant object focusing before the retina",
+      "casePassage": "Rohan, a Class 10 student sitting on the last bench of his classroom, finds it hard to read notes written on the blackboard clearly, although he reads his textbook held at 25 cm comfortably without eye strain. On medical examination, his optometrist finds that his far point has shifted to 2.0 m instead of infinity.",
+      "subParts": [
+        {
+          "label": "a",
+          "prompt": "Name the defect of vision Rohan is suffering from and state its two possible anatomical causes.",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "Myopia (near-sightedness). Causes: (1) Excessive curvature of the eye lens; (2) Elongation of the eyeball.",
+            "detailedExplanation": "When the eyeball is elongated or the eye lens is too converging, parallel rays from far objects converge before reaching the retina.",
+            "ncertConcept": "Class 10 Science Ch 10: Myopia",
+            "markingScheme": [
+              {
+                "id": "med-q38a-m1",
+                "step": "Myopia (1/2M) + excessive curvature or eyeball elongation (1/2M)",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "myopia"
+                  ],
+                  [
+                    "curvature",
+                    "elongation"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "b",
+          "prompt": "Which type of lens should be prescribed to restore Rohan's distant vision to infinity?",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "Concave lens (diverging lens).",
+            "detailedExplanation": "A concave lens diverges incoming parallel rays so they appear to originate from the myopic eye's far point (2.0 m), focusing crisply on the retina.",
+            "ncertConcept": "Class 10 Science Ch 10: Correction of Myopia",
+            "markingScheme": [
+              {
+                "id": "med-q38b-m1",
+                "step": "Concave (diverging) lens",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "concave"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "c",
+          "prompt": "Calculate the focal length and optical power of the corrective lens required for Rohan so that objects at infinity (u = -∞) appear clearly at his far point of 2.0 m.",
+          "marks": 2,
+          "solution": {
+            "correctAnswer": "Focal length f = -2.0 m; Optical Power P = -0.5 D.",
+            "detailedExplanation": "Here u = -∞ and v = -2.0 m. Using 1/f = 1/v - 1/u = 1/(-2.0) - 1/(-∞) = -1/2.0 -> f = -2.0 m. Power P = 1 / f = 1 / (-2.0) = -0.5 D.",
+            "ncertConcept": "Class 10 Science Ch 10: Numerical on Correction of Myopia",
+            "formulaAndCalculation": "v = -2.0 m, u = -∞ -> f = -2.0 m -> P = 1/(-2.0) = -0.5 D.",
+            "markingScheme": [
+              {
+                "id": "med-q38c-m1",
+                "step": "Lens formula with v = -2.0 m, u = -∞ giving f = -2.0 m",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "-2",
+                    "2.0 m",
+                    "2 m"
+                  ]
+                ]
+              },
+              {
+                "id": "med-q38c-m2",
+                "step": "Power calculation P = -0.5 D",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "-0.5",
+                    "0.5 d"
+                  ]
+                ]
+              }
+            ]
+          },
+          "orAlternative": {
+            "prompt": "Why would prescribing a convex lens of +0.5 D worsen Rohan's distant vision instead of helping him?",
+            "marks": 2,
+            "solution": {
+              "correctAnswer": "A convex lens converges incoming light rays further before they enter the eye, causing rays from distant objects to focus even further in front of the retina rather than shifting the focus backward onto the retina.",
+              "detailedExplanation": "Myopia already suffers from excess converging power; adding a converging (convex) lens compounds the refractive error.",
+              "ncertConcept": "Class 10 Science Ch 10: Optical Effect of Lenses on Eye Defects",
+              "markingScheme": [
+                {
+                  "id": "med-q38c-or-m1",
+                  "step": "Convex lens converges rays more strongly",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "converg"
+                    ]
+                  ]
+                },
+                {
+                  "id": "med-q38c-or-m2",
+                  "step": "Shifts image even further in front of the retina (worsens blur)",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "in front",
+                      "before the retina",
+                      "further"
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "med-q39",
+      "questionNumber": 39,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Resistors in Series/Parallel & Electric Power",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Long Answer — Parallel Circuit & Domestic Wiring",
+      "prompt": "(a) Two resistors of 20 Ω and 30 Ω are connected in parallel across a 12 V battery. Calculate:\n  (i) Current flowing through each individual resistor.\n  (ii) Total current drawn from the battery.\n  (iii) Total electrical power consumed by the combination.\n(b) State two practical reasons why domestic electrical appliances are connected in parallel rather than in series.",
+      "orAlternative": {
+        "prompt": "(a) An electric refrigerator rated 400 W operates 8 hours/day, and an electric iron rated 750 W operates 2 hours/day. Calculate the total electrical energy consumed in kWh in 30 days and the total cost of energy at ₹5.00 per kWh.\n(b) Why is tungsten used almost exclusively for filament of electric lamps, whereas copper and aluminium wires are used for transmission?",
+        "solution": {
+          "correctAnswer": "(a) Daily energy: Refrigerator = 0.4 kW × 8 h = 3.2 kWh; Iron = 0.75 kW × 2 h = 1.5 kWh; Total/day = 4.7 kWh. In 30 days: 4.7 × 30 = 141 kWh. Cost = 141 × ₹5.00 = ₹705. (b) Tungsten has a very high melting point (3380 °C) so it glows white-hot without melting; copper/aluminium have very low electrical resistivity so energy loss during transmission is minimal.",
+          "detailedExplanation": "Convert watts to kilowatts before multiplying by hours and days. Tungsten withstands incandescent temperatures while low-resistivity metals minimise I^2R line losses.",
+          "ncertConcept": "Class 10 Science Ch 11: Commercial Electricity Cost & Heating Element Properties",
+          "formulaAndCalculation": "E_day = (400×8 + 750×2)/1000 = 4.7 kWh; E_30 = 4.7 × 30 = 141 kWh; Cost = 141 × 5 = ₹705.",
+          "markingScheme": [
+            {
+              "id": "med-q39-or-m1",
+              "step": "(a) Daily energy of refrigerator (3.2 kWh) and iron (1.5 kWh)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "3.2"
+                ],
+                [
+                  "1.5"
+                ]
+              ]
+            },
+            {
+              "id": "med-q39-or-m2",
+              "step": "(a) Total 30-day energy = 141 kWh",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "141"
+                ]
+              ]
+            },
+            {
+              "id": "med-q39-or-m3",
+              "step": "(a) Total electricity bill = ₹705",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "705"
+                ]
+              ]
+            },
+            {
+              "id": "med-q39-or-m4",
+              "step": "(b) Tungsten: high melting point (~3380 °C) and does not oxidise easily at high temp",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "melting point",
+                  "3380"
+                ]
+              ]
+            },
+            {
+              "id": "med-q39-or-m5",
+              "step": "(b) Copper/Al: low resistivity / good conductors for low power loss",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "low resistivity",
+                  "low resistance",
+                  "good conductor"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "(a) (i) I1 = 12/20 = 0.6 A; I2 = 12/30 = 0.4 A. (ii) Total current I = 0.6 + 0.4 = 1.0 A. (iii) Total power P = V × I = 12 × 1.0 = 12 W. (b) (1) Every appliance receives full 220 V supply voltage and draws its own rated current; (2) Each appliance has an independent switch (if one fails, others keep working).",
+        "detailedExplanation": "In parallel across 12 V, both resistors experience 12 V potential difference. Adding branch currents gives total current 1.0 A (matching Rp = 12 Ω -> I = 12/12 = 1 A) and P = 12 W.",
+        "ncertConcept": "Class 10 Science Ch 11: Parallel Advantage, Ohm's Law & Power",
+        "formulaAndCalculation": "I_20 = 12/20 = 0.6 A; I_30 = 12/30 = 0.4 A; I_total = 1.0 A; P = V × I = 12 × 1.0 = 12 W.",
+        "markingScheme": [
+          {
+            "id": "med-q39-m1",
+            "step": "(a)(i) Branch currents: I_20 = 0.6 A (1/2M) & I_30 = 0.4 A (1/2M)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "0.6"
+              ],
+              [
+                "0.4"
+              ]
+            ]
+          },
+          {
+            "id": "med-q39-m2",
+            "step": "(a)(ii) Total current I = 1.0 A (1 A)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "1.0",
+                "1 a",
+                "1a"
+              ]
+            ]
+          },
+          {
+            "id": "med-q39-m3",
+            "step": "(a)(iii) Total power P = 12 W",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "12 w",
+                "12w",
+                "12 watt"
+              ]
+            ]
+          },
+          {
+            "id": "med-q39-m4",
+            "step": "(b) Advantage 1: Same full supply voltage across every appliance / proper current division",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "same voltage",
+                "same potential",
+                "220 v",
+                "rated current"
+              ]
+            ]
+          },
+          {
+            "id": "med-q39-m5",
+            "step": "(b) Advantage 2: Independent switching; failure of one appliance does not stop others",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "independent",
+                "switch",
+                "fails",
+                "stop"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

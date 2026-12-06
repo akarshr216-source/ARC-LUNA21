@@ -15,10 +15,17 @@ import {
   Target,
   XCircle,
 } from 'lucide-react';
-import { AppRoute, ChapterMeta, SubjectId, UserProgressState } from '../types/science';
+import {
+  AppRoute,
+  BoardPaperLevel,
+  ChapterMeta,
+  SubjectId,
+  UserProgressState,
+} from '../types/science';
 import { CHAPTERS, getAllQuestions } from '../utils/questionBank';
 import { computeLifetimeAnalytics } from '../utils/analytics';
 import { SUBJECT_THEME, SafeImage } from './SubjectBadge';
+import { ThreeLevelPaperCards } from './BoardPapersView';
 
 interface HomeViewProps {
   progress: UserProgressState;
@@ -27,6 +34,9 @@ interface HomeViewProps {
   onStartQuickQuiz: (chapterId?: number) => void;
   onStartDailyQuiz: () => void;
   onNavigate: (route: AppRoute) => void;
+  onStartBoardExam: (level: BoardPaperLevel, forceFresh?: boolean) => void;
+  onDownloadBoardPdf: (level: BoardPaperLevel) => void;
+  onViewBoardSolutions: (level: BoardPaperLevel) => void;
 }
 
 export function HomeView({
@@ -36,6 +46,9 @@ export function HomeView({
   onStartQuickQuiz,
   onStartDailyQuiz,
   onNavigate,
+  onStartBoardExam,
+  onDownloadBoardPdf,
+  onViewBoardSolutions,
 }: HomeViewProps) {
   const [subjectFilter, setSubjectFilter] = useState<SubjectId | 'all'>('all');
   const [searchTerm, setSearchTerm] = useState('');
@@ -134,10 +147,10 @@ export function HomeView({
             </button>
             <button
               type="button"
-              onClick={() => onNavigate('mock-tests')}
+              onClick={() => onNavigate('board-papers')}
               className="whitespace-nowrap inline-flex items-center gap-1.5 px-3 py-3 text-sm font-semibold text-emerald-700 dark:text-emerald-400 hover:underline"
             >
-              Full Syllabus Mocks
+              3-Level 80M Board Papers
               <ArrowRight className="h-4 w-4" />
             </button>
           </div>
@@ -243,6 +256,14 @@ export function HomeView({
           </button>
         </div>
       </section>
+
+      {/* CBSE Three-Level 80-Mark Question Papers */}
+      <ThreeLevelPaperCards
+        boardPaperAttempts={progress.boardPaperAttempts ?? []}
+        onStartBoardExam={onStartBoardExam}
+        onDownloadBoardPdf={onDownloadBoardPdf}
+        onViewBoardSolutions={onViewBoardSolutions}
+      />
 
       {/* Three Subject Pillars */}
       <section className="space-y-4">

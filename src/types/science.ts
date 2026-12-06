@@ -194,6 +194,7 @@ export interface ImportedPdfRecord {
 export interface UserProgressState {
   bookmarks: string[];
   completedAttempts: QuizResultSummary[];
+  boardPaperAttempts?: BoardPaperAttemptResult[];
   dailyStreak: {
     lastCompletedDate: string | null;
     streakCount: number;
@@ -208,8 +209,207 @@ export type AppRoute =
   | 'chapters'
   | 'oswaal'
   | 'mock-tests'
+  | 'board-papers'
+  | 'board-exam'
+  | 'board-results'
+  | 'board-solutions'
   | 'daily-quiz'
   | 'revision'
   | 'analytics'
   | 'active-quiz'
   | 'quiz-results';
+
+// === Section 9–11: CBSE Three-Level 80-Mark Board Question Papers ===
+
+export type BoardPaperLevel = 'easy' | 'medium' | 'hard';
+export type BoardPaperSectionId = 'A' | 'B' | 'C';
+export type BoardQuestionKind =
+  | 'mcq'
+  | 'assertion-reason'
+  | 'vsa'
+  | 'sa'
+  | 'case-based'
+  | 'la';
+
+export type BoardDiagramId =
+  | 'leaf-stomata'
+  | 'human-heart'
+  | 'reflex-arc'
+  | 'nephron'
+  | 'flower-ls'
+  | 'chloralkali-cell'
+  | 'electrolysis-water'
+  | 'metal-steam-apparatus'
+  | 'concave-mirror-ray'
+  | 'convex-lens-ray'
+  | 'prism-dispersion'
+  | 'myopia-ray'
+  | 'hypermetropia-ray'
+  | 'resistor-network-easy'
+  | 'resistor-network-med'
+  | 'resistor-network-hard'
+  | 'solenoid-field'
+  | 'domestic-circuit';
+
+export interface MarkingPoint {
+  id: string;
+  step: string;
+  marks: number;
+  acceptableAlternatives?: string;
+  /** Each inner array is an OR-group of substrings/terms; all groups in a point should match for auto-credit */
+  matchGroups?: string[][];
+}
+
+export interface BoardSolutionDetails {
+  correctAnswer: string;
+  detailedExplanation: string;
+  ncertConcept: string;
+  formulaAndCalculation?: string;
+  chemicalEquations?: string[];
+  diagramId?: BoardDiagramId;
+  diagramCaption?: string;
+  markingScheme: MarkingPoint[];
+}
+
+export interface CaseSubPartVariant {
+  prompt: string;
+  marks: number;
+  solution: BoardSolutionDetails;
+}
+
+export interface CaseSubPart {
+  label: 'a' | 'b' | 'c';
+  prompt: string;
+  marks: number;
+  solution: BoardSolutionDetails;
+  /** Optional internal OR choice inside 2-mark sub-part (c) */
+  orAlternative?: CaseSubPartVariant;
+}
+
+export interface BoardSubjectiveVariant {
+  prompt: string;
+  diagramId?: BoardDiagramId;
+  diagramCaption?: string;
+  solution: BoardSolutionDetails;
+}
+
+export interface BoardPaperQuestion {
+  id: string;
+  questionNumber: number;
+  section: BoardPaperSectionId;
+  subject: SubjectId;
+  chapterId: number;
+  topic: string;
+  kind: BoardQuestionKind;
+  marks: 1 | 2 | 3 | 4 | 5;
+  competencyTag: string;
+  prompt: string;
+  diagramId?: BoardDiagramId;
+  diagramCaption?: string;
+  /** Present for 1-mark MCQs & Assertion-Reason */
+  options?: string[];
+  correctIndex?: number;
+  /** Present for 1M / 2M / 3M / 5M */
+  solution?: BoardSolutionDetails;
+  /** Optional internal choice ('OR') for 2M, 3M, 5M questions */
+  orAlternative?: BoardSubjectiveVariant;
+  /** Present for 4M Case-Based Questions */
+  casePassage?: string;
+  subParts?: CaseSubPart[];
+}
+
+export interface BoardPaperSectionMeta {
+  id: BoardPaperSectionId;
+  title: string;
+  subjectLabel: string;
+  questionRange: string;
+  totalMarks: number;
+}
+
+export interface BoardPaper {
+  id: string;
+  level: BoardPaperLevel;
+  title: string;
+  subtitle: string;
+  paperCode: string;
+  subjectName: string;
+  className: string;
+  examType: string;
+  maxMarks: 80;
+  durationMinutes: 180;
+  generalInstructions: string[];
+  sections: BoardPaperSectionMeta[];
+  questions: BoardPaperQuestion[];
+}
+
+export interface BoardQuestionResponse {
+  /** Selected option index for 1-mark objective questions */
+  selectedOptionIndex?: number | null;
+  /** Which variant ('main' or 'or') is chosen when internal choice exists */
+  chosenVariant?: 'main' | 'or';
+  /** Free-text answer for 2M / 3M / 5M questions */
+  subjectiveText?: string;
+  /** Sub-part answers for 4M Case-Based questions */
+  caseAnswers?: {
+    a?: string;
+    b?: string;
+    c?: string;
+    cVariant?: 'main' | 'or';
+  };
+}
+
+export interface BoardExamDraft {
+  paperId: string;
+  level: BoardPaperLevel;
+  startedAt: string;
+  remainingSeconds: number;
+  currentIndex: number;
+  responses: Record<string, BoardQuestionResponse>;
+  markedForReview: Record<string, boolean>;
+  visitedIds: Record<string, boolean>;
+}
+
+export interface BoardQuestionEvaluation {
+  questionId: string;
+  questionNumber: number;
+  section: BoardPaperSectionId;
+  marksMax: number;
+  marksAwarded: number;
+  status: 'correct' | 'partial' | 'incorrect' | 'unattempted';
+  chosenVariant: 'main' | 'or';
+  cVariant?: 'main' | 'or';
+  /** Map of markingPointId -> credited */
+  creditedPointIds: Record<string, boolean>;
+}
+
+export interface BoardSectionPerformance {
+  section: BoardPaperSectionId;
+  title: string;
+  maxMarks: number;
+  marksAwarded: number;
+  questionCount: number;
+  correctCount: number;
+  partialCount: number;
+  incorrectCount: number;
+  unattemptedCount: number;
+  percentage: number;
+}
+
+export interface BoardPaperAttemptResult {
+  attemptId: string;
+  paperId: string;
+  level: BoardPaperLevel;
+  paperTitle: string;
+  completedAt: string;
+  timeTakenSeconds: number;
+  maxMarks: number;
+  totalMarksAwarded: number;
+  percentage: number;
+  correctCount: number;
+  partialCount: number;
+  incorrectCount: number;
+  unattemptedCount: number;
+  sectionBreakdown: BoardSectionPerformance[];
+  evaluations: Record<string, BoardQuestionEvaluation>;
+  responses: Record<string, BoardQuestionResponse>;
+}

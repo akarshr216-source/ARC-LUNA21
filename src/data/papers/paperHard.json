@@ -1,0 +1,2481 @@
+{
+  "id": "paper-hard",
+  "level": "hard",
+  "title": "CBSE Class 10 Science — Hard Level Sample Paper",
+  "subtitle": "HOTS, Multi-Concept Synthesis & Experimental Analysis (2026–27 Syllabus)",
+  "paperCode": "086/H-03",
+  "subjectName": "Science (Subject Code 086)",
+  "className": "Class X",
+  "examType": "CBSE Board Style — Advanced HOTS Level",
+  "maxMarks": 80,
+  "durationMinutes": 180,
+  "generalInstructions": [
+    "This question paper consists of 39 questions in 3 sections. Section A is Biology (30 Marks), Section B is Chemistry (25 Marks) and Section C is Physics (25 Marks).",
+    "All questions are compulsory. Internal choices are provided in selected questions. Attempt only one of the alternatives in such questions.",
+    "Section A (Q.1 to Q.16): Q.1–Q.9 carry 1 mark each, Q.10–Q.12 carry 2 marks each, Q.13–Q.14 carry 3 marks each, Q.15 is a 4-mark case-based question, and Q.16 carries 5 marks.",
+    "Section B (Q.17 to Q.29): Q.17–Q.24 carry 1 mark each, Q.25 carries 2 marks, Q.26–Q.27 carry 3 marks each, Q.28 is a 4-mark case-based question, and Q.29 carries 5 marks.",
+    "Section C (Q.30 to Q.39): Q.30–Q.32 carry 1 mark each, Q.33–Q.34 carry 2 marks each, Q.35–Q.37 carry 3 marks each, Q.38 is a 4-mark case-based question, and Q.39 carries 5 marks."
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Section A — Biology",
+      "subjectLabel": "Biology (World of Living & Our Environment)",
+      "questionRange": "Q.1 to Q.16",
+      "totalMarks": 30
+    },
+    {
+      "id": "B",
+      "title": "Section B — Chemistry",
+      "subjectLabel": "Chemistry (Chemical Substances — Nature and Behaviour)",
+      "questionRange": "Q.17 to Q.29",
+      "totalMarks": 25
+    },
+    {
+      "id": "C",
+      "title": "Section C — Physics",
+      "subjectLabel": "Physics (Natural Phenomena & Effects of Current)",
+      "questionRange": "Q.30 to Q.39",
+      "totalMarks": 25
+    }
+  ],
+  "questions": [
+    {
+      "id": "hard-q01",
+      "questionNumber": 1,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Autotrophic and Heterotrophic Nutrition",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Experimental Design (Activity 5.2)",
+      "prompt": "Two destarched potted plants X and Y are enclosed inside sealed glass bell jars. Jar X contains a watch-glass of potassium hydroxide (KOH), whereas Jar Y does not. After keeping both jars in bright sunlight for 2 hours, leaves from X and Y are boiled in alcohol and tested with iodine. What result and conclusion follow?",
+      "options": [
+        "Leaf from X stays brown and leaf from Y turns blue-black, proving CO2 is essential for photosynthesis",
+        "Leaf from X turns blue-black and leaf from Y stays brown, proving KOH supplies extra oxygen",
+        "Both leaves turn blue-black because sunlight alone produces starch without CO2",
+        "Neither leaf changes colour because boiling in alcohol destroys starch inside the leaf"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Leaf from X stays brown and leaf from Y turns blue-black, proving CO2 is essential for photosynthesis",
+        "detailedExplanation": "KOH absorbs all carbon dioxide inside Jar X. Without CO2, plant X cannot synthesise starch so iodine remains brown, whereas plant Y has CO2 and synthesises starch turning iodine blue-black. Boiling in alcohol removes chlorophyll without destroying starch.",
+        "ncertConcept": "Class 10 Science Ch 5: Activity 5.2 — Carbon Dioxide is Essential for Photosynthesis",
+        "markingScheme": [
+          {
+            "id": "hard-q01-m1",
+            "step": "Correct iodine observation and CO2 conclusion",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q02",
+      "questionNumber": 2,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Reflex Action and Nervous System",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Diagram & Lesion Analysis",
+      "prompt": "In the reflex arc pathway shown below, if pathway P (sensory neuron) is severed by an injury while Q, R and S remain intact, what happens when a hot pin accidentally touches the receptor skin?",
+      "diagramId": "reflex-arc",
+      "diagramCaption": "Neural pathway of a spinal reflex arc",
+      "options": [
+        "The muscle S contracts immediately even before any impulse enters the spinal cord",
+        "Neither a quick withdrawal reflex nor pain sensation from that skin area reaches the CNS",
+        "Pain is felt strongly in the brain, though muscle S cannot contract",
+        "Relay neuron Q directly generates heat to protect the skin receptor"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Neither a quick withdrawal reflex nor pain sensation from that skin area reaches the CNS",
+        "detailedExplanation": "Pathway P is the sensory neuron carrying impulses from skin receptors into spinal cord Q (which also forwards awareness to the brain). Cutting P blocks incoming sensory signals, preventing both the spinal reflex and conscious pain sensation.",
+        "ncertConcept": "Class 10 Science Ch 6: Reflex Arc Structure & Signal Direction",
+        "markingScheme": [
+          {
+            "id": "hard-q02-m1",
+            "step": "Correct consequence of severing sensory neuron P",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q03",
+      "questionNumber": 3,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Aerobic and Anaerobic Respiration",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Experimental Reasoning (Activity 5.4)",
+      "prompt": "In a twin-tube test, a student pumps atmospheric air through freshly prepared lime water in Tube 1 using a syringe (pichkari), and blows exhaled breath through lime water in Tube 2. Lime water turns milky rapidly in Tube 2. What does this confirm?",
+      "options": [
+        "Atmospheric air contains no carbon dioxide at all",
+        "Human lungs convert nitrogen gas into calcium hydroxide",
+        "Exhaled air has a much higher percentage of carbon dioxide produced by cellular respiration",
+        "Syringe air contains water vapour that dissolves calcium carbonate"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Exhaled air has a much higher percentage of carbon dioxide produced by cellular respiration",
+        "detailedExplanation": "Atmospheric air has only ~0.04% CO2, whereas expired air carries ~4% CO2 released from blood across alveoli as a byproduct of cellular respiration, turning Ca(OH)2 milky as insoluble CaCO3 rapidly.",
+        "ncertConcept": "Class 10 Science Ch 5: Activity 5.4 — CO2 in Exhaled Air",
+        "chemicalEquations": [
+          "Ca(OH)2(aq) + CO2(g) -> CaCO3(s) + H2O(l)"
+        ],
+        "markingScheme": [
+          {
+            "id": "hard-q03-m1",
+            "step": "Correct conclusion comparing exhaled vs inhaled CO2 concentration",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q04",
+      "questionNumber": 4,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "Reproductive Health and Contraception",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Clinical Decision / Contraception",
+      "prompt": "Identify the contraceptive method that acts inside the uterus to prevent pregnancy without altering a woman's hormonal balance, is reversible, yet offers NO protection against sexually transmitted diseases (STDs):",
+      "options": [
+        "Oral hormonal pills",
+        "Barrier condom",
+        "Tubectomy",
+        "Intrauterine device (Copper-T)"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "Intrauterine device (Copper-T)",
+        "detailedExplanation": "Copper-T (IUCD) is placed inside the uterus, prevents pregnancy reversibly without systemic hormone side effects of oral pills, but unlike condoms it does not block contact/fluid transmission of STDs.",
+        "ncertConcept": "Class 10 Science Ch 7: Reproductive Health — Contraceptive Methods",
+        "markingScheme": [
+          {
+            "id": "hard-q04-m1",
+            "step": "Identifies Copper-T / IUCD",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q05",
+      "questionNumber": 5,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 8,
+      "topic": "Mendel's Laws of Inheritance",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Genetic Cross Deduction",
+      "prompt": "Two tall garden pea plants are crossed, producing 302 tall offspring and 98 dwarf offspring in the progeny. What are the genotypes of the two parent plants?",
+      "options": [
+        "Both parents are heterozygous tall (Tt × Tt)",
+        "One parent is pure tall (TT) and the other is heterozygous tall (Tt)",
+        "One parent is pure tall (TT) and the other is dwarf (tt)",
+        "Both parents are homozygous tall (TT × TT)"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Both parents are heterozygous tall (Tt × Tt)",
+        "detailedExplanation": "The offspring ratio 302 : 98 ≈ 3 : 1 is the characteristic phenotypic ratio of a monohybrid cross between two heterozygous tall parents (Tt × Tt -> 1 TT : 2 Tt : 1 tt).",
+        "ncertConcept": "Class 10 Science Ch 8: Deducing Parental Genotypes from Progeny Ratio",
+        "markingScheme": [
+          {
+            "id": "hard-q05-m1",
+            "step": "Deduces Tt × Tt from 3:1 offspring ratio",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q06",
+      "questionNumber": 6,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 13,
+      "topic": "Food Chains, Webs and 10% Energy Law",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Ecosystem Perturbation Analysis",
+      "prompt": "In the terrestrial food chain Grass → Grasshopper → Frog → Snake → Eagle, if all frogs are suddenly eliminated by an infectious disease, what immediate population shifts are most likely?",
+      "options": [
+        "Grasshopper population declines and grass biomass increases",
+        "Grasshopper population surges while snake population declines due to food shortage",
+        "Snakes switch immediately to eating grass so eagle numbers triple",
+        "Grasshoppers, snakes and eagles all remain completely unaffected"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Grasshopper population surges while snake population declines due to food shortage",
+        "detailedExplanation": "Removing frogs eliminates the primary predator of grasshoppers (causing grasshoppers to multiply and overgraze grass) and removes the food source of snakes (causing snake numbers to decline).",
+        "ncertConcept": "Class 10 Science Ch 13: Food Chains & Trophic Interdependence",
+        "markingScheme": [
+          {
+            "id": "hard-q06-m1",
+            "step": "Correct trophic cascade prediction",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q07",
+      "questionNumber": 7,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 13,
+      "topic": "Food Chains, Webs and 10% Energy Law",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "HOTS Energy Calculation (1% Solar + 10% Law)",
+      "prompt": "If 20,000 J of solar energy falls on green grass leaves in a meadow food chain: Grass → Rabbit → Fox, how much energy will be available to the Fox? (Use NCERT values for solar capture by green plants and trophic transfer.)",
+      "options": [
+        "200 J",
+        "20 J",
+        "2 J",
+        "2,000 J"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "2 J",
+        "detailedExplanation": "Green plants in a terrestrial ecosystem capture only ~1% of incident solar energy (1% of 20,000 J = 200 J stored in Grass). Applying the 10% law: Rabbit receives 10% of 200 J = 20 J, and Fox receives 10% of 20 J = 2 J.",
+        "ncertConcept": "Class 10 Science Ch 13: 1% Solar Energy Capture + 10% Trophic Transfer Law",
+        "formulaAndCalculation": "Grass = 1% of 20,000 J = 200 J -> Rabbit = 10% of 200 J = 20 J -> Fox = 10% of 20 J = 2 J.",
+        "markingScheme": [
+          {
+            "id": "hard-q07-m1",
+            "step": "Correctly applies 1% solar capture then two 10% transfers = 2 J",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q08",
+      "questionNumber": 8,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 8,
+      "topic": "Sex Determination",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason (HOTS)",
+      "prompt": "Assertion (A): In some reptiles such as turtles, the temperature at which fertilised eggs are kept determines whether the developing embryo becomes male or female.\nReason (R): In organisms like snails, individuals can change their sex during their lifetime, showing that sex determination is not always strictly genetic.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Both A and R are true, but R is not the correct explanation of A.",
+        "detailedExplanation": "Both statements are distinct NCERT Ch 8 examples showing that not all animals rely on sex chromosomes: environmental temperature governs sex in certain reptiles, while snails can switch sex. However, snail sex change does not explain temperature-dependent sex determination in reptiles.",
+        "ncertConcept": "Class 10 Science Ch 8: Sex Determination Across Species",
+        "markingScheme": [
+          {
+            "id": "hard-q08-m1",
+            "step": "Correct A&R option selected (Both true, R not explanation)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q09",
+      "questionNumber": 9,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Autotrophic and Heterotrophic Nutrition",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason (Conceptual Trap)",
+      "prompt": "Assertion (A): During sunny daytime hours, a healthy green plant releases oxygen overall while absorbing carbon dioxide for photosynthesis.\nReason (R): Green plants stop cellular respiration completely during daylight hours and respire only at night.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "A is true, but R is false.",
+        "detailedExplanation": "Living plant cells respire continuously day and night. During daylight, the rate of photosynthesis far exceeds respiration, so CO2 produced by respiration is immediately reused inside leaves and excess O2 is released, making A true and R false.",
+        "ncertConcept": "Class 10 Science Ch 5: Gas Exchange in Plants Day vs Night",
+        "markingScheme": [
+          {
+            "id": "hard-q09-m1",
+            "step": "Correct A&R option selected (A true, R false)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q10",
+      "questionNumber": 10,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Transportation in Plants",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Comparative Physiology",
+      "prompt": "(a) Why do tall plants need a much slower transport system than active animals of similar mass?\n(b) How do the driving forces lifting water in xylem differ between daytime and night-time?",
+      "solution": {
+        "correctAnswer": "(a) Plants do not move, have low energy needs, and contain a large proportion of dead cells in many tissues, so slower transport suffices. (b) During the day when stomata are open, transpiration pull is the major driving force; at night when stomata close, positive root pressure from active ion uptake plays a greater role in pushing water upward.",
+        "detailedExplanation": "NCERT Ch 5 highlights both mechanisms: root pressure dominates at night/low transpiration, whereas transpiration suction dominates in daylight.",
+        "ncertConcept": "Class 10 Science Ch 5: Transport of Water in Plants",
+        "markingScheme": [
+          {
+            "id": "hard-q10-m1",
+            "step": "(a) Stationary lifestyle / low energy need / large proportion of dead cells",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "low energy",
+                "dead cells",
+                "do not move"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q10-m2",
+            "step": "(b) Daytime: transpiration pull; Night-time: root pressure",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "transpiration pull"
+              ],
+              [
+                "root pressure"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q11",
+      "questionNumber": 11,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Animal Hormones",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Feedback Regulation / Tropism HOTS",
+      "prompt": "Explain with an example how a feedback mechanism regulates the timing and quantity of insulin secreted by the human pancreas.",
+      "orAlternative": {
+        "prompt": "A pea plant tendril comes in contact with a wooden support and coils tightly around it. Explain the role of auxin hormone in producing this coiling movement.",
+        "solution": {
+          "correctAnswer": "When a tendril touches a support, auxin stimulates faster cell growth on the side of the tendril away from the object in contact than on the touching side. Because the outer side grows longer faster, the tendril circles and clings around the support.",
+          "detailedExplanation": "This directional growth response to touch (thigmotropism) uses unequal auxin-driven cell elongation.",
+          "ncertConcept": "Class 10 Science Ch 6: Tendril Growth Movement (Section 6.2.2)",
+          "markingScheme": [
+            {
+              "id": "hard-q11-or-m1",
+              "step": "Side away from support grows faster than side in contact",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "away"
+                ],
+                [
+                  "faster",
+                  "rapidly",
+                  "longer"
+                ]
+              ]
+            },
+            {
+              "id": "hard-q11-or-m2",
+              "step": "Driven by unequal auxin distribution causing coiling around support",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "auxin"
+                ],
+                [
+                  "coil",
+                  "cling"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "When blood sugar rises after a meal, cells of the pancreas detect the increase and respond by secreting more insulin, which signals body cells to absorb glucose and lowers blood sugar. As blood sugar falls back to normal, pancreatic insulin secretion automatically decreases to prevent hypoglycaemia.",
+        "detailedExplanation": "Feedback control ensures hormone release matches physiological demand rather than over- or under-secreting continuously.",
+        "ncertConcept": "Class 10 Science Ch 6: Feedback Mechanism of Hormone Regulation",
+        "markingScheme": [
+          {
+            "id": "hard-q11-m1",
+            "step": "Rising blood sugar triggers increased insulin secretion lowering blood glucose",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "blood sugar",
+                "glucose"
+              ],
+              [
+                "rise",
+                "increase"
+              ],
+              [
+                "more insulin",
+                "secretes insulin"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q11-m2",
+            "step": "Falling blood sugar reduces/stops further insulin secretion (negative feedback)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "falls",
+                "drops",
+                "normal"
+              ],
+              [
+                "reduces",
+                "decreases",
+                "stops"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q12",
+      "questionNumber": 12,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "DNA Copying and Variation",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Conceptual Depth",
+      "prompt": "(a) Why must DNA copying during cell reproduction be accompanied by the creation of an additional cellular apparatus?\n(b) How can slight inaccuracies (variations) during DNA copying help a population of bacteria survive sudden global warming of water?",
+      "solution": {
+        "correctAnswer": "(a) A single copy of DNA alone cannot function without cellular machinery (organelles/cytoplasm/enzymes), so dividing cells must build a second cellular apparatus so each daughter cell survives independently. (b) If water temperature rises suddenly, most bacteria die, but a few variants carrying heat-resistant traits survive and multiply to preserve the species.",
+        "detailedExplanation": "DNA copying provides genetic information while additional cellular apparatus supports metabolism; built-in biochemical variation ensures long-term niche survival.",
+        "ncertConcept": "Class 10 Science Ch 7: Importance of DNA Copying & Variation",
+        "markingScheme": [
+          {
+            "id": "hard-q12-m1",
+            "step": "(a) Daughter cells need cellular machinery/organelles to run life processes using copied DNA",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "daughter"
+              ],
+              [
+                "organelle",
+                "machinery",
+                "cytoplasm",
+                "survive"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q12-m2",
+            "step": "(b) Heat-resistant variants survive temperature surge and continue species",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "variant",
+                "variation"
+              ],
+              [
+                "heat",
+                "temperature",
+                "survive"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q13",
+      "questionNumber": 13,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Transportation in Plants",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "HOTS Mechanism — Phloem vs Xylem",
+      "prompt": "(a) Explain step by step how sucrose synthesised in leaves is translocated through phloem sieve tubes using energy from ATP.\n(b) Why can translocation in phloem move food upward to buds in spring yet downward to roots in summer, whereas xylem moves water only upward?",
+      "solution": {
+        "correctAnswer": "(a) Sucrose is loaded into phloem tissue using energy from ATP. This increases osmotic pressure inside phloem, drawing water in from nearby xylem. The resulting high hydrostatic pressure pushes fluid-dissolved sugars toward tissues with lower pressure (sinks). (b) Phloem transport responds to changing source-to-sink osmotic gradients (e.g., roots act as sinks in summer and as sugar sources feeding growing buds in spring), whereas xylem water ascent is driven continuously upward from soil roots to transpiring leaf stomata.",
+        "detailedExplanation": "Active ATP loading converts chemical energy into an osmotic pressure gradient between source and sink.",
+        "ncertConcept": "Class 10 Science Ch 5: Transport of Food and Other Substances (Phloem Translocation)",
+        "markingScheme": [
+          {
+            "id": "hard-q13-m1",
+            "step": "(a) Sucrose loaded into phloem using ATP -> raises osmotic pressure",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "sucrose",
+                "sugar"
+              ],
+              [
+                "atp"
+              ],
+              [
+                "osmotic pressure"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q13-m2",
+            "step": "(a) Water enters phloem & high pressure pushes material to lower-pressure sinks",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "water"
+              ],
+              [
+                "lower pressure",
+                "less pressure"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q13-m3",
+            "step": "(b) Bidirectional source-sink reversal (e.g., spring buds) vs unidirectional soil-to-leaf transpiration flow",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "buds",
+                "spring",
+                "sink"
+              ],
+              [
+                "upward",
+                "unidirectional"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q14",
+      "questionNumber": 14,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 13,
+      "topic": "Biological Magnification & Waste Solutions",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Data Table Analysis & Policy Reasoning",
+      "prompt": "A crop field was sprayed with a persistent non-biodegradable insecticide 'X'. Laboratory analysis showed these concentrations: Soil/Irrigation Water = 0.02 ppm; Wheat Grain = 0.5 ppm; Field Mice = 4.0 ppm; Hawk = 28.0 ppm.\n(a) Name the ecological phenomenon shown by this 1,400-fold rise in concentration and explain why Hawk has the highest value.\n(b) Why can washing wheat or vegetables thoroughly with tap water NOT completely remove pesticide 'X' from food grains?\n(c) State one environmental problem caused by using disposable clay cups (kulhads) on a massive scale in trains.",
+      "solution": {
+        "correctAnswer": "(a) Biological magnification (biomagnification): persistent non-biodegradable chemicals are not degraded or excreted, so they accumulate progressively up each trophic level, peaking in top carnivore Hawk. (b) Plants absorb dissolved pesticides from soil and water directly into internal vascular tissues and grains, not merely on the outer skin. (c) Massive kulhad production strips away fertile topsoil.",
+        "detailedExplanation": "Because plants take up soil chemicals internally through roots into food grains, surface washing cannot eliminate absorbed toxins. Paper cups replaced clay kulhads to prevent depletion of fertile topsoil.",
+        "ncertConcept": "Class 10 Science Ch 13: Biomagnification & Managing Garbage We Produce",
+        "markingScheme": [
+          {
+            "id": "hard-q14-m1",
+            "step": "(a) Biological magnification + cumulative retention in top trophic level (Hawk)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "magnification"
+              ],
+              [
+                "top",
+                "trophic",
+                "non-biodegradable"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q14-m2",
+            "step": "(b) Absorbed internally from soil/water into plant tissues & grains (not just surface)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "absorbed",
+                "roots",
+                "internal",
+                "soil"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q14-m3",
+            "step": "(c) Loss of fertile topsoil",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "topsoil",
+                "fertile soil"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q15",
+      "questionNumber": 15,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 8,
+      "topic": "Dihybrid Cross and Independent Assortment",
+      "kind": "case-based",
+      "marks": 4,
+      "competencyTag": "Case-Based — Experimental Data Deduction",
+      "prompt": "Case Study (Dihybrid Cross and Independent Assortment): Read the passage below and answer the questions that follow:",
+      "casePassage": "Mendel crossed pure-breeding pea plants having Round-Yellow seeds (RRYY) with plants having Wrinkled-Green seeds (rryy). All F1 seeds were Round-Yellow. Upon self-pollinating the F1 plants, he obtained 556 seeds in the F2 generation with the following counts: 315 Round-Yellow, 108 Round-Green, 101 Wrinkled-Yellow, and 32 Wrinkled-Green.",
+      "subParts": [
+        {
+          "label": "a",
+          "prompt": "State the genotype of the F1 plants and identify all four distinct gamete types formed by an F1 plant.",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "F1 genotype: RrYy. Four gamete types: RY, Ry, rY, ry.",
+            "detailedExplanation": "During meiosis in heterozygous RrYy, alleles of the two genes assort independently into four equally probable haploid gametes: RY, Ry, rY, ry.",
+            "ncertConcept": "Class 10 Science Ch 8: Dihybrid Cross Gamete Formation",
+            "markingScheme": [
+              {
+                "id": "hard-q15a-m1",
+                "step": "Genotype RrYy (1/2M) + four gametes RY, Ry, rY, ry (1/2M)",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "rryy"
+                  ],
+                  [
+                    "ry"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "b",
+          "prompt": "Which two F2 phenotypes represent new non-parental combinations, and what fundamental principle of heredity do they establish?",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "Round-Green and Wrinkled-Yellow. They prove that seed shape and seed colour are inherited independently of each other (Independent Assortment).",
+            "detailedExplanation": "Neither parent had Round-Green or Wrinkled-Yellow traits, proving traits do not stay locked together across generations.",
+            "ncertConcept": "Class 10 Science Ch 8: Independent Inheritance of Traits",
+            "markingScheme": [
+              {
+                "id": "hard-q15b-m1",
+                "step": "Round-Green & Wrinkled-Yellow (1/2M) + independent inheritance/assortment (1/2M)",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "round-green",
+                    "round green"
+                  ],
+                  [
+                    "wrinkled-yellow",
+                    "wrinkled yellow"
+                  ],
+                  [
+                    "independent"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "c",
+          "prompt": "Write the two possible genotypes of a Round-Green F2 seed (108 seeds). How could a plant breeder determine which genotype a specific Round-Green plant carries by performing a single cross with a Wrinkled-Green (rryy) plant?",
+          "marks": 2,
+          "solution": {
+            "correctAnswer": "Possible genotypes: RRyy and Rryy. When crossed with rryy: if ALL progeny are Round-Green, the plant is homozygous RRyy; if ~50% Round-Green and ~50% Wrinkled-Green appear, the plant is heterozygous Rryy.",
+            "detailedExplanation": "Crossing an unknown dominant phenotype with a homozygous recessive tester (rryy) reveals whether the unknown parent produces one gamete type (Ry) or two (Ry and ry).",
+            "ncertConcept": "Class 10 Science Ch 8: Genotype Deduction & Mendelian Cross Logic",
+            "markingScheme": [
+              {
+                "id": "hard-q15c-m1",
+                "step": "Two genotypes listed: RRyy and Rryy",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "rryy"
+                  ]
+                ]
+              },
+              {
+                "id": "hard-q15c-m2",
+                "step": "All Round-Green progeny indicates RRyy; 1:1 Round-Green : Wrinkled-Green indicates Rryy",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "all round",
+                    "100%"
+                  ],
+                  [
+                    "50%",
+                    "1:1",
+                    "wrinkled"
+                  ]
+                ]
+              }
+            ]
+          },
+          "orAlternative": {
+            "prompt": "Explain at the molecular/biochemical level how a gene on cellular DNA controls whether a pea plant grows tall or dwarf.",
+            "marks": 2,
+            "solution": {
+              "correctAnswer": "Cellular DNA is the information source for synthesising functional proteins/enzymes. A dominant gene 'T' produces an efficient enzyme that synthesises ample plant growth hormone, making the plant tall; an altered recessive allele 't' produces a less efficient enzyme, resulting in less hormone and a dwarf plant.",
+              "detailedExplanation": "NCERT Ch 8 connects Mendelian alleles directly to enzyme efficiency and hormone levels controlling plant height.",
+              "ncertConcept": "Class 10 Science Ch 8: How Do These Traits Get Expressed?",
+              "markingScheme": [
+                {
+                  "id": "hard-q15c-or-m1",
+                  "step": "DNA codes for protein/enzyme regulating growth hormone production",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "dna"
+                    ],
+                    [
+                      "protein",
+                      "enzyme"
+                    ],
+                    [
+                      "hormone"
+                    ]
+                  ]
+                },
+                {
+                  "id": "hard-q15c-or-m2",
+                  "step": "Efficient enzyme gives sufficient hormone (tall) vs altered less-efficient enzyme (dwarf)",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "efficient"
+                    ],
+                    [
+                      "less",
+                      "dwarf"
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "hard-q16",
+      "questionNumber": 16,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Human Digestive System",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Long Answer — Integrated Digestion & Absorption",
+      "prompt": "(a) Trace the sequential chemical digestion of a meal containing cooked rice (starch), boiled egg white (protein), and butter (fat) across the Mouth, Stomach, and Small Intestine. In each region, name the digestive juice/gland, active enzyme(s), pH requirement, and resulting simplified end-products.\n(b) How are the digested end-products of carbohydrates/amino acids versus fatty acids absorbed inside the small intestine?",
+      "orAlternative": {
+        "prompt": "(a) Following an injury or metabolic disorder, four patients show distinct symptoms:\n  (i) Patient 1 cannot walk in a straight line or pick up a pencil smoothly.\n  (ii) Patient 2 experiences erratic involuntary breathing and blood pressure fluctuations.\n  (iii) Patient 3 loses conscious memory and ability to interpret visual/auditory signals.\n  (iv) Patient 4 exhibits persistently elevated blood glucose levels.\nIdentify the specific brain region or endocrine gland affected in each patient.\n(b) How are the delicate human brain and spinal cord mechanically protected inside the body?",
+        "solution": {
+          "correctAnswer": "(a) (i) Cerebellum (hindbrain); (ii) Medulla oblongata (hindbrain); (iii) Cerebrum (forebrain); (iv) Pancreas (insufficient insulin). (b) The brain sits inside a bony box (cranium/skull) surrounded by a fluid-filled balloon (cerebrospinal fluid) providing shock absorption; the spinal cord is protected inside the bony vertebral column (backbone).",
+          "detailedExplanation": "NCERT Ch 6 cleanly maps forebrain (thinking/sensory integration), hindbrain (cerebellum posture/precision; medulla involuntary functions), pancreas (insulin), and bony/fluid CNS protection.",
+          "ncertConcept": "Class 10 Science Ch 6: Human Brain Functions, CNS Protection & Endocrine Disorders",
+          "markingScheme": [
+            {
+              "id": "hard-q16-or-m1",
+              "step": "(a)(i) Cerebellum identified",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "cerebellum"
+                ]
+              ]
+            },
+            {
+              "id": "hard-q16-or-m2",
+              "step": "(a)(ii) Medulla identified",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "medulla"
+                ]
+              ]
+            },
+            {
+              "id": "hard-q16-or-m3",
+              "step": "(a)(iii) Forebrain / Cerebrum identified",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "cerebrum",
+                  "forebrain"
+                ]
+              ]
+            },
+            {
+              "id": "hard-q16-or-m4",
+              "step": "(a)(iv) Pancreas (insulin deficiency) identified",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "pancreas",
+                  "insulin"
+                ]
+              ]
+            },
+            {
+              "id": "hard-q16-or-m5",
+              "step": "(b) Skull/cranium + shock-absorbing fluid for brain & vertebral column/backbone for spinal cord",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "skull",
+                  "cranium",
+                  "bony box"
+                ],
+                [
+                  "fluid"
+                ],
+                [
+                  "vertebral",
+                  "backbone"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "(a) Mouth: Salivary glands secrete saliva (salivary amylase, near-neutral pH) converting starch -> simple sugars (maltose). Stomach: Gastric glands secrete gastric juice (HCl creates acidic pH; pepsin converts proteins -> simpler peptides; mucus protects lining). Small Intestine: Liver bile emulsifies fats and creates alkaline medium; pancreas secretes trypsin (peptides -> smaller peptides) & lipase (emulsified fats -> fatty acids + glycerol); intestinal juice enzymes finish digesting proteins -> amino acids, carbohydrates -> glucose, and fats -> fatty acids + glycerol. (b) Inner finger-like villi greatly increase surface area and are richly supplied with blood capillaries (absorbing glucose/amino acids) and lymph vessels (carrying digested fats).",
+        "detailedExplanation": "Complete enzymatic hydrolysis across three distinct pH compartments transforms macromolecules into diffusible monomers absorbed by villi.",
+        "ncertConcept": "Class 10 Science Ch 5: Nutrition in Human Beings & Lymph Transport",
+        "markingScheme": [
+          {
+            "id": "hard-q16-m1",
+            "step": "(a) Mouth: Salivary amylase breaks starch into simple sugars",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "amylase"
+              ],
+              [
+                "starch"
+              ],
+              [
+                "sugar",
+                "maltose"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q16-m2",
+            "step": "(a) Stomach: HCl acidic medium activates pepsin to digest proteins",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "hcl",
+                "acidic"
+              ],
+              [
+                "pepsin"
+              ],
+              [
+                "protein"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q16-m3",
+            "step": "(a) Small Intestine: Alkaline bile emulsifies fats; trypsin & lipase + intestinal enzymes",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "bile",
+                "alkaline",
+                "emulsif"
+              ],
+              [
+                "trypsin"
+              ],
+              [
+                "lipase"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q16-m4",
+            "step": "(a) Final end-products: Glucose, Amino acids, Fatty acids + Glycerol",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "glucose"
+              ],
+              [
+                "amino acid"
+              ],
+              [
+                "fatty acid",
+                "glycerol"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q16-m5",
+            "step": "(b) Villi increase absorption surface area into rich blood vessels & lymph",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "villi"
+              ],
+              [
+                "surface area"
+              ],
+              [
+                "blood",
+                "lymph"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q17",
+      "questionNumber": 17,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Types of Chemical Reactions",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Thermal Decomposition Observation",
+      "prompt": "When 2 g of white lead(II) nitrate [Pb(NO3)2] powder is heated strongly in a dry boiling tube, brown fumes are emitted and a yellow solid residue stays behind. Which balanced equation correctly represents this reaction?",
+      "options": [
+        "Pb(NO3)2(s) -> Pb(s) + 2NO2(g) + O2(g)",
+        "2Pb(NO3)2(s) -> 2PbO2(s) + 4NO(g) + O2(g)",
+        "2Pb(NO3)2(s) -> 2PbO(s) + 2N2(g) + 5O2(g)",
+        "2Pb(NO3)2(s) -> 2PbO(s) + 4NO2(g) + O2(g)"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "2Pb(NO3)2(s) -> 2PbO(s) + 4NO2(g) + O2(g)",
+        "detailedExplanation": "Thermal decomposition of lead nitrate yields yellow lead(II) oxide (PbO) residue, brown nitrogen dioxide (NO2) fumes, and oxygen gas (O2). Atom check: 2 Pb, 4 N, 12 O on both sides.",
+        "ncertConcept": "Class 10 Science Ch 1: Activity 1.6 — Thermal Decomposition of Lead Nitrate",
+        "chemicalEquations": [
+          "2Pb(NO3)2(s) --(Heat)--> 2PbO(s) + 4NO2(g) + O2(g)"
+        ],
+        "markingScheme": [
+          {
+            "id": "hard-q17-m1",
+            "step": "Correct balanced equation 2Pb(NO3)2 -> 2PbO + 4NO2 + O2",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q18",
+      "questionNumber": 18,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Acids, Bases and Indicators",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Acid Strength Comparison",
+      "prompt": "Equal volumes of 0.1 M hydrochloric acid (HCl) and 0.1 M acetic acid (CH3COOH) are placed in beakers X and Y, and equal-sized magnesium ribbons are dropped into each. Why is hydrogen evolution much more vigorous in beaker X (HCl)?",
+      "options": [
+        "HCl ionises completely in water producing a much higher concentration of H+ ions than partially ionised CH3COOH",
+        "HCl has a higher pH value than acetic acid of equal molarity",
+        "Acetic acid reacts with magnesium to produce carbon dioxide instead of hydrogen",
+        "Acetic acid contains more hydrogen atoms per molecule so it reacts more slowly"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "HCl ionises completely in water producing a much higher concentration of H+ ions than partially ionised CH3COOH",
+        "detailedExplanation": "Strong acids like HCl dissociate nearly 100% into H+ and Cl-, giving a lower pH and higher [H+] concentration for faster metal reaction, whereas weak acid CH3COOH ionises only partially.",
+        "ncertConcept": "Class 10 Science Ch 2: Strength of Acid and Base Solutions",
+        "markingScheme": [
+          {
+            "id": "hard-q18-m1",
+            "step": "Identifies complete ionisation / higher [H+] in HCl",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q19",
+      "questionNumber": 19,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Reactivity Series and Metal Reactions",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Diagram / Apparatus Deduction",
+      "prompt": "In the apparatus shown below, metal sample 'M' does not react with cold water or hot water, yet reacts with steam from heated wet glass wool to produce its oxide M3O4 and hydrogen gas collected in the inverted jar. Identify metal M.",
+      "diagramId": "metal-steam-apparatus",
+      "diagramCaption": "Action of steam on heated metal sample",
+      "options": [
+        "Calcium (Ca)",
+        "Iron (Fe)",
+        "Copper (Cu)",
+        "Potassium (K)"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Iron (Fe)",
+        "detailedExplanation": "Metals like Al, Fe and Zn do not react with cold or hot water, but react with steam to form metal oxide and H2. Specifically, red-hot iron forms magnetic oxide Fe3O4: 3Fe(s) + 4H2O(g) -> Fe3O4(s) + 4H2(g).",
+        "ncertConcept": "Class 10 Science Ch 3: Reaction of Metals with Steam (Figure 3.3)",
+        "chemicalEquations": [
+          "3Fe(s) + 4H2O(g) -> Fe3O4(s) + 4H2(g)"
+        ],
+        "markingScheme": [
+          {
+            "id": "hard-q19-m1",
+            "step": "Identifies Iron (Fe)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q20",
+      "questionNumber": 20,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Ionic Compounds",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Atomic Structure & Oxide Deduction",
+      "prompt": "Element X (atomic number 20) reacts with oxygen (atomic number 8) to form a high-melting white solid oxide XO. Which statement about XO and its aqueous reaction is TRUE?",
+      "options": [
+        "XO is a covalent gas that turns blue litmus red in water",
+        "XO conducts electricity strongly as a dry solid powder",
+        "XO is an ionic basic oxide (CaO) that reacts with water to form Ca(OH)2, turning red litmus blue",
+        "XO is an amphoteric oxide formed by sharing two pairs of electrons"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "XO is an ionic basic oxide (CaO) that reacts with water to form Ca(OH)2, turning red litmus blue",
+        "detailedExplanation": "Z = 20 is Calcium (2,8,8,2) which loses 2 electrons to Oxygen (2,6) forming ionic CaO. CaO reacts with water to produce slaked lime Ca(OH)2, a basic solution turning red litmus blue.",
+        "ncertConcept": "Class 10 Science Ch 3 & Ch 1: Ionic Bonding & Metal Oxides",
+        "chemicalEquations": [
+          "2Ca + O2 -> 2CaO",
+          "CaO + H2O -> Ca(OH)2"
+        ],
+        "markingScheme": [
+          {
+            "id": "hard-q20-m1",
+            "step": "Identifies ionic basic oxide CaO forming Ca(OH)2",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q21",
+      "questionNumber": 21,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Saturated and Unsaturated Carbon Compounds",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Formula Pattern Deduction",
+      "prompt": "Which pair of hydrocarbons will BOTH undergo addition reaction with hydrogen in the presence of a nickel or palladium catalyst?",
+      "options": [
+        "C2H6 and C3H8",
+        "C4H10 and C3H6",
+        "CH4 and C2H4",
+        "C3H6 and C4H6"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "C3H6 and C4H6",
+        "detailedExplanation": "Only unsaturated hydrocarbons (alkenes CnH2n and alkynes CnH2n-2) undergo addition reactions. C3H6 (propene, alkene) and C4H6 (butyne, alkyne) are both unsaturated, whereas CH4, C2H6, C3H8, C4H10 are saturated alkanes.",
+        "ncertConcept": "Class 10 Science Ch 4: Saturated vs Unsaturated Hydrocarbons & Addition Reactions",
+        "markingScheme": [
+          {
+            "id": "hard-q21-m1",
+            "step": "Identifies unsaturated pair C3H6 and C4H6",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q22",
+      "questionNumber": 22,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Salts and Chlor-Alkali Process",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Industrial Salt Identification",
+      "prompt": "Salt X is a mild non-corrosive basic salt prepared using sodium chloride, water, carbon dioxide and ammonia, and Salt Y is obtained by recrystallising anhydrous sodium carbonate. Identify X and Y:",
+      "options": [
+        "X = NaHCO3 (Baking soda); Y = Na2CO3·10H2O (Washing soda)",
+        "X = CaOCl2 (Bleaching powder); Y = CaSO4·2H2O (Gypsum)",
+        "X = Na2CO3 (Soda ash); Y = CaSO4·1/2H2O (Plaster of Paris)",
+        "X = NH4Cl; Y = NaOH"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "X = NaHCO3 (Baking soda); Y = Na2CO3·10H2O (Washing soda)",
+        "detailedExplanation": "NaCl + H2O + CO2 + NH3 -> NH4Cl + NaHCO3 (baking soda). Heating NaHCO3 gives Na2CO3, and recrystallising Na2CO3 yields washing soda Na2CO3·10H2O.",
+        "ncertConcept": "Class 10 Science Ch 2: Baking Soda & Washing Soda",
+        "chemicalEquations": [
+          "NaCl + H2O + CO2 + NH3 -> NH4Cl + NaHCO3",
+          "Na2CO3 + 10H2O -> Na2CO3·10H2O"
+        ],
+        "markingScheme": [
+          {
+            "id": "hard-q22-m1",
+            "step": "Correctly identifies X = NaHCO3 and Y = Na2CO3·10H2O",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q23",
+      "questionNumber": 23,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Chemical Equations and Balancing",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Stoichiometric Balancing",
+      "prompt": "In the balanced chemical equation: x Fe(s) + y H2O(g) -> z Fe3O4(s) + w H2(g), what is the value of the sum (x + y + z + w) using lowest whole-number coefficients?",
+      "options": [
+        "10",
+        "12",
+        "8",
+        "14"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "12",
+        "detailedExplanation": "The balanced equation is 3Fe(s) + 4H2O(g) -> 1Fe3O4(s) + 4H2(g). Here x = 3, y = 4, z = 1, w = 4, so x + y + z + w = 3 + 4 + 1 + 4 = 12.",
+        "ncertConcept": "Class 10 Science Ch 1: Stepwise Balancing of Chemical Equations",
+        "chemicalEquations": [
+          "3Fe(s) + 4H2O(g) -> Fe3O4(s) + 4H2(g)"
+        ],
+        "markingScheme": [
+          {
+            "id": "hard-q23-m1",
+            "step": "Correct sum 12",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q24",
+      "questionNumber": 24,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Types of Chemical Reactions",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason (Photochemical)",
+      "prompt": "Assertion (A): Silver bromide and silver chloride are stored in dark-coloured bottles in chemistry laboratories.\nReason (R): Exposure to sunlight triggers photochemical decomposition of silver halides into grey silver metal and halogen gas.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Both A and R are true, and R is the correct explanation of A.",
+        "detailedExplanation": "2AgCl(s) --(Sunlight)--> 2Ag(s) + Cl2(g), and similarly 2AgBr -> 2Ag + Br2. Dark bottles block light to prevent unwanted photochemical decomposition.",
+        "ncertConcept": "Class 10 Science Ch 1: Photolytic Decomposition (Activity 1.8)",
+        "chemicalEquations": [
+          "2AgCl(s) --(Sunlight)--> 2Ag(s) + Cl2(g)"
+        ],
+        "markingScheme": [
+          {
+            "id": "hard-q24-m1",
+            "step": "Correct A&R option selected",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q25",
+      "questionNumber": 25,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Acids, Bases and Indicators",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Experimental Deduction (NCERT Intext)",
+      "prompt": "You are provided with three unlabelled test tubes containing distilled water, an acidic solution, and a basic solution, and ONLY ONE strip of red litmus paper (which you may divide or reuse after dipping). Outline the exact logical steps to identify all three liquids.",
+      "solution": {
+        "correctAnswer": "Step 1: Dip the red litmus paper into each tube. The solution that turns red litmus blue is the basic solution. Step 2: Now dip this newly turned blue litmus strip into the remaining two tubes. The one that turns blue litmus back to red is the acidic solution, while the tube showing no colour change contains distilled water.",
+        "detailedExplanation": "Once red litmus turns blue in the base, you gain a blue litmus indicator capable of distinguishing the acid (turns red) from neutral distilled water (stays blue).",
+        "ncertConcept": "Class 10 Science Ch 2: NCERT Intext Diagnostic Question on Litmus",
+        "markingScheme": [
+          {
+            "id": "hard-q25-m1",
+            "step": "Step 1: Basic solution identified as the one turning red litmus blue",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "base",
+                "basic"
+              ],
+              [
+                "blue"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q25-m2",
+            "step": "Step 2: Reuse blue strip on remaining two; acid turns it red, distilled water shows no change",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "acid"
+              ],
+              [
+                "water"
+              ],
+              [
+                "no change",
+                "remains blue"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q26",
+      "questionNumber": 26,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Extraction of Metals and Corrosion",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Metallurgy Equations & Reactivity",
+      "prompt": "(a) Copper is extracted from its sulphide ore, copper glance (Cu2S), simply by heating in air without adding carbon. Write the two balanced chemical equations for this process.\n(b) Why can low-reactivity metals like copper and mercury be obtained merely by heating their oxides, whereas iron oxide requires reduction?",
+      "orAlternative": {
+        "prompt": "(a) Explain why carbon (atomic number 6) cannot easily form ionic compounds by either losing 4 electrons (C4+) or gaining 4 electrons (C4-).\n(b) State the type of covalent bonding present in a nitrogen molecule (N2) and explain how both atoms achieve a stable octet.",
+        "solution": {
+          "correctAnswer": "(a) Gaining 4 electrons (C4-) would make it very difficult for a tiny nucleus with 6 protons to hold 10 electrons; losing 4 electrons (C4+) would require huge amounts of ionisation energy to remove 4 electrons leaving a carbon cation with 6 protons holding just 2 electrons. (b) Nitrogen atoms share 3 pairs of electrons (triple covalent bond, N≡N) so each N atom (2,5) attains a stable 8-electron valence shell.",
+          "detailedExplanation": "Carbon overcomes the energetic impossibility of ±4 ion formation by sharing its four valence electrons covalently.",
+          "ncertConcept": "Class 10 Science Ch 4: Bonding in Carbon — Why Carbon Forms Covalent Bonds",
+          "markingScheme": [
+            {
+              "id": "hard-q26-or-m1",
+              "step": "(a) Difficulty for 6 protons to hold 10 electrons (C4-)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "6 proton"
+                ],
+                [
+                  "10 electron",
+                  "c4-"
+                ]
+              ]
+            },
+            {
+              "id": "hard-q26-or-m2",
+              "step": "(a) Large energy needed to remove 4 electrons (C4+)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "large amount of energy",
+                  "huge energy",
+                  "remove 4"
+                ]
+              ]
+            },
+            {
+              "id": "hard-q26-or-m3",
+              "step": "(b) Triple covalent bond (3 shared electron pairs) in N2 giving stable octet",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "triple",
+                  "three pairs"
+                ],
+                [
+                  "octet",
+                  "8"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "(a) Roasting: 2Cu2S(s) + 3O2(g) --(Heat)--> 2Cu2O(s) + 2SO2(g); Auto-reduction: 2Cu2O(s) + Cu2S(s) --(Heat)--> 6Cu(s) + SO2(g). (b) Metals low in the reactivity series are very unreactive and hold oxygen weakly, so their oxides decompose to free metal on heating alone; moderately reactive iron holds oxygen more tightly and requires reducing agents like carbon or carbon monoxide.",
+        "detailedExplanation": "Part of Cu2S oxidises to Cu2O, which then reduces remaining Cu2S directly to metallic copper.",
+        "ncertConcept": "Class 10 Science Ch 3: Extracting Metals Low in the Activity Series",
+        "chemicalEquations": [
+          "2Cu2S(s) + 3O2(g) --(Heat)--> 2Cu2O(s) + 2SO2(g)",
+          "2Cu2O(s) + Cu2S(s) --(Heat)--> 6Cu(s) + SO2(g)"
+        ],
+        "markingScheme": [
+          {
+            "id": "hard-q26-m1",
+            "step": "(a) Equation 1: 2Cu2S + 3O2 -> 2Cu2O + 2SO2",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "cu2o"
+              ],
+              [
+                "so2"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q26-m2",
+            "step": "(a) Equation 2: 2Cu2O + Cu2S -> 6Cu + SO2",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "6cu",
+                "cu"
+              ],
+              [
+                "so2"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q26-m3",
+            "step": "(b) Low-reactivity oxides are thermally unstable vs tighter oxygen binding in moderate-reactivity Fe",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "low",
+                "unreactive"
+              ],
+              [
+                "heating alone",
+                "reducing agent",
+                "tighter"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q27",
+      "questionNumber": 27,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Chemical Properties of Carbon Compounds",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Laboratory Distinction Tests",
+      "prompt": "State one reliable chemical or combustion test with clear observations (and balanced equation where applicable) to distinguish between:\n(a) Saturated fats (butter) and unsaturated oils (mustard oil).\n(b) Pure ethanol and pure ethanoic acid using sodium hydrogen carbonate (NaHCO3).\n(c) Complete combustion versus incomplete combustion of a hydrocarbon in a Bunsen burner.",
+      "solution": {
+        "correctAnswer": "(a) Unsaturated oils decolourise bromine water (brown-orange turns colourless) or alkaline KMnO4 (pink disappears), whereas saturated fats do not; on burning, saturated hydrocarbons give a clean flame whereas unsaturated ones burn with a yellow sooty flame. (b) Adding NaHCO3 produces brisk effervescence of CO2 with ethanoic acid (CH3COOH + NaHCO3 -> CH3COONa + H2O + CO2), whereas ethanol shows no reaction. (c) With ample air holes open (complete combustion), gas burns with a clean blue non-sooty flame; with restricted air supply (incomplete combustion), it burns with a yellow smoky/sooty flame depositing unburnt carbon black.",
+        "detailedExplanation": "Carbon compound functional groups and degree of unsaturation determine reactivity toward bromine water, carbonate salts and air supply.",
+        "ncertConcept": "Class 10 Science Ch 4: Combustion, Oxidation & Carbonate Tests",
+        "chemicalEquations": [
+          "CH3COOH + NaHCO3 -> CH3COONa + H2O + CO2"
+        ],
+        "markingScheme": [
+          {
+            "id": "hard-q27-m1",
+            "step": "(a) Bromine water test (decolourised by unsaturated only) or flame/KMnO4 test",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "bromine",
+                "kmno4",
+                "sooty"
+              ],
+              [
+                "unsaturated",
+                "decolour"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q27-m2",
+            "step": "(b) NaHCO3 test: ethanoic acid gives CO2 brisk effervescence + balanced equation; ethanol no reaction",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "co2",
+                "effervescence"
+              ],
+              [
+                "ch3coona",
+                "no reaction"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q27-m3",
+            "step": "(c) Complete combustion (excess air -> blue clean flame) vs incomplete (limited air -> yellow sooty flame)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "blue"
+              ],
+              [
+                "yellow",
+                "soot"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q28",
+      "questionNumber": 28,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Salts and Chlor-Alkali Process",
+      "kind": "case-based",
+      "marks": 4,
+      "competencyTag": "Case-Based — Salt pH Hydrolysis & Hydrates",
+      "prompt": "Case Study (Salts and Chlor-Alkali Process): Read the passage below and answer the questions that follow:",
+      "casePassage": "A student prepares 0.1 M aqueous solutions of four crystalline salts in distilled water and measures their pH values using a calibrated pH meter: Salt P (NaCl) = 7.0; Salt Q (NH4Cl) = 5.2; Salt R (CH3COONa) = 8.4; Salt S (Na2CO3·10H2O) = 11.2.",
+      "subParts": [
+        {
+          "label": "a",
+          "prompt": "Identify the parent acid and parent base of Salt Q (NH4Cl) and explain why its aqueous solution has pH 5.2 (acidic).",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "Parent acid: Hydrochloric acid (HCl, strong acid); Parent base: Ammonium hydroxide (NH4OH, weak base). Salt of a strong acid and weak base is acidic in water (pH < 7).",
+            "detailedExplanation": "NCERT Ch 2 explains that salts of a strong acid and a weak base produce acidic solutions with pH less than 7.",
+            "ncertConcept": "Class 10 Science Ch 2: Family of Salts & pH of Salts (Section 2.4.1)",
+            "markingScheme": [
+              {
+                "id": "hard-q28a-m1",
+                "step": "HCl (strong acid) + NH4OH (weak base) -> acidic salt",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "hcl"
+                  ],
+                  [
+                    "nh4oh",
+                    "ammonium"
+                  ],
+                  [
+                    "strong acid",
+                    "weak base"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "b",
+          "prompt": "What colour will 2 drops of phenolphthalein indicator turn when added to an aqueous solution of Salt R (CH3COONa)? Give reason based on its parent acid and base.",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "Pink. CH3COONa is formed from a weak acid (ethanoic acid, CH3COOH) and a strong base (NaOH), making it a basic salt (pH 8.4 > 7).",
+            "detailedExplanation": "Phenolphthalein turns pink in basic media; salts of weak acids and strong bases exhibit pH > 7.",
+            "ncertConcept": "Class 10 Science Ch 2: pH of Salts & Indicators",
+            "markingScheme": [
+              {
+                "id": "hard-q28b-m1",
+                "step": "Pink colour (1/2M) due to weak acid CH3COOH + strong base NaOH (1/2M)",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "pink"
+                  ],
+                  [
+                    "weak acid",
+                    "strong base",
+                    "naoh"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "c",
+          "prompt": "Write the two balanced chemical equations showing how Salt S (washing soda, Na2CO3·10H2O) is manufactured starting from sodium hydrogen carbonate (baking soda), and state any two industrial or domestic uses of Salt S.",
+          "marks": 2,
+          "solution": {
+            "correctAnswer": "(1) 2NaHCO3(s) --(Heat)--> Na2CO3(s) + H2O(l) + CO2(g); (2) Na2CO3(s) + 10H2O(l) -> Na2CO3·10H2O(s). Uses: removing permanent hardness of water; manufacturing glass, soap, paper and borax.",
+            "detailedExplanation": "Thermal decomposition of baking soda produces soda ash, which recrystallises from water as washing soda decahydrate.",
+            "ncertConcept": "Class 10 Science Ch 2: Preparation & Uses of Washing Soda",
+            "chemicalEquations": [
+              "2NaHCO3 --(Heat)--> Na2CO3 + H2O + CO2",
+              "Na2CO3 + 10H2O -> Na2CO3·10H2O"
+            ],
+            "markingScheme": [
+              {
+                "id": "hard-q28c-m1",
+                "step": "Both balanced equations: thermal decomposition to Na2CO3 and recrystallisation with 10H2O",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "na2co3"
+                  ],
+                  [
+                    "10h2o"
+                  ]
+                ]
+              },
+              {
+                "id": "hard-q28c-m2",
+                "step": "Two uses: removing permanent hardness of water; glass/soap/paper/borax manufacture",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "permanent hardness"
+                  ],
+                  [
+                    "glass",
+                    "soap",
+                    "paper",
+                    "borax"
+                  ]
+                ]
+              }
+            ]
+          },
+          "orAlternative": {
+            "prompt": "Why must Plaster of Paris (CaSO4·1/2H2O) always be stored inside a moisture-proof container? Write the balanced chemical equation for what happens if it absorbs moisture.",
+            "marks": 2,
+            "solution": {
+              "correctAnswer": "In presence of moisture, Plaster of Paris absorbs water and sets rapidly into a hard solid mass of gypsum (CaSO4·2H2O), making it useless for moulding. Equation: CaSO4·1/2H2O + 1½H2O -> CaSO4·2H2O.",
+              "detailedExplanation": "Rehydration back to gypsum locks the powder into a rigid crystal network.",
+              "ncertConcept": "Class 10 Science Ch 2: Plaster of Paris Moisture Sensitivity",
+              "chemicalEquations": [
+                "CaSO4·1/2H2O + 1.5H2O -> CaSO4·2H2O"
+              ],
+              "markingScheme": [
+                {
+                  "id": "hard-q28c-or-m1",
+                  "step": "Absorbs moisture to set into hard solid mass (gypsum)",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "hard",
+                      "sets"
+                    ],
+                    [
+                      "gypsum"
+                    ]
+                  ]
+                },
+                {
+                  "id": "hard-q28c-or-m2",
+                  "step": "Balanced equation forming CaSO4·2H2O",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "2h2o",
+                      "caso4"
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "hard-q29",
+      "questionNumber": 29,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Ethanol and Ethanoic Acid",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Long Answer — Multi-Step Organic Synthesis",
+      "prompt": "An organic compound 'A' (molecular formula C2H6O) is warmed with alkaline potassium permanganate (KMnO4) to yield an acidic compound 'B' (C2H4O2). Warming 'A' and 'B' together with a few drops of concentrated H2SO4 produces a fruity-smelling liquid 'C' (C4H8O2). When 'C' is heated with aqueous sodium hydroxide, it regenerates 'A' along with sodium salt 'D'.\n(a) Identify A, B, C and D with their chemical names.\n(b) Write balanced chemical equations for: (i) A -> B, (ii) A + B -> C, and (iii) C + NaOH -> A + D.\n(c) Name the process C + NaOH -> A + D and state why it carries that name.",
+      "orAlternative": {
+        "prompt": "(a) A shiny reddish-brown metal 'X' on heating in air forms a black coating 'Y'. When 'Y' is warmed with dilute hydrochloric acid, it dissolves to form a blue-green solution of salt 'Z'. Identify X, Y and Z and write balanced chemical equations for both changes.\n(b) A clean iron nail is dipped in blue CuSO4 solution while a copper wire is dipped in pale green FeSO4 solution. Predict and justify both observations.\n(c) Why is galvanised iron (zinc-coated) superior to tin-plated iron in preventing rusting even if the protective coating gets scratched?",
+        "solution": {
+          "correctAnswer": "(a) X = Copper (Cu), Y = Copper(II) oxide (CuO), Z = Copper(II) chloride (CuCl2). Equations: 2Cu + O2 -> 2CuO; CuO + 2HCl -> CuCl2 + H2O. (b) In CuSO4, iron displaces copper (Fe + CuSO4 -> FeSO4 + Cu), turning solution pale green with brown deposit on nail; in FeSO4, no reaction occurs because copper is less reactive than iron. (c) Zinc is more reactive than iron, so when scratched, zinc undergoes oxidation preferentially (sacrificial protection), whereas tin is less reactive than iron, causing exposed iron to rust faster.",
+          "detailedExplanation": "This links oxide reaction with acids, reactivity series displacement, and sacrificial electrochemical corrosion prevention.",
+          "ncertConcept": "Class 10 Science Ch 1, 2 & 3: Integrated Metal Reactions & Corrosion",
+          "chemicalEquations": [
+            "2Cu + O2 --(Heat)--> 2CuO",
+            "CuO + 2HCl -> CuCl2 + H2O",
+            "Fe + CuSO4 -> FeSO4 + Cu"
+          ],
+          "markingScheme": [
+            {
+              "id": "hard-q29-or-m1",
+              "step": "(a) Identify X=Cu, Y=CuO, Z=CuCl2",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "copper"
+                ],
+                [
+                  "cuo"
+                ],
+                [
+                  "cucl2"
+                ]
+              ]
+            },
+            {
+              "id": "hard-q29-or-m2",
+              "step": "(a) Balanced equations for Cu->CuO and CuO + 2HCl -> CuCl2 + H2O",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "2cu"
+                ],
+                [
+                  "2hcl"
+                ]
+              ]
+            },
+            {
+              "id": "hard-q29-or-m3",
+              "step": "(b) Iron displaces Cu (brown Cu + green FeSO4); Copper shows no change in FeSO4",
+              "marks": 2,
+              "matchGroups": [
+                [
+                  "displaces"
+                ],
+                [
+                  "less reactive",
+                  "no reaction"
+                ]
+              ]
+            },
+            {
+              "id": "hard-q29-or-m4",
+              "step": "(c) Zinc is more reactive than iron and oxidises preferentially even if scratched",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "zinc"
+                ],
+                [
+                  "more reactive"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "(a) A = Ethanol (C2H5OH); B = Ethanoic acid (CH3COOH); C = Ethyl ethanoate (CH3COOC2H5); D = Sodium ethanoate (CH3COONa). (b) (i) C2H5OH --(Alk. KMnO4 + Heat)--> CH3COOH; (ii) C2H5OH + CH3COOH --(Conc. H2SO4)--> CH3COOC2H5 + H2O; (iii) CH3COOC2H5 + NaOH -> C2H5OH + CH3COONa. (c) Saponification — because alkaline hydrolysis of esters is used in the preparation of soap.",
+        "detailedExplanation": "Alkaline KMnO4 oxidises primary alcohol ethanol to ethanoic acid. Acid-catalysed condensation yields ester C, whose base hydrolysis (saponification) regenerates ethanol and carboxylate salt D.",
+        "ncertConcept": "Class 10 Science Ch 4: Oxidation, Esterification & Saponification Chain",
+        "chemicalEquations": [
+          "CH3CH2OH --(Alk. KMnO4 + Heat)--> CH3COOH",
+          "CH3COOH + CH3CH2OH --(Conc. H2SO4)--> CH3COOC2H5 + H2O",
+          "CH3COOC2H5 + NaOH -> C2H5OH + CH3COONa"
+        ],
+        "markingScheme": [
+          {
+            "id": "hard-q29-m1",
+            "step": "(a) All 4 identified: A=Ethanol, B=Ethanoic acid, C=Ethyl ethanoate, D=Sodium ethanoate",
+            "marks": 2,
+            "matchGroups": [
+              [
+                "ethanol"
+              ],
+              [
+                "ethanoic acid"
+              ],
+              [
+                "ethyl ethanoate",
+                "ester"
+              ],
+              [
+                "sodium ethanoate"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q29-m2",
+            "step": "(b)(i) Oxidation equation with Alk. KMnO4 -> CH3COOH",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "kmno4"
+              ],
+              [
+                "ch3cooh"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q29-m3",
+            "step": "(b)(ii)&(iii) Esterification & NaOH hydrolysis equations",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "ch3cooc2h5"
+              ],
+              [
+                "ch3coona"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q29-m4",
+            "step": "(c) Saponification named + reason (used in preparation of soap)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "saponification"
+              ],
+              [
+                "soap"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q30",
+      "questionNumber": 30,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Ohm's Law and Factors Affecting Resistance",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "HOTS Constant-Volume Scaling",
+      "prompt": "A cylindrical copper wire of resistance 4 Ω is stretched uniformly without breaking so that its length becomes double its original length (2l) while its total volume stays unchanged. What is its new electrical resistance?",
+      "options": [
+        "8 Ω",
+        "2 Ω",
+        "16 Ω",
+        "4 Ω"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "16 Ω",
+        "detailedExplanation": "Since Volume V = l × A remains constant, doubling length (l' = 2l) halves cross-sectional area (A' = A/2). Therefore R' = ρ(2l)/(A/2) = 4 × (ρl/A) = 4 × 4 Ω = 16 Ω.",
+        "ncertConcept": "Class 10 Science Ch 11: Resistance Scaling with Length and Area",
+        "formulaAndCalculation": "V = lA = l'A' -> l'=2l gives A'=A/2; R' = ρ(2l)/(A/2) = 4R = 16 Ω.",
+        "markingScheme": [
+          {
+            "id": "hard-q30-m1",
+            "step": "Correctly calculates new resistance 16 Ω",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q31",
+      "questionNumber": 31,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Magnetic Field Due to Straight & Circular Conductors",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Right-Hand Thumb Rule Application",
+      "prompt": "An electric current flows through a horizontal power line strictly from East to West. According to the Right-Hand Thumb Rule, what is the direction of the magnetic field at a point located directly ABOVE the power line?",
+      "options": [
+        "Towards West",
+        "Vertically upward",
+        "Towards South",
+        "Towards North"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "Towards North",
+        "detailedExplanation": "Point the right-hand thumb along the current towards West (from East to West). Curling fingers sweep over the top of the wire towards North (away from observer/northward) and underneath toward South.",
+        "ncertConcept": "Class 10 Science Ch 12: NCERT Solved Example 12.1 (Right-Hand Thumb Rule)",
+        "markingScheme": [
+          {
+            "id": "hard-q31-m1",
+            "step": "Correct magnetic field direction: Towards North",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q32",
+      "questionNumber": 32,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Resistors in Series and Parallel",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason (Circuit Analysis)",
+      "prompt": "Assertion (A): When a 4 Ω resistor and a 12 Ω resistor are connected in parallel across a 12 V battery, the current through the 12 Ω resistor is three times larger than through the 4 Ω resistor.\nReason (R): Across a parallel network, potential difference V is identical for both branches, so branch current I = V/R is inversely proportional to resistance.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "A is false, but R is true.",
+        "detailedExplanation": "Since I = V/R in parallel, I_4 = 12/4 = 3 A while I_12 = 12/12 = 1 A. Thus the 4 Ω resistor draws three times MORE current than the 12 Ω resistor, making A false and R true.",
+        "ncertConcept": "Class 10 Science Ch 11: Parallel Branch Current Ratio",
+        "markingScheme": [
+          {
+            "id": "hard-q32-m1",
+            "step": "Correct A&R option selected (A false, R true)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q33",
+      "questionNumber": 33,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Force on Current-Carrying Conductor & Fleming's Left-Hand Rule",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Charged Particle Deflection (HOTS)",
+      "prompt": "A beam of positively charged protons enters a uniform magnetic field directed perpendicularly INTO the plane of the paper while moving from Left to Right.\n(a) Find the direction of initial deflection of the proton beam.\n(b) How would the direction of deflection differ if a beam of electrons entered with the exact same velocity?",
+      "solution": {
+        "correctAnswer": "(a) Upward in the plane of the paper (toward the top of the page). (b) Electrons are negatively charged, so conventional current is from Right to Left, causing them to deflect Downward in the plane of the paper (opposite to protons).",
+        "detailedExplanation": "For protons moving Left-to-Right, conventional current I is Left-to-Right and B is Into the page. By Fleming's Left-Hand Rule (forefinger into page, middle finger right), the thumb points Upward. For electrons, conventional current is opposite (Right-to-Left), reversing the force to Downward.",
+        "ncertConcept": "Class 10 Science Ch 12: NCERT Intext Charged Particle in Magnetic Field",
+        "markingScheme": [
+          {
+            "id": "hard-q33-m1",
+            "step": "(a) Upward (toward top of page) via Fleming's Left-Hand Rule",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "upward",
+                "top"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q33-m2",
+            "step": "(b) Downward / opposite direction because conventional current for negative electrons is reversed",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "downward",
+                "opposite"
+              ],
+              [
+                "negative",
+                "conventional current"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q34",
+      "questionNumber": 34,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Refraction and Refractive Index",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Relative Refractive Index / Lens Combination",
+      "prompt": "The absolute refractive index of glass with respect to air is 3/2 and that of water with respect to air is 4/3.\n(a) Calculate the refractive index of glass with respect to water.\n(b) If light travels at 2.25 × 10^8 m/s in water, find its speed in glass.",
+      "orAlternative": {
+        "prompt": "A doctor prescribes two thin lenses placed in contact: a convex lens of focal length +25 cm and a concave lens of focal length -50 cm. Find the net optical power and net focal length of the lens combination.",
+        "solution": {
+          "correctAnswer": "P1 = 1 / (+0.25 m) = +4.0 D; P2 = 1 / (-0.50 m) = -2.0 D. Net power P = P1 + P2 = +2.0 D. Net focal length f = 1 / (+2.0) = +0.50 m (+50 cm, converging).",
+          "detailedExplanation": "Powers of thin lenses in contact add algebraically: P = P1 + P2.",
+          "ncertConcept": "Class 10 Science Ch 9: Power of Combination of Lenses",
+          "formulaAndCalculation": "P1 = +4 D, P2 = -2 D -> P_net = +2 D -> f_net = +0.5 m = +50 cm.",
+          "markingScheme": [
+            {
+              "id": "hard-q34-or-m1",
+              "step": "P1 = +4.0 D, P2 = -2.0 D -> Net power P = +2.0 D",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "+2",
+                  "2.0 d",
+                  "2 d"
+                ]
+              ]
+            },
+            {
+              "id": "hard-q34-or-m2",
+              "step": "Net focal length f = +0.5 m (or +50 cm)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "0.5 m",
+                  "50 cm"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "(a) n_gw = n_g / n_w = (3/2) / (4/3) = 9/8 = 1.125. (b) Speed in glass v_g = v_w / n_gw = (2.25 × 10^8) × (8/9) = 2.0 × 10^8 m/s.",
+        "detailedExplanation": "Relative refractive index of medium 2 wrt 1 is n2/n1 = v1/v2. Thus n_gw = 9/8 = 1.125 and v_glass = 2.0 × 10^8 m/s.",
+        "ncertConcept": "Class 10 Science Ch 9: Relative Refractive Index & Speed Relation",
+        "formulaAndCalculation": "n_gw = (3/2)/(4/3) = 9/8 = 1.125; v_g = 2.25 × 10^8 / 1.125 = 2.0 × 10^8 m/s.",
+        "markingScheme": [
+          {
+            "id": "hard-q34-m1",
+            "step": "(a) n_gw = (3/2)/(4/3) = 9/8 or 1.125",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "9/8",
+                "1.125"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q34-m2",
+            "step": "(b) Speed in glass = 2.0 × 10^8 m/s",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "2.0",
+                "2 x 10^8",
+                "2×10^8"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q35",
+      "questionNumber": 35,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Lens Formula and Magnification",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Lens Virtual Image Numerical",
+      "prompt": "A 4.0 cm tall object is placed perpendicular to the principal axis of a convex lens of focal length 20 cm. The distance of the object from the optical centre of the lens is 15 cm.\n(a) Calculate the image position (v) using the lens formula.\n(b) Find the magnification and height of the image formed.\n(c) State the nature and side on which the image is formed.",
+      "diagramId": "convex-lens-ray",
+      "diagramCaption": "Principal axis geometry of a convex lens",
+      "solution": {
+        "correctAnswer": "(a) v = -60 cm. (b) Magnification m = +4; Image height h' = +16.0 cm. (c) Virtual, erect and magnified image formed 60 cm in front of the lens (on the same side as the object).",
+        "detailedExplanation": "Here h = +4.0 cm, f = +20 cm, u = -15 cm. Using 1/v = 1/f + 1/u = 1/20 + 1/(-15) = (3 - 4)/60 = -1/60 -> v = -60 cm. m = v/u = (-60)/(-15) = +4, so h' = m × h = +16.0 cm.",
+        "ncertConcept": "Class 10 Science Ch 9: Convex Lens Virtual Magnified Image (Object inside F1)",
+        "formulaAndCalculation": "1/v = 1/20 - 1/15 = -1/60 -> v = -60 cm; m = (-60)/(-15) = +4; h' = 4 × 4.0 = +16.0 cm.",
+        "diagramId": "convex-lens-ray",
+        "markingScheme": [
+          {
+            "id": "hard-q35-m1",
+            "step": "(a) Correct sign convention & lens formula yielding v = -60 cm",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "-60",
+                "60 cm"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q35-m2",
+            "step": "(b) Magnification m = +4 & image height h' = +16 cm",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "+4",
+                "4"
+              ],
+              [
+                "16 cm"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q35-m3",
+            "step": "(c) Virtual, erect & on same side as object",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "virtual"
+              ],
+              [
+                "erect"
+              ],
+              [
+                "same side"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q36",
+      "questionNumber": 36,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 10,
+      "topic": "Defects of Vision and Their Correction",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Vision Numerical (NCERT Ex 10.6)",
+      "prompt": "Study the ray diagram of a defective human eye shown below. The near point of this hypermetropic person's eye has shifted to 1.0 m.\n(a) What happens to light rays coming from a book held at 25 cm without glasses?\n(b) Calculate the focal length and optical power of the lens required to read clearly at 25 cm (take normal near point as -25 cm).",
+      "diagramId": "hypermetropia-ray",
+      "diagramCaption": "Rays from normal near point N (25 cm) focusing behind the retina",
+      "solution": {
+        "correctAnswer": "(a) Light rays from 25 cm focus behind the retina, forming a blurred image. (b) u = -0.25 m, v = -1.0 m -> 1/f = 1/(-1.0) - 1/(-0.25) = -1 + 4 = +3 m^-1 -> f = +1/3 m (+33.3 cm); Power P = +3.0 D (Convex lens).",
+        "detailedExplanation": "The corrective convex lens forms a virtual image of the book at u = -0.25 m right at the person's defective near point v = -1.0 m so the eye can focus it comfortably onto the retina.",
+        "ncertConcept": "Class 10 Science Ch 10: Hypermetropia Correction Numerical (NCERT Ex 10.6)",
+        "formulaAndCalculation": "1/f = 1/v - 1/u = -1/1.0 + 1/0.25 = -1 + 4 = +3 D -> f = +0.333 m (+33.3 cm), P = +3.0 D.",
+        "diagramId": "hypermetropia-ray",
+        "markingScheme": [
+          {
+            "id": "hard-q36-m1",
+            "step": "(a) Rays converge/focus behind the retina",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "behind"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q36-m2",
+            "step": "(b) Correct values u = -0.25 m, v = -1.0 m giving f = +33.3 cm (or +1/3 m)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "33.3",
+                "0.33",
+                "1/3"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q36-m3",
+            "step": "(b) Power P = +3.0 D & Convex (converging) lens",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "+3",
+                "3 d",
+                "3.0 d"
+              ],
+              [
+                "convex"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q37",
+      "questionNumber": 37,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Resistors in Series and Parallel",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Multi-Stage Circuit HOTS",
+      "prompt": "Analyse the three-stage resistor network connected across a 20 V DC battery shown below:\n(a) Calculate the total equivalent resistance of the entire circuit.\n(b) Calculate the total current drawn from the 20 V battery.\n(c) Find the current flowing through the 4 Ω resistor inside the parallel branch, and calculate the electrical power dissipated in the final 4 Ω series resistor.",
+      "diagramId": "resistor-network-hard",
+      "diagramCaption": "3 Ω series with [(4 Ω + 2 Ω) || 6 Ω] and 4 Ω series across 20 V",
+      "solution": {
+        "correctAnswer": "(a) R_total = 10 Ω. (b) Total current I = 2 A. (c) Current through upper 4 Ω resistor = 1 A; Power in final 4 Ω series resistor = 16 W.",
+        "detailedExplanation": "Upper parallel sub-branch = 4 + 2 = 6 Ω. In parallel with lower 6 Ω: 1/Rp = 1/6 + 1/6 = 1/3 -> Rp = 3 Ω. Total resistance R_total = 3 + 3 + 4 = 10 Ω. Total current I = 20 / 10 = 2 A. Because both parallel branches have equal 6 Ω resistance, current splits equally (1 A each). Power in final 4 Ω series resistor = I^2 R = 2^2 × 4 = 16 W.",
+        "ncertConcept": "Class 10 Science Ch 11: Multi-Step Circuit & Power Distribution",
+        "formulaAndCalculation": "R_upper = 6 Ω; Rp = 6||6 = 3 Ω; R_eq = 3+3+4 = 10 Ω; I = 20/10 = 2 A; I_upper = 1 A; P_4series = 2^2 × 4 = 16 W.",
+        "diagramId": "resistor-network-hard",
+        "markingScheme": [
+          {
+            "id": "hard-q37-m1",
+            "step": "(a) Rp = 3 Ω and R_total = 10 Ω",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "10"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q37-m2",
+            "step": "(b) Total current I = 2 A",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "2 a",
+                "2a"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q37-m3",
+            "step": "(c) Upper 4 Ω branch current = 1 A (1/2M) & Power in final 4 Ω = 16 W (1/2M)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "1 a",
+                "1a"
+              ],
+              [
+                "16 w",
+                "16w"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-q38",
+      "questionNumber": 38,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Lens Formula and Magnification",
+      "kind": "case-based",
+      "marks": 4,
+      "competencyTag": "Case-Based — Experimental Data Error Analysis",
+      "prompt": "Case Study (Lens Formula and Magnification): Read the passage below and answer the questions that follow:",
+      "casePassage": "A student uses a single spherical lens to project real images of a glowing candle onto a screen and records six pairs of object distance (u) and image distance (v):\nObs 1: u = -100 cm, v = +25 cm\nObs 2: u = -60 cm, v = +30 cm\nObs 3: u = -40 cm, v = +40 cm\nObs 4: u = -30 cm, v = +60 cm\nObs 5: u = -25 cm, v = +100 cm\nObs 6: u = -15 cm, v = +90 cm",
+      "subParts": [
+        {
+          "label": "a",
+          "prompt": "Identify the type of spherical lens used and determine its exact focal length from Observation 3 without applying the lens formula numerically.",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "Convex lens; focal length f = +20 cm.",
+            "detailedExplanation": "Only a convex lens forms real images on a screen. In Observation 3, |u| = |v| = 40 cm, which happens exclusively when the object sits at 2F1 (so 2f = 40 cm -> f = +20 cm).",
+            "ncertConcept": "Class 10 Science Ch 9: Convex Lens Optical Bench Analysis (CBSE Board Pattern)",
+            "markingScheme": [
+              {
+                "id": "hard-q38a-m1",
+                "step": "Convex lens (1/2M) and f = +20 cm (1/2M)",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "convex"
+                  ],
+                  [
+                    "20 cm"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "b",
+          "prompt": "Identify which single observation in the table is physically impossible and justify why.",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "Observation 6 (u = -15 cm, v = +90 cm). Since |u| = 15 cm is less than the focal length (20 cm), the object lies between F1 and optical centre O, so the image must be virtual (negative v = -60 cm) on the same side and cannot be real (+90 cm).",
+            "detailedExplanation": "Check: 1/v = 1/20 - 1/15 = -1/60 -> v = -60 cm, contradicting +90 cm.",
+            "ncertConcept": "Class 10 Science Ch 9: Virtual Image Formation when |u| < f",
+            "markingScheme": [
+              {
+                "id": "hard-q38b-m1",
+                "step": "Observation 6 identified + object lies inside focal length (< 20 cm) giving virtual image, not real",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "6",
+                    "-15"
+                  ],
+                  [
+                    "virtual",
+                    "less than",
+                    "inside"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "c",
+          "prompt": "Calculate the magnification for Observation 2 (u = -60 cm, v = +30 cm) and describe the size and orientation of the image.",
+          "marks": 2,
+          "solution": {
+            "correctAnswer": "Magnification m = v/u = (+30)/(-60) = -0.5. Image is real, inverted and diminished (half the object height).",
+            "detailedExplanation": "Negative magnification signifies a real and inverted image, while |m| = 0.5 < 1 means diminished.",
+            "ncertConcept": "Class 10 Science Ch 9: Lens Magnification Formula",
+            "formulaAndCalculation": "m = v / u = +30 / (-60) = -0.5.",
+            "markingScheme": [
+              {
+                "id": "hard-q38c-m1",
+                "step": "Calculation m = v/u = -0.5 (or -1/2)",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "-0.5",
+                    "-1/2"
+                  ]
+                ]
+              },
+              {
+                "id": "hard-q38c-m2",
+                "step": "Real, inverted and diminished (half size)",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "real",
+                    "inverted"
+                  ],
+                  [
+                    "diminished",
+                    "half",
+                    "smaller"
+                  ]
+                ]
+              }
+            ]
+          },
+          "orAlternative": {
+            "prompt": "Using the lens formula, calculate where the image will form if the candle is shifted to u = -10 cm from this +20 cm convex lens.",
+            "marks": 2,
+            "solution": {
+              "correctAnswer": "v = -20 cm (virtual, erect, 2× magnified on the same side as the object).",
+              "detailedExplanation": "1/v = 1/f + 1/u = 1/20 + 1/(-10) = -1/20 -> v = -20 cm; m = -20/-10 = +2.",
+              "ncertConcept": "Class 10 Science Ch 9: Lens Formula Calculation",
+              "formulaAndCalculation": "1/v = 1/20 - 1/10 = -1/20 -> v = -20 cm.",
+              "markingScheme": [
+                {
+                  "id": "hard-q38c-or-m1",
+                  "step": "Correct substitution in 1/v = 1/f + 1/u",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "1/20"
+                    ],
+                    [
+                      "1/10",
+                      "-10"
+                    ]
+                  ]
+                },
+                {
+                  "id": "hard-q38c-or-m2",
+                  "step": "Result v = -20 cm (virtual & erect on same side)",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "-20",
+                      "20 cm"
+                    ],
+                    [
+                      "virtual"
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "hard-q39",
+      "questionNumber": 39,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Heating Effect of Electric Current & Power",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Long Answer — Series vs Parallel Brightness HOTS",
+      "prompt": "Two electric lamps—Lamp A rated (100 W, 220 V) and Lamp B rated (25 W, 220 V)—are first connected in parallel across a 220 V mains supply, and then reconnected in series across the same 220 V mains supply.\n(a) Calculate the filament resistance of Lamp A and Lamp B.\n(b) When connected in parallel across 220 V, calculate the total power consumed and state which lamp glows brighter.\n(c) When connected in series across 220 V, calculate the actual current flowing and actual power dissipated in each lamp. Which lamp glows brighter in series, and why?",
+      "orAlternative": {
+        "prompt": "(a) Study the domestic electric circuit schematic below. An electric geyser rated 2.2 kW operates on a 220 V line. Calculate the operating current drawn and justify why connecting it to a 5 A lighting socket is dangerous.\n(b) Distinguish clearly between 'overloading' and 'short-circuiting' in domestic wiring.\n(c) Why must a standard fuse wire never be replaced with a thick copper wire?",
+        "diagramId": "domestic-circuit",
+        "diagramCaption": "Domestic circuit showing Live, Neutral, Earth wires and Fuse",
+        "solution": {
+          "correctAnswer": "(a) I = P/V = 2200 W / 220 V = 10 A. Connecting a 10 A appliance to a 5 A line causes excessive Joule heating (overloading), melting insulation and risking fire (needs a 15 A power circuit). (b) Short-circuiting happens when bare live and neutral wires come into direct contact (resistance drops near zero, huge current surge); Overloading happens when too many high-power appliances run on one socket or supply voltage hikes, drawing total current above wire rating. (c) Thick copper has very low resistance and high melting point (~1085 °C), so it will not melt during fault currents and fails to protect the circuit.",
+          "detailedExplanation": "Domestic wiring separates 15 A power lines (geysers/coolers) from 5 A lighting circuits (bulbs/fans) for safety.",
+          "ncertConcept": "Class 10 Science Ch 11 & Ch 12: Domestic Circuits, Fuse, Overloading & Short-Circuiting",
+          "formulaAndCalculation": "I = P / V = 2200 / 220 = 10 A.",
+          "diagramId": "domestic-circuit",
+          "markingScheme": [
+            {
+              "id": "hard-q39-or-m1",
+              "step": "(a) Current I = 2200/220 = 10 A & overloading hazard on 5 A line",
+              "marks": 2,
+              "matchGroups": [
+                [
+                  "10 a",
+                  "10a"
+                ],
+                [
+                  "overload",
+                  "heat",
+                  "fire",
+                  "15 a"
+                ]
+              ]
+            },
+            {
+              "id": "hard-q39-or-m2",
+              "step": "(b) Short-circuiting (live touches neutral directly) vs Overloading (too many appliances on one socket/line)",
+              "marks": 2,
+              "matchGroups": [
+                [
+                  "live",
+                  "neutral"
+                ],
+                [
+                  "many appliances",
+                  "single socket",
+                  "exceeds"
+                ]
+              ]
+            },
+            {
+              "id": "hard-q39-or-m3",
+              "step": "(c) Copper has high melting point & low resistance so won't melt to break fault circuit",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "high melting point"
+                ],
+                [
+                  "not melt",
+                  "fail"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "(a) R_A = V^2/P_A = 220^2/100 = 484 Ω; R_B = 220^2/25 = 1936 Ω. (b) In parallel across 220 V: total power = 100 + 25 = 125 W; Lamp A (100 W) glows brighter because P = V^2/R gives higher power to lower resistance. (c) In series: R_total = 484 + 1936 = 2420 Ω; I = 220/2420 = 1/11 A (≈ 0.091 A). Actual power: P_A = I^2 R_A = (1/121)×484 = 4 W; P_B = I^2 R_B = (1/121)×1936 = 16 W. Lamp B (25 W rated) glows brighter in series because same current flows and P = I^2R favours higher resistance (R_B = 1936 Ω).",
+        "detailedExplanation": "In parallel, voltage V is common so P ∝ 1/R (lower-resistance 100 W lamp is brighter). In series, current I is common so P ∝ R (higher-resistance 25 W lamp dissipates 4× more heat/light: 16 W vs 4 W).",
+        "ncertConcept": "Class 10 Science Ch 11: Electric Power in Series vs Parallel Combinations",
+        "formulaAndCalculation": "R_A = 484 Ω, R_B = 1936 Ω; Series R = 2420 Ω, I = 1/11 A -> P_A = 4 W, P_B = 16 W.",
+        "markingScheme": [
+          {
+            "id": "hard-q39-m1",
+            "step": "(a) R_A = 484 Ω (1/2M) & R_B = 1936 Ω (1/2M)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "484"
+              ],
+              [
+                "1936"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q39-m2",
+            "step": "(b) Parallel total power = 125 W & Lamp A (100 W) glows brighter",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "125"
+              ],
+              [
+                "lamp a",
+                "100 w"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q39-m3",
+            "step": "(c) Series total resistance = 2420 Ω & current = 1/11 A (0.091 A)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "2420"
+              ],
+              [
+                "0.09",
+                "1/11"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q39-m4",
+            "step": "(c) Actual series powers: P_A = 4 W & P_B = 16 W",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "4 w",
+                "4w"
+              ],
+              [
+                "16 w",
+                "16w"
+              ]
+            ]
+          },
+          {
+            "id": "hard-q39-m5",
+            "step": "(c) Lamp B glows brighter in series because P = I^2R (same I, higher R)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "lamp b",
+                "25 w"
+              ],
+              [
+                "i^2r",
+                "higher resistance"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

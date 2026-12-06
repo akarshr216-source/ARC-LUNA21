@@ -1,8 +1,15 @@
-import { ImportedPdfRecord, QuizQuestion, UserProgressState } from '../types/science';
+import {
+  BoardExamDraft,
+  BoardPaperLevel,
+  ImportedPdfRecord,
+  QuizQuestion,
+  UserProgressState,
+} from '../types/science';
 
 const PROGRESS_KEY = 'ncert_c10_science_progress_v1';
 const IMPORTED_QUESTIONS_KEY = 'ncert_c10_imported_questions_v1';
 const IMPORTED_PDF_META_KEY = 'ncert_c10_imported_pdfs_v1';
+const BOARD_EXAM_DRAFT_PREFIX = 'ncert_c10_board_exam_draft_v1_';
 
 const PDF_DB_NAME = 'ncert_c10_pdf_vault';
 const PDF_STORE_NAME = 'pdfs';
@@ -16,6 +23,7 @@ export function getDefaultProgressState(): UserProgressState {
   return {
     bookmarks: [],
     completedAttempts: [],
+    boardPaperAttempts: [],
     dailyStreak: {
       lastCompletedDate: null,
       streakCount: 0,
@@ -37,6 +45,9 @@ export function loadProgressState(): UserProgressState {
       completedAttempts: Array.isArray(parsed.completedAttempts)
         ? parsed.completedAttempts
         : defaults.completedAttempts,
+      boardPaperAttempts: Array.isArray(parsed.boardPaperAttempts)
+        ? parsed.boardPaperAttempts
+        : defaults.boardPaperAttempts,
       dailyStreak: parsed.dailyStreak ?? defaults.dailyStreak,
       masteredFlashcards: Array.isArray(parsed.masteredFlashcards)
         ? parsed.masteredFlashcards
@@ -189,4 +200,30 @@ export function getYesterdayIsoDate(): string {
   const m = String(d.getMonth() + 1).padStart(2, '0');
   const day = String(d.getDate()).padStart(2, '0');
   return `${y}-${m}-${day}`;
+}
+
+export function loadBoardExamDraft(level: BoardPaperLevel): BoardExamDraft | null {
+  try {
+    const raw = localStorage.getItem(`${BOARD_EXAM_DRAFT_PREFIX}${level}`);
+    if (!raw) return null;
+    return JSON.parse(raw) as BoardExamDraft;
+  } catch {
+    return null;
+  }
+}
+
+export function saveBoardExamDraft(draft: BoardExamDraft): void {
+  try {
+    localStorage.setItem(`${BOARD_EXAM_DRAFT_PREFIX}${draft.level}`, JSON.stringify(draft));
+  } catch {
+    // Ignore quota errors
+  }
+}
+
+export function clearBoardExamDraft(level: BoardPaperLevel): void {
+  try {
+    localStorage.removeItem(`${BOARD_EXAM_DRAFT_PREFIX}${level}`);
+  } catch {
+    // Ignore storage errors
+  }
 }

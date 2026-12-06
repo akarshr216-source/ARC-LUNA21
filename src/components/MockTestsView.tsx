@@ -1,14 +1,27 @@
 import React from 'react';
 import { Award, Clock, Layers, Play, Shuffle, SlidersHorizontal } from 'lucide-react';
-import { QuizConfig } from '../types/science';
+import {
+  BoardPaperAttemptResult,
+  BoardPaperLevel,
+  QuizConfig,
+} from '../types/science';
 import { CHAPTERS } from '../utils/questionBank';
+import { ThreeLevelPaperCards } from './BoardPapersView';
 
 interface MockTestsViewProps {
+  boardPaperAttempts: BoardPaperAttemptResult[];
+  onStartBoardExam: (level: BoardPaperLevel, forceFresh?: boolean) => void;
+  onDownloadBoardPdf: (level: BoardPaperLevel) => void;
+  onViewBoardSolutions: (level: BoardPaperLevel) => void;
   onStartPresetQuiz: (config: QuizConfig) => void;
   onOpenCustomSetup: () => void;
 }
 
 export function MockTestsView({
+  boardPaperAttempts,
+  onStartBoardExam,
+  onDownloadBoardPdf,
+  onViewBoardSolutions,
   onStartPresetQuiz,
   onOpenCustomSetup,
 }: MockTestsViewProps) {
@@ -108,6 +121,14 @@ export function MockTestsView({
           Custom Test Builder
         </button>
       </div>
+
+      {/* Three-Level Official 80-Mark Board Papers */}
+      <ThreeLevelPaperCards
+        boardPaperAttempts={boardPaperAttempts}
+        onStartBoardExam={onStartBoardExam}
+        onDownloadBoardPdf={onDownloadBoardPdf}
+        onViewBoardSolutions={onViewBoardSolutions}
+      />
 
       {/* Preset Test Length Cards */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">

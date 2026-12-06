@@ -2,6 +2,8 @@ import React, { useCallback, useEffect, useState } from 'react';
 import {
   ActiveQuizQuestion,
   AppRoute,
+  BoardPaperAttemptResult,
+  BoardPaperLevel,
   DifficultyLevel,
   EnrichedQuestion,
   ImportedPdfRecord,
@@ -13,6 +15,7 @@ import {
   UserProgressState,
 } from './types/science';
 import {
+  clearBoardExamDraft,
   clearProgressState,
   deletePdfBlob,
   getTodayIsoDate,
@@ -25,6 +28,10 @@ import {
   saveProgressState,
 } from './utils/storage';
 import { invalidateQuestionBankCache } from './utils/questionBank';
+import {
+  getBoardPaper,
+  recomputeBoardPaperResult,
+} from './utils/boardPapers';
 import {
   buildConfiguredQuiz,
   buildDailyQuizConfig,
@@ -40,6 +47,13 @@ import { PerformanceDashboard } from './components/PerformanceDashboard';
 import { QuizSetupModal } from './components/QuizSetupModal';
 import { ActiveQuizView } from './components/ActiveQuizView';
 import { QuizResultsView } from './components/QuizResultsView';
+import { BoardPapersView } from './components/BoardPapersView';
+import { BoardPaperExamView } from './components/BoardPaperExamView';
+import { BoardPaperResultsView } from './components/BoardPaperResultsView';
+import {
+  BoardPaperSolutionView,
+  SolutionDocMode,
+} from './components/BoardPaperSolutionView';
 
 export default function App() {
   const [progress, setProgress] = useState<UserProgressState>(() => loadProgressState());
@@ -61,6 +75,17 @@ export default function App() {
     questions: ActiveQuizQuestion[];
   } | null>(null);
   const [currentResult, setCurrentResult] = useState<QuizResultSummary | null>(null);
+
+  // CBSE Three-Level 80-Mark Board Papers state
+  const [activeBoardLevel, setActiveBoardLevel] = useState<BoardPaperLevel>('medium');
+  const [boardExamForceFresh, setBoardExamForceFresh] = useState<boolean>(false);
+  const [boardExamSessionKey, setBoardExamSessionKey] = useState<number>(1);
+  const [currentBoardResult, setCurrentBoardResult] =
+    useState<BoardPaperAttemptResult | null>(null);
+  const [boardSolutionMode, setBoardSolutionMode] =
+    useState<SolutionDocMode>('answer-key');
+  const [boardSolutionAutoPrint, setBoardSolutionAutoPrint] =
+    useState<boolean>(false);
 
   // Quiz Setup Modal state
   const [setupModal, setSetupModal] = useState<{
@@ -247,6 +272,71 @@ export default function App() {
     });
   }, []);
 
+  const handleStartBoardExam = useCallback(
+    (level: BoardPaperLevel, forceFresh = false) => {
+      if (forceFresh) {
+        clearBoardExamDraft(level);
+      }
+      setActiveBoardLevel(level);
+      setBoardExamForceFresh(forceFresh);
+      setBoardExamSessionKey((k) => k + 1);
+      setRoute('board-exam');
+    },
+    []
+  );
+
+  const handleDownloadBoardPdf = useCallback((level: BoardPaperLevel) => {
+    setActiveBoardLevel(level);
+    setBoardSolutionMode('paper');
+    setBoardSolutionAutoPrint(true);
+    setRoute('board-solutions');
+  }, []);
+
+  const handleViewBoardSolutions = useCallback(
+    (level: BoardPaperLevel, mode: SolutionDocMode = 'answer-key') => {
+      setActiveBoardLevel(level);
+      setBoardSolutionMode(mode);
+      setBoardSolutionAutoPrint(false);
+      setRoute('board-solutions');
+    },
+    []
+  );
+
+  const handleCompleteBoardPaper = useCallback(
+    (result: BoardPaperAttemptResult) => {
+      setProgress((prev) => ({
+        ...prev,
+        boardPaperAttempts: [...(prev.boardPaperAttempts ?? []), result],
+      }));
+      setCurrentBoardResult(result);
+      setRoute('board-results');
+    },
+    []
+  );
+
+  const handleUpdateBoardMarkingPoints = useCallback(
+    (questionId: string, nextCreditedMap: Record<string, boolean>) => {
+      setCurrentBoardResult((prevResult) => {
+        if (!prevResult) return prevResult;
+        const paper = getBoardPaper(prevResult.level);
+        const updated = recomputeBoardPaperResult(
+          paper,
+          prevResult,
+          questionId,
+          nextCreditedMap
+        );
+        setProgress((prevProg) => ({
+          ...prevProg,
+          boardPaperAttempts: (prevProg.boardPaperAttempts ?? []).map((att) =>
+            att.attemptId === updated.attemptId ? updated : att
+          ),
+        }));
+        return updated;
+      });
+    },
+    []
+  );
+
   const dailyCompletedToday = progress.dailyStreak.completedDates.includes(
     getTodayIsoDate()
   );
@@ -282,6 +372,9 @@ export default function App() {
             }
             onStartDailyQuiz={handleStartDailyQuiz}
             onNavigate={(r) => setRoute(r)}
+            onStartBoardExam={handleStartBoardExam}
+            onDownloadBoardPdf={handleDownloadBoardPdf}
+            onViewBoardSolutions={handleViewBoardSolutions}
           />
         )}
 
@@ -323,6 +416,10 @@ export default function App() {
 
         {route === 'mock-tests' && (
           <MockTestsView
+            boardPaperAttempts={progress.boardPaperAttempts ?? []}
+            onStartBoardExam={handleStartBoardExam}
+            onDownloadBoardPdf={handleDownloadBoardPdf}
+            onViewBoardSolutions={handleViewBoardSolutions}
             onStartPresetQuiz={(cfg) => startQuizSession(cfg)}
             onOpenCustomSetup={() =>
               setSetupModal({
@@ -333,6 +430,57 @@ export default function App() {
                 difficultyFilter: 'all',
               })
             }
+          />
+        )}
+
+        {route === 'board-papers' && (
+          <BoardPapersView
+            boardPaperAttempts={progress.boardPaperAttempts ?? []}
+            onStartBoardExam={handleStartBoardExam}
+            onDownloadBoardPdf={handleDownloadBoardPdf}
+            onViewBoardSolutions={handleViewBoardSolutions}
+            onInspectAttempt={(attempt) => {
+              setActiveBoardLevel(attempt.level);
+              setCurrentBoardResult(attempt);
+              setRoute('board-results');
+            }}
+          />
+        )}
+
+        {route === 'board-exam' && (
+          <BoardPaperExamView
+            key={`${activeBoardLevel}-${boardExamSessionKey}`}
+            paper={getBoardPaper(activeBoardLevel)}
+            forceFresh={boardExamForceFresh}
+            onCompleteExam={handleCompleteBoardPaper}
+            onExitExam={() => setRoute('board-papers')}
+          />
+        )}
+
+        {route === 'board-results' && currentBoardResult && (
+          <BoardPaperResultsView
+            paper={getBoardPaper(currentBoardResult.level)}
+            result={currentBoardResult}
+            onUpdateMarkingPoints={handleUpdateBoardMarkingPoints}
+            onRetakeExam={(lvl) => handleStartBoardExam(lvl, true)}
+            onOpenSolutions={(lvl, mode) =>
+              handleViewBoardSolutions(lvl, mode ?? 'marking-scheme')
+            }
+            onBackToPapers={() => setRoute('board-papers')}
+          />
+        )}
+
+        {route === 'board-solutions' && (
+          <BoardPaperSolutionView
+            paper={getBoardPaper(activeBoardLevel)}
+            initialMode={boardSolutionMode}
+            autoPrintOnMount={boardSolutionAutoPrint}
+            onSelectLevel={(lvl) => {
+              setActiveBoardLevel(lvl);
+              setBoardSolutionAutoPrint(false);
+            }}
+            onStartExam={(lvl) => handleStartBoardExam(lvl, false)}
+            onBack={() => setRoute('board-papers')}
           />
         )}
 
@@ -421,6 +569,13 @@ export default function App() {
               className="hover:text-stone-900 dark:hover:text-stone-100"
             >
               Oswaal Bank
+            </button>
+            <button
+              type="button"
+              onClick={() => setRoute('board-papers')}
+              className="hover:text-stone-900 dark:hover:text-stone-100"
+            >
+              Board Papers
             </button>
             <button
               type="button"

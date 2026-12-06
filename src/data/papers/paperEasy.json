@@ -1,0 +1,2494 @@
+{
+  "id": "paper-easy",
+  "level": "easy",
+  "title": "CBSE Class 10 Science — Easy Level Sample Paper",
+  "subtitle": "Foundation & Core NCERT Concept Assessment (2026–27 Syllabus)",
+  "paperCode": "086/E-01",
+  "subjectName": "Science (Subject Code 086)",
+  "className": "Class X",
+  "examType": "CBSE Board Style — Basic Level",
+  "maxMarks": 80,
+  "durationMinutes": 180,
+  "generalInstructions": [
+    "This question paper consists of 39 questions in 3 sections. Section A is Biology (30 Marks), Section B is Chemistry (25 Marks) and Section C is Physics (25 Marks).",
+    "All questions are compulsory. However, an internal choice is provided in some questions. Attempt only one of the choices in such questions.",
+    "Section A (Q.1 to Q.16): Q.1–Q.9 carry 1 mark each, Q.10–Q.12 carry 2 marks each, Q.13–Q.14 carry 3 marks each, Q.15 is a 4-mark case-based question, and Q.16 carries 5 marks.",
+    "Section B (Q.17 to Q.29): Q.17–Q.24 carry 1 mark each, Q.25 carries 2 marks, Q.26–Q.27 carry 3 marks each, Q.28 is a 4-mark case-based question, and Q.29 carries 5 marks.",
+    "Section C (Q.30 to Q.39): Q.30–Q.32 carry 1 mark each, Q.33–Q.34 carry 2 marks each, Q.35–Q.37 carry 3 marks each, Q.38 is a 4-mark case-based question, and Q.39 carries 5 marks."
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Section A — Biology",
+      "subjectLabel": "Biology (World of Living & Our Environment)",
+      "questionRange": "Q.1 to Q.16",
+      "totalMarks": 30
+    },
+    {
+      "id": "B",
+      "title": "Section B — Chemistry",
+      "subjectLabel": "Chemistry (Chemical Substances — Nature and Behaviour)",
+      "questionRange": "Q.17 to Q.29",
+      "totalMarks": 25
+    },
+    {
+      "id": "C",
+      "title": "Section C — Physics",
+      "subjectLabel": "Physics (Natural Phenomena & Effects of Current)",
+      "questionRange": "Q.30 to Q.39",
+      "totalMarks": 25
+    }
+  ],
+  "questions": [
+    {
+      "id": "easy-q01",
+      "questionNumber": 1,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Autotrophic and Heterotrophic Nutrition",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Remembering / Direct NCERT",
+      "prompt": "Which of the following raw materials and energy source are essential for green plants to carry out photosynthesis?",
+      "options": [
+        "Carbon dioxide, water, chlorophyll and sunlight",
+        "Oxygen, nitrogen, glucose and moonlight",
+        "Carbon monoxide, soil minerals and heat energy",
+        "Water vapour, oxygen and chemical fertilisers"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Carbon dioxide, water, chlorophyll and sunlight",
+        "detailedExplanation": "Autotrophic plants synthesise carbohydrates (glucose) from carbon dioxide and water in the presence of sunlight and chlorophyll pigment inside chloroplasts.",
+        "ncertConcept": "Class 10 Science Ch 5: Life Processes — Autotrophic Nutrition (Section 5.2.1)",
+        "chemicalEquations": [
+          "6CO2 + 12H2O --(Chlorophyll / Sunlight)--> C6H12O6 + 6O2 + 6H2O"
+        ],
+        "markingScheme": [
+          {
+            "id": "easy-q01-m1",
+            "step": "Correct identification of photosynthesis requirements",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q02",
+      "questionNumber": 2,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Autotrophic and Heterotrophic Nutrition",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Diagram Labelling",
+      "prompt": "Observe the stomatal apparatus shown below. Which part regulates the opening and closing of the stomatal pore (A) when water flows into or out of it?",
+      "diagramId": "leaf-stomata",
+      "diagramCaption": "Stomatal apparatus on lower leaf epidermis",
+      "options": [
+        "Epidermal cuticular membrane",
+        "Bean-shaped guard cells (B)",
+        "Dead xylem tracheids",
+        "Spongy mesophyll air spaces"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Bean-shaped guard cells (B)",
+        "detailedExplanation": "Guard cells swell when water flows into them, causing the stomatal pore to open, and shrink when water leaves them, closing the pore.",
+        "ncertConcept": "Class 10 Science Ch 5: Stomata & Guard Cells (Figure 5.3)",
+        "markingScheme": [
+          {
+            "id": "easy-q02-m1",
+            "step": "Correct identification of guard cells",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q03",
+      "questionNumber": 3,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Animal Hormones",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Fill-in-the-Blank Concept",
+      "prompt": "Fill in the blank: The hormone ________ secreted by the pancreas helps regulate blood sugar level in the human body.",
+      "options": [
+        "Adrenaline",
+        "Thyroxin",
+        "Insulin",
+        "Growth hormone"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Insulin",
+        "detailedExplanation": "Insulin is secreted by the pancreas when blood sugar levels rise so cells absorb glucose and bring blood sugar back to normal levels. Deficiency causes diabetes.",
+        "ncertConcept": "Class 10 Science Ch 6: Control and Coordination — Hormones in Animals",
+        "markingScheme": [
+          {
+            "id": "easy-q03-m1",
+            "step": "Correct hormone named (Insulin)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q04",
+      "questionNumber": 4,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Diagram Labelling",
+      "prompt": "In the longitudinal section of a flower shown below, which labelled part produces pollen grains containing male germ cells?",
+      "diagramId": "flower-ls",
+      "diagramCaption": "Parts of a typical bisexual flower",
+      "options": [
+        "1 (Stigma)",
+        "3 (Style)",
+        "4 (Ovary)",
+        "2 (Anther)"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "2 (Anther)",
+        "detailedExplanation": "The stamen is the male reproductive part consisting of a filament and an anther. The anther produces yellowish pollen grains that carry male gametes.",
+        "ncertConcept": "Class 10 Science Ch 7: How do Organisms Reproduce? — Sexual Reproduction in Flowering Plants",
+        "markingScheme": [
+          {
+            "id": "easy-q04-m1",
+            "step": "Correct identification of Anther (Label 2)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q05",
+      "questionNumber": 5,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 8,
+      "topic": "Sex Determination",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "True/False Evaluation",
+      "prompt": "Evaluate the statement: 'In human beings, the sex of a newborn child is genetically determined by the chromosome inherited from the father.' Select the correct option.",
+      "options": [
+        "True — fathers carry X and Y sex chromosomes, whereas mothers carry only X chromosomes",
+        "False — mothers carry X and Y sex chromosomes while fathers carry only X",
+        "False — sex is determined solely by environmental temperature in humans",
+        "True — human males carry two identical YY chromosomes"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "True — fathers carry X and Y sex chromosomes, whereas mothers carry only X chromosomes",
+        "detailedExplanation": "All children inherit an X chromosome from their mother (XX). If they inherit an X chromosome from the father (XY), the child is a girl (XX); if they inherit a Y chromosome, the child is a boy (XY).",
+        "ncertConcept": "Class 10 Science Ch 8: Heredity — Sex Determination",
+        "markingScheme": [
+          {
+            "id": "easy-q05-m1",
+            "step": "Correct True/False judgement and chromosome reason",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q06",
+      "questionNumber": 6,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 13,
+      "topic": "Ecosystem Components",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Basic Concept",
+      "prompt": "Which pair lists only abiotic (non-living) components of a natural pond ecosystem?",
+      "options": [
+        "Fish and aquatic algae",
+        "Sunlight, water temperature and dissolved minerals",
+        "Frogs, insects and lotus plants",
+        "Bacteria, fungi and zooplankton"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Sunlight, water temperature and dissolved minerals",
+        "detailedExplanation": "Abiotic components comprise non-living physical and chemical factors such as sunlight, water, temperature, soil and minerals, whereas plants, animals and microbes are biotic components.",
+        "ncertConcept": "Class 10 Science Ch 13: Our Environment — Ecosystem and its Components",
+        "markingScheme": [
+          {
+            "id": "easy-q06-m1",
+            "step": "Correct identification of abiotic factors",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q07",
+      "questionNumber": 7,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 13,
+      "topic": "Waste Management and Biodegradability",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Understanding / Classification",
+      "prompt": "Which group of household items consists ONLY of biodegradable wastes?",
+      "options": [
+        "Glass bottle, aluminium foil and nylon rope",
+        "Plastic carry bag, PVC pipe and vegetable peel",
+        "Fruit peels, paper napkins and fallen leaves",
+        "Synthetic detergent, Bakelite switch and wood shavings"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Fruit peels, paper napkins and fallen leaves",
+        "detailedExplanation": "Biodegradable substances such as fruit peels, paper and leaves can be broken down naturally by enzymes of saprophytic bacteria and fungi.",
+        "ncertConcept": "Class 10 Science Ch 13: Biodegradable and Non-Biodegradable Wastes",
+        "markingScheme": [
+          {
+            "id": "easy-q07-m1",
+            "step": "Correct biodegradable waste group chosen",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q08",
+      "questionNumber": 8,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Human Digestive System",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason",
+      "prompt": "Assertion (A): Chemical digestion of starch begins inside the human mouth.\nReason (R): Saliva contains an enzyme called salivary amylase that breaks down complex starch into simple sugars.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Both A and R are true, and R is the correct explanation of A.",
+        "detailedExplanation": "Salivary glands secrete saliva containing salivary amylase, which hydrolyses starch into maltose/simple sugars as food is chewed in the buccal cavity.",
+        "ncertConcept": "Class 10 Science Ch 5: Nutrition in Human Beings",
+        "markingScheme": [
+          {
+            "id": "easy-q08-m1",
+            "step": "Correct A&R option selected",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q09",
+      "questionNumber": 9,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "Human Reproductive System",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason",
+      "prompt": "Assertion (A): In human beings, fertilisation of the egg normally occurs inside the uterus.\nReason (R): The oviduct (fallopian tube) is the site where the sperm fuses with the female egg.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "A is false, but R is true.",
+        "detailedExplanation": "Assertion (A) is false because fertilisation takes place in the oviduct (fallopian tube), after which the dividing embryo travels down and implants in the thickened lining of the uterus. Reason (R) is true.",
+        "ncertConcept": "Class 10 Science Ch 7: Human Female Reproductive System",
+        "markingScheme": [
+          {
+            "id": "easy-q09-m1",
+            "step": "Correct A&R option selected (A false, R true)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q10",
+      "questionNumber": 10,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Transportation in Plants",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Definition & Function",
+      "prompt": "Define transpiration. State any two useful functions of transpiration for plants.",
+      "solution": {
+        "correctAnswer": "Transpiration is the loss of water in the form of water vapour from aerial parts of a plant (mainly stomata). Functions: (1) Creates transpiration pull to lift water and dissolved minerals from roots to leaves; (2) Helps regulate leaf temperature (cooling effect).",
+        "detailedExplanation": "During daytime when stomata are open, evaporation of water from leaf cells creates a suction pull through continuous xylem vessels and also cools the leaf surface.",
+        "ncertConcept": "Class 10 Science Ch 5: Transportation in Plants — Transport of Water",
+        "markingScheme": [
+          {
+            "id": "easy-q10-m1",
+            "step": "Clear definition: loss of water as vapour from aerial parts/stomata",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "water vapour",
+                "evaporation",
+                "loss of water"
+              ],
+              [
+                "aerial",
+                "stomata",
+                "leaves"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q10-m2",
+            "step": "Two functions: (i) suction/transpiration pull for upward transport of water & minerals (1/2M); (ii) temperature regulation/cooling (1/2M)",
+            "marks": 1,
+            "acceptableAlternatives": "Accept any two valid NCERT points: upward absorption/movement of water and minerals; cooling/temperature regulation.",
+            "matchGroups": [
+              [
+                "suction",
+                "pull",
+                "upward",
+                "minerals"
+              ],
+              [
+                "cool",
+                "temperature",
+                "heat"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q11",
+      "questionNumber": 11,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 6,
+      "topic": "Reflex Action and Nervous System",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Comparison / Hormone Function",
+      "prompt": "State two key differences between a reflex action (like pulling your hand back from a flame) and a voluntary action (like walking).",
+      "orAlternative": {
+        "prompt": "Name one growth-promoting plant hormone and one growth-inhibiting plant hormone. Mention one specific role of each.",
+        "solution": {
+          "correctAnswer": "Growth promoter: Auxin (or Gibberellin / Cytokinin) — helps cells grow longer / causes phototropism (or stem growth / cell division). Growth inhibitor: Abscisic acid — inhibits growth and causes wilting of leaves.",
+          "detailedExplanation": "NCERT Class 10 categorises auxin, gibberellins and cytokinins as growth promoters, and abscisic acid as an example of a hormone that inhibits growth.",
+          "ncertConcept": "Class 10 Science Ch 6: Coordination in Plants — Plant Hormones",
+          "markingScheme": [
+            {
+              "id": "easy-q11-or-m1",
+              "step": "Name one growth promoter (Auxin / Gibberellin / Cytokinin) + 1 role (e.g. cell elongation / phototropism / stem growth / cell division)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "auxin",
+                  "gibberellin",
+                  "cytokinin"
+                ],
+                [
+                  "elongat",
+                  "phototrop",
+                  "stem",
+                  "division",
+                  "growth"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q11-or-m2",
+              "step": "Name growth inhibitor (Abscisic acid) + 1 role (inhibits growth / wilting of leaves)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "abscisic"
+                ],
+                [
+                  "inhibit",
+                  "wilting"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "1. Reflex action is involuntary, automatic and rapid, whereas walking is voluntary and under conscious will. 2. Reflex action is controlled mainly by the spinal cord, whereas walking is controlled by the brain (cerebrum/cerebellum).",
+        "detailedExplanation": "Reflex arcs bypass lengthy conscious brain processing to protect the body immediately via the spinal cord, whereas walking requires conscious initiation and cerebellar balance.",
+        "ncertConcept": "Class 10 Science Ch 6: Control and Coordination — Reflex Actions & Human Brain",
+        "markingScheme": [
+          {
+            "id": "easy-q11-m1",
+            "step": "Difference 1: Reflex action is involuntary/automatic/fast vs walking is voluntary/conscious",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "involuntary",
+                "automatic"
+              ],
+              [
+                "voluntary",
+                "conscious"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q11-m2",
+            "step": "Difference 2: Controlled by spinal cord vs controlled by brain",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "spinal cord"
+              ],
+              [
+                "brain"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q12",
+      "questionNumber": 12,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 7,
+      "topic": "Asexual Reproduction Modes",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Basic Recall with Examples",
+      "prompt": "Name any two modes of asexual reproduction in organisms and give one example of each.",
+      "solution": {
+        "correctAnswer": "1. Binary fission — Amoeba (or Leishmania). 2. Budding — Hydra (or Yeast). (Also acceptable: Fragmentation in Spirogyra, Regeneration in Planaria, Spore formation in Rhizopus, Vegetative propagation in Bryophyllum).",
+        "detailedExplanation": "Asexual reproduction produces offspring from a single parent without gamete fusion through methods such as fission, fragmentation, regeneration, budding, vegetative propagation or spore formation.",
+        "ncertConcept": "Class 10 Science Ch 7: Modes of Reproduction Used by Single Organisms",
+        "markingScheme": [
+          {
+            "id": "easy-q12-m1",
+            "step": "First asexual mode named accurately + matching organism example",
+            "marks": 1,
+            "acceptableAlternatives": "Any valid NCERT pair: Binary fission-Amoeba, Multiple fission-Plasmodium, Budding-Hydra/Yeast, Fragmentation-Spirogyra, Regeneration-Planaria, Spore formation-Rhizopus.",
+            "matchGroups": [
+              [
+                "fission",
+                "budding",
+                "fragmentation",
+                "regeneration",
+                "spore",
+                "vegetative"
+              ],
+              [
+                "amoeba",
+                "plasmodium",
+                "hydra",
+                "yeast",
+                "spirogyra",
+                "planaria",
+                "rhizopus",
+                "bryophyllum"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q12-m2",
+            "step": "Second distinct asexual mode named accurately + matching organism example",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "fission",
+                "budding",
+                "fragmentation",
+                "regeneration",
+                "spore",
+                "vegetative"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q13",
+      "questionNumber": 13,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Excretion in Humans and Plants",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Diagram & Process Explanation",
+      "prompt": "Study the schematic diagram of a nephron below.\n(a) Identify parts (1) and (2) and state their combined role in urine formation.\n(b) What happens to useful substances like glucose, amino acids and salts in part (3)?\n(c) Where does urine collect in part (4) before passing to the urinary bladder?",
+      "diagramId": "nephron",
+      "diagramCaption": "Basic filtration unit of human kidney (Nephron)",
+      "solution": {
+        "correctAnswer": "(a) (1) Glomerulus and (2) Bowman's capsule filter blood plasma under pressure to collect initial filtrate. (b) Glucose, amino acids, salts and major water are selectively reabsorbed into surrounding blood capillaries in part (3). (c) Part (4) is the collecting duct, which drains urine into the ureter leading to the urinary bladder.",
+        "detailedExplanation": "Each human kidney contains about a million nephrons. Filtration at the glomerulus/Bowman's capsule separates nitrogenous waste like urea along with water and useful solutes; the tubular loop selectively reabsorbs useful glucose, amino acids, salts and excess water before urine enters the collecting duct and ureter.",
+        "ncertConcept": "Class 10 Science Ch 5: Excretion in Human Beings (Figure 5.14)",
+        "diagramId": "nephron",
+        "markingScheme": [
+          {
+            "id": "easy-q13-m1",
+            "step": "(a) Identify Glomerulus (1) & Bowman's capsule (2) + filtration of blood",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "glomerulus",
+                "bowman"
+              ],
+              [
+                "filtrat",
+                "filter"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q13-m2",
+            "step": "(b) Selective reabsorption of glucose, amino acids, salts & water into blood",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "reabsorb"
+              ],
+              [
+                "glucose",
+                "amino",
+                "water",
+                "salts"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q13-m3",
+            "step": "(c) Collecting duct passes urine into the ureter (to urinary bladder)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "collecting duct",
+                "ureter"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q14",
+      "questionNumber": 14,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 13,
+      "topic": "Food Chains, Webs and 10% Energy Law",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Numerical Application (10% Law)",
+      "prompt": "(a) State the 10% Law of energy transfer in a food chain.\n(b) In the food chain: Grass → Goat → Human, if 10,000 J of energy is available in grass, calculate the energy available to Goat and Human.\n(c) Why do food chains generally consist of only 3 or 4 trophic levels?",
+      "solution": {
+        "correctAnswer": "(a) Only about 10% of the energy available at one trophic level is transferred to the next higher trophic level. (b) Goat = 1,000 J; Human = 100 J. (c) Because ~90% of energy is lost at each step, very little usable energy remains after 3 or 4 trophic levels.",
+        "detailedExplanation": "According to Lindeman's 10% law discussed in NCERT Ch 13, an average of 10% of food eaten is turned into body mass and made available to the next level. Thus from 10,000 J in Grass, Goats receive 10% = 1,000 J, and Humans receive 10% of 1,000 J = 100 J.",
+        "ncertConcept": "Class 10 Science Ch 13: Flow of Energy in an Ecosystem (10% Law)",
+        "formulaAndCalculation": "Energy to Goat = 10% of 10,000 J = 1,000 J; Energy to Human = 10% of 1,000 J = 100 J.",
+        "markingScheme": [
+          {
+            "id": "easy-q14-m1",
+            "step": "(a) Accurate statement of 10% energy transfer law",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "10%"
+              ],
+              [
+                "trophic",
+                "next level"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q14-m2",
+            "step": "(b) Goat = 1000 J (1/2M) and Human = 100 J (1/2M)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "1000",
+                "1,000"
+              ],
+              [
+                "100"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q14-m3",
+            "step": "(c) Very little usable energy left after 3–4 steps due to ~90% loss at each step",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "little",
+                "less",
+                "insufficient"
+              ],
+              [
+                "energy"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q15",
+      "questionNumber": 15,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 8,
+      "topic": "Mendel's Laws of Inheritance",
+      "kind": "case-based",
+      "marks": 4,
+      "competencyTag": "Case-Based / NCERT Cross Analysis",
+      "prompt": "Case Study (Mendel's Laws of Inheritance): Read the passage below and answer the questions that follow:",
+      "casePassage": "Gregor Johann Mendel crossed pure-breeding tall pea plants (TT) with pure-breeding dwarf pea plants (tt). He collected the seeds and grew the first filial generation (F1). All plants in the F1 generation were found to be tall. Mendel then allowed the F1 plants to self-pollinate to obtain the second filial generation (F2), where both tall and dwarf plants appeared.",
+      "subParts": [
+        {
+          "label": "a",
+          "prompt": "What is the genotype and phenotype of all pea plants obtained in the F1 generation?",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "Genotype: Tt (heterozygous); Phenotype: Tall.",
+            "detailedExplanation": "Each parent contributes one allele (T from TT and t from tt), producing F1 progeny with genotype Tt. Because T is dominant over t, all F1 plants appear tall.",
+            "ncertConcept": "Class 10 Science Ch 8: Mendel's Monohybrid Cross",
+            "markingScheme": [
+              {
+                "id": "easy-q15a-m1",
+                "step": "Genotype Tt (1/2M) and Phenotype Tall (1/2M)",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "tt"
+                  ],
+                  [
+                    "tall"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "b",
+          "prompt": "State the phenotypic ratio of tall to dwarf plants observed in the F2 generation.",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "3 : 1 (3 Tall : 1 Dwarf).",
+            "detailedExplanation": "Self-pollination of Tt × Tt produces genotypes TT, Tt, Tt, tt. Three quarters (TT, Tt, Tt) are tall and one quarter (tt) is dwarf, giving a 3:1 phenotypic ratio.",
+            "ncertConcept": "Class 10 Science Ch 8: F2 Generation Ratio",
+            "markingScheme": [
+              {
+                "id": "easy-q15b-m1",
+                "step": "Correct F2 phenotypic ratio 3 : 1",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "3:1",
+                    "3 : 1"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "c",
+          "prompt": "Why were no medium-height plants or dwarf plants visible in the F1 generation even though F1 plants inherited the 't' allele?",
+          "marks": 2,
+          "solution": {
+            "correctAnswer": "Tallness (T) is a dominant trait while dwarfness (t) is a recessive trait. A single copy of 'T' is sufficient to make the plant tall, masking the expression of 't' in heterozygous (Tt) F1 plants.",
+            "detailedExplanation": "In a dominant-recessive pair, the dominant allele produces enough functional growth enzyme/protein to express tallness even in one copy, so intermediate blending does not occur.",
+            "ncertConcept": "Class 10 Science Ch 8: Dominant and Recessive Traits",
+            "markingScheme": [
+              {
+                "id": "easy-q15c-m1",
+                "step": "Identify T as dominant and t as recessive",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "dominant"
+                  ],
+                  [
+                    "recessive"
+                  ]
+                ]
+              },
+              {
+                "id": "easy-q15c-m2",
+                "step": "Explain single copy of T expresses tallness and masks t without blending",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "single copy",
+                    "one copy",
+                    "masks",
+                    "express"
+                  ]
+                ]
+              }
+            ]
+          },
+          "orAlternative": {
+            "prompt": "Write the genotypic ratio obtained in the F2 generation (TT : Tt : tt) and state which genotype represents a pure tall plant.",
+            "marks": 2,
+            "solution": {
+              "correctAnswer": "Genotypic ratio = 1 : 2 : 1 (1 TT : 2 Tt : 1 tt). Pure tall genotype is TT.",
+              "detailedExplanation": "F1 Tt × Tt yields 1 homozygous tall (TT), 2 heterozygous tall (Tt), and 1 homozygous dwarf (tt).",
+              "ncertConcept": "Class 10 Science Ch 8: Genotypic Ratio in Monohybrid Cross",
+              "markingScheme": [
+                {
+                  "id": "easy-q15c-or-m1",
+                  "step": "Correct genotypic ratio 1:2:1 (TT : Tt : tt)",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "1:2:1",
+                      "1 : 2 : 1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "easy-q15c-or-m2",
+                  "step": "Identify TT as pure (homozygous) tall",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "tt"
+                    ],
+                    [
+                      "pure",
+                      "homozygous"
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "easy-q16",
+      "questionNumber": 16,
+      "section": "A",
+      "subject": "biology",
+      "chapterId": 5,
+      "topic": "Aerobic and Anaerobic Respiration",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Long Answer — Process & Equations",
+      "prompt": "(a) Define respiration. Where does the breakdown of 6-carbon glucose into 3-carbon pyruvate take place in a cell?\n(b) Write the three different pathways of pyruvate breakdown in:\n  (i) Yeast cells (absence of oxygen)\n  (ii) Human muscle cells (lack of oxygen during vigorous exercise)\n  (iii) Mitochondria (presence of oxygen)\n(c) State one major difference between aerobic and anaerobic respiration regarding energy yield.",
+      "orAlternative": {
+        "prompt": "(a) State one function each of the following parts of the human female reproductive system:\n  (i) Ovary  (ii) Oviduct (Fallopian tube)  (iii) Uterus\n(b) What happens inside the uterus when the released egg:\n  (i) Gets fertilised by a sperm?\n  (ii) Does not get fertilised?",
+        "solution": {
+          "correctAnswer": "(a) Ovary produces female germ cells (eggs) and oestrogen; Oviduct carries eggs from ovary to uterus and is the site of fertilisation; Uterus houses and nourishes the developing embryo/foetus. (b) (i) Fertilised egg divides into an embryo and implants into the thickened uterine lining, forming the placenta for nutrition. (ii) Unfertilised egg lives ~1 day; the thick spongy uterine lining breaks down and exits through the vagina as blood and mucus (menstruation).",
+          "detailedExplanation": "NCERT Ch 7 describes the structure and cyclic preparation of the female reproductive tract every month for pregnancy or menstruation.",
+          "ncertConcept": "Class 10 Science Ch 7: Human Female Reproductive System & Menstruation",
+          "markingScheme": [
+            {
+              "id": "easy-q16-or-m1",
+              "step": "(a)(i) Ovary: produces eggs (ova) and female hormone oestrogen",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "egg",
+                  "ovum",
+                  "ova"
+                ],
+                [
+                  "oestrogen",
+                  "estrogen",
+                  "hormone"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q16-or-m2",
+              "step": "(a)(ii) Oviduct: transports egg and is site of fertilisation",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "fertilisation",
+                  "fertilization"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q16-or-m3",
+              "step": "(a)(iii) Uterus: implantation & development of embryo/foetus",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "embryo",
+                  "foetus",
+                  "implant"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q16-or-m4",
+              "step": "(b)(i) Fertilised egg forms embryo, implants in uterine lining & gets nutrition via placenta",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "implant",
+                  "embryo"
+                ],
+                [
+                  "placenta",
+                  "lining"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q16-or-m5",
+              "step": "(b)(ii) Unfertilised egg leads to breakdown of uterine lining as menstruation (blood & mucus)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "menstruation",
+                  "blood",
+                  "lining breaks"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "(a) Respiration is the cellular oxidation of food (glucose) to release energy (ATP). Glucose breaks down into pyruvate in the cytoplasm. (b) (i) Yeast: Pyruvate -> Ethanol + CO2 + Energy; (ii) Muscle cells: Pyruvate -> Lactic acid + Energy; (iii) Mitochondria: Pyruvate -> CO2 + H2O + Energy. (c) Aerobic respiration releases much more energy (approx. 38 ATP) than anaerobic respiration (2 ATP).",
+        "detailedExplanation": "The first step (glycolysis) converts 6-carbon glucose into 3-carbon pyruvate in the cytoplasm of all organisms. Depending on oxygen availability, cells then follow fermentation, lactic acid pathway, or complete aerobic oxidation inside mitochondria.",
+        "ncertConcept": "Class 10 Science Ch 5: Life Processes — Respiration Pathways (Figure 5.8)",
+        "chemicalEquations": [
+          "Glucose (6C) --(Cytoplasm)--> Pyruvate (3C) + Energy",
+          "Pyruvate --(Yeast, No O2)--> Ethanol (2C) + CO2 + Energy",
+          "Pyruvate --(Muscle cells, Lack of O2)--> Lactic acid (3C) + Energy",
+          "Pyruvate --(Mitochondria, Presence of O2)--> CO2 + Water + Large Energy"
+        ],
+        "markingScheme": [
+          {
+            "id": "easy-q16-m1",
+            "step": "(a) Definition of cellular respiration (1/2M) + Cytoplasm as site of glucose-to-pyruvate step (1/2M)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "cytoplasm"
+              ],
+              [
+                "energy",
+                "atp",
+                "glucose"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q16-m2",
+            "step": "(b)(i) Yeast pathway: Ethanol + Carbon dioxide + Energy",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "ethanol"
+              ],
+              [
+                "co2",
+                "carbon dioxide"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q16-m3",
+            "step": "(b)(ii) Muscle pathway: Lactic acid + Energy",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "lactic acid"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q16-m4",
+            "step": "(b)(iii) Mitochondria aerobic pathway: Carbon dioxide + Water + Energy",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "mitochondria"
+              ],
+              [
+                "water",
+                "h2o"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q16-m5",
+            "step": "(c) Energy yield comparison: Aerobic releases much greater energy than anaerobic",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "more energy",
+                "greater energy",
+                "higher energy",
+                "38"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q17",
+      "questionNumber": 17,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Types of Chemical Reactions",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Direct NCERT Reaction",
+      "prompt": "When calcium oxide (quicklime) reacts vigorously with water to form calcium hydroxide (slaked lime) with the release of heat, the reaction is classified as:",
+      "options": [
+        "Combination and exothermic reaction",
+        "Decomposition and endothermic reaction",
+        "Double displacement reaction",
+        "Neutralisation reaction"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Combination and exothermic reaction",
+        "detailedExplanation": "Two reactants (CaO and H2O) combine to form a single product Ca(OH)2, making it a combination reaction, while large heat release makes it exothermic.",
+        "ncertConcept": "Class 10 Science Ch 1: Chemical Reactions and Equations — Combination Reactions",
+        "chemicalEquations": [
+          "CaO(s) + H2O(l) -> Ca(OH)2(aq) + Heat"
+        ],
+        "markingScheme": [
+          {
+            "id": "easy-q17-m1",
+            "step": "Correctly identifies combination and exothermic reaction",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q18",
+      "questionNumber": 18,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Types of Chemical Reactions",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Diagram / NCERT Activity 1.7",
+      "prompt": "In the electrolysis of acidified water shown below, the volume of gas collected in Tube A at the cathode is double the volume collected in Tube B at the anode. Identify the gases in Tube A and Tube B respectively.",
+      "diagramId": "electrolysis-water",
+      "diagramCaption": "Electrolysis of water showing 2:1 gas volume ratio",
+      "options": [
+        "Oxygen and Hydrogen",
+        "Hydrogen and Oxygen",
+        "Nitrogen and Oxygen",
+        "Hydrogen and Chlorine"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Hydrogen and Oxygen",
+        "detailedExplanation": "2H2O(l) -> 2H2(g) + O2(g). Water decomposes in a 2:1 molar/volume ratio of hydrogen to oxygen. H2 collects at the negative cathode (Tube A) and O2 at the positive anode (Tube B).",
+        "ncertConcept": "Class 10 Science Ch 1: Electrolytic Decomposition (Activity 1.7)",
+        "chemicalEquations": [
+          "2H2O(l) --(Electricity)--> 2H2(g) + O2(g)"
+        ],
+        "markingScheme": [
+          {
+            "id": "easy-q18-m1",
+            "step": "Correctly identifies Hydrogen at cathode and Oxygen at anode",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q19",
+      "questionNumber": 19,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Acids, Bases and Indicators",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Basic Recall",
+      "prompt": "Which indicator turns pink when added to an aqueous solution of sodium hydroxide (NaOH)?",
+      "options": [
+        "Red cabbage extract (turns bright red)",
+        "Methyl orange (turns red)",
+        "Phenolphthalein",
+        "Blue litmus paper (turns red)"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "Phenolphthalein",
+        "detailedExplanation": "Phenolphthalein is colourless in acidic and neutral media, and turns pink in basic solutions such as NaOH.",
+        "ncertConcept": "Class 10 Science Ch 2: Acids, Bases and Salts — Indicators",
+        "markingScheme": [
+          {
+            "id": "easy-q19-m1",
+            "step": "Correct synthetic indicator (Phenolphthalein)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q20",
+      "questionNumber": 20,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "Salts and Chlor-Alkali Process",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Direct NCERT Formula",
+      "prompt": "What is the common name of the compound having the chemical formula CaOCl2, prepared by passing chlorine gas over dry slaked lime?",
+      "options": [
+        "Baking soda",
+        "Washing soda",
+        "Plaster of Paris",
+        "Bleaching powder"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "Bleaching powder",
+        "detailedExplanation": "Dry slaked lime Ca(OH)2 reacts with Cl2 gas to yield bleaching powder (CaOCl2) and water.",
+        "ncertConcept": "Class 10 Science Ch 2: Bleaching Powder",
+        "chemicalEquations": [
+          "Ca(OH)2 + Cl2 -> CaOCl2 + H2O"
+        ],
+        "markingScheme": [
+          {
+            "id": "easy-q20-m1",
+            "step": "Identifies Bleaching powder (CaOCl2)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q21",
+      "questionNumber": 21,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Physical and Chemical Properties of Metals",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Exception Recall",
+      "prompt": "Which of the following is the only non-metal that exists as a liquid at room temperature?",
+      "options": [
+        "Bromine",
+        "Mercury",
+        "Iodine",
+        "Gallium"
+      ],
+      "correctIndex": 0,
+      "solution": {
+        "correctAnswer": "Bromine",
+        "detailedExplanation": "Bromine is the only non-metal that is liquid at room temperature, whereas mercury is the only metal that is liquid at room temperature.",
+        "ncertConcept": "Class 10 Science Ch 3: Physical Properties of Non-metals",
+        "markingScheme": [
+          {
+            "id": "easy-q21-m1",
+            "step": "Identifies Bromine",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q22",
+      "questionNumber": 22,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Reactivity Series and Metal Reactions",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Direct NCERT Concept",
+      "prompt": "Why are highly reactive metals such as sodium and potassium stored immersed in kerosene oil?",
+      "options": [
+        "Kerosene increases their malleability",
+        "They react vigorously with atmospheric oxygen and moisture, catching fire in open air",
+        "They dissolve slowly in kerosene to become harder",
+        "Kerosene lowers their melting point below 0 °C"
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "They react vigorously with atmospheric oxygen and moisture, catching fire in open air",
+        "detailedExplanation": "Sodium and potassium occupy the top of the reactivity series and react explosively with oxygen and water vapour in air, so kerosene prevents contact with air and moisture.",
+        "ncertConcept": "Class 10 Science Ch 3: Chemical Properties of Metals",
+        "markingScheme": [
+          {
+            "id": "easy-q22-m1",
+            "step": "Correct reason for kerosene storage",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q23",
+      "questionNumber": 23,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Functional Groups and Nomenclature",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "NCERT Ex 4.1",
+      "prompt": "Ethane, with the molecular formula C2H6, contains how many single covalent bonds in total?",
+      "options": [
+        "6 covalent bonds",
+        "8 covalent bonds",
+        "7 covalent bonds",
+        "9 covalent bonds"
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "7 covalent bonds",
+        "detailedExplanation": "In C2H6 (H3C–CH3), there is 1 C–C single covalent bond and 6 C–H single covalent bonds, giving 1 + 6 = 7 covalent bonds.",
+        "ncertConcept": "Class 10 Science Ch 4: Carbon and its Compounds (NCERT Exercise Q.1)",
+        "markingScheme": [
+          {
+            "id": "easy-q23-m1",
+            "step": "Correct count: 7 covalent bonds",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q24",
+      "questionNumber": 24,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Covalent Bonding and Allotropes of Carbon",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason",
+      "prompt": "Assertion (A): Graphite is a good conductor of electricity whereas diamond is a poor conductor.\nReason (R): In diamond, each carbon atom has one free unbonded valence electron that carries current.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 2,
+      "solution": {
+        "correctAnswer": "A is true, but R is false.",
+        "detailedExplanation": "Assertion (A) is true: graphite conducts electricity because each carbon bonds to three others leaving one free electron, whereas diamond's four valence electrons are all locked in strong single covalent bonds with four neighbouring carbons, making R false.",
+        "ncertConcept": "Class 10 Science Ch 4: Allotropes of Carbon",
+        "markingScheme": [
+          {
+            "id": "easy-q24-m1",
+            "step": "Correct A&R option selected (A true, R false)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q25",
+      "questionNumber": 25,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 1,
+      "topic": "Chemical Equations and Balancing",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Writing Balanced Equations",
+      "prompt": "Write balanced chemical equations for the following reactions:\n(a) Zinc granules react with dilute sulphuric acid.\n(b) Ferrous sulphate crystals are heated strongly.",
+      "solution": {
+        "correctAnswer": "(a) Zn(s) + H2SO4(aq) -> ZnSO4(aq) + H2(g)\n(b) 2FeSO4(s) --(Heat)--> Fe2O3(s) + SO2(g) + SO3(g)",
+        "detailedExplanation": "In (a), zinc displaces hydrogen from dilute sulphuric acid. In (b), green ferrous sulphate undergoes thermal decomposition into reddish-brown ferric oxide, sulphur dioxide and sulphur trioxide gases.",
+        "ncertConcept": "Class 10 Science Ch 1: Balanced Equations & Thermal Decomposition",
+        "chemicalEquations": [
+          "Zn(s) + H2SO4(aq) -> ZnSO4(aq) + H2(g)",
+          "2FeSO4(s) --(Heat)--> Fe2O3(s) + SO2(g) + SO3(g)"
+        ],
+        "markingScheme": [
+          {
+            "id": "easy-q25-m1",
+            "step": "(a) Balanced equation Zn + H2SO4 -> ZnSO4 + H2",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "znso4"
+              ],
+              [
+                "h2"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q25-m2",
+            "step": "(b) Balanced equation 2FeSO4 -> Fe2O3 + SO2 + SO3",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "fe2o3"
+              ],
+              [
+                "so2"
+              ],
+              [
+                "so3"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q26",
+      "questionNumber": 26,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 2,
+      "topic": "pH Scale and Everyday Importance",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Everyday pH Application",
+      "prompt": "(a) At what pH value in the mouth does tooth decay start, and what causes the pH to drop to this level?\n(b) How does using toothpaste regularly prevent tooth decay?\n(c) Write the balanced neutralisation equation between hydrochloric acid and sodium hydroxide.",
+      "orAlternative": {
+        "prompt": "(a) How is Plaster of Paris prepared from gypsum? Write the balanced chemical equation with temperature condition.\n(b) Write its chemical name.\n(c) State any two uses of Plaster of Paris.",
+        "solution": {
+          "correctAnswer": "(a) By heating gypsum (CaSO4·2H2O) carefully at 373 K: CaSO4·2H2O --(373 K)--> CaSO4·½H2O + 1½H2O. (b) Calcium sulphate hemihydrate. (c) Used by doctors to support fractured bones in correct position, and for making toys, decorative materials and smooth ceiling surfaces.",
+          "detailedExplanation": "Careful heating of gypsum at 373 K drives off three-quarters of its water of crystallisation to yield Plaster of Paris.",
+          "ncertConcept": "Class 10 Science Ch 2: Plaster of Paris",
+          "chemicalEquations": [
+            "CaSO4·2H2O --(373 K)--> CaSO4·1/2H2O + 1.5H2O"
+          ],
+          "markingScheme": [
+            {
+              "id": "easy-q26-or-m1",
+              "step": "(a) Heating gypsum at 373 K + balanced equation",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "373"
+                ],
+                [
+                  "caso4"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q26-or-m2",
+              "step": "(b) Chemical name: Calcium sulphate hemihydrate",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "calcium sulphate"
+                ],
+                [
+                  "hemihydrate"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q26-or-m3",
+              "step": "(c) Two uses: plaster for fractured bones; making toys/decorative surfaces",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "fractured",
+                  "bone"
+                ],
+                [
+                  "toys",
+                  "smooth",
+                  "decorative",
+                  "statues"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "(a) Tooth decay begins when mouth pH falls below 5.5 because bacteria degrade leftover sugar and food particles to produce acids. (b) Toothpastes are basic in nature and neutralise the excess acid. (c) HCl(aq) + NaOH(aq) -> NaCl(aq) + H2O(l).",
+        "detailedExplanation": "Calcium hydroxyapatite (tooth enamel) is insoluble in water but starts corroding below pH 5.5. Cleaning teeth with basic toothpaste neutralises bacterial acids.",
+        "ncertConcept": "Class 10 Science Ch 2: pH Change as the Cause of Tooth Decay",
+        "chemicalEquations": [
+          "HCl(aq) + NaOH(aq) -> NaCl(aq) + H2O(l)"
+        ],
+        "markingScheme": [
+          {
+            "id": "easy-q26-m1",
+            "step": "(a) pH below 5.5 (1/2M) + bacteria producing acid from leftover sugar/food (1/2M)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "5.5"
+              ],
+              [
+                "bacteria",
+                "acid"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q26-m2",
+            "step": "(b) Toothpaste is basic and neutralises excess mouth acid",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "basic",
+                "alkaline"
+              ],
+              [
+                "neutralis"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q26-m3",
+            "step": "(c) HCl + NaOH -> NaCl + H2O",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "nacl"
+              ],
+              [
+                "h2o",
+                "water"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q27",
+      "questionNumber": 27,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Ionic Compounds",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Fundamental Properties",
+      "prompt": "(a) Show the formation of magnesium chloride (MgCl2) by the transfer of electrons (given atomic numbers: Mg = 12, Cl = 17).\n(b) State why solid ionic compounds have high melting points and do not conduct electricity in the solid state.",
+      "solution": {
+        "correctAnswer": "(a) Mg (2,8,2) loses 2 valence electrons to form Mg2+; two Cl (2,8,7) atoms each gain 1 electron to form two Cl- ions -> MgCl2. (b) High melting points due to strong electrostatic forces of attraction between oppositely charged ions; solid state does not conduct because ions are held in rigid positions and cannot move freely.",
+        "detailedExplanation": "Electrostatic attraction between Mg2+ and Cl- ions requires considerable thermal energy to break. Only in molten or aqueous states do ions become mobile to carry electric current.",
+        "ncertConcept": "Class 10 Science Ch 3: Formation & Properties of Ionic Compounds",
+        "chemicalEquations": [
+          "Mg -> Mg2+ + 2e-",
+          "2Cl + 2e- -> 2Cl-",
+          "Mg2+ + 2Cl- -> MgCl2"
+        ],
+        "markingScheme": [
+          {
+            "id": "easy-q27-m1",
+            "step": "(a) Correct electron transfer from Mg (2,8,2) to two Cl (2,8,7) forming Mg2+ and 2 Cl-",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "2,8,2",
+                "loses 2",
+                "mg2+"
+              ],
+              [
+                "cl-",
+                "2,8,7"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q27-m2",
+            "step": "(b) High melting point due to strong electrostatic attraction between ions",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "electrostatic",
+                "inter-ionic",
+                "strong attraction"
+              ],
+              [
+                "ions"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q27-m3",
+            "step": "(b) Solid does not conduct because ions are fixed in rigid lattice and cannot move",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "rigid",
+                "fixed",
+                "not free",
+                "cannot move"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q28",
+      "questionNumber": 28,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 4,
+      "topic": "Ethanol and Ethanoic Acid",
+      "kind": "case-based",
+      "marks": 4,
+      "competencyTag": "Case-Based — NCERT Reactions",
+      "prompt": "Case Study (Ethanol and Ethanoic Acid): Read the passage below and answer the questions that follow:",
+      "casePassage": "Ethanol (C2H5OH) and ethanoic acid (CH3COOH) are two widely studied carbon compounds in daily life. Ethanol is a liquid at room temperature, soluble in water in all proportions, and is used in tincture iodine and cough syrups. A 5–8% aqueous solution of ethanoic acid is called vinegar and is widely used as a preservative in pickles.",
+      "subParts": [
+        {
+          "label": "a",
+          "prompt": "Identify the functional groups present in ethanol and ethanoic acid.",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "Ethanol: Alcohol (-OH); Ethanoic acid: Carboxylic acid (-COOH).",
+            "detailedExplanation": "Alcohols contain the hydroxyl (-OH) functional group, while carboxylic acids contain the carboxyl (-COOH) group.",
+            "ncertConcept": "Class 10 Science Ch 4: Functional Groups",
+            "markingScheme": [
+              {
+                "id": "easy-q28a-m1",
+                "step": "Alcohol (-OH) for ethanol (1/2M) and Carboxylic acid (-COOH) for ethanoic acid (1/2M)",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "-oh",
+                    "alcohol"
+                  ],
+                  [
+                    "-cooh",
+                    "carboxylic"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "b",
+          "prompt": "What gas is evolved when a small piece of sodium metal is dropped into pure ethanol? Write the balanced chemical equation.",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "Hydrogen gas (H2). Equation: 2Na + 2C2H5OH -> 2C2H5ONa + H2.",
+            "detailedExplanation": "Sodium reacts with ethanol to form sodium ethoxide (C2H5ONa) and liberates effervescence of hydrogen gas.",
+            "ncertConcept": "Class 10 Science Ch 4: Reactions of Ethanol",
+            "chemicalEquations": [
+              "2Na + 2CH3CH2OH -> 2CH3CH2ONa + H2(g)"
+            ],
+            "markingScheme": [
+              {
+                "id": "easy-q28b-m1",
+                "step": "Hydrogen gas named (1/2M) + balanced equation forming sodium ethoxide (1/2M)",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "hydrogen",
+                    "h2"
+                  ],
+                  [
+                    "c2h5ona",
+                    "ch3ch2ona",
+                    "sodium ethoxide"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "c",
+          "prompt": "Write the balanced equation for the reaction between ethanoic acid and ethanol in the presence of an acid catalyst. Name the sweet-smelling organic product formed.",
+          "marks": 2,
+          "solution": {
+            "correctAnswer": "CH3COOH + C2H5OH --(Conc. H2SO4)--> CH3COOC2H5 + H2O. The sweet-smelling product is an ester (ethyl ethanoate).",
+            "detailedExplanation": "Reaction of a carboxylic acid with an alcohol in presence of acid catalyst produces a sweet-smelling ester and water (esterification).",
+            "ncertConcept": "Class 10 Science Ch 4: Esterification Reaction",
+            "chemicalEquations": [
+              "CH3COOH + C2H5OH --(Acid)--> CH3COOC2H5 + H2O"
+            ],
+            "markingScheme": [
+              {
+                "id": "easy-q28c-m1",
+                "step": "Balanced esterification equation forming CH3COOC2H5 + H2O",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "ch3cooc2h5"
+                  ],
+                  [
+                    "h2o"
+                  ]
+                ]
+              },
+              {
+                "id": "easy-q28c-m2",
+                "step": "Product identified as Ester / Ethyl ethanoate",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "ester",
+                    "ethyl ethanoate"
+                  ]
+                ]
+              }
+            ]
+          },
+          "orAlternative": {
+            "prompt": "What is observed when ethanoic acid reacts with sodium carbonate (Na2CO3)? Write the balanced chemical equation.",
+            "marks": 2,
+            "solution": {
+              "correctAnswer": "Brisk effervescence of carbon dioxide (CO2) gas is evolved (turns lime water milky). Equation: 2CH3COOH + Na2CO3 -> 2CH3COONa + H2O + CO2.",
+              "detailedExplanation": "Ethanoic acid reacts with metal carbonates to produce sodium ethanoate salt, water and CO2 gas.",
+              "ncertConcept": "Class 10 Science Ch 4: Reaction of Ethanoic Acid with Carbonates",
+              "chemicalEquations": [
+                "2CH3COOH + Na2CO3 -> 2CH3COONa + H2O + CO2"
+              ],
+              "markingScheme": [
+                {
+                  "id": "easy-q28c-or-m1",
+                  "step": "Observation: brisk effervescence of CO2 gas",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "effervescence",
+                      "co2",
+                      "carbon dioxide"
+                    ]
+                  ]
+                },
+                {
+                  "id": "easy-q28c-or-m2",
+                  "step": "Balanced equation forming 2CH3COONa + H2O + CO2",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "ch3coona"
+                    ],
+                    [
+                      "co2"
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "easy-q29",
+      "questionNumber": 29,
+      "section": "B",
+      "subject": "chemistry",
+      "chapterId": 3,
+      "topic": "Extraction of Metals and Corrosion",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Long Answer — Metallurgy",
+      "prompt": "(a) Define the following terms used in metallurgy:\n  (i) Roasting  (ii) Calcination\n(b) Write balanced chemical equations to show how zinc metal is extracted from zinc blende (ZnS) and calamine (ZnCO3) via zinc oxide.\n(c) Why cannot sodium be extracted by reducing sodium oxide with carbon?",
+      "orAlternative": {
+        "prompt": "(a) Define a homologous series and state any two characteristics of its members.\n(b) Write the IUPAC name and molecular formula of:\n  (i) First member of the alkene series\n  (ii) Second member of the alcohol series\n(c) Draw or write the structural formula of propanone.",
+        "solution": {
+          "correctAnswer": "(a) A homologous series is a series of organic compounds having the same functional group where successive members differ by -CH2- (14 u). Properties: same general formula, similar chemical properties, gradual gradation in physical properties. (b) (i) Ethene (C2H4); (ii) Ethanol (C2H5OH). (c) Propanone: CH3–CO–CH3.",
+          "detailedExplanation": "Homologous series share chemical behaviour because the functional group governs reactivity, while physical properties such as boiling point increase smoothly with molecular mass.",
+          "ncertConcept": "Class 10 Science Ch 4: Homologous Series & Nomenclature",
+          "markingScheme": [
+            {
+              "id": "easy-q29-or-m1",
+              "step": "(a) Definition of homologous series (same functional group, differ by -CH2-)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "functional group"
+                ],
+                [
+                  "ch2"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q29-or-m2",
+              "step": "(a) Two characteristics: similar chemical properties & gradual physical trend / 14 u mass diff",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "chemical"
+                ],
+                [
+                  "physical",
+                  "14 u",
+                  "general formula"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q29-or-m3",
+              "step": "(b)(i) First alkene: Ethene (C2H4)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "ethene"
+                ],
+                [
+                  "c2h4"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q29-or-m4",
+              "step": "(b)(ii) Second alcohol: Ethanol (C2H5OH)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "ethanol"
+                ],
+                [
+                  "c2h5oh",
+                  "ch3ch2oh"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q29-or-m5",
+              "step": "(c) Propanone structure CH3-CO-CH3 (C3H6O)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "ch3coch3",
+                  "ch3-co-ch3",
+                  "c=o"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "(a) (i) Roasting: heating sulphide ores strongly in excess air. (ii) Calcination: heating carbonate ores strongly in limited air. (b) 2ZnS + 3O2 -> 2ZnO + 2SO2; ZnCO3 -> ZnO + CO2; ZnO + C -> Zn + CO. (c) Sodium has greater affinity for oxygen than carbon, so carbon cannot reduce Na2O.",
+        "detailedExplanation": "Metals in the middle of the reactivity series (like Zn) are converted to metal oxides by roasting (for sulphides) or calcination (for carbonates) and then reduced using carbon (coke). Top-reactivity metals are obtained by electrolytic reduction of molten chlorides.",
+        "ncertConcept": "Class 10 Science Ch 3: Extracting Metals in the Middle & Top of the Activity Series",
+        "chemicalEquations": [
+          "2ZnS(s) + 3O2(g) --(Heat)--> 2ZnO(s) + 2SO2(g)",
+          "ZnCO3(s) --(Heat)--> ZnO(s) + CO2(g)",
+          "ZnO(s) + C(s) --(Heat)--> Zn(s) + CO(g)"
+        ],
+        "markingScheme": [
+          {
+            "id": "easy-q29-m1",
+            "step": "(a)(i) Roasting: heating sulphide ore in excess air/oxygen",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "sulphide"
+              ],
+              [
+                "excess air",
+                "oxygen"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q29-m2",
+            "step": "(a)(ii) Calcination: heating carbonate ore in limited air",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "carbonate"
+              ],
+              [
+                "limited air",
+                "absence of air"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q29-m3",
+            "step": "(b) Equations for roasting ZnS -> ZnO and calcination ZnCO3 -> ZnO",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "2zno",
+                "zno"
+              ],
+              [
+                "so2",
+                "co2"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q29-m4",
+            "step": "(b) Carbon reduction equation: ZnO + C -> Zn + CO",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "zno"
+              ],
+              [
+                "co"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q29-m5",
+            "step": "(c) Sodium has higher affinity for oxygen than carbon",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "affinity",
+                "more reactive"
+              ],
+              [
+                "oxygen"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q30",
+      "questionNumber": 30,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Power of a Lens",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Basic Numerical",
+      "prompt": "A convex lens has an optical power of +2.0 dioptre (+2.0 D). What is its focal length?",
+      "options": [
+        "-50 cm",
+        "+20 cm",
+        "+200 cm",
+        "+50 cm"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "+50 cm (+0.5 m)",
+        "detailedExplanation": "Power P = 1 / f (in metres). So f = 1 / P = 1 / (+2.0) = +0.5 m = +50 cm.",
+        "ncertConcept": "Class 10 Science Ch 9: Power of a Lens",
+        "formulaAndCalculation": "f = 1 / P = 1 / 2.0 m = +0.5 m = +50 cm.",
+        "markingScheme": [
+          {
+            "id": "easy-q30-m1",
+            "step": "Correct focal length +50 cm",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q31",
+      "questionNumber": 31,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 10,
+      "topic": "Scattering of Light and Tyndall Effect",
+      "kind": "mcq",
+      "marks": 1,
+      "competencyTag": "Direct NCERT Reason",
+      "prompt": "Why does the clear sky appear blue to an observer on Earth?",
+      "options": [
+        "Clouds refract green and yellow sunlight into blue",
+        "Atmosphere absorbs all colours except red light",
+        "Oceans reflect blue colour onto the upper sky",
+        "Fine air particles scatter shorter-wavelength blue light more strongly than red light"
+      ],
+      "correctIndex": 3,
+      "solution": {
+        "correctAnswer": "Fine air particles scatter shorter-wavelength blue light more strongly than red light",
+        "detailedExplanation": "Air molecules and fine particles are smaller than the wavelength of visible light and are more effective at scattering shorter wavelengths (blue end) than longer wavelengths (red end).",
+        "ncertConcept": "Class 10 Science Ch 10: Why is the colour of the clear Sky Blue?",
+        "markingScheme": [
+          {
+            "id": "easy-q31-m1",
+            "step": "Identifies stronger scattering of shorter-wavelength blue light",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q32",
+      "questionNumber": 32,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Magnetic Field and Field Lines",
+      "kind": "assertion-reason",
+      "marks": 1,
+      "competencyTag": "Assertion-Reason",
+      "prompt": "Assertion (A): Two magnetic field lines around a bar magnet never cross or intersect each other.\nReason (R): Magnetic field lines outside a bar magnet emerge from the North pole and merge at the South pole.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 1,
+      "solution": {
+        "correctAnswer": "Both A and R are true, but R is not the correct explanation of A.",
+        "detailedExplanation": "Both statements are true properties of magnetic field lines. However, non-intersection is explained by the fact that if two lines crossed, a compass needle at the intersection would have to point in two different directions simultaneously, which is impossible.",
+        "ncertConcept": "Class 10 Science Ch 12: Magnetic Field and Field Lines",
+        "markingScheme": [
+          {
+            "id": "easy-q32-m1",
+            "step": "Correct A&R option selected (Both true, R not explanation)",
+            "marks": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q33",
+      "questionNumber": 33,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 10,
+      "topic": "Prism Refraction and Dispersion",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Diagram & Concept",
+      "prompt": "White light passes through a triangular glass prism as shown below and forms a spectrum.\n(a) Identify colours X (top, least deviated) and Y (bottom, most deviated).\n(b) Why do different colours bend through different angles in glass?",
+      "diagramId": "prism-dispersion",
+      "diagramCaption": "Dispersion of white light by a glass prism",
+      "solution": {
+        "correctAnswer": "(a) X = Red, Y = Violet. (b) Different colours of light bend through different angles with respect to the incident ray because they travel at different speeds inside glass (red travels fastest and bends least; violet travels slowest and bends most).",
+        "detailedExplanation": "Dispersion occurs because the refractive index of glass varies slightly with wavelength: lowest for red (least bending) and highest for violet (maximum bending).",
+        "ncertConcept": "Class 10 Science Ch 10: Dispersion of White Light by a Glass Prism",
+        "diagramId": "prism-dispersion",
+        "markingScheme": [
+          {
+            "id": "easy-q33-m1",
+            "step": "(a) X = Red (1/2M) and Y = Violet (1/2M)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "red"
+              ],
+              [
+                "violet"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q33-m2",
+            "step": "(b) Different colours have different speeds/wavelengths/refractive indices in glass",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "speed",
+                "wavelength",
+                "refractive index"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q34",
+      "questionNumber": 34,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Lens Formula and Magnification",
+      "kind": "vsa",
+      "marks": 2,
+      "competencyTag": "Basic Lens Numerical / Laws",
+      "prompt": "A concave lens has a focal length of 20 cm. At what distance should an object from the lens be placed so that it forms an image at 10 cm from the lens?",
+      "orAlternative": {
+        "prompt": "State the two laws of reflection of light. Also write two characteristics of the image formed by a plane mirror.",
+        "solution": {
+          "correctAnswer": "Laws: (1) Angle of incidence equals angle of reflection (i = r); (2) Incident ray, normal at point of incidence, and reflected ray all lie in the same plane. Plane mirror image: virtual & erect, same size as object (and laterally inverted at same distance behind mirror).",
+          "detailedExplanation": "Plane mirrors obey the fundamental laws of reflection at every point and always produce a virtual, erect, same-sized image with magnification +1.",
+          "ncertConcept": "Class 10 Science Ch 9: Reflection of Light",
+          "markingScheme": [
+            {
+              "id": "easy-q34-or-m1",
+              "step": "Two laws of reflection stated accurately (i = r; coplanar rays & normal)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "angle of incidence",
+                  "i = r"
+                ],
+                [
+                  "same plane"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q34-or-m2",
+              "step": "Any two plane mirror image traits: virtual & erect / same size / laterally inverted",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "virtual",
+                  "erect"
+                ],
+                [
+                  "same size",
+                  "laterally inverted",
+                  "equal distance"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "Object distance u = -20 cm (20 cm in front of the lens).",
+        "detailedExplanation": "For a concave lens, f = -20 cm and virtual image distance v = -10 cm. Using lens formula 1/f = 1/v - 1/u -> 1/u = 1/v - 1/f = 1/(-10) - 1/(-20) = -1/10 + 1/20 = -1/20, so u = -20 cm.",
+        "ncertConcept": "Class 10 Science Ch 9: NCERT Solved Example 9.3 (Lens Formula)",
+        "formulaAndCalculation": "f = -20 cm, v = -10 cm; 1/u = 1/v - 1/f = -1/10 + 1/20 = -1/20 -> u = -20 cm.",
+        "markingScheme": [
+          {
+            "id": "easy-q34-m1",
+            "step": "Correct sign convention (f = -20 cm, v = -10 cm) & formula 1/v - 1/u = 1/f",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "-20",
+                "-10"
+              ],
+              [
+                "1/v",
+                "1/f"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q34-m2",
+            "step": "Correct substitution & result u = -20 cm (20 cm in front of lens)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "20 cm"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q35",
+      "questionNumber": 35,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 9,
+      "topic": "Mirror Formula and Magnification",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Standard Mirror Numerical + Diagram Concept",
+      "prompt": "An object 2 cm tall is placed 15 cm in front of a concave mirror of focal length 10 cm.\n(a) Find the position (v) and nature of the image formed.\n(b) Calculate the height of the image.\n(c) Using the reference diagram below, state the nature of the image formed if the same object is moved closer between F and P.",
+      "diagramId": "concave-mirror-ray",
+      "diagramCaption": "Concave mirror with object placed between Focus (F) and Pole (P)",
+      "solution": {
+        "correctAnswer": "(a) v = -30 cm (30 cm in front of the mirror); image is real and inverted. (b) Magnification m = -2; height h' = -4 cm (4 cm tall, inverted). (c) Between F and P, a virtual, erect and magnified image is formed behind the mirror.",
+        "detailedExplanation": "By New Cartesian Sign Convention, u = -15 cm, f = -10 cm, h = +2 cm. Using 1/v = 1/f - 1/u = -1/10 - (-1/15) = -1/30 -> v = -30 cm. m = -v/u = -(-30)/(-15) = -2, so h' = m × h = -4 cm.",
+        "ncertConcept": "Class 10 Science Ch 9: Concave Mirror Image Formation & Mirror Formula",
+        "formulaAndCalculation": "1/v + 1/(-15) = 1/(-10) -> 1/v = -1/10 + 1/15 = -1/30 -> v = -30 cm; h' = (-v/u)h = -2 × 2 = -4 cm.",
+        "diagramId": "concave-mirror-ray",
+        "markingScheme": [
+          {
+            "id": "easy-q35-m1",
+            "step": "(a) Mirror formula & v = -30 cm, real and inverted",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "-30",
+                "30 cm"
+              ],
+              [
+                "real",
+                "inverted"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q35-m2",
+            "step": "(b) Magnification m = -2 and height h' = -4 cm (or 4 cm inverted)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "4 cm",
+                "-4"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q35-m3",
+            "step": "(c) Between F & P: virtual, erect and magnified image behind mirror",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "virtual"
+              ],
+              [
+                "erect"
+              ],
+              [
+                "magnified",
+                "enlarged"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q36",
+      "questionNumber": 36,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 10,
+      "topic": "Defects of Vision and Their Correction",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Vision Defects — Direct NCERT",
+      "prompt": "(a) What is presbyopia? State two causes of this defect of vision.\n(b) Name the type of corrective lens prescribed for a person suffering from both myopia and hypermetropia, and specify which lens forms its upper and lower parts.",
+      "solution": {
+        "correctAnswer": "(a) Presbyopia is an age-related defect where the power of accommodation of the eye decreases, making it hard to see nearby objects comfortably without glasses. Causes: (1) Gradual weakening of ciliary muscles; (2) Diminishing flexibility of the eye lens. (b) Bifocal lens: upper portion consists of a concave lens (for distant vision) and lower portion consists of a convex lens (for near reading vision).",
+        "detailedExplanation": "In older age, ciliary muscles weaken and the crystalline lens becomes less elastic, reducing accommodation range. Dual-defect patients require bifocal lenses.",
+        "ncertConcept": "Class 10 Science Ch 10: Presbyopia & Bifocal Lenses",
+        "markingScheme": [
+          {
+            "id": "easy-q36-m1",
+            "step": "(a) Definition: decrease in power of accommodation with ageing / difficulty seeing near objects",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "accommodation",
+                "near"
+              ],
+              [
+                "age",
+                "old"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q36-m2",
+            "step": "(a) Two causes: weakening of ciliary muscles & reduced flexibility of eye lens",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "ciliary"
+              ],
+              [
+                "flexibility",
+                "elasticity"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q36-m3",
+            "step": "(b) Bifocal lens: upper concave (distant) & lower convex (near)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "bifocal"
+              ],
+              [
+                "concave"
+              ],
+              [
+                "convex"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q37",
+      "questionNumber": 37,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Resistors in Series and Parallel",
+      "kind": "sa",
+      "marks": 3,
+      "competencyTag": "Basic Circuit Numerical",
+      "prompt": "In the electric circuit diagram shown below, a 6 Ω resistor is connected in series with two parallel 4 Ω resistors across an 8 V battery. Calculate:\n(a) The equivalent resistance of the parallel combination of the two 4 Ω resistors.\n(b) The total resistance of the entire circuit.\n(c) The total current drawn from the 8 V battery.",
+      "diagramId": "resistor-network-easy",
+      "diagramCaption": "6 Ω resistor in series with parallel 4 Ω || 4 Ω across 8 V",
+      "solution": {
+        "correctAnswer": "(a) Rp = 2 Ω. (b) R_total = 8 Ω. (c) Total current I = 1 A.",
+        "detailedExplanation": "(a) 1/Rp = 1/4 + 1/4 = 2/4 = 1/2 -> Rp = 2 Ω. (b) Since 6 Ω is in series with Rp, R_total = 6 + 2 = 8 Ω. (c) By Ohm's law, I = V / R_total = 8 V / 8 Ω = 1 A.",
+        "ncertConcept": "Class 10 Science Ch 11: Resistors in Series and Parallel",
+        "formulaAndCalculation": "1/Rp = 1/4 + 1/4 -> Rp = 2 Ω; R_total = 6 + 2 = 8 Ω; I = V / R = 8 / 8 = 1 A.",
+        "diagramId": "resistor-network-easy",
+        "markingScheme": [
+          {
+            "id": "easy-q37-m1",
+            "step": "(a) Correct parallel resistance calculation Rp = 2 Ω",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "2",
+                "1/4"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q37-m2",
+            "step": "(b) Correct total resistance R = 6 + 2 = 8 Ω",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "8"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q37-m3",
+            "step": "(c) Correct current calculation I = 8/8 = 1 A",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "1 a",
+                "1a",
+                "1 ampere"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "easy-q38",
+      "questionNumber": 38,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 12,
+      "topic": "Magnetic Field Due to Solenoid",
+      "kind": "case-based",
+      "marks": 4,
+      "competencyTag": "Case-Based — Solenoid & Electromagnet",
+      "prompt": "Case Study (Magnetic Field Due to Solenoid): Read the passage below and answer the questions that follow:",
+      "diagramId": "solenoid-field",
+      "diagramCaption": "Current-carrying solenoid connected to a DC battery and switch",
+      "casePassage": "A student winds many circular turns of insulated copper wire closely in the shape of a cylinder to form a solenoid and connects it to a battery and key. When electric current flows through the coil, the solenoid produces a magnetic field pattern similar to that of a bar magnet.",
+      "subParts": [
+        {
+          "label": "a",
+          "prompt": "What does the pattern of parallel, equidistant straight magnetic field lines inside the solenoid indicate?",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "It indicates that the magnetic field is uniform (same strength and direction at all points) inside the solenoid.",
+            "detailedExplanation": "Parallel, equally spaced straight field lines represent a uniform magnetic field inside the solenoid core.",
+            "ncertConcept": "Class 10 Science Ch 12: Magnetic Field due to a Current in a Solenoid",
+            "markingScheme": [
+              {
+                "id": "easy-q38a-m1",
+                "step": "Indicates a uniform magnetic field inside the solenoid",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "uniform"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "b",
+          "prompt": "What happens when a piece of soft iron is placed inside the current-carrying solenoid?",
+          "marks": 1,
+          "solution": {
+            "correctAnswer": "The soft iron core gets strongly magnetised to form an electromagnet.",
+            "detailedExplanation": "The strong magnetic field inside the solenoid magnetises a magnetic material like soft iron placed inside it, forming a temporary electromagnet.",
+            "ncertConcept": "Class 10 Science Ch 12: Electromagnet",
+            "markingScheme": [
+              {
+                "id": "easy-q38b-m1",
+                "step": "Forms a strong temporary electromagnet",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "electromagnet",
+                    "magnetised"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "c",
+          "prompt": "State any two ways to increase the strength of the magnetic field produced by this solenoid.",
+          "marks": 2,
+          "solution": {
+            "correctAnswer": "1. Increase the magnitude of electric current flowing through the coil. 2. Increase the number of turns per unit length of the solenoid (or insert a soft iron core).",
+            "detailedExplanation": "Field strength inside a solenoid is directly proportional to both current and turns per unit length, and increases substantially with a soft iron core.",
+            "ncertConcept": "Class 10 Science Ch 12: Factors Affecting Solenoid Field Strength",
+            "markingScheme": [
+              {
+                "id": "easy-q38c-m1",
+                "step": "Way 1: Increasing electric current through the solenoid",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "current"
+                  ]
+                ]
+              },
+              {
+                "id": "easy-q38c-m2",
+                "step": "Way 2: Increasing number of turns per unit length (or inserting soft iron core)",
+                "marks": 1,
+                "matchGroups": [
+                  [
+                    "turns",
+                    "soft iron"
+                  ]
+                ]
+              }
+            ]
+          },
+          "orAlternative": {
+            "prompt": "What happens to the North and South polarity of the solenoid if the direction of electric current is reversed? Also state one practical use of electromagnets.",
+            "marks": 2,
+            "solution": {
+              "correctAnswer": "The North and South poles of the solenoid reverse (swap ends). Practical use: electric bells, cranes for lifting heavy iron scrap, or loudspeakers.",
+              "detailedExplanation": "Reversing current reverses the direction of magnetic field lines inside the solenoid, switching its North and South poles.",
+              "ncertConcept": "Class 10 Science Ch 12: Reversing Solenoid Polarity",
+              "markingScheme": [
+                {
+                  "id": "easy-q38c-or-m1",
+                  "step": "North and South poles swap / reverse",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "reverse",
+                      "swap",
+                      "interchange"
+                    ]
+                  ]
+                },
+                {
+                  "id": "easy-q38c-or-m2",
+                  "step": "Any valid practical use (electric bell / crane / loudspeaker)",
+                  "marks": 1,
+                  "matchGroups": [
+                    [
+                      "bell",
+                      "crane",
+                      "speaker",
+                      "relay",
+                      "mri"
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "easy-q39",
+      "questionNumber": 39,
+      "section": "C",
+      "subject": "physics",
+      "chapterId": 11,
+      "topic": "Ohm's Law and Factors Affecting Resistance",
+      "kind": "la",
+      "marks": 5,
+      "competencyTag": "Long Answer — Law + Factors + Numerical",
+      "prompt": "(a) State Ohm's Law and draw/specify the relation between potential difference V, current I and resistance R.\n(b) List four factors on which the electrical resistance of a metallic conductor depends.\n(c) Calculate the resistance of a 2 m long copper wire having a cross-sectional area of 1.7 × 10^-6 m^2 and resistivity 1.7 × 10^-8 Ω·m.",
+      "orAlternative": {
+        "prompt": "(a) Define electric power and write three different expressions for electric power in terms of V, I and R.\n(b) An electric iron of resistance 20 Ω draws a current of 5 A. Calculate:\n  (i) The heat developed in 30 seconds.\n  (ii) The power rating of the electric iron.",
+        "solution": {
+          "correctAnswer": "(a) Electric power is the rate at which electric energy is dissipated or consumed: P = VI = I^2R = V^2/R. (b) (i) H = I^2Rt = (5)^2 × 20 × 30 = 15,000 J (15 kJ). (ii) P = I^2R = 25 × 20 = 500 W.",
+          "detailedExplanation": "Using Joule's heating law H = I^2 R t and P = I^2 R gives direct energy and power values.",
+          "ncertConcept": "Class 10 Science Ch 11: Heating Effect & Electric Power (NCERT Ex 11.10/Intext)",
+          "formulaAndCalculation": "H = I^2Rt = 25 × 20 × 30 = 15,000 J; P = I^2R = 25 × 20 = 500 W.",
+          "markingScheme": [
+            {
+              "id": "easy-q39-or-m1",
+              "step": "(a) Definition of electric power (rate of energy consumption)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "rate"
+                ],
+                [
+                  "energy",
+                  "work"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q39-or-m2",
+              "step": "(a) Three expressions: P = VI, P = I^2R, P = V^2/R",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "vi",
+                  "v*i"
+                ],
+                [
+                  "i^2r",
+                  "i2r"
+                ],
+                [
+                  "v^2/r",
+                  "v2/r"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q39-or-m3",
+              "step": "(b)(i) Formula H = I^2Rt and substitution",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "20"
+                ],
+                [
+                  "30"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q39-or-m4",
+              "step": "(b)(i) Correct heat H = 15,000 J (or 15 kJ)",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "15000",
+                  "15,000",
+                  "15 kj"
+                ]
+              ]
+            },
+            {
+              "id": "easy-q39-or-m5",
+              "step": "(b)(ii) Correct power P = 500 W",
+              "marks": 1,
+              "matchGroups": [
+                [
+                  "500"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "solution": {
+        "correctAnswer": "(a) At constant temperature, potential difference V across the ends of a metallic conductor is directly proportional to the current I flowing through it (V = IR). (b) Length of conductor, area of cross-section, nature of material, and temperature. (c) R = ρl/A = (1.7 × 10^-8 × 2) / (1.7 × 10^-6) = 0.02 Ω.",
+        "detailedExplanation": "Ohm's Law holds for ohmic conductors at constant physical conditions (temperature). Resistance R = ρ l / A scales directly with length and inversely with cross-sectional area.",
+        "ncertConcept": "Class 10 Science Ch 11: Ohm's Law & Resistivity",
+        "formulaAndCalculation": "R = ρ × l / A = (1.7 × 10^-8 Ω·m × 2 m) / (1.7 × 10^-6 m^2) = 2 × 10^-2 Ω = 0.02 Ω.",
+        "markingScheme": [
+          {
+            "id": "easy-q39-m1",
+            "step": "(a) Ohm's Law statement including constant temperature + V = IR",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "constant temperature"
+              ],
+              [
+                "v = ir",
+                "proportional"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q39-m2",
+            "step": "(b) Any two factors (length & cross-sectional area)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "length"
+              ],
+              [
+                "area"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q39-m3",
+            "step": "(b) Remaining two factors (nature of material & temperature)",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "material"
+              ],
+              [
+                "temperature"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q39-m4",
+            "step": "(c) Correct formula R = ρl/A and numerical substitution",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "10^-8",
+                "10^-6",
+                "l/a"
+              ]
+            ]
+          },
+          {
+            "id": "easy-q39-m5",
+            "step": "(c) Final result R = 0.02 Ω with unit",
+            "marks": 1,
+            "matchGroups": [
+              [
+                "0.02",
+                "2 x 10^-2"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

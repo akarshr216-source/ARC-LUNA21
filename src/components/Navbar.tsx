@@ -13,6 +13,7 @@ interface NavbarProps {
 const NAV_ITEMS: Array<{ id: AppRoute; label: string }> = [
   { id: 'chapters', label: 'Chapters' },
   { id: 'oswaal', label: 'Oswaal Bank' },
+  { id: 'board-papers', label: 'Board Papers' },
   { id: 'mock-tests', label: 'Mock Tests' },
   { id: 'revision', label: 'Revision' },
   { id: 'analytics', label: 'Analytics' },
@@ -32,6 +33,12 @@ export function Navbar({
     setMobileOpen(false);
   };
 
+  const isBoardPaperSubRoute =
+    activeRoute === 'board-papers' ||
+    activeRoute === 'board-exam' ||
+    activeRoute === 'board-results' ||
+    activeRoute === 'board-solutions';
+
   return (
     <header className="sticky top-0 z-40 border-b border-stone-200/80 dark:border-stone-800/80 bg-[#faf8f4]/90 dark:bg-[#1c1a17]/90 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
@@ -50,9 +57,12 @@ export function Navbar({
         </button>
 
         {/* Zone 2: Single-line navigation links */}
-        <nav className="hidden md:flex items-center gap-6 lg:gap-8" aria-label="Primary Navigation">
+        <nav className="hidden md:flex items-center gap-5 lg:gap-7" aria-label="Primary Navigation">
           {NAV_ITEMS.map((item) => {
-            const isActive = activeRoute === item.id;
+            const isActive =
+              item.id === 'board-papers'
+                ? isBoardPaperSubRoute
+                : activeRoute === item.id;
             return (
               <button
                 key={item.id}
